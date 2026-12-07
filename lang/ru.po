@@ -8985,3 +8985,875 @@ msgstr "Успешный абордаж"
 msgctxt "Events"
 msgid "Commander"
 msgstr "Командиры"
+
+#. max-width: 96px (~15 chars)
+#: Economics/cmdLargeMP4
+msgid "Large MP4"
+msgstr "Большое MP4|MP4 (бол.)"
+
+#. max-width: 96px (~15 chars)
+#: Economics/cmdSaveMP4
+msgid "Save MP4"
+msgstr "Сохранить MP4|MP4"
+
+#. max-width: 73px (~12 chars)
+#: FleetWindow/chkDoubleRange
+msgid "Range x2"
+msgstr "Дальность x2"
+
+#. max-width: 150px (~24 chars)
+#: GalacticMap/button1 GalacticMap/cmd3DMap
+msgid "3D View"
+msgstr "3D-вид"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement1D TacticalMap/cmdIncrement1D TacticalMap/cmdIncrementSubPulse1D
+msgid "1 Day"
+msgstr "1 день"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement1H TacticalMap/cmdIncrement1H TacticalMap/cmdIncrementSubPulse1H
+msgid "1 Hour"
+msgstr "1 час"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement20M TacticalMap/cmdIncrement20M TacticalMap/cmdIncrementSubPulse20M
+msgid "20 Minutes"
+msgstr "20 минут|20 мин"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement2M TacticalMap/cmdIncrement2M TacticalMap/cmdIncrementSubPulse2M
+msgid "2 Minutes"
+msgstr "2 минуты|2 мин"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement30D TacticalMap/cmdIncrement30D TacticalMap/cmdIncrementSubPulse30D
+msgid "30 Days"
+msgstr "30 дней"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement3H TacticalMap/cmdIncrement3H TacticalMap/cmdIncrementSubPulse3H
+msgid "3 Hours"
+msgstr "3 часа"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement5D TacticalMap/cmdIncrement5D TacticalMap/cmdIncrementSubPulse5D
+msgid "5 Days"
+msgstr "5 дней"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement5M TacticalMap/cmdIncrement5M TacticalMap/cmdIncrementSubPulse5M
+msgid "5 Minutes"
+msgstr "5 минут|5 мин"
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement8H TacticalMap/cmdIncrement8H TacticalMap/cmdIncrementSubPulse8H
+msgid "8 Hours"
+msgstr "8 часов"
+
+#. max-width: 110px (~18 chars)
+#: SystemView/chkHydroAbove20
+msgid "Hydro Ext 20%+"
+msgstr "Гидросфера 20%+|Гидро 20%+"
+
+#: TacticalMap/cboRaces
+msgid "Select Default Races"
+msgstr "Выбрать расы по умолчанию"
+
+#: TacticalMap/cboSystems
+msgid "Select System to View Tactical Map"
+msgstr "Выберите систему для тактической карты"
+
+#. max-width: 133px (~24 chars)
+#: TacticalMap/chkLostContacts
+msgid "Lost Contacts 1 Month"
+msgstr "Потерянные контакты: 1 месяц|Потерянные: 1 мес.|Потер.: 1 мес."
+
+#. max-width: 126px (~20 chars)
+#: TacticalMap/chkLostContactsOneDay
+msgid "Lost Contacts 1 Day"
+msgstr "Потерянные контакты: 1 день|Потерянные: 1 день|Потер.: 1 день"
+
+#. max-width: 127px (~21 chars)
+#: TacticalMap/chkLostContactsOneYear
+msgid "Lost Contacts 1 Year"
+msgstr "Потерянные контакты: 1 год|Потерянные: 1 год|Потер.: 1 год"
+
+#. max-width: 148px (~24 chars)
+#: TacticalMap/chkPassive10
+msgid "Passive vs Signature 10"
+msgstr "Пассивные vs сигнатура 10|Пассив. vs сигн. 10"
+
+#: TacticalMap/chkPassive10
+msgid "The range of passive sensors vs a signature of 10"
+msgstr "Дальность пассивных сенсоров против сигнатуры 10"
+
+#. max-width: 154px (~25 chars)
+#: TacticalMap/chkPassive100
+msgid "Passive vs Signature 100"
+msgstr "Пассивные vs сигнатура 100|Пассив. vs сигн. 100"
+
+#: TacticalMap/chkPassive100
+msgid "The range of passive sensors vs a signature of 100"
+msgstr "Дальность пассивных сенсоров против сигнатуры 100"
+
+#. max-width: 160px (~26 chars)
+#: TacticalMap/chkPassive1000
+msgid "Passive vs Signature 1000"
+msgstr "Пассивные vs сигнатура 1000|Пассив. vs сигн. 1000"
+
+#. max-width: 169px (~27 chars)
+#: TacticalMap/chkPassive10000
+msgid "Passive vs Signature 10,000"
+msgstr "Пассивные vs сигнатура 10,000|Пассив. vs сигн. 10,000"
+
+#. max-width: 96px (~15 chars)
+#: TacticalMap/cmdIncrement30S TacticalMap/cmdIncrementSubPulse30S
+msgid "30 Seconds"
+msgstr "30 секунд|30 сек"
+
+#. max-width: 96px (~15 chars)
+#: TacticalMap/cmdIncrement5S TacticalMap/cmdIncrementSubPulse5S
+msgid "5 Seconds"
+msgstr "5 секунд|5 сек"
+
+#: TacticalMap/cmdToolbarAuto
+msgid "Automated Turns On/Off"
+msgstr "Автоходы вкл./выкл."
+
+#: TacticalMap/cmdToolbarClass
+msgid "Open Class Design Window"
+msgstr "Открыть «Проектирование кораблей»"
+
+#: TacticalMap/cmdToolbarColony
+msgid "Open Colony Summary Tab on the Colonies Window"
+msgstr "Открыть вкладку «Сводка» окна «Экономика»"
+
+#: TacticalMap/cmdToolbarCommanders
+msgid "Open Commanders Window"
+msgstr "Открыть окно «Командиры»"
+
+#: TacticalMap/cmdToolbarComparison
+msgid "Open Race Comparison Window"
+msgstr "Открыть окно «Сравнение рас»"
+
+#: TacticalMap/cmdToolbarEvents
+msgid "Open Events Window"
+msgstr "Открыть окно «События»"
+
+#: TacticalMap/cmdToolbarFleet
+msgid "Open Fleet Organization Window"
+msgstr "Открыть окно «Организация флота»"
+
+#: TacticalMap/cmdToolbarGalactic
+msgid "Open Galactic Map Window"
+msgstr "Открыть «Галактическую карту»"
+
+#: TacticalMap/cmdToolbarGame
+msgid "View Current Game and Create New Game"
+msgstr "Текущая игра и создание новой"
+
+#: TacticalMap/cmdToolbarGroundForces
+msgid "Open Ground Forces Window"
+msgstr "Открыть окно «Наземные войска»"
+
+#: TacticalMap/cmdToolbarIndustry
+msgid "Open Industry Tab on the Colonies Window"
+msgstr "Открыть вкладку «Промышленность» окна «Экономика»"
+
+#: TacticalMap/cmdToolbarIntelligence
+msgid "Open Intelligence Window"
+msgstr "Открыть окно «Разведка и внешние связи»"
+
+#: TacticalMap/cmdToolbarMedals
+msgid "Open Medal Creation Window"
+msgstr "Открыть окно «Медали»"
+
+#: TacticalMap/cmdToolbarMining
+msgid "Open Mining Summary Tab on the Colonies Window"
+msgstr "Открыть вкладку «Добыча» окна «Экономика»"
+
+#: TacticalMap/cmdToolbarMissileDesign
+msgid "Open Missile Design Window"
+msgstr "Открыть «Проектирование ракет»"
+
+#: TacticalMap/cmdToolbarProject
+msgid "Open Create Project Window"
+msgstr "Открыть «Создание проекта»"
+
+#: TacticalMap/cmdToolbarRace
+msgid "Open Race Window"
+msgstr "Открыть окно «Раса»"
+
+#: TacticalMap/cmdToolbarRefreshTactical
+msgid "Refresh the Tactical Map Window"
+msgstr "Обновить тактическую карту"
+
+#: TacticalMap/cmdToolbarResearch
+msgid "Open Research Tab on the Colonies Window"
+msgstr "Открыть вкладку «Исследования» окна «Экономика»"
+
+#: TacticalMap/cmdToolbarSM
+msgid "Spacemaster Mode On/Off"
+msgstr "Режим Spacemaster вкл./выкл."
+
+#: TacticalMap/cmdToolbarSave
+msgid "Save Current Game"
+msgstr "Сохранить текущую игру"
+
+#: TacticalMap/cmdToolbarSector
+msgid "Open Sector Window"
+msgstr "Открыть окно «Секторы»"
+
+#: TacticalMap/cmdToolbarSurvey
+msgid "Open Mineral Survey Window"
+msgstr "Открыть «Поиск минералов»"
+
+#: TacticalMap/cmdToolbarSystem
+msgid "Open System View Window"
+msgstr "Открыть «Обзор системы»"
+
+#: TacticalMap/cmdToolbarTechnology
+msgid "Open Technology Report Window"
+msgstr "Открыть окно «Технологии»"
+
+#: TacticalMap/cmdToolbarTurret
+msgid "Open Turret Design Window"
+msgstr "Открыть «Проектирование турелей»"
+
+#: TacticalMap/cmdToolbarWealth
+msgid "Open Wealth Tab on the Colonies Window"
+msgstr "Открыть вкладку «Казна» окна «Экономика»"
+
+#: AuroraSkinHelpButton
+msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
+msgstr ""
+
+#: ClassDesign/label14 FleetWindow/label14
+msgid "The Highest Priority is 1"
+msgstr "Наивысший приоритет — 1"
+
+#: Diplomacy/chkGeo
+msgid "If you share geological survey data, then the results of any geological surveys you carry out on bodies known to the selected Empire are shared"
+msgstr "Если вы передаёте данные геологической разведки, то результаты всех ваших геологических разведок небесных тел, известных выбранной империи, будут переданы ей"
+
+#: Diplomacy/chkGrav
+msgid "If you share gravitational survey data, then the results of any gravitational surveys you carry out on bodies known to the selected Empire are shared"
+msgstr "Если вы передаёте данные гравитационной разведки, то результаты всех ваших гравитационных разведок небесных тел, известных выбранной империи, будут переданы ей"
+
+#: Diplomacy/chkResearch
+msgid "If you share research data with another Empire, then any background research projects that you complete are given to that Empire."
+msgstr "Если вы передаёте данные исследований другой империи, то все завершённые вами фоновые исследовательские проекты передаются этой империи."
+
+#: Diplomacy/chkTrade
+msgid "When an alien race is granted trade access, its civilian shipping can bring alien trade goods to your markets and can transport your own Empire's trade goods to the markets of both Empires. This can open up new markets and boost the amount of shipping available for your own goods but you risk goods from alien populations replacing your own exports"
+msgstr "Если чужой расе предоставлен доступ к торговле, её гражданские суда могут привозить инопланетные товары на ваши рынки и перевозить товары вашей империи на рынки обеих империй. Это может открыть новые рынки и увеличить объём перевозок ваших товаров, но есть риск, что товары инопланетных колоний вытеснят ваш собственный экспорт"
+
+#: Diplomacy/cmdClearClassData
+msgid "Remove all tacical data for the class, such as weapons, speed, sensor signatures, etc.. "
+msgstr "Удалить все тактические данные класса: вооружение, скорость, сигнатуры сенсоров и т. д."
+
+#: Diplomacy/cmdCommunicate
+msgid "While communication efforts are active, you will try to decipher the alien language. This effort can only take place if both sides are willing to communicate. In addition, both sides must have ships and/or populations in the same system and both sides must be able to detect the other (Thermal / EM for populations and Active for ships). Note that races may object to the presence of ships in their systems."
+msgstr "Пока ведутся попытки связи, вы пытаетесь расшифровать чужой язык. Это возможно, только если обе стороны готовы к общению. Кроме того, у обеих сторон должны быть корабли и/или колонии в одной системе, и обе стороны должны обнаруживать друг друга (тепловыми / ЭМ-сенсорами для колоний и активными сенсорами для кораблей). Учтите, что расы могут возражать против присутствия кораблей в их системах."
+
+#: Diplomacy/rdoAllied
+msgid "Ships of allied races will display encrypted transponder signals so you will be able to see their location on the system map. Your ships will defend allied ships with point blank missile defence. "
+msgstr "Корабли союзных рас передают зашифрованные сигналы транспондеров, поэтому вы будете видеть их положение на карте системы. Ваши корабли будут защищать союзные корабли противоракетной обороной в упор."
+
+#: Diplomacy/rdoFriendly
+msgid "Your race will allow friendly and allied races to use your jump ships stationed at jump points. "
+msgstr "Ваша раса позволит дружественным и союзным расам пользоваться вашими прыжковыми кораблями, стоящими у точек перехода."
+
+#: Diplomacy/rdoHostile
+msgid "If an alien race is set to hostile, any missiles of that race in flight, regardless of target, will be engaged by automated anti-missile defences."
+msgstr "Если чужая раса помечена как враждебная, любые её ракеты в полёте, независимо от цели, будут атакованы автоматической противоракетной обороной."
+
+#: Economics/chkReserve
+msgid "If this is unchecked and SM mode is active, double-clicking will set the stockpile amount"
+msgstr "Если флажок снят и активен режим SM, двойной щелчок задаёт размер запаса"
+
+#: Economics/cmdAddToQueue
+msgid "Create queued project using selected tech and selected current project (the new tech will be researched by the same scientist and number of labs as the current project)"
+msgstr "Создать проект в очереди с выбранной технологией после выбранного текущего проекта (новую технологию будут исследовать тот же учёный и то же число лабораторий, что и в текущем проекте)"
+
+#: Economics/cmdCreateResearch
+msgid "Create project using selected tech, scientist and number of research facilities"
+msgstr "Создать проект с выбранной технологией, учёным и числом исследовательских центров"
+
+#: Economics/cmdDeleteEmpty
+msgid "Delete all colonies that have no population, no ground forces, no installations, no stockpiles, no abandoned installations and no ground survey potential and is not the destination of any fleet"
+msgstr "Удалить все колонии без населения, наземных войск, сооружений, запасов, брошенных сооружений и потенциала наземной разведки, которые не являются пунктом назначения ни одного флота"
+
+#: Economics/cmdDeleteTech
+msgid "Delete the selected race-specific tech from the current race"
+msgstr "Удалить выбранную технологию, уникальную для расы, у текущей расы"
+
+#: Economics/cmdRemoveTech
+msgid "Remove knowledge of the selected completed tech from the current race"
+msgstr "Лишить текущую расу знания выбранной изученной технологии"
+
+#: Economics/cmdRenameGUTask
+msgid "Rename the formation being constructed by the selected task"
+msgstr "Переименовать соединение, создаваемое выбранной задачей"
+
+#: Economics/cmdRenameType
+msgid "Rename the selected formation template"
+msgstr "Переименовать выбранный шаблон соединения"
+
+#: Economics/cmdSelectGovernor
+msgid "Select a currently unassigned governor for this colony"
+msgstr "Выбрать свободного губернатора для этой колонии"
+
+#: Economics/cmdToggleEmpty
+msgid "Flag a colony as being exempt from the Delete Empty function"
+msgstr "Пометить колонию как исключение для функции «Удалить пустые»"
+
+#: Economics/label37
+msgid "Colony Importance (1 = High)"
+msgstr "Важность колонии (1 = высокая)"
+
+#: Events/chkShowAll
+msgid "Show all events, including those specified as hidden"
+msgstr "Показывать все события, включая скрытые"
+
+#: Events/cmdBackColour
+msgid "Set background colour for the selected event type"
+msgstr "Задать цвет фона для выбранного типа событий"
+
+#: Events/cmdHeight
+msgid "Set or Unset the height of this window to the height of the screen"
+msgstr "Установить или снять высоту этого окна равной высоте экрана"
+
+#: Events/cmdHideEvent
+msgid "Hide/unhide this type of event"
+msgstr "Скрыть / показать этот тип событий"
+
+#: Events/cmdTextColour
+msgid "Set text colour for the selected event type"
+msgstr "Задать цвет текста для выбранного типа событий"
+
+#: FleetWindow/chkExcludeTP
+msgid "Exclude any ship contacts which are only visible via their transponder"
+msgstr "Исключить контакты кораблей, видимые только по транспондеру"
+
+#: FleetWindow/chkSelectOnMap
+msgid "Centre the Tactical Map when any fleet is selected"
+msgstr "Центрировать тактическую карту при выборе любого флота"
+
+#: FleetWindow/cmdActive2
+msgid "Activate / Deactivate all active sensors on the selected ship or fleet"
+msgstr "Включить / выключить все активные сенсоры выбранного корабля или флота"
+
+#: FleetWindow/cmdAutoTargetBFC
+msgid "Each ship will target a different enemy ship that is within range of its beam weapons (or double range with Range x2 selected). With fewer enemy ships than friendly, some ships will duplicate targets"
+msgstr "Каждый корабль выберет целью отдельный вражеский корабль в пределах дальности своего лучевого оружия (или удвоенной дальности при выбранном «Дальность x2»). Если вражеских кораблей меньше, чем своих, некоторые корабли будут атаковать одни и те же цели"
+
+#: FleetWindow/cmdAutoTargetMFC
+msgid "Each ship will target a different enemy ship that is within range of its missiles (or double range with Range x2 selected). With fewer enemy ships than friendly, some ships will duplicate targets"
+msgstr "Каждый корабль выберет целью отдельный вражеский корабль в пределах дальности своих ракет (или удвоенной дальности при выбранном «Дальность x2»). Если вражеских кораблей меньше, чем своих, некоторые корабли будут атаковать одни и те же цели"
+
+#: FleetWindow/cmdCreateAdmin
+msgid "Create a new administrative command below a selected existing administrative command"
+msgstr "Создать новое административное командование под выбранным существующим административным командованием"
+
+#: FleetWindow/cmdCreateSquadron
+msgid "Create a squadron below the selected ship"
+msgstr "Создать эскадрилью под выбранным кораблём"
+
+#: FleetWindow/cmdCreateSubFleet
+msgid "Create a sub-fleet below an existing fleet"
+msgstr "Создать подфлот под существующим флотом"
+
+#: FleetWindow/cmdDelete
+msgid "Delete the currently selected item (Admin Command, Fleet, Sub-Fleet or Ship) on the treeview"
+msgstr "Удалить выбранный элемент дерева (адм. командование, флот, подфлот или корабль)"
+
+#: FleetWindow/cmdFleetShields
+msgid "Raise or lower shields on the selected ship or fleet"
+msgstr "Поднять или опустить щиты выбранного корабля или флота"
+
+#: FleetWindow/cmdLaunchAll
+msgid "Launch all parasites from the selected fleet, sub-fleet or ship. Any squadrons will appear as sub-fleets"
+msgstr "Выпустить все палубные корабли из выбранного флота, подфлота или корабля. Эскадрильи появятся как подфлоты"
+
+#: FleetWindow/cmdOpenFire
+msgid "Open fire / cease fire with the selected fire control on the selected ship"
+msgstr "Открыть / прекратить огонь выбранным управлением огнём выбранного корабля"
+
+#: FleetWindow/cmdOpenFireAll
+msgid "Open fire / cease fire with all fire controls on the selected ship"
+msgstr "Открыть / прекратить огонь всеми системами управления огнём выбранного корабля"
+
+#: FleetWindow/cmdRename
+msgid "Rename the currently selected item (Admin Command, Fleet, Sub-Fleet or Ship) on the treeview"
+msgstr "Переименовать выбранный элемент дерева (адм. командование, флот, подфлот или корабль)"
+
+#: FleetWindow/cmdSyncFire
+msgid "When synchronous fire is active, the selected ship will not fire unless other ships in the same fleet are ready to fire"
+msgstr "При синхронном огне выбранный корабль не стреляет, пока другие корабли того же флота не будут готовы к стрельбе"
+
+#: FleetWindow/label37
+msgid "Admin Command Priority (1 = High)"
+msgstr "Приоритет адм. командования (1 = высокий)"
+
+#: FleetWindow/textBox1
+msgid "To create a new Naval Admin Command, select a parent Naval Admin Command from the main treeview on the far left, plus command type and host population from above, then click Create Admin. If no population is selected, the population of the parent will be used. If no type is selected, type will be set to General. To update a Naval Admin Command, select new command type and host population from above, then press Update Admin. To move a Naval Admin Command, drag and drop on main treeview"
+msgstr "Чтобы создать новое административное командование, выберите родительское командование в главном дереве слева, а также тип командования и колонию-базу выше, затем нажмите «Создать командование». Если колония не выбрана, будет использована колония родительского командования. Если тип не выбран, будет установлен тип «Общее». Чтобы обновить административное командование, выберите новый тип и колонию-базу выше и нажмите «Обновить командование». Чтобы переместить административное командование, перетащите его в главном дереве"
+
+#: GalacticMap/cboStatus
+msgid "Automatically set protection status for any alien race that is detected in this system for the first time"
+msgstr "Автоматически задавать статус защиты для любой чужой расы, впервые обнаруженной в этой системе"
+
+#: GalacticMap/chkAetherRift
+msgid "Highlight systems with one or more Aether Rifts"
+msgstr "Выделять системы с одним или несколькими эфирными разломами"
+
+#: GalacticMap/chkAlienControlledSystems
+msgid "Flag systems that have been idenitified as alien-controlled"
+msgstr "Отмечать системы, определённые как контролируемые чужими расами"
+
+#: GalacticMap/chkAllFleetLocations
+msgid "Flag systems with at least one non-civilian ship present"
+msgstr "Отмечать системы, где есть хотя бы один негражданский корабль"
+
+#: GalacticMap/chkDistanceFromSelected
+msgid "Show distance in billions of km between centre of selected system and centre of this system"
+msgstr "Показывать расстояние в миллиардах км между центром выбранной системы и центром этой системы"
+
+#: GalacticMap/chkDistanceFromSelectedMR
+msgid "Show distance in billions of km between centre of selected system and centre of this system, without using military restricted jump points"
+msgstr "Показывать расстояние в миллиардах км между центром выбранной системы и центром этой системы, без использования точек перехода с военным ограничением"
+
+#: GalacticMap/chkDistanceRealSpace
+msgid "Show real space distance in light years between centre of selected system and centre of others system"
+msgstr "Показывать расстояние в реальном пространстве в световых годах между центром выбранной системы и центрами других систем"
+
+#: GalacticMap/chkHabRangeWorlds
+msgid "System Bodies with a colony cost less than 2.00 that have gravity within the species range"
+msgstr "Небесные тела со стоимостью колонизации ниже 2.00 и гравитацией в пределах допустимого для вида"
+
+#: GalacticMap/chkHabRangeWorldsLowG
+msgid "System Bodies with a colony cost less than 2.00"
+msgstr "Небесные тела со стоимостью колонизации ниже 2.00"
+
+#: GalacticMap/chkJumpPointBuoys
+msgid "Show icons for jump points with a sensor buoy"
+msgstr "Показывать значки точек перехода с сенсорным буем"
+
+#: GalacticMap/chkKnownAlienForces
+msgid "Highlight systems that contain contacts listed in the Contacts tab - status contact filters (hostile, neutral, etc.) and race filters will apply to map"
+msgstr "Выделять системы с контактами из вкладки «Контакты» — к карте применяются фильтры статуса контактов (враждебные, нейтральные и т. д.) и фильтры рас"
+
+#: GalacticMap/chkLowCCLowG
+msgid "All System Bodies with a colony cost between 2.00 and 2.99"
+msgstr "Все небесные тела со стоимостью колонизации от 2.00 до 2.99"
+
+#: GalacticMap/chkLowCCNormalG
+msgid "System Bodies with a colony cost between 2.00 and 2.99 that have gravity within the species range"
+msgstr "Небесные тела со стоимостью колонизации от 2.00 до 2.99 и гравитацией в пределах допустимого для вида"
+
+#: GalacticMap/chkML
+msgid "Highlight systems with one or more maintenance locations"
+msgstr "Выделять системы с одним или несколькими местами техобслуживания"
+
+#: GalacticMap/chkMediumCCLowG
+msgid "All System Bodies with a colony cost between 3.00 and 5.00"
+msgstr "Все небесные тела со стоимостью колонизации от 3.00 до 5.00"
+
+#: GalacticMap/chkMediumCCNormalG
+msgid "System Bodies with a colony cost between 3.00 and 5.00 that have gravity within the species range"
+msgstr "Небесные тела со стоимостью колонизации от 3.00 до 5.00 и гравитацией в пределах допустимого для вида"
+
+#: GalacticMap/chkNumWrecks
+msgid "Display number of wrecks in each system"
+msgstr "Показывать число обломков в каждой системе"
+
+#: GalacticMap/chkPopulatedSystem
+msgid "Systems with population > 0"
+msgstr "Системы с населением > 0"
+
+#: GalacticMap/chkPossibleDormantJP
+msgid "Systems where the player has flagged the potential existence of a dormant jump point"
+msgstr "Системы, в которых игрок отметил возможное наличие спящей точки перехода"
+
+#: GalacticMap/chkSecurityStatus
+msgid "Danger Rating and naval presence - affects civilian traffic"
+msgstr "Уровень опасности и присутствие флота — влияет на гражданское судоходство"
+
+#: GalacticMap/chkWarshipLocation
+msgid "Flag systems with at least one warship present"
+msgstr "Отмечать системы, где есть хотя бы один военный корабль"
+
+#: GalacticMap/cmdToolbarGrid
+msgid "Line up systems to a hidden grid"
+msgstr "Выровнять системы по скрытой сетке"
+
+#: GalacticMap/cmdToolbarSavePositions
+msgid "Save current system positions"
+msgstr "Сохранить текущие позиции систем"
+
+#: GalacticMap/cmdToolbarUndo
+msgid "Return systems to their last save positions"
+msgstr "Вернуть системы на последние сохранённые позиции"
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "Automatic without player presence"
+msgstr "Автоматически без присутствия игрока|Авто без игрока"
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "None without player presence"
+msgstr "Нет без присутствия игрока"
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "Normal in all systems"
+msgstr "Обычное во всех системах"
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDisaster
+msgid "No Disaster"
+msgstr "Без катастрофы"
+
+#. max-width: 95px (~15 chars)
+#: GameDetails/cmdCreate
+msgid "Create Game"
+msgstr "Создать игру"
+
+#: GameDetails/label1
+msgid "Difficulty Modifier  (100 = Normal)"
+msgstr "Модификатор сложности (100 = обычный)|Сложность (100 = обычная)|Сложность (100 = норма)"
+
+#: GameDetails/label2
+msgid "Minimum Sol Jump Points (0 = Random)"
+msgstr "Минимум точек перехода у Солнца (0 = случайно)|Мин. JP у Солнца (0 = случайно)|Мин. JP у Солнца (0 = случ.)"
+
+#: GameDetails/label21
+msgid "Research Speed  (100 = Normal)"
+msgstr "Скорость исследований (100 = обычная)|Скор. исследований (100 = норма)|Исследования (100 = норма)"
+
+#: GameDetails/label22
+msgid "Terraforming Speed  (100 = Normal)"
+msgstr "Скорость терраформирования (100 = обычная)|Скор. терраформ. (100 = норма)|Терраформ. (100 = норма)"
+
+#: GameDetails/label25
+msgid "Survey Speed  (100 = Normal)"
+msgstr "Скорость разведки (100 = обычная)|Скор. разведки (100 = норма)|Разведка (100 = норма)"
+
+#: GameDetails/label30
+msgid "NPR Max Start Systems  (0 = Unlimited)"
+msgstr "Макс. стартовых систем NPR (0 = без ограничений)|Макс. систем NPR (0 = без огранич.)|Макс. систем NPR (0 = без огр.)"
+
+#: GameDetails/label4
+msgid "Earth Mineral Deposits  (100 = normal)"
+msgstr "Месторождения минералов Земли (100 = обычно)|Минералы Земли (100 = обычно)|Минералы Земли (100 = норма)"
+
+#: GameDetails/textBox4
+msgid "These game options can be modified at any time"
+msgstr "Эти параметры игры можно изменить в любой момент"
+
+#: GameDetails/txtOptionDescription
+msgid " When this option is in effect, fleets will respond to orders more slowly if they are inexperienced. This can be particularly troublesome in close combat. Ships will slowly gain experience over time. This process can be accelerated using Fleet Training exercises."
+msgstr "При этом параметре неопытные флоты медленнее реагируют на приказы. Особенно это мешает в ближнем бою. Корабли постепенно набираются опыта со временем; этот процесс можно ускорить учениями «Подготовка флота»."
+
+#: GameDetails/txtOptionDescription
+msgid "Aether Raiders are one of the lower technology non-NPR threats, but have a couple of technologies that allow them to launch effective raiding operations on unprotected ships and colonies."
+msgstr "Эфирные рейдеры — одна из наименее технологичных угроз, не являющихся NPR, но у них есть пара технологий, позволяющих эффективно совершать набеги на незащищённые корабли и колонии."
+
+#: GameDetails/txtOptionDescription
+msgid "All jump points are stable, which means that jump ships are unnecessary and all ships will be able to transit all jump points."
+msgstr "Все точки перехода стабильны: прыжковые корабли не нужны, и все корабли смогут проходить через любые точки перехода."
+
+#: GameDetails/txtOptionDescription
+msgid "Any non-starting races created during system generation will be computer-controlled (non-player races). If this option is not checked, any new races will require manual control (player races)."
+msgstr "Все нестартовые расы, созданные при генерации систем, будут под управлением компьютера (неигровые расы). Если флажок не установлен, новые расы потребуют ручного управления (расы игроков)."
+
+#: GameDetails/txtOptionDescription
+msgid "Check this option if you wish to disable maintenance. Ships will not suffer maintenance failures and will not require overhauls"
+msgstr "Включите этот параметр, чтобы отключить техобслуживание. Корабли не будут получать отказов из-за ТО и не будут нуждаться в капитальном ремонте"
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Precursors have existed for millenia in ancient tombs. They will not be visible until they awaken, sending forces on to the surface and launching ships from deep beneath the surface. Not all their forces may emerge at once"
+msgstr "Усиленные Предтечи тысячелетиями покоились в древних гробницах. Они невидимы до своего пробуждения, после которого высаживают войска на поверхность и запускают корабли из глубоких подземелий. Не все их силы могут появиться сразу"
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Star Swarm are similar to the basic version in terms of capability. However, once the first star swarm appears, new swarms will randomly appear at the edge of existing systems that are close to the original contact system in real space"
+msgstr "Усиленный Звёздный рой по возможностям похож на обычную версию. Однако после появления первого роя новые рои будут случайно возникать на окраинах существующих систем, расположенных в реальном пространстве недалеко от системы первого контакта"
+
+#: GameDetails/txtOptionDescription
+msgid "Extra-Galactic Invaders. The Invaders periodically attempt to sweep the Milky Way galaxy clean of competitor races. They destroyed the original Precursor civilization during their last incursion. Extremely Dangerous. Invaders are one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)s"
+msgstr "Межгалактические захватчики. Захватчики периодически пытаются очистить галактику Млечный Путь от конкурирующих рас. Во время прошлого вторжения они уничтожили исходную цивилизацию Предтеч. Чрезвычайно опасны. Захватчики — одна из Древних рас, которые ведут себя не так, как обычные неигровые расы (NPR)"
+
+#: GameDetails/txtOptionDescription
+msgid "If this is checked, civilian shipping line will build ships as their finances allow. With this option off, no civilian ships will be built."
+msgstr "Если флажок установлен, гражданские транспортные компании будут строить корабли, насколько позволяют их финансы. Если параметр выключен, гражданские корабли строиться не будут."
+
+#: GameDetails/txtOptionDescription
+msgid "If this is checked, civilian shipping lines will include fuel harvesters in the list of ship types they will build"
+msgstr "Если флажок установлен, гражданские транспортные компании будут включать топливные газодобытчики в список строящихся типов кораблей"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate Precursors during system generation"
+msgstr "Если флажок установлен, NPR могут порождать Предтеч при генерации систем"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate Star Swarm during system generation"
+msgstr "Если флажок установлен, NPR могут порождать Звёздный рой при генерации систем"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate aether rifts during system generation"
+msgstr "Если флажок установлен, NPR могут порождать эфирные разломы при генерации систем"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may suffer from raider attacks"
+msgstr "Если флажок установлен, NPR могут подвергаться нападениям рейдеров"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, any newly generated races will be pre-industrial. This applies to NPRs and player races (the latter applies if the 'Generate New Races as NPRs' option is not checked)"
+msgstr "Если флажок установлен, все вновь созданные расы будут доиндустриальными. Это относится к NPR и к расам игроков (к последним — если не установлен флажок «Создавать новые расы как NPR»)"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, when a population is conquered, the conquering race gains technology from the conquered race, proportionate to the percentage of total race population represented by that conquered population"
+msgstr "Если флажок установлен, при завоевании колонии раса-завоеватель получает технологии завоёванной расы пропорционально доле этой колонии в общем населении расы"
+
+#: GameDetails/txtOptionDescription
+msgid "NPRs that breath gases other than oxygen will be generated on suitable planets"
+msgstr "NPR, дышащие газами, отличными от кислорода, будут создаваться на подходящих планетах"
+
+#: GameDetails/txtOptionDescription
+msgid "Non-player races may be generated as human if environmental conditions allow. This is to simulate lost human colonies in a post-collapse scenario. 'Human' in this context is the species of the oldest population of the oldest player race."
+msgstr "Неигровые расы могут создаваться людьми, если позволяют условия среды. Это имитирует потерянные человеческие колонии в постапокалиптическом сценарии. «Человек» здесь — вид самой старой колонии самой старой расы игрока."
+
+#: GameDetails/txtOptionDescription
+msgid "Once two populated colonies exist, civilian mining companies will start their own mining colonies in systems with at least ten million population."
+msgstr "Когда появятся две населённые колонии, гражданские горнодобывающие компании начнут основывать собственные горнодобывающие колонии в системах с населением не менее десяти миллионов."
+
+#: GameDetails/txtOptionDescription
+msgid "Precursors are ancient robot controlled ships, usually found guarding alien ruins. Dangerous. Precursors are one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)"
+msgstr "Предтечи — древние корабли под управлением роботов, обычно охраняющие инопланетные руины. Опасны. Предтечи — одна из Древних рас, которые ведут себя не так, как обычные неигровые расы (NPR)"
+
+#: GameDetails/txtOptionDescription
+msgid "Rakhas are hulking, belligerent grey-to-green-skinned humanoids that do not build space craft. Small tribes are often found on worlds rich with trans-newtonian elements and will attack any alien presence. There are no civilian or non-combatant Rakhas"
+msgstr "Ракхасы — громадные воинственные гуманоиды с кожей от серого до зелёного цвета, не строящие космических кораблей. Небольшие племена часто встречаются на мирах, богатых транс-ньютоновскими элементами, и атакуют любое инопланетное присутствие. Гражданских или небоеспособных ракхасов не бывает"
+
+#: GameDetails/txtOptionDescription
+msgid "Real-world star systems will be used in Aurora, along with the commonly used name, actual star types and the orbital distances for binaries / multiple star systems. All planets and other system bodies will be randomly generated. Jump points will link to nearby systems in real space based on celestial coordinates."
+msgstr "В Aurora будут использоваться реальные звёздные системы с общепринятыми названиями, настоящими типами звёзд и орбитальными расстояниями для двойных / кратных систем. Все планеты и прочие небесные тела будут генерироваться случайно. Точки перехода будут связывать системы, близкие в реальном пространстве по небесным координатам."
+
+#: GameDetails/txtOptionDescription
+msgid "Star Swarm. An alien species of living ships that reproduce in space. Individually weak but troublesome in numbers. The Star Swarm is one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)"
+msgstr "Звёздный рой. Инопланетный вид живых кораблей, размножающихся в космосе. По отдельности слабы, но опасны своей численностью. Звёздный рой — одна из Древних рас, которые ведут себя не так, как обычные неигровые расы (NPR)"
+
+#: GameDetails/txtOptionDescription
+msgid "Stars and planets will be generated with an eccentricity in their orbit."
+msgstr "Звёзды и планеты будут создаваться с эксцентриситетом орбит."
+
+#: GameDetails/txtOptionDescription
+msgid "The Ancients were a race that mysteriously disappeared from the galaxy long ago. Some of their abandoned colonies, ships and stations might still be found in unexplored systems."
+msgstr "Древние — раса, загадочно исчезнувшая из галактики очень давно. В неисследованных системах ещё можно найти некоторые их брошенные колонии, корабли и станции."
+
+#: GameDetails/txtOptionDescription
+msgid "The race system naming theme will be used instead of the real system name in known stars games"
+msgstr "В играх с известными звёздами вместо реальных названий систем будет использоваться тема имён систем расы"
+
+#: GameDetails/txtOptionDescription
+msgid "This option will allow Aurora to look after the promotions within your officer corps, basing them on skills, medals and time in grade."
+msgstr "Этот параметр позволяет Aurora самой управлять повышениями в вашем офицерском корпусе на основе навыков, медалей и выслуги в звании."
+
+#: GameDetails/txtOptionDescription
+msgid "When a body is checked for the potential of a new alien race, it may instead be generated as a lost (new) colony of the exploring player race if environmental conditions allow. This is to simulate lost human colonies in a post-collapse scenario. 'Human' in this context is the original species of the exploring player race."
+msgstr "Когда небесное тело проверяется на возможность появления новой чужой расы, вместо неё может быть создана потерянная (новая) колония исследующей расы игрока, если позволяют условия среды. Это имитирует потерянные человеческие колонии в постапокалиптическом сценарии. «Человек» здесь — исходный вид исследующей расы игрока."
+
+#: GameDetails/txtOptionDescription
+msgid "When using realistic promotions, officers are promoted based on their skills. If this option is in use, those skills include a political bonus which has no other use. This simulates the rise of those officers who rely on political connections rather than ability."
+msgstr "При реалистичных повышениях офицеры повышаются в звании по своим навыкам. Если этот параметр включён, к навыкам добавляется политический бонус, не имеющий другого применения. Это имитирует возвышение офицеров, полагающихся на политические связи, а не на способности."
+
+#: GameDetails/txtOptionDescription
+msgid "While this option is active, planets and moons will orbit their parent bodies"
+msgstr "Пока этот параметр активен, планеты и спутники будут обращаться вокруг своих родительских тел"
+
+#: GameDetails/txtStartOnly
+msgid "These game options can be modified at start only"
+msgstr "Эти параметры игры можно изменить только при старте"
+
+#: GroundUnitDesign/label2
+msgid "Weapons Per Target (0 = All)"
+msgstr "Оружия на цель (0 = все)"
+
+#: Minerals/textBox25
+msgid "Pressure"
+msgstr "Давление"
+
+#: Minerals/textBox28
+msgid "Terra Rate"
+msgstr "Скорость терраформирования"
+
+#: RaceComparison/label1
+msgid "label1"
+msgstr ""
+
+#: RaceWindow/label36
+msgid "Determination (1 - 100)"
+msgstr "Решительность (1 - 100)"
+
+#: RaceWindow/label37
+msgid "Diplomacy (1 - 100)"
+msgstr "Дипломатия (1 - 100)"
+
+#: RaceWindow/label38
+msgid "Expansion (1 - 100)"
+msgstr "Экспансия (1 - 100)"
+
+#: RaceWindow/label39
+msgid "Militancy (1 - 100)"
+msgstr "Милитаризм (1 - 100)"
+
+#: RaceWindow/label40
+msgid "Trade (1 - 100)"
+msgstr "Торговля (1 - 100)"
+
+#: RaceWindow/label41
+msgid "Translation (-25 to 25)"
+msgstr "Перевод (от -25 до 25)"
+
+#: RaceWindow/label42
+msgid "Xenophobia (1 - 100)"
+msgstr "Ксенофобия (1 - 100)"
+
+#: GameDetails/txtOptionDescription
+msgid "Add a ninth major planet to the Sol system. This may be a gas giant, superjovian or terrestrial world and it may have moons."
+msgstr "Добавить в Солнечную систему девятую крупную планету. Это может быть газовый гигант, суперюпитер или планета земной группы, и у неё могут быть спутники."
+
+#: GameDetails/txtOptionDescription
+msgid "Applies only to known stars games. This is the maximum distance from Sol at which an NPR home system will be generated."
+msgstr "Применяется только в играх с известными звёздами. Максимальное расстояние от Солнца, на котором будет создаваться родная система NPR."
+
+#: GameDetails/txtOptionDescription
+msgid "During normal system generation, not all systems will have comets. By setting this value to greater than zero you can override normal generation to ensure a minimum number of comets per system."
+msgstr "При обычной генерации кометы есть не во всех системах. Если задать значение больше нуля, обычная генерация будет переопределена так, чтобы в каждой системе было не меньше указанного числа комет."
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Invaders function in exactly the same way as basic invaders, except that new rifts may be larger, in some cases much larger, than the standard 10m kilometres"
+msgstr "Усиленные захватчики действуют точно так же, как обычные, но новые разломы могут быть больше — иногда намного больше — стандартных 10 млн км"
+
+#: GameDetails/txtOptionDescription
+msgid "Gas giants and Superjovians with a mass of 50 or more will have an effect on nearby planets. This can cause more eccentrics orbits, capturing as a moon, ejection from the system or replacement by asteroid belt."
+msgstr "Газовые гиганты и суперюпитеры с массой 50 и более влияют на соседние планеты. Это может приводить к более эксцентричным орбитам, захвату в качестве спутника, выбросу из системы или замене поясом астероидов."
+
+#: GameDetails/txtOptionDescription
+msgid "If greater than zero, the NPR will explore between 1 and this number of transits in addition to any base transits"
+msgstr "Если значение больше нуля, NPR дополнительно к базовым переходам исследует от 1 до указанного числа переходов"
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is chosen, a window will popup for each NPR allowing you to choose themes, pictures, starting system (for known stars), terrain type, etc."
+msgstr "Если выбран этот параметр, для каждой NPR будет открываться окно, где можно выбрать темы, изображения, стартовую систему (для известных звёзд), тип местности и т. д."
+
+#: GameDetails/txtOptionDescription
+msgid "Increments of 5 seconds will have five 1 second sub-pulses for movement purposes"
+msgstr "Шаги по 5 секунд будут разбиваться на пять субимпульсов по 1 секунде для расчёта движения"
+
+#: GameDetails/txtOptionDescription
+msgid "Planets and other bodies will not be created beyond twice the distance of the outer survey location ring. Stars without LP points will not be created more than 24b km from the primary"
+msgstr "Планеты и другие тела не будут создаваться дальше удвоенного расстояния до внешнего кольца точек разведки. Звёзды без точек LP не будут создаваться дальше 24 млрд км от главной звезды"
+
+#: GameDetails/txtOptionDescription
+msgid "Scientists will start with 20% of their normal research administration capacity and admin increases via experience will be for one or two facilities only"
+msgstr "Учёные начинают с 20% от обычной способности руководить исследованиями, а с опытом она будет расти лишь на один-два исследовательских центра"
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as Industrial races.They have a population similar to minor races and have conventional industry, ground force construction complexes, tracking stations and ground forces, including primitive STOs. \r\n                            They do not have trans-newtonian shipyards or research facilities, although they may have conventional-engined freighters and colony ships and might colonise a suitable body in their home system."
+msgstr "% новых NPR, создаваемых как индустриальные расы. Их население сопоставимо с малыми расами, у них есть обычная промышленность, центры подготовки войск, станции дальнего слежения и наземные войска, включая примитивные STO. У них нет транс-ньютоновских верфей и исследовательских центров, хотя могут быть грузовые и колониальные корабли с обычными двигателями, и они могут колонизировать подходящее тело в своей родной системе."
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as minor races. Minor races will be approximately 25% of the size of normal NPRs. They will be Trans-Newtonian, but not jump capable."
+msgstr "% новых NPR, создаваемых как малые расы. Малые расы составляют примерно 25% от размера обычных NPR. Они транс-ньютоновские, но не способны к прыжку."
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as pre-industrial races. Pre-industrial races will be generated with an average population of about 1/8th that of a full NPR (not minor race) generated at the same point in the campaign. They do not have industry or ships, but they do have ground forces."
+msgstr "% новых NPR, создаваемых как доиндустриальные расы. Доиндустриальные расы создаются со средним населением около 1/8 от населения полноценной NPR (не малой расы), созданной в тот же момент кампании. У них нет промышленности и кораблей, но есть наземные войска."
+
+#: GameDetails/txtOptionDescription
+msgid "The Difficulty Modifier is applied to starting size for NPR populations, NPR Research rates and NPR growth rates. 100% is for normal settings. 90% = easier. 110% = harder."
+msgstr "Модификатор сложности применяется к начальной численности населения NPR, скорости исследований NPR и темпам роста NPR. 100% — обычные настройки. 90% = легче. 110% = сложнее."
+
+#: GameDetails/txtOptionDescription
+msgid "The Research Speed affects the production of research points by scientists. 100% is for normal settings. 90% = less RP. 110% = more RP. This applies to all races in the game, including NPRs."
+msgstr "Скорость исследований влияет на выработку очков исследований учёными. 100% — обычные настройки. 90% = меньше RP. 110% = больше RP. Это относится ко всем расам в игре, включая NPR."
+
+#: GameDetails/txtOptionDescription
+msgid "The Survey Speed affects the speed of geological and gravitational surveys. 100% is for normal settings. 90% = slower surveys. 110% = faster surveys. This applies to all races in the game, including NPRs."
+msgstr "Скорость разведки влияет на скорость геологической и гравитационной разведки. 100% — обычные настройки. 90% = разведка медленнее. 110% = разведка быстрее. Это относится ко всем расам в игре, включая NPR."
+
+#: GameDetails/txtOptionDescription
+msgid "The Terraforming Speed affects the atm production of terraforming installations and modules. 100% is for normal settings. 90% = less atm. 110% = more atm. This applies to all races in the game, including NPRs."
+msgstr "Скорость терраформирования влияет на выработку атм терраформерами и модулями терраформирования. 100% — обычные настройки. 90% = меньше атм. 110% = больше атм. Это относится ко всем расам в игре, включая NPR."
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a new race appearing on a suitable system body in a system discovered by a non-player race. Suitable means no ruins, oxy atm > 0.07  and < 0.4, oxy pressure <= 30% total pressure, temp > -40C and < +60C, Grav > 0.4 and < 2.5, no dangerous gases, hydro extent at least 10%."
+msgstr "Шанс появления новой расы на подходящем небесном теле в системе, открытой неигровой расой. Подходящее тело: нет руин, кислород > 0.07 и < 0.4 атм, давление кислорода <= 30% от общего, температура > -40°C и < +60°C, гравитация > 0.4 и < 2.5, нет опасных газов, гидросфера не менее 10%."
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a new race appearing on a suitable system body in a system discovered by a player race. Suitable means no ruins, oxy atm > 0.07  and < 0.4, oxy pressure <= 30% total pressure, temp > -40C and < +60C, Grav > 0.4 and < 2.5, no dangerous gases, hydro extent at least 10%."
+msgstr "Шанс появления новой расы на подходящем небесном теле в системе, открытой расой игрока. Подходящее тело: нет руин, кислород > 0.07 и < 0.4 атм, давление кислорода <= 30% от общего, температура > -40°C и < +60°C, гравитация > 0.4 и < 2.5, нет опасных газов, гидросфера не менее 10%."
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a newly discovered system linking to a 'Local System'. A Local System is defined as having a system number close to that of the system from which it was entered. This setting does not apply to Known Stars games"
+msgstr "Шанс того, что новая открытая система будет связана с «локальной системой». Локальной считается система с номером, близким к номеру системы, из которой в неё вошли. Не действует в играх с известными звёздами"
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of an ancient ruin appearing on a suitable system body during system generation. Suitable means surface temperature between -73C and +87C with Gravity greater than 0.4G."
+msgstr "Шанс появления древних руин на подходящем небесном теле при генерации систем. Подходящее тело: температура поверхности от -73°C до +87°C и гравитация больше 0.4G."
+
+#: GameDetails/txtOptionDescription
+msgid "The guaranteed number of transits that an NPR will explore from its home system before game start"
+msgstr "Гарантированное число переходов, которые NPR исследует из своей родной системы до начала игры"
+
+#: GameDetails/txtOptionDescription
+msgid "The maximum difference in system numbers between a newly discovered 'Local System' and the system from which it was entered. This setting does not apply to Known Stars games"
+msgstr "Максимальная разница номеров между новой открытой «локальной системой» и системой, из которой в неё вошли. Не действует в играх с известными звёздами"
+
+#: GameDetails/txtOptionDescription
+msgid "The maximum number of systems in the game. This setting does not affect Known Stars games."
+msgstr "Максимальное число систем в игре. Не влияет на игры с известными звёздами."
+
+#: GameDetails/txtOptionDescription
+msgid "The minimum interval in seconds between construction phases"
+msgstr "Минимальный интервал в секундах между фазами строительства"
+
+#: GameDetails/txtOptionDescription
+msgid "The minimum time in years for which NPRs will maintain a truce against races who share the same system as their capital. This can be used for multi-player games with multiple NPRs on Earth."
+msgstr "Минимальный срок в годах, в течение которого NPR соблюдают перемирие с расами, находящимися в одной системе с их столицей. Полезно для многопользовательских игр с несколькими NPR на Земле."
+
+#: GameDetails/txtOptionDescription
+msgid "The number of computer-controlled opponents (non-player races) created at the start of the game. NPRs will start in systems generated by Aurora and  are hidden from the Spacemaster. NPRs are similar in function to player races."
+msgstr "Число компьютерных противников (неигровых рас), создаваемых в начале игры. NPR начинают в системах, сгенерированных Aurora, и скрыты от Спейсмастера. По своим функциям NPR похожи на расы игроков."
+
+#: GameDetails/txtOptionDescription
+msgid "The number of jump points created in the Sol system. Setting to zero will result in a random number of jump points"
+msgstr "Число точек перехода в Солнечной системе. При значении 0 число точек перехода будет случайным"
+
+#: GameDetails/txtOptionDescription
+msgid "The number of player races created at the start of the game. When 'Create Game' is clicked, this number of Create Race windows will sequentially appear during the game setup process. You can edit each race as required before accepting it."
+msgstr "Число рас игроков, создаваемых в начале игры. После нажатия «Создать игру» в ходе настройки по очереди откроется столько же окон создания расы. Каждую расу можно отредактировать перед подтверждением."
+
+#: GameDetails/txtOptionDescription
+msgid "The password required to enter Spacemaster Mode. This can be set to blank if desired"
+msgstr "Пароль для входа в режим Спейсмастера. При желании его можно оставить пустым"
+
+#: GameDetails/txtOptionDescription
+msgid "The starting year of the campaign. Campaign dates will begin on January 1st of this year. It has no impact beyond the starting point for dates and is otherwise cosmetic."
+msgstr "Начальный год кампании. Даты кампании начнутся с 1 января этого года. Влияет только на начальную дату, в остальном носит чисто косметический характер."
+
+#: GameDetails/txtOptionDescription
+msgid "This amount is added to the Xenophobia and Militarism attributes of newly generated NPRs and deducted from their Diplomacy and Trade attributes"
+msgstr "Это значение прибавляется к параметрам «Ксенофобия» и «Милитаризм» новых NPR и вычитается из их параметров «Дипломатия» и «Торговля»"
+
+#: GameDetails/txtOptionDescription
+msgid "When a multi-system NPR is created, it will not generate more systems than this number, even if that prevents it generating all systems within its assigned number of transits"
+msgstr "При создании многосистемной NPR не будет сгенерировано больше систем, чем это число, даже если из-за этого будут созданы не все системы в пределах назначенного ей числа переходов"
+
+#: GameDetails/txtOptionDescription
+msgid "Where a known system has a generic name such as Gliese 101, a new name will be generated based on unused Bayer and Flamsteed nomenclature for the star's constellation. This is set for the closest 1000 stars to Earth."
+msgstr "Если у известной системы есть общее обозначение вроде Gliese 101, ей будет присвоено новое имя по неиспользованным обозначениям Байера и Флемстида для созвездия звезды. Применяется к 1000 ближайших к Земле звёзд."

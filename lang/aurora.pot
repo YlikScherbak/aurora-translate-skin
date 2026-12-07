@@ -3,10 +3,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Aurora 4X / AuroraSkin\n"
-"POT-Creation-Date: 2026-12-07 13:52+0200\n"
+"POT-Creation-Date: 2026-12-07 17:48+0200\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+
+#: AuroraSkinHelpButton
+msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
+msgstr ""
 
 #. max-width: 69px (~11 chars)
 #: ClassDesign ClassDesign/ClassDesignTab
@@ -633,6 +637,10 @@ msgstr ""
 msgid "PD Protection Priority"
 msgstr ""
 
+#: ClassDesign/label14 FleetWindow/label14
+msgid "The Highest Priority is 1"
+msgstr ""
+
 #. max-width: 138px (~22 chars)
 #: ClassDesign/label15 FleetWindow/label15
 msgid "Refuel Priority"
@@ -1167,17 +1175,6 @@ msgstr ""
 msgid "Vice Admiral"
 msgstr ""
 
-
-
-
-
-
-
-
-
-
-
-
 #. max-width: 162px (~29 chars)
 #: CommandersWindow/cboType Minerals/cboSystems
 msgid "All"
@@ -1342,28 +1339,6 @@ msgstr ""
 msgid "CIWS"
 msgstr ""
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #. max-width: 97px (~16 chars)
 #: CreateProject/chkNextTech
 msgid "Show Next Tech"
@@ -1458,9 +1433,17 @@ msgstr ""
 msgid "Random Order"
 msgstr ""
 
+#: Diplomacy/chkGeo
+msgid "If you share geological survey data, then the results of any geological surveys you carry out on bodies known to the selected Empire are shared"
+msgstr ""
+
 #. max-width: 115px (~21 chars)
 #: Diplomacy/chkGeo
 msgid "Share Geological Data"
+msgstr ""
+
+#: Diplomacy/chkGrav
+msgid "If you share gravitational survey data, then the results of any gravitational surveys you carry out on bodies known to the selected Empire are shared"
 msgstr ""
 
 #. max-width: 116px (~21 chars)
@@ -1478,6 +1461,10 @@ msgstr ""
 msgid "Use Real Ship / Class Names"
 msgstr ""
 
+#: Diplomacy/chkResearch
+msgid "If you share research data with another Empire, then any background research projects that you complete are given to that Empire."
+msgstr ""
+
 #. max-width: 113px (~18 chars)
 #: Diplomacy/chkResearch
 msgid "Share Research Data"
@@ -1486,6 +1473,10 @@ msgstr ""
 #. max-width: 113px (~18 chars)
 #: Diplomacy/chkTrade
 msgid "Allow Trade Access"
+msgstr ""
+
+#: Diplomacy/chkTrade
+msgid "When an alien race is granted trade access, its civilian shipping can bring alien trade goods to your markets and can transport your own Empire's trade goods to the markets of both Empires. This can open up new markets and boost the amount of shipping available for your own goods but you risk goods from alien populations replacing your own exports"
 msgstr ""
 
 #. max-width: 96px (~17 chars)
@@ -1513,9 +1504,17 @@ msgstr ""
 msgid "Clear Data"
 msgstr ""
 
+#: Diplomacy/cmdClearClassData
+msgid "Remove all tacical data for the class, such as weapons, speed, sensor signatures, etc.. "
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Diplomacy/cmdCommunicate
 msgid "Communicate"
+msgstr ""
+
+#: Diplomacy/cmdCommunicate
+msgid "While communication efforts are active, you will try to decipher the alien language. This effort can only take place if both sides are willing to communicate. In addition, both sides must have ships and/or populations in the same system and both sides must be able to detect the other (Thermal / EM for populations and Active for ships). Note that races may object to the presence of ships in their systems."
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -1638,14 +1637,26 @@ msgstr ""
 msgid "Allied"
 msgstr ""
 
+#: Diplomacy/rdoAllied
+msgid "Ships of allied races will display encrypted transponder signals so you will be able to see their location on the system map. Your ships will defend allied ships with point blank missile defence. "
+msgstr ""
+
 #. max-width: 53px (~8 chars)
 #: Diplomacy/rdoFriendly GalacticMap/chkFriendly TacticalMap/chkFriendly
 msgid "Friendly"
 msgstr ""
 
+#: Diplomacy/rdoFriendly
+msgid "Your race will allow friendly and allied races to use your jump ships stationed at jump points. "
+msgstr ""
+
 #. max-width: 50px (~8 chars)
 #: Diplomacy/rdoHostile GalacticMap/chkHostile TacticalMap/chkHostile
 msgid "Hostile"
+msgstr ""
+
+#: Diplomacy/rdoHostile
+msgid "If an alien race is set to hostile, any missiles of that race in flight, regardless of target, will be engaged by automated anti-missile defences."
 msgstr ""
 
 #. max-width: 50px (~8 chars)
@@ -2063,16 +2074,6 @@ msgstr ""
 msgid "Zulu"
 msgstr ""
 
-
-
-
-
-
-
-
-
-
-
 #. max-width: 72px (~11 chars)
 #: Economics/cboConstructionType Economics/cboShipyardTaskType Economics/lstvConstruction Economics/lstvUsage
 msgid "Construction"
@@ -2098,33 +2099,6 @@ msgstr ""
 msgid "Ordnance Projects"
 msgstr ""
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #. max-width: 213px (~39 chars)
 #: Economics/cboGas
 msgid "Aestusium"
@@ -2134,40 +2108,6 @@ msgstr ""
 #: Economics/cboGas
 msgid "Frigusium"
 msgstr ""
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. max-width: 188px (~34 chars)
 #: Economics/cboShipyardTaskType
@@ -2259,6 +2199,10 @@ msgstr ""
 msgid "Double-click Sets Reserve Amount"
 msgstr ""
 
+#: Economics/chkReserve
+msgid "If this is unchecked and SM mode is active, double-clicking will set the stockpile amount"
+msgstr ""
+
 #. max-width: 162px (~26 chars)
 #: Economics/chkRestricted
 msgid "Military Restricted Colony"
@@ -2319,6 +2263,10 @@ msgstr ""
 msgid "Add to Queue"
 msgstr ""
 
+#: Economics/cmdAddToQueue
+msgid "Create queued project using selected tech and selected current project (the new tech will be researched by the same scientist and number of labs as the current project)"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdAllPopAsText
 msgid "All Pop as Text"
@@ -2359,8 +2307,8 @@ msgstr ""
 msgid "Maximum Pop"
 msgstr ""
 
-#. max-width: 90px (~14 chars)
-#: Economics/cmdCancel MessageEntry/cmdCancel
+#. max-width: 89px (~14 chars)
+#: Economics/cmdCancel GameDetails/cmdCancel MessageEntry/cmdCancel
 msgid "Cancel"
 msgstr ""
 
@@ -2384,6 +2332,10 @@ msgstr ""
 msgid "Create Project"
 msgstr ""
 
+#: Economics/cmdCreateResearch
+msgid "Create project using selected tech, scientist and number of research facilities"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdDefaultFleet
 msgid "Default Fleet"
@@ -2402,6 +2354,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: Economics/cmdDeleteEmpty
 msgid "Delete Empty"
+msgstr ""
+
+#: Economics/cmdDeleteEmpty
+msgid "Delete all colonies that have no population, no ground forces, no installations, no stockpiles, no abandoned installations and no ground survey potential and is not the destination of any fleet"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -2432,6 +2388,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: Economics/cmdDeleteTech
 msgid "Delete Tech"
+msgstr ""
+
+#: Economics/cmdDeleteTech
+msgid "Delete the selected race-specific tech from the current race"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -2509,6 +2469,11 @@ msgstr ""
 msgid "Instant RST"
 msgstr ""
 
+#. max-width: 96px (~15 chars)
+#: Economics/cmdLargeMP4
+msgid "Large MP4"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdMaintenance Economics/cmdRefinery
 msgid "Stop"
@@ -2574,6 +2539,10 @@ msgstr ""
 msgid "Remove Tech"
 msgstr ""
 
+#: Economics/cmdRemoveTech
+msgid "Remove knowledge of the selected completed tech from the current race"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdRenameAcademy
 msgid "Academy Name"
@@ -2584,6 +2553,10 @@ msgstr ""
 msgid "Rename Task"
 msgstr ""
 
+#: Economics/cmdRenameGUTask
+msgid "Rename the formation being constructed by the selected task"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdRenamePop
 msgid "Rename Pop"
@@ -2592,6 +2565,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: Economics/cmdRenameShipyard
 msgid "Rename SY"
+msgstr ""
+
+#: Economics/cmdRenameType
+msgid "Rename the selected formation template"
 msgstr ""
 
 #. max-width: 96px (~17 chars)
@@ -2622,6 +2599,11 @@ msgstr ""
 #. max-width: 96px (~15 chars)
 #: Economics/cmdSMSetAtm
 msgid "SM: Set Atm"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: Economics/cmdSaveMP4
+msgid "Save MP4"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -2659,6 +2641,10 @@ msgstr ""
 msgid "Assign Colony Governor"
 msgstr ""
 
+#: Economics/cmdSelectGovernor
+msgid "Select a currently unassigned governor for this colony"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Economics/cmdSetActivity
 msgid "Set Activity"
@@ -2672,6 +2658,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: Economics/cmdToggleEmpty
 msgid "Empty Exempt"
+msgstr ""
+
+#: Economics/cmdToggleEmpty
+msgid "Flag a colony as being exempt from the Delete Empty function"
 msgstr ""
 
 #. max-width: 96px (~15 chars)
@@ -2805,7 +2795,7 @@ msgid "Atmosphere Retention"
 msgstr ""
 
 #. max-width: 177px (~29 chars)
-#: Economics/label31 Economics/lstvPopSummary
+#: Economics/label31 Economics/lstvPopSummary Minerals/textBox27
 msgid "Gravity"
 msgstr ""
 
@@ -2827,6 +2817,10 @@ msgstr ""
 #. max-width: 102px (~16 chars)
 #: Economics/label36 FleetWindow/label36
 msgid "Secondary Bonus"
+msgstr ""
+
+#: Economics/label37
+msgid "Colony Importance (1 = High)"
 msgstr ""
 
 #. max-width: 128px (~21 chars)
@@ -2933,7 +2927,6 @@ msgstr ""
 #: Economics/lblDominant Economics/lstvPopSummary
 msgid "Temperate Forest"
 msgstr ""
-
 
 #. max-width: 74px (~13 chars)
 #: Economics/lblHydroExt
@@ -3094,11 +3087,6 @@ msgstr ""
 #: Economics/lstPI
 msgid "Terraforming Installation"
 msgstr ""
-
-
-
-
-
 
 #. max-width: 152px (~25 chars)
 #: Economics/lstvAtmosphere
@@ -3490,7 +3478,6 @@ msgstr ""
 msgid "Total Income"
 msgstr ""
 
-
 #. max-width: 92px (~15 chars)
 #: Economics/lstvInfrastructure
 msgid "Actual"
@@ -3502,7 +3489,7 @@ msgid "Excess"
 msgstr ""
 
 #. max-width: 55px (~9 chars)
-#: Economics/lstvInfrastructure Minerals/chkUseMaxCC
+#: Economics/lstvInfrastructure Minerals/chkUseMaxCC Minerals/textBox23
 msgid "Max CC"
 msgstr ""
 
@@ -3726,15 +3713,6 @@ msgstr ""
 msgid "   Shipyard Workers"
 msgstr ""
 
-
-
-
-
-
-
-
-
-
 #. max-width: 202px (~33 chars)
 #: Economics/lstvPopSummary
 msgid "Administration Level Required"
@@ -3756,7 +3734,7 @@ msgid "Annual Worker Taxes"
 msgstr ""
 
 #. max-width: 202px (~33 chars)
-#: Economics/lstvPopSummary
+#: Economics/lstvPopSummary Minerals/textBox24
 msgid "Atmosphere"
 msgstr ""
 
@@ -3849,7 +3827,6 @@ msgstr ""
 #: Economics/lstvPopSummary
 msgid "System Body Diameter"
 msgstr ""
-
 
 #. max-width: 192px (~31 chars)
 #: Economics/lstvPopSummary2
@@ -4145,8 +4122,6 @@ msgstr ""
 #: Economics/lstvTechnology
 msgid "Terraforming Module"
 msgstr ""
-
-
 
 #. max-width: 72px (~11 chars)
 #: Economics/lstvTradeGoods
@@ -4528,6 +4503,10 @@ msgstr ""
 msgid "Show All Events"
 msgstr ""
 
+#: Events/chkShowAll
+msgid "Show all events, including those specified as hidden"
+msgstr ""
+
 #. max-width: 94px (~14 chars)
 #: Events/chkShowAllRaces
 msgid "Show All Races"
@@ -4541,6 +4520,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: Events/cmdBackColour
 msgid "Back Colour"
+msgstr ""
+
+#: Events/cmdBackColour
+msgid "Set background colour for the selected event type"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -4558,9 +4541,17 @@ msgstr ""
 msgid "Full Height"
 msgstr ""
 
+#: Events/cmdHeight
+msgid "Set or Unset the height of this window to the height of the screen"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: Events/cmdHideEvent
 msgid "Hide Event"
+msgstr ""
+
+#: Events/cmdHideEvent
+msgid "Hide/unhide this type of event"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -4581,6 +4572,10 @@ msgstr ""
 #. max-width: 90px (~16 chars)
 #: Events/cmdResetDefault
 msgid "Default Interrupts"
+msgstr ""
+
+#: Events/cmdTextColour
+msgid "Set text colour for the selected event type"
 msgstr ""
 
 #. max-width: 90px (~14 chars)
@@ -4657,7 +4652,6 @@ msgstr ""
 #: Events/lstvEvents
 msgid "Research into Troop Transport Bay - Very Small completed"
 msgstr ""
-
 
 #: FleetWindow
 msgid "Naval Organization"
@@ -4848,6 +4842,11 @@ msgstr ""
 msgid "Copy Standing on Detach"
 msgstr ""
 
+#. max-width: 73px (~12 chars)
+#: FleetWindow/chkDoubleRange
+msgid "Range x2"
+msgstr ""
+
 #. max-width: 72px (~11 chars)
 #: FleetWindow/chkDragAll FleetWindow/cmdAssignAll
 msgid "Assign All"
@@ -4891,6 +4890,10 @@ msgstr ""
 #. max-width: 70px (~11 chars)
 #: FleetWindow/chkExcludeTP
 msgid "Exclude TP"
+msgstr ""
+
+#: FleetWindow/chkExcludeTP
+msgid "Exclude any ship contacts which are only visible via their transponder"
 msgstr ""
 
 #. max-width: 104px (~17 chars)
@@ -5008,6 +5011,10 @@ msgstr ""
 msgid "Retain Tech Data"
 msgstr ""
 
+#: FleetWindow/chkSelectOnMap
+msgid "Centre the Tactical Map when any fleet is selected"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: FleetWindow/chkSelectOnMap
 msgid "Select on Map"
@@ -5073,6 +5080,10 @@ msgstr ""
 msgid "Abandon Ship"
 msgstr ""
 
+#: FleetWindow/cmdActive2
+msgid "Activate / Deactivate all active sensors on the selected ship or fleet"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: FleetWindow/cmdActive2 GroundUnitDesign/cmdActive
 msgid "Active On"
@@ -5133,9 +5144,17 @@ msgstr ""
 msgid "Auto Target BFC"
 msgstr ""
 
+#: FleetWindow/cmdAutoTargetBFC
+msgid "Each ship will target a different enemy ship that is within range of its beam weapons (or double range with Range x2 selected). With fewer enemy ships than friendly, some ships will duplicate targets"
+msgstr ""
+
 #. max-width: 90px (~16 chars)
 #: FleetWindow/cmdAutoTargetMFC
 msgid "Auto Target MFC"
+msgstr ""
+
+#: FleetWindow/cmdAutoTargetMFC
+msgid "Each ship will target a different enemy ship that is within range of its missiles (or double range with Range x2 selected). With fewer enemy ships than friendly, some ships will duplicate targets"
 msgstr ""
 
 #. max-width: 90px (~16 chars)
@@ -5198,6 +5217,10 @@ msgstr ""
 msgid "Create Admin"
 msgstr ""
 
+#: FleetWindow/cmdCreateAdmin
+msgid "Create a new administrative command below a selected existing administrative command"
+msgstr ""
+
 #. max-width: 96px (~15 chars)
 #: FleetWindow/cmdCreateFleet
 msgid "Create Fleet"
@@ -5218,9 +5241,17 @@ msgstr ""
 msgid "Create Squadron"
 msgstr ""
 
+#: FleetWindow/cmdCreateSquadron
+msgid "Create a squadron below the selected ship"
+msgstr ""
+
 #. max-width: 96px (~17 chars)
 #: FleetWindow/cmdCreateSubFleet
 msgid "Create Sub Fleet"
+msgstr ""
+
+#: FleetWindow/cmdCreateSubFleet
+msgid "Create a sub-fleet below an existing fleet"
 msgstr ""
 
 #. max-width: 96px (~17 chars)
@@ -5236,6 +5267,10 @@ msgstr ""
 #. max-width: 90px (~14 chars)
 #: FleetWindow/cmdDelete
 msgid "Delete"
+msgstr ""
+
+#: FleetWindow/cmdDelete
+msgid "Delete the currently selected item (Admin Command, Fleet, Sub-Fleet or Ship) on the treeview"
 msgstr ""
 
 #. max-width: 96px (~15 chars)
@@ -5298,6 +5333,10 @@ msgstr ""
 msgid "Raise Shields"
 msgstr ""
 
+#: FleetWindow/cmdFleetShields
+msgid "Raise or lower shields on the selected ship or fleet"
+msgstr ""
+
 #. max-width: 90px (~14 chars)
 #: FleetWindow/cmdFleetSync
 msgid "Fleet Sync On"
@@ -5321,6 +5360,10 @@ msgstr ""
 #. max-width: 96px (~15 chars)
 #: FleetWindow/cmdLaunchAll
 msgid "Launch All"
+msgstr ""
+
+#: FleetWindow/cmdLaunchAll
+msgid "Launch all parasites from the selected fleet, sub-fleet or ship. Any squadrons will appear as sub-fleets"
 msgstr ""
 
 #. max-width: 96px (~15 chars)
@@ -5348,9 +5391,17 @@ msgstr ""
 msgid "Open Fire FC"
 msgstr ""
 
+#: FleetWindow/cmdOpenFire
+msgid "Open fire / cease fire with the selected fire control on the selected ship"
+msgstr ""
+
 #. max-width: 96px (~15 chars)
 #: FleetWindow/cmdOpenFireAll
 msgid "Open Fire All"
+msgstr ""
+
+#: FleetWindow/cmdOpenFireAll
+msgid "Open fire / cease fire with all fire controls on the selected ship"
 msgstr ""
 
 #. max-width: 96px (~15 chars)
@@ -5396,6 +5447,10 @@ msgstr ""
 #. max-width: 96px (~15 chars)
 #: FleetWindow/cmdRemoveLastOrder
 msgid "Remove Last"
+msgstr ""
+
+#: FleetWindow/cmdRename
+msgid "Rename the currently selected item (Admin Command, Fleet, Sub-Fleet or Ship) on the treeview"
 msgstr ""
 
 #. max-width: 96px (~15 chars)
@@ -5463,6 +5518,10 @@ msgstr ""
 msgid "Sync Fire On"
 msgstr ""
 
+#: FleetWindow/cmdSyncFire
+msgid "When synchronous fire is active, the selected ship will not fire unless other ships in the same fleet are ready to fire"
+msgstr ""
+
 #. max-width: 96px (~15 chars)
 #: FleetWindow/cmdTemp
 msgid "Fix SL"
@@ -5511,6 +5570,10 @@ msgstr ""
 #. max-width: 43px (~7 chars)
 #: FleetWindow/label27
 msgid "Range"
+msgstr ""
+
+#: FleetWindow/label37
+msgid "Admin Command Priority (1 = High)"
 msgstr ""
 
 #. max-width: 99px (~18 chars)
@@ -5758,13 +5821,6 @@ msgstr ""
 msgid "Tactical"
 msgstr ""
 
-
-
-
-
-
-
-
 #. max-width: 52px (~8 chars)
 #: FleetWindow/lstvRepair
 msgid "Arm Dmg"
@@ -5960,8 +6016,17 @@ msgstr ""
 msgid "Standing Orders"
 msgstr ""
 
+#: FleetWindow/textBox1
+msgid "To create a new Naval Admin Command, select a parent Naval Admin Command from the main treeview on the far left, plus command type and host population from above, then click Create Admin. If no population is selected, the population of the parent will be used. If no type is selected, type will be set to General. To update a Naval Admin Command, select new command type and host population from above, then press Update Admin. To move a Naval Admin Command, drag and drop on main treeview"
+msgstr ""
+
 #: GalacticMap
 msgid "Galactic Map"
+msgstr ""
+
+#. max-width: 150px (~24 chars)
+#: GalacticMap/button1 GalacticMap/cmd3DMap
+msgid "3D View"
 msgstr ""
 
 #. max-width: 305px (~55 chars)
@@ -5972,6 +6037,10 @@ msgstr ""
 #. max-width: 233px (~42 chars)
 #: GalacticMap/cboSector
 msgid "No Sector"
+msgstr ""
+
+#: GalacticMap/cboStatus
+msgid "Automatically set protection status for any alien race that is detected in this system for the first time"
 msgstr ""
 
 #. max-width: 83px (~13 chars)
@@ -5989,14 +6058,26 @@ msgstr ""
 msgid "Aether Rift"
 msgstr ""
 
+#: GalacticMap/chkAetherRift
+msgid "Highlight systems with one or more Aether Rifts"
+msgstr ""
+
 #. max-width: 158px (~26 chars)
 #: GalacticMap/chkAlienControlledSystems
 msgid "Alien Controlled Systems"
 msgstr ""
 
+#: GalacticMap/chkAlienControlledSystems
+msgid "Flag systems that have been idenitified as alien-controlled"
+msgstr ""
+
 #. max-width: 124px (~20 chars)
 #: GalacticMap/chkAllFleetLocations
 msgid "All Fleet Locations"
+msgstr ""
+
+#: GalacticMap/chkAllFleetLocations
+msgid "Flag systems with at least one non-civilian ship present"
 msgstr ""
 
 #. max-width: 137px (~22 chars)
@@ -6034,14 +6115,26 @@ msgstr ""
 msgid "Distance From Selected"
 msgstr ""
 
+#: GalacticMap/chkDistanceFromSelected
+msgid "Show distance in billions of km between centre of selected system and centre of this system"
+msgstr ""
+
 #. max-width: 124px (~20 chars)
 #: GalacticMap/chkDistanceFromSelectedMR
 msgid "Distance (Restricted)"
 msgstr ""
 
+#: GalacticMap/chkDistanceFromSelectedMR
+msgid "Show distance in billions of km between centre of selected system and centre of this system, without using military restricted jump points"
+msgstr ""
+
 #. max-width: 125px (~22 chars)
 #: GalacticMap/chkDistanceRealSpace
 msgid "Distance in Real Space"
+msgstr ""
+
+#: GalacticMap/chkDistanceRealSpace
+msgid "Show real space distance in light years between centre of selected system and centre of others system"
 msgstr ""
 
 #. max-width: 159px (~26 chars)
@@ -6054,9 +6147,17 @@ msgstr ""
 msgid "Habitable-Range Worlds - Normal Gravity Only"
 msgstr ""
 
+#: GalacticMap/chkHabRangeWorlds
+msgid "System Bodies with a colony cost less than 2.00 that have gravity within the species range"
+msgstr ""
+
 #. max-width: 268px (~44 chars)
 #: GalacticMap/chkHabRangeWorldsLowG
 msgid "Habitable-Range Worlds - Include Low Gravity"
+msgstr ""
+
+#: GalacticMap/chkHabRangeWorldsLowG
+msgid "System Bodies with a colony cost less than 2.00"
 msgstr ""
 
 #. max-width: 87px (~14 chars)
@@ -6079,9 +6180,21 @@ msgstr ""
 msgid "Jump Point Buoys"
 msgstr ""
 
+#: GalacticMap/chkJumpPointBuoys
+msgid "Show icons for jump points with a sensor buoy"
+msgstr ""
+
 #. max-width: 145px (~26 chars)
 #: GalacticMap/chkKnownAlienForces
 msgid "Highlight Contact Systems"
+msgstr ""
+
+#: GalacticMap/chkKnownAlienForces
+msgid "Highlight systems that contain contacts listed in the Contacts tab - status contact filters (hostile, neutral, etc.) and race filters will apply to map"
+msgstr ""
+
+#: GalacticMap/chkLowCCLowG
+msgid "All System Bodies with a colony cost between 2.00 and 2.99"
 msgstr ""
 
 #. max-width: 267px (~44 chars)
@@ -6094,9 +6207,21 @@ msgstr ""
 msgid "Low Colony Cost Worlds - Normal Gravity Only"
 msgstr ""
 
+#: GalacticMap/chkLowCCNormalG
+msgid "System Bodies with a colony cost between 2.00 and 2.99 that have gravity within the species range"
+msgstr ""
+
+#: GalacticMap/chkML
+msgid "Highlight systems with one or more maintenance locations"
+msgstr ""
+
 #. max-width: 145px (~24 chars)
 #: GalacticMap/chkML
 msgid "Maintenance Locations"
+msgstr ""
+
+#: GalacticMap/chkMediumCCLowG
+msgid "All System Bodies with a colony cost between 3.00 and 5.00"
 msgstr ""
 
 #. max-width: 283px (~46 chars)
@@ -6107,6 +6232,10 @@ msgstr ""
 #. max-width: 283px (~46 chars)
 #: GalacticMap/chkMediumCCNormalG
 msgid "Medium Colony Cost Worlds - Normal Gravity Only"
+msgstr ""
+
+#: GalacticMap/chkMediumCCNormalG
+msgid "System Bodies with a colony cost between 3.00 and 5.00 that have gravity within the species range"
 msgstr ""
 
 #. max-width: 124px (~20 chars)
@@ -6134,14 +6263,26 @@ msgstr ""
 msgid "Number of Comets in Planetless System"
 msgstr ""
 
+#: GalacticMap/chkNumWrecks
+msgid "Display number of wrecks in each system"
+msgstr ""
+
 #. max-width: 127px (~21 chars)
 #: GalacticMap/chkPopulatedSystem
 msgid "Populated Systems"
 msgstr ""
 
+#: GalacticMap/chkPopulatedSystem
+msgid "Systems with population > 0"
+msgstr ""
+
 #. max-width: 124px (~20 chars)
 #: GalacticMap/chkPossibleDormantJP
 msgid "Possible Dormant JP"
+msgstr ""
+
+#: GalacticMap/chkPossibleDormantJP
+msgid "Systems where the player has flagged the potential existence of a dormant jump point"
 msgstr ""
 
 #. max-width: 161px (~26 chars)
@@ -6152,6 +6293,10 @@ msgstr ""
 #. max-width: 68px (~11 chars)
 #: GalacticMap/chkSectors
 msgid "Sectors"
+msgstr ""
+
+#: GalacticMap/chkSecurityStatus
+msgid "Danger Rating and naval presence - affects civilian traffic"
 msgstr ""
 
 #. max-width: 106px (~17 chars)
@@ -6209,6 +6354,10 @@ msgstr ""
 msgid "Use Max Colony Cost for Hab Worlds Display"
 msgstr ""
 
+#: GalacticMap/chkWarshipLocation
+msgid "Flag systems with at least one warship present"
+msgstr ""
+
 #. max-width: 126px (~20 chars)
 #: GalacticMap/chkWarshipLocation
 msgid "Warship Locations"
@@ -6237,6 +6386,51 @@ msgstr ""
 #. max-width: 88px (~16 chars)
 #: GalacticMap/cmdIncrement TacticalMap/cmdIncrement
 msgid "Select Increment Length"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement1D TacticalMap/cmdIncrement1D TacticalMap/cmdIncrementSubPulse1D
+msgid "1 Day"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement1H TacticalMap/cmdIncrement1H TacticalMap/cmdIncrementSubPulse1H
+msgid "1 Hour"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement20M TacticalMap/cmdIncrement20M TacticalMap/cmdIncrementSubPulse20M
+msgid "20 Minutes"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement2M TacticalMap/cmdIncrement2M TacticalMap/cmdIncrementSubPulse2M
+msgid "2 Minutes"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement30D TacticalMap/cmdIncrement30D TacticalMap/cmdIncrementSubPulse30D
+msgid "30 Days"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement3H TacticalMap/cmdIncrement3H TacticalMap/cmdIncrementSubPulse3H
+msgid "3 Hours"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement5D TacticalMap/cmdIncrement5D TacticalMap/cmdIncrementSubPulse5D
+msgid "5 Days"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement5M TacticalMap/cmdIncrement5M TacticalMap/cmdIncrementSubPulse5M
+msgid "5 Minutes"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: GalacticMap/cmdIncrement8H TacticalMap/cmdIncrement8H TacticalMap/cmdIncrementSubPulse8H
+msgid "8 Hours"
 msgstr ""
 
 #. max-width: 89px (~14 chars)
@@ -6272,6 +6466,18 @@ msgstr ""
 #. max-width: 144px (~23 chars)
 #: GalacticMap/cmdSystemSearch
 msgid "System Search"
+msgstr ""
+
+#: GalacticMap/cmdToolbarGrid
+msgid "Line up systems to a hidden grid"
+msgstr ""
+
+#: GalacticMap/cmdToolbarSavePositions
+msgid "Save current system positions"
+msgstr ""
+
+#: GalacticMap/cmdToolbarUndo
+msgid "Return systems to their last save positions"
 msgstr ""
 
 #. max-width: 89px (~14 chars)
@@ -6428,62 +6634,87 @@ msgstr ""
 msgid "Game Information"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "Automatic without player presence"
+msgstr ""
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "None without player presence"
+msgstr ""
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDetection
+msgid "Normal in all systems"
+msgstr ""
+
+#. max-width: 203px (~37 chars)
+#: GameDetails/cboDisaster
+msgid "No Disaster"
+msgstr ""
+
+#. max-width: 200px (~36 chars)
+#: GameDetails/cboGame
+msgid "Example Game"
+msgstr ""
+
+#. max-width: 134px (~22 chars)
 #: GameDetails/chkAllowCMC
 msgid "Allow Civilian Mines"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 156px (~25 chars)
 #: GameDetails/chkAllowCivilianHarvesters
 msgid "Allow Civilian Harvesters"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 102px (~16 chars)
 #: GameDetails/chkAncientRelics
 msgid "Ancient Relics"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 163px (~26 chars)
 #: GameDetails/chkAutoJumpGates
 msgid "All Jump Points are Stable"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 180px (~28 chars)
 #: GameDetails/chkCivilianShippingLinesActive
 msgid "Civilian Shipping Lines Active"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 159px (~26 chars)
 #: GameDetails/chkConquerTech
 msgid "New Tech from Conquest"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 159px (~26 chars)
 #: GameDetails/chkConstellationNames
 msgid "Use Constellation Names"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 156px (~25 chars)
 #: GameDetails/chkEldar
 msgid "Generate Aether Raiders"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 128px (~21 chars)
 #: GameDetails/chkEnhancedInvaders
 msgid "Enhanced Invaders"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 138px (~22 chars)
 #: GameDetails/chkEnhancedPrecursors
 msgid "Enhanced Precursors"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 119px (~19 chars)
 #: GameDetails/chkEnhancedSwarm
 msgid "Enhanced Swarm"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 118px (~19 chars)
 #: GameDetails/chkGasGiantEffects
 msgid "Gas Giant Effects"
 msgstr ""
@@ -6503,77 +6734,77 @@ msgstr ""
 msgid "Generate Pre-industrial Only"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 129px (~21 chars)
 #: GameDetails/chkHumanNPRs
 msgid "Allow Human NPRs"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 180px (~28 chars)
 #: GameDetails/chkInexpFleets
 msgid "Inexperienced Fleet Penalties"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 124px (~20 chars)
 #: GameDetails/chkInvaders
 msgid "Generate Invaders"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 150px (~24 chars)
 #: GameDetails/chkLimitPlanetaryDistance
 msgid "Limited Planet Distance"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 182px (~30 chars)
 #: GameDetails/chkLimitedLabs
 msgid "Limited Research Administration"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 100px (~16 chars)
 #: GameDetails/chkLostColonies
 msgid "Lost Colonies"
 msgstr ""
 
-#. max-width: 100px (~18 chars)
+#. max-width: 1px
 #: GameDetails/chkNPRSetup
 msgid "Customised NPRs"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 154px (~25 chars)
 #: GameDetails/chkNPRsEncounterRaiders
 msgid "NPRs Encounter Raiders"
 msgstr ""
 
-#. max-width: 370px (~61 chars)
+#. max-width: 163px (~26 chars)
 #: GameDetails/chkNPRsGeneratePrecursors
 msgid "NPRs Generate Precursors"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 170px (~28 chars)
 #: GameDetails/chkNPRsGenerateRifts
 msgid "NPRs Generate Aether Rifts"
 msgstr ""
 
-#. max-width: 370px (~61 chars)
+#. max-width: 167px (~27 chars)
 #: GameDetails/chkNPRsGenerateSwarm
 msgid "NPRs Generate Star Swarm"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 166px (~27 chars)
 #: GameDetails/chkNoOverhauls
 msgid "No Maintenance Required"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 142px (~23 chars)
 #: GameDetails/chkNoShieldTechnology
 msgid "No Shield Technology"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 147px (~24 chars)
 #: GameDetails/chkOneSecondSubPulse
 msgid "One Second Sub Pulse"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 108px (~17 chars)
 #: GameDetails/chkOrb
 msgid "Orbital Motion"
 msgstr ""
@@ -6583,54 +6814,59 @@ msgstr ""
 msgid "Orbital Motion in Sub-Pulse"
 msgstr ""
 
-#. max-width: 265px (~43 chars)
+#. max-width: 1px
 #: GameDetails/chkParallelUniverse
 msgid "Parallel Universes"
 msgstr ""
 
-#. max-width: 145px (~24 chars)
+#. max-width: 1px
 #: GameDetails/chkPlanetX
 msgid "Add Planet X"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 182px (~30 chars)
 #: GameDetails/chkPoliticalAdmirals
 msgid "Commander Political Bonuses"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 134px (~22 chars)
 #: GameDetails/chkPrecursors
 msgid "Generate Precursors"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 118px (~19 chars)
 #: GameDetails/chkRakhas
 msgid "Generate Rakhas"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 182px (~30 chars)
 #: GameDetails/chkRealisticPromotions
 msgid "Realistic Commander Promotions"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 111px (~18 chars)
 #: GameDetails/chkStarEccentricity
 msgid "Eccentric Orbits"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 138px (~22 chars)
 #: GameDetails/chkStarSwarm
 msgid "Generate Star Swarm"
 msgstr ""
 
-#. max-width: 165px (~27 chars)
+#. max-width: 133px (~22 chars)
 #: GameDetails/chkUseKnownStars
 msgid "Known Star Systems"
 msgstr ""
 
-#. max-width: 185px (~30 chars)
+#. max-width: 166px (~27 chars)
 #: GameDetails/chkUseThemeInKnownStars
 msgid "Use Theme in Known Stars"
+msgstr ""
+
+#. max-width: 89px (~14 chars)
+#: GameDetails/cmdCreate
+msgid "Create Game"
 msgstr ""
 
 #. max-width: 89px (~14 chars)
@@ -6656,6 +6892,10 @@ msgstr ""
 #. max-width: 89px (~14 chars)
 #: GameDetails/cmdSelect
 msgid "Play Game"
+msgstr ""
+
+#: GameDetails/label1
+msgid "Difficulty Modifier  (100 = Normal)"
 msgstr ""
 
 #. max-width: 195px (~32 chars)
@@ -6688,7 +6928,7 @@ msgstr ""
 msgid "Confirm Password"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label16
 msgid "Starting Year"
 msgstr ""
@@ -6703,14 +6943,26 @@ msgstr ""
 msgid "Sol Disaster"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label19
 msgid "Number of Player Races"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#: GameDetails/label2
+msgid "Minimum Sol Jump Points (0 = Random)"
+msgstr ""
+
+#. max-width: 1px
 #: GameDetails/label20
 msgid "Number of Non-Player Races"
+msgstr ""
+
+#: GameDetails/label21
+msgid "Research Speed  (100 = Normal)"
+msgstr ""
+
+#: GameDetails/label22
+msgid "Terraforming Speed  (100 = Normal)"
 msgstr ""
 
 #. max-width: 195px (~32 chars)
@@ -6723,17 +6975,21 @@ msgstr ""
 msgid "NPR Base Explored Transits"
 msgstr ""
 
-#. max-width: 195px (~35 chars)
+#: GameDetails/label25
+msgid "Survey Speed  (100 = Normal)"
+msgstr ""
+
+#. max-width: 1px
 #: GameDetails/label26
 msgid "Player Known Systems for Star Swarm"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label27
 msgid "Player Known Systems for Raiders"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label28
 msgid "Player Known Systems for Invaders"
 msgstr ""
@@ -6748,22 +7004,26 @@ msgstr ""
 msgid "Maximum Number of Systems"
 msgstr ""
 
-#. max-width: 195px (~35 chars)
+#: GameDetails/label30
+msgid "NPR Max Start Systems  (0 = Unlimited)"
+msgstr ""
+
+#. max-width: 1px
 #: GameDetails/label31
 msgid "Minimum Research Points: Precursors"
 msgstr ""
 
-#. max-width: 195px (~35 chars)
+#. max-width: 1px
 #: GameDetails/label32
 msgid "Minimum Research Points: Star Swarm"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label33
 msgid "Minimum Research Points: Raiders"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/label34
 msgid "Minimum Research Points: Invaders"
 msgstr ""
@@ -6776,6 +7036,10 @@ msgstr ""
 #. max-width: 195px (~32 chars)
 #: GameDetails/label36
 msgid "Industrial NPR %"
+msgstr ""
+
+#: GameDetails/label4
+msgid "Earth Mineral Deposits  (100 = normal)"
 msgstr ""
 
 #. max-width: 195px (~32 chars)
@@ -6808,14 +7072,278 @@ msgstr ""
 msgid "Hostility Modifier"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/lblMaxNPRDistance
 msgid "Maximum NPR Distance (LY)"
 msgstr ""
 
-#. max-width: 195px (~32 chars)
+#. max-width: 1px
 #: GameDetails/lblMinNPRDistance
 msgid "Minimum NPR Distance (LY)"
+msgstr ""
+
+#: GameDetails/textBox4
+msgid "These game options can be modified at any time"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid " When this option is in effect, fleets will respond to orders more slowly if they are inexperienced. This can be particularly troublesome in close combat. Ships will slowly gain experience over time. This process can be accelerated using Fleet Training exercises."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Add a ninth major planet to the Sol system. This may be a gas giant, superjovian or terrestrial world and it may have moons."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Aether Raiders are one of the lower technology non-NPR threats, but have a couple of technologies that allow them to launch effective raiding operations on unprotected ships and colonies."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "All jump points are stable, which means that jump ships are unnecessary and all ships will be able to transit all jump points."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Any non-starting races created during system generation will be computer-controlled (non-player races). If this option is not checked, any new races will require manual control (player races)."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Applies only to known stars games. This is the maximum distance from Sol at which an NPR home system will be generated."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Check this option if you wish to disable maintenance. Ships will not suffer maintenance failures and will not require overhauls"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "During normal system generation, not all systems will have comets. By setting this value to greater than zero you can override normal generation to ensure a minimum number of comets per system."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Invaders function in exactly the same way as basic invaders, except that new rifts may be larger, in some cases much larger, than the standard 10m kilometres"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Precursors have existed for millenia in ancient tombs. They will not be visible until they awaken, sending forces on to the surface and launching ships from deep beneath the surface. Not all their forces may emerge at once"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Enhanced Star Swarm are similar to the basic version in terms of capability. However, once the first star swarm appears, new swarms will randomly appear at the edge of existing systems that are close to the original contact system in real space"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Extra-Galactic Invaders. The Invaders periodically attempt to sweep the Milky Way galaxy clean of competitor races. They destroyed the original Precursor civilization during their last incursion. Extremely Dangerous. Invaders are one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)s"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Gas giants and Superjovians with a mass of 50 or more will have an effect on nearby planets. This can cause more eccentrics orbits, capturing as a moon, ejection from the system or replacement by asteroid belt."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If greater than zero, the NPR will explore between 1 and this number of transits in addition to any base transits"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this is checked, civilian shipping line will build ships as their finances allow. With this option off, no civilian ships will be built."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this is checked, civilian shipping lines will include fuel harvesters in the list of ship types they will build"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate Precursors during system generation"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate Star Swarm during system generation"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may generate aether rifts during system generation"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, NPRs may suffer from raider attacks"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, any newly generated races will be pre-industrial. This applies to NPRs and player races (the latter applies if the 'Generate New Races as NPRs' option is not checked)"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is checked, when a population is conquered, the conquering race gains technology from the conquered race, proportionate to the percentage of total race population represented by that conquered population"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "If this option is chosen, a window will popup for each NPR allowing you to choose themes, pictures, starting system (for known stars), terrain type, etc."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Increments of 5 seconds will have five 1 second sub-pulses for movement purposes"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "NPRs that breath gases other than oxygen will be generated on suitable planets"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Non-player races may be generated as human if environmental conditions allow. This is to simulate lost human colonies in a post-collapse scenario. 'Human' in this context is the species of the oldest population of the oldest player race."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Once two populated colonies exist, civilian mining companies will start their own mining colonies in systems with at least ten million population."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Planets and other bodies will not be created beyond twice the distance of the outer survey location ring. Stars without LP points will not be created more than 24b km from the primary"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Precursors are ancient robot controlled ships, usually found guarding alien ruins. Dangerous. Precursors are one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Rakhas are hulking, belligerent grey-to-green-skinned humanoids that do not build space craft. Small tribes are often found on worlds rich with trans-newtonian elements and will attack any alien presence. There are no civilian or non-combatant Rakhas"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Real-world star systems will be used in Aurora, along with the commonly used name, actual star types and the orbital distances for binaries / multiple star systems. All planets and other system bodies will be randomly generated. Jump points will link to nearby systems in real space based on celestial coordinates."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Scientists will start with 20% of their normal research administration capacity and admin increases via experience will be for one or two facilities only"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Star Swarm. An alien species of living ships that reproduce in space. Individually weak but troublesome in numbers. The Star Swarm is one of the Ancient Races, which do not behave in the same way as a normal non-player race (NPR)"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Stars and planets will be generated with an eccentricity in their orbit."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as Industrial races.They have a population similar to minor races and have conventional industry, ground force construction complexes, tracking stations and ground forces, including primitive STOs. \r\n                            They do not have trans-newtonian shipyards or research facilities, although they may have conventional-engined freighters and colony ships and might colonise a suitable body in their home system."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as minor races. Minor races will be approximately 25% of the size of normal NPRs. They will be Trans-Newtonian, but not jump capable."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The % of new NPRs that are generated as pre-industrial races. Pre-industrial races will be generated with an average population of about 1/8th that of a full NPR (not minor race) generated at the same point in the campaign. They do not have industry or ships, but they do have ground forces."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The Ancients were a race that mysteriously disappeared from the galaxy long ago. Some of their abandoned colonies, ships and stations might still be found in unexplored systems."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The Difficulty Modifier is applied to starting size for NPR populations, NPR Research rates and NPR growth rates. 100% is for normal settings. 90% = easier. 110% = harder."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The Research Speed affects the production of research points by scientists. 100% is for normal settings. 90% = less RP. 110% = more RP. This applies to all races in the game, including NPRs."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The Survey Speed affects the speed of geological and gravitational surveys. 100% is for normal settings. 90% = slower surveys. 110% = faster surveys. This applies to all races in the game, including NPRs."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The Terraforming Speed affects the atm production of terraforming installations and modules. 100% is for normal settings. 90% = less atm. 110% = more atm. This applies to all races in the game, including NPRs."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a new race appearing on a suitable system body in a system discovered by a non-player race. Suitable means no ruins, oxy atm > 0.07  and < 0.4, oxy pressure <= 30% total pressure, temp > -40C and < +60C, Grav > 0.4 and < 2.5, no dangerous gases, hydro extent at least 10%."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a new race appearing on a suitable system body in a system discovered by a player race. Suitable means no ruins, oxy atm > 0.07  and < 0.4, oxy pressure <= 30% total pressure, temp > -40C and < +60C, Grav > 0.4 and < 2.5, no dangerous gases, hydro extent at least 10%."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of a newly discovered system linking to a 'Local System'. A Local System is defined as having a system number close to that of the system from which it was entered. This setting does not apply to Known Stars games"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The chance of an ancient ruin appearing on a suitable system body during system generation. Suitable means surface temperature between -73C and +87C with Gravity greater than 0.4G."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The guaranteed number of transits that an NPR will explore from its home system before game start"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The maximum difference in system numbers between a newly discovered 'Local System' and the system from which it was entered. This setting does not apply to Known Stars games"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The maximum number of systems in the game. This setting does not affect Known Stars games."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The minimum interval in seconds between construction phases"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The minimum time in years for which NPRs will maintain a truce against races who share the same system as their capital. This can be used for multi-player games with multiple NPRs on Earth."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The number of computer-controlled opponents (non-player races) created at the start of the game. NPRs will start in systems generated by Aurora and  are hidden from the Spacemaster. NPRs are similar in function to player races."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The number of jump points created in the Sol system. Setting to zero will result in a random number of jump points"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The number of player races created at the start of the game. When 'Create Game' is clicked, this number of Create Race windows will sequentially appear during the game setup process. You can edit each race as required before accepting it."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The password required to enter Spacemaster Mode. This can be set to blank if desired"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The race system naming theme will be used instead of the real system name in known stars games"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "The starting year of the campaign. Campaign dates will begin on January 1st of this year. It has no impact beyond the starting point for dates and is otherwise cosmetic."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "This amount is added to the Xenophobia and Militarism attributes of newly generated NPRs and deducted from their Diplomacy and Trade attributes"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "This option will allow Aurora to look after the promotions within your officer corps, basing them on skills, medals and time in grade."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "When a body is checked for the potential of a new alien race, it may instead be generated as a lost (new) colony of the exploring player race if environmental conditions allow. This is to simulate lost human colonies in a post-collapse scenario. 'Human' in this context is the original species of the exploring player race."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "When a multi-system NPR is created, it will not generate more systems than this number, even if that prevents it generating all systems within its assigned number of transits"
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "When using realistic promotions, officers are promoted based on their skills. If this option is in use, those skills include a political bonus which has no other use. This simulates the rise of those officers who rely on political connections rather than ability."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "Where a known system has a generic name such as Gliese 101, a new name will be generated based on unused Bayer and Flamsteed nomenclature for the star's constellation. This is set for the closest 1000 stars to Earth."
+msgstr ""
+
+#: GameDetails/txtOptionDescription
+msgid "While this option is active, planets and moons will orbit their parent bodies"
+msgstr ""
+
+#: GameDetails/txtStartOnly
+msgid "These game options can be modified at start only"
 msgstr ""
 
 #: GroundUnitDesign
@@ -7347,6 +7875,10 @@ msgstr ""
 msgid "Level"
 msgstr ""
 
+#: GroundUnitDesign/label2
+msgid "Weapons Per Target (0 = All)"
+msgstr ""
+
 #. max-width: 125px (~20 chars)
 #: GroundUnitDesign/label3
 msgid "Replacement Template"
@@ -7402,7 +7934,6 @@ msgstr ""
 msgid "Racial AR"
 msgstr ""
 
-
 #. max-width: 112px (~18 chars)
 #: GroundUnitDesign/lstvBaseType
 msgid "Base Unit Type"
@@ -7447,10 +7978,6 @@ msgstr ""
 #: GroundUnitDesign/lstvBaseType
 msgid "Static"
 msgstr ""
-
-
-
-
 
 #. max-width: 172px (~28 chars)
 #: GroundUnitDesign/lstvCapability
@@ -7586,16 +8113,6 @@ msgstr ""
 #: GroundUnitDesign/lstvPrimary
 msgid "Shots"
 msgstr ""
-
-
-
-
-
-
-
-
-
-
 
 #. max-width: 52px (~8 chars)
 #: GroundUnitDesign/lstvSTOTargeting
@@ -7773,6 +8290,19 @@ msgstr ""
 #. max-width: 101px (~16 chars)
 #: Minerals/rdoIncludeGG
 msgid "Inc. Gas Giants"
+msgstr ""
+
+#: Minerals/textBox25
+msgid "Pressure"
+msgstr ""
+
+#. max-width: 52px (~8 chars)
+#: Minerals/textBox26 SystemView/lstvStars
+msgid "Diameter"
+msgstr ""
+
+#: Minerals/textBox28
+msgid "Terra Rate"
 msgstr ""
 
 #. max-width: 78px (~12 chars)
@@ -8024,6 +8554,10 @@ msgstr ""
 msgid "Population Details"
 msgstr ""
 
+#: RaceComparison/label1
+msgid "label1"
+msgstr ""
+
 #. max-width: 167px (~27 chars)
 #: RaceComparison/lstvCompare RaceWindow/lstvPopSummary
 msgid "Commercial Tonnage"
@@ -8233,9 +8767,37 @@ msgstr ""
 msgid "Percentage of Race Population"
 msgstr ""
 
+#: RaceWindow/label36
+msgid "Determination (1 - 100)"
+msgstr ""
+
+#: RaceWindow/label37
+msgid "Diplomacy (1 - 100)"
+msgstr ""
+
+#: RaceWindow/label38
+msgid "Expansion (1 - 100)"
+msgstr ""
+
+#: RaceWindow/label39
+msgid "Militancy (1 - 100)"
+msgstr ""
+
 #. max-width: 175px (~32 chars)
 #: RaceWindow/label4
 msgid "Training Level (Quality vs Quantity)"
+msgstr ""
+
+#: RaceWindow/label40
+msgid "Trade (1 - 100)"
+msgstr ""
+
+#: RaceWindow/label41
+msgid "Translation (-25 to 25)"
+msgstr ""
+
+#: RaceWindow/label42
+msgid "Xenophobia (1 - 100)"
 msgstr ""
 
 #. max-width: 91px (~15 chars)
@@ -8253,12 +8815,10 @@ msgstr ""
 msgid "Ideal Oxygen Pressure (atm)"
 msgstr ""
 
-
 #. max-width: 231px (~38 chars)
 #: RaceWindow/lblGasDeviation
 msgid "Maximum Oxygen Deviation (atm)"
 msgstr ""
-
 
 #. max-width: 212px (~35 chars)
 #: RaceWindow/lstvAcademies
@@ -8340,7 +8900,6 @@ msgstr ""
 msgid "Troop Transport Bay - Large"
 msgstr ""
 
-
 #. max-width: 106px (~17 chars)
 #: RaceWindow/tabPage2
 msgid "Race Name Themes"
@@ -8393,6 +8952,11 @@ msgstr ""
 #. max-width: 112px (~18 chars)
 #: SystemView/chkExcludeGasGiants
 msgid "Exclude Gas Giants"
+msgstr ""
+
+#. max-width: 110px (~18 chars)
+#: SystemView/chkHydroAbove20
+msgid "Hydro Ext 20%+"
 msgstr ""
 
 #. max-width: 119px (~19 chars)
@@ -8755,11 +9319,6 @@ msgstr ""
 msgid "Aphelion"
 msgstr ""
 
-#. max-width: 52px (~8 chars)
-#: SystemView/lstvStars
-msgid "Diameter"
-msgstr ""
-
 #: SystemView/lstvStars
 msgid "Ecc"
 msgstr ""
@@ -8846,6 +9405,14 @@ msgstr ""
 #. max-width: 99px (~16 chars)
 #: TacticalMap/button1
 msgid "Cmdr Theme FN"
+msgstr ""
+
+#: TacticalMap/cboRaces
+msgid "Select Default Races"
+msgstr ""
+
+#: TacticalMap/cboSystems
+msgid "Select System to View Tactical Map"
 msgstr ""
 
 #. max-width: 165px (~30 chars)
@@ -8983,6 +9550,21 @@ msgstr ""
 msgid "Group Wrecks by Class"
 msgstr ""
 
+#. max-width: 133px (~24 chars)
+#: TacticalMap/chkLostContacts
+msgid "Lost Contacts 1 Month"
+msgstr ""
+
+#. max-width: 126px (~20 chars)
+#: TacticalMap/chkLostContactsOneDay
+msgid "Lost Contacts 1 Day"
+msgstr ""
+
+#. max-width: 127px (~21 chars)
+#: TacticalMap/chkLostContactsOneYear
+msgid "Lost Contacts 1 Year"
+msgstr ""
+
 #. max-width: 109px (~18 chars)
 #: TacticalMap/chkMPC
 msgid "Packet Content"
@@ -9021,6 +9603,34 @@ msgstr ""
 #. max-width: 89px (~16 chars)
 #: TacticalMap/chkPackets
 msgid "Mineral Packets"
+msgstr ""
+
+#. max-width: 148px (~24 chars)
+#: TacticalMap/chkPassive10
+msgid "Passive vs Signature 10"
+msgstr ""
+
+#: TacticalMap/chkPassive10
+msgid "The range of passive sensors vs a signature of 10"
+msgstr ""
+
+#. max-width: 154px (~25 chars)
+#: TacticalMap/chkPassive100
+msgid "Passive vs Signature 100"
+msgstr ""
+
+#: TacticalMap/chkPassive100
+msgid "The range of passive sensors vs a signature of 100"
+msgstr ""
+
+#. max-width: 160px (~26 chars)
+#: TacticalMap/chkPassive1000
+msgid "Passive vs Signature 1000"
+msgstr ""
+
+#. max-width: 169px (~27 chars)
+#: TacticalMap/chkPassive10000
+msgid "Passive vs Signature 10,000"
 msgstr ""
 
 #. max-width: 74px (~13 chars)
@@ -9118,6 +9728,16 @@ msgstr ""
 msgid "Delete Waypoint"
 msgstr ""
 
+#. max-width: 96px (~15 chars)
+#: TacticalMap/cmdIncrement30S TacticalMap/cmdIncrementSubPulse30S
+msgid "30 Seconds"
+msgstr ""
+
+#. max-width: 96px (~15 chars)
+#: TacticalMap/cmdIncrement5S TacticalMap/cmdIncrementSubPulse5S
+msgid "5 Seconds"
+msgstr ""
+
 #. max-width: 88px (~16 chars)
 #: TacticalMap/cmdIncrementSubPulse
 msgid "Select Sub-Pulse Length (Auto)"
@@ -9176,6 +9796,114 @@ msgstr ""
 #. max-width: 99px (~16 chars)
 #: TacticalMap/cmdTempWaypoint
 msgid "Temp Waypoint"
+msgstr ""
+
+#: TacticalMap/cmdToolbarAuto
+msgid "Automated Turns On/Off"
+msgstr ""
+
+#: TacticalMap/cmdToolbarClass
+msgid "Open Class Design Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarColony
+msgid "Open Colony Summary Tab on the Colonies Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarCommanders
+msgid "Open Commanders Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarComparison
+msgid "Open Race Comparison Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarEvents
+msgid "Open Events Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarFleet
+msgid "Open Fleet Organization Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarGalactic
+msgid "Open Galactic Map Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarGame
+msgid "View Current Game and Create New Game"
+msgstr ""
+
+#: TacticalMap/cmdToolbarGroundForces
+msgid "Open Ground Forces Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarIndustry
+msgid "Open Industry Tab on the Colonies Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarIntelligence
+msgid "Open Intelligence Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarMedals
+msgid "Open Medal Creation Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarMining
+msgid "Open Mining Summary Tab on the Colonies Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarMissileDesign
+msgid "Open Missile Design Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarProject
+msgid "Open Create Project Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarRace
+msgid "Open Race Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarRefreshTactical
+msgid "Refresh the Tactical Map Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarResearch
+msgid "Open Research Tab on the Colonies Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarSM
+msgid "Spacemaster Mode On/Off"
+msgstr ""
+
+#: TacticalMap/cmdToolbarSave
+msgid "Save Current Game"
+msgstr ""
+
+#: TacticalMap/cmdToolbarSector
+msgid "Open Sector Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarSurvey
+msgid "Open Mineral Survey Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarSystem
+msgid "Open System View Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarTechnology
+msgid "Open Technology Report Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarTurret
+msgid "Open Turret Design Window"
+msgstr ""
+
+#: TacticalMap/cmdToolbarWealth
+msgid "Open Wealth Tab on the Colonies Window"
 msgstr ""
 
 #. max-width: 99px (~16 chars)
@@ -9251,7 +9979,6 @@ msgstr ""
 #: TechnologyView
 msgid "View Technology"
 msgstr ""
-
 
 #. max-width: 166px (~27 chars)
 #: TechnologyView/chkObsolete
@@ -9366,31 +10093,6 @@ msgstr ""
 #: frmMedals
 msgid "Medal Management"
 msgstr ""
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. max-width: 154px (~25 chars)
 #: frmMedals/chkMultipleAwards

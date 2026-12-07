@@ -544,6 +544,19 @@ namespace AuroraSkin
 
             switch (action)
             {
+                case "hover":
+                    // as if the mouse rests on the control (the game shows hints/descriptions on hover)
+                    perform = () =>
+                    {
+                        foreach (string m in new[] { "OnMouseEnter", "OnMouseHover" })
+                        {
+                            MethodInfo mi = typeof(Control).GetMethod(m, BindingFlags.Instance | BindingFlags.NonPublic);
+                            if (mi != null) mi.Invoke(c, new object[] { EventArgs.Empty });
+                        }
+                        MethodInfo move = typeof(Control).GetMethod("OnMouseMove", BindingFlags.Instance | BindingFlags.NonPublic);
+                        if (move != null) move.Invoke(c, new object[] { new MouseEventArgs(MouseButtons.None, 0, 2, 2, 0) });
+                    };
+                    return null;
                 case "click":
                     {
                         var button = c as Button;

@@ -30,7 +30,7 @@ New-Item -ItemType Directory -Force "$stage\AuroraSkin" | Out-Null
 Copy-Item "$game\AuroraSkin\db-translate.ps1" "$stage\AuroraSkin\"
 Copy-Set "$Repo\lang" "$stage\lang" @('*.po', 'README.md')
 Copy-Item "$Repo\content" "$stage\content" -Recurse
-foreach ($f in 'README.md', 'README.ru.md', 'LICENSE') { if (Test-Path "$Repo\$f") { Copy-Item "$Repo\$f" $stage } }
+foreach ($f in 'README.md', 'README.ru.md', 'LICENSE', 'CHANGELOG.md') { if (Test-Path "$Repo\$f") { Copy-Item "$Repo\$f" $stage } }
 New-Item -ItemType Directory -Force "$Repo\dist" | Out-Null
 $zip = "$Repo\dist\AuroraTranslateSkin-$Version.zip"
 if (Test-Path $zip) { Remove-Item $zip }

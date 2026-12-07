@@ -258,6 +258,14 @@ namespace AuroraSkin
                 form.ControlAdded += OnControlAdded;
             }
             finally { form.ResumeLayout(); }
+            if (Localization.Active)
+            {
+                // tooltips: after the window's own setup code ran, and once more later (set at run time)
+                form.BeginInvoke((MethodInvoker)delegate { TranslateToolTips(form); });
+                var tips = new Timer { Interval = 5000 };
+                tips.Tick += delegate { tips.Stop(); tips.Dispose(); if (!form.IsDisposed) TranslateToolTips(form); };
+                tips.Start();
+            }
             if (Collector.Enabled)
             {
                 // every caption of the window, also hidden ones; again later for controls the game adds at run time
@@ -353,6 +361,15 @@ namespace AuroraSkin
             {
                 OnText(c);
                 c.TextChanged += delegate { OnText(c); }; // the game rewrites labels as data changes
+            }
+
+            var ro = c as TextBoxBase;
+            if (ro != null && ro.ReadOnly && (Collector.Enabled || Localization.Active))
+            {
+                // read-only boxes the game fills with fixed texts (e.g. the description of a game
+                // option shown on hover): translated only when the whole text has a translation
+                ReadOnlyText(ro);
+                ro.TextChanged += delegate { ReadOnlyText(ro); };
             }
 
             if (c is Button) StyleButton((Button)c);
@@ -681,6 +698,22 @@ namespace AuroraSkin
             return TextRenderer.MeasureText(s, font, Size.Empty, TextFormatFlags.NoPadding | TextFormatFlags.SingleLine).Width <= width;
         }
 
+        static void ReadOnlyText(TextBoxBase tb)
+        {
+            string[] st;
+            if (ShownText.TryGetValue(tb, out st) && tb.Text == st[1]) return; // our own change
+            string original = tb.Text;
+            ShownText.Remove(tb);
+            // a description box holds fixed sentences, digits included ("100% is for normal settings");
+            // other read-only boxes with digits hold game data and are not collected
+            Collector.Record(tb, original, 0, null, tb.Name.IndexOf("Description", StringComparison.OrdinalIgnoreCase) >= 0);
+            if (!Localization.Active || original.Length == 0) return;
+            string shown = Localization.Translate(Context(tb), original);
+            if (shown == original) return;
+            ShownText.Add(tb, new[] { original, shown });
+            tb.Text = shown;
+        }
+
         public const string TitleMark = "   (Aurora Translate Skin)";
 
         static void OnText(Control c)
@@ -826,6 +859,98 @@ namespace AuroraSkin
         }
 
         public static void DarkScrollBars(Control c) { Theme(c, "DarkMode_Explorer"); }
+
+        // ---------- tooltips ----------
+        // The game's hints live in ToolTip components held in fields of the window's class (not in
+        // the controls). Their text is only shown, never read by the game, so it is replaced with
+        // the translation; the English original is kept for collecting and for later passes.
+
+        static readonly ConditionalWeakTable<ToolTip, Dictionary<Control, string>> TipOriginals =
+            new ConditionalWeakTable<ToolTip, Dictionary<Control, string>>();
+
+        static readonly ConditionalWeakTable<Form, List<ToolTip>> FormTips = new ConditionalWeakTable<Form, List<ToolTip>>();
+        static readonly PropertyInfo EventsProperty = typeof(System.ComponentModel.Component).GetProperty("Events", BindingFlags.Instance | BindingFlags.NonPublic);
+
+        /// <summary>The ToolTip components of a window: in its fields, in its components container,
+        /// or (created without either) found through the events they hook on the controls.</summary>
+        public static List<ToolTip> ToolTipsOf(Form f)
+        {
+            List<ToolTip> cached;
+            if (FormTips.TryGetValue(f, out cached)) return cached;
+            var list = new List<ToolTip>();
+            Action<object> add = o => { var tip = o as ToolTip; if (tip != null && !list.Contains(tip)) list.Add(tip); };
+            for (Type t = f.GetType(); t != null && t != typeof(Form); t = t.BaseType)
+                foreach (FieldInfo fi in t.GetFields(BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.DeclaredOnly))
+                {
+                    object v = fi.GetValue(f);
+                    add(v);
+                    var container = v as System.ComponentModel.IContainer;
+                    if (container != null) foreach (System.ComponentModel.IComponent comp in container.Components) add(comp);
+                }
+            FindTipsInEvents(f, add);
+            if (list.Count > 0) FormTips.Add(f, list);   // not cached while empty: tooltips may be created later
+            return list;
+        }
+
+        static void FindTipsInEvents(Control c, Action<object> add)
+        {
+            try
+            {
+                var events = EventsProperty.GetValue(c, null) as System.ComponentModel.EventHandlerList;
+                if (events != null)
+                {
+                    // EventHandlerList is a linked list of entries (key, handler, next)
+                    FieldInfo head = typeof(System.ComponentModel.EventHandlerList).GetField("head", BindingFlags.Instance | BindingFlags.NonPublic);
+                    object entry = head != null ? head.GetValue(events) : null;
+                    while (entry != null)
+                    {
+                        Type et = entry.GetType();
+                        var handler = et.GetField("handler", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(entry) as Delegate;
+                        if (handler != null) foreach (Delegate d in handler.GetInvocationList()) add(d.Target);
+                        entry = et.GetField("next", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(entry);
+                    }
+                }
+            }
+            catch (Exception ex) { Log("tooltip search: " + ex.Message); }
+            foreach (Control child in c.Controls) FindTipsInEvents(child, add);
+        }
+
+        public static string OriginalToolTip(ToolTip tip, Control c)
+        {
+            Dictionary<Control, string> orig;
+            string s;
+            if (TipOriginals.TryGetValue(tip, out orig) && orig.TryGetValue(c, out s)) return s;
+            return tip.GetToolTip(c);
+        }
+
+        static void TranslateToolTips(Form f)
+        {
+            try
+            {
+                List<ToolTip> tips = ToolTipsOf(f);
+                if (tips.Count > 0) Log("tooltips: " + f.Name + " has " + tips.Count);
+                foreach (ToolTip tip in tips)
+                {
+                    Dictionary<Control, string> orig = TipOriginals.GetOrCreateValue(tip);
+                    TranslateToolTips(f, tip, orig);
+                }
+            }
+            catch (Exception ex) { Log("tooltips: " + ex.Message); }
+        }
+
+        static void TranslateToolTips(Control c, ToolTip tip, Dictionary<Control, string> orig)
+        {
+            string current = tip.GetToolTip(c);
+            if (!string.IsNullOrEmpty(current))
+            {
+                string en;
+                // keep the English: a text the game set again (or a new one) replaces the stored original
+                if (!orig.TryGetValue(c, out en) || (current != en && current != Localization.Translate(Context(c), en))) { en = current; orig[c] = en; }
+                string tr = Localization.Translate(Context(c), en);
+                if (tr != current) tip.SetToolTip(c, tr);
+            }
+            foreach (Control child in c.Controls) TranslateToolTips(child, tip, orig);
+        }
 
         static void DarkTitleBar(Form f)
         {

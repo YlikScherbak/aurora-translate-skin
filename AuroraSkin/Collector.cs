@@ -53,9 +53,9 @@ namespace AuroraSkin
 
         /// <summary>Records <paramref name="text"/> shown by <paramref name="control"/> with
         /// <paramref name="width"/> logical pixels available (0 = no limit known).</summary>
-        public static void Record(Control control, string text, int width, Font font)
+        public static void Record(Control control, string text, int width, Font font, bool allowDigits = false)
         {
-            if (!Enabled || control == null || !Wanted(text)) return;
+            if (!Enabled || control == null || !Wanted(text, allowDigits)) return;
             try
             {
                 Form form = control as Form ?? control.FindForm();
@@ -95,8 +95,16 @@ namespace AuroraSkin
                 {
                     string text = Skin.OriginalText(c);
                     int width = c is TabPage || (c is Label && ((Label)c).AutoSize) ? NoLimit : c.Width;
-                    Record(c, text, width, c.Font);
+                    Record(c, text, width, c.Font, true);   // fixed captions: digits are part of the text ("Research Speed  (100 = Normal)")
                 }
+                // tooltips of the control (the game's ToolTip components of the window)
+                Form form = c.FindForm();
+                if (form != null)
+                    foreach (ToolTip tip in Skin.ToolTipsOf(form))
+                    {
+                        string tipText = Skin.OriginalToolTip(tip, c);
+                        if (!string.IsNullOrEmpty(tipText)) Record(c, tipText, NoLimit, null, true);
+                    }
                 // drop-down items (small lists only: long ones are names — naming themes, systems)
                 var cb = c as ComboBox;
                 if (cb != null && cb.Items.Count <= 80)
@@ -106,13 +114,15 @@ namespace AuroraSkin
             catch (Exception ex) { Skin.Log("collect sweep: " + ex.Message); }
         }
 
-        static bool Wanted(string text)
+        // Digits usually mean game data ("8,000 BP", "Earth 1,000m"); fixed captions of buttons,
+        // check boxes, tabs and tooltips may have digits ("5 Seconds", "Passive vs Signature 10").
+        static bool Wanted(string text, bool allowDigits)
         {
             if (string.IsNullOrEmpty(text) || text.Trim().Length == 0) return false;
             bool letter = false;
             foreach (char c in text)
             {
-                if (char.IsDigit(c)) return false;
+                if (char.IsDigit(c) && !allowDigits) return false;
                 if (c >= 'Ѐ' && c <= 'ӿ') return false;   // already translated (e.g. from the translated database)
                 if (char.IsLetter(c)) letter = true;
             }
