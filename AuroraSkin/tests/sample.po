@@ -1,0 +1,48 @@
+# Test file for AuroraSkin localization
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+#. max-width: 96px (~14 chars)
+#: Economics / tabSummary
+msgid "Summary"
+msgstr "Сводка"
+
+msgctxt "Economics"
+msgid "Mine"
+msgstr "Шахта"
+
+msgid "Mine"
+msgstr "Мина"
+
+#, fuzzy
+msgid "Fuzzy One"
+msgstr "Не должно применяться"
+
+msgid "Untranslated"
+msgstr ""
+
+msgid ""
+"Multi "
+"line"
+msgstr ""
+"Много"
+"строчный \"текст\"\n"
+"конец"
+
+msgid "Rename SY"
+msgstr "Переименовать верфь|Переим. верфь|Переим."
+msgid "No Blank Line Before"
+msgstr "Без пустой строки"
+msgid "Pipe"
+msgstr "A||B|C"
+
+# translator comment
+msgid "Plural"
+msgid_plural "Plurals"
+msgstr[0] "Форма0"
+msgstr[1] "Форма1"
+
+#~ msgid "Obsolete"
+#~ msgstr "Устаревшее"

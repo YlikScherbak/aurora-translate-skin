@@ -1,0 +1,417 @@
+// Localization core for AuroraSkin: gettext .po files, context-aware lookup and
+// length-aware choice between translation variants.
+//
+// Files (next to the game):  lang/<code>.po   e.g. lang/ru.po, lang/fr.po
+// Language selection:        --lang=<code> flag, else "Language=<code>" in AuroraSkin.ini,
+//                            else "en" (= original English, no translation).
+//
+// Translation variants: a msgstr may hold several variants separated by '|', longest first,
+// e.g.  msgstr "Переименовать верфь|Переим. верфь"  — the first one that fits the available
+// space is shown. A literal '|' is written as "||".
+//
+// Context: an entry with msgctxt "<WindowName>" applies only in that window and wins over the
+// context-free entry with the same msgid. Fuzzy entries and empty msgstr are ignored (gettext
+// convention), so the English text is shown for them.
+//
+// C# 5 only (built by the .NET Framework csc, see build.ps1).
+
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+
+namespace AuroraSkin
+{
+    public sealed class PoEntry
+    {
+        public string Context;            // msgctxt, null if none
+        public string Id;                 // msgid
+        public string Str;                // msgstr ("" = untranslated)
+        public bool Fuzzy;                // "#, fuzzy"
+        public readonly List<string> TranslatorComments = new List<string>(); // "# ..."
+        public readonly List<string> ExtractedComments = new List<string>();  // "#. ..."
+        public readonly List<string> References = new List<string>();         // "#: ..."
+    }
+
+    public static class PoFile
+    {
+        public static List<PoEntry> Parse(string path)
+        {
+            return Parse(File.ReadAllLines(path, Encoding.UTF8));
+        }
+
+        public static List<PoEntry> Parse(string[] lines)
+        {
+            var entries = new List<PoEntry>();
+            PoEntry cur = null;
+            string field = null; // which keyword the following "..." continuation lines belong to
+            var sb = new StringBuilder();
+
+            Action flushField = delegate
+            {
+                if (cur == null || field == null) return;
+                string v = sb.ToString();
+                if (field == "msgctxt") cur.Context = v;
+                else if (field == "msgid") cur.Id = v;
+                else if (field == "msgstr") cur.Str = v;
+                field = null;
+                sb.Length = 0;
+            };
+            Action flushEntry = delegate
+            {
+                flushField();
+                if (cur != null && cur.Id != null) entries.Add(cur);
+                cur = null;
+            };
+
+            foreach (string raw in lines)
+            {
+                string line = raw.Trim();
+                if (line.Length == 0) { flushEntry(); continue; }
+
+                if (line.StartsWith("#"))
+                {
+                    // A comment after a complete entry starts the next one.
+                    if (cur != null && cur.Str != null || field == "msgstr") flushEntry();
+                    if (cur == null) cur = new PoEntry();
+                    if (line.StartsWith("#,")) { if (line.Contains("fuzzy")) cur.Fuzzy = true; }
+                    else if (line.StartsWith("#.")) cur.ExtractedComments.Add(line.Substring(2).Trim());
+                    else if (line.StartsWith("#:")) cur.References.Add(line.Substring(2).Trim());
+                    else if (line.StartsWith("#~")) { } // obsolete entry: ignored
+                    else cur.TranslatorComments.Add(line.Substring(1).Trim());
+                    continue;
+                }
+
+                if (line.StartsWith("\""))
+                {
+                    if (field != null) sb.Append(Unquote(line));
+                    continue;
+                }
+
+                string keyword = line.Split(new[] { ' ', '\t' }, 2)[0];
+                if (keyword == "msgctxt" || keyword == "msgid" || keyword == "msgstr" || keyword.StartsWith("msgstr["))
+                {
+                    // A new msgctxt/msgid after a msgstr means a new entry without a blank line.
+                    if ((keyword == "msgctxt" || keyword == "msgid") && cur != null && (cur.Str != null || field == "msgstr"))
+                        flushEntry();
+                    flushField();
+                    if (cur == null) cur = new PoEntry();
+                    // Plural forms are not used by the game: msgstr[0] is taken as msgstr and
+                    // the other forms are skipped.
+                    if (keyword.StartsWith("msgstr[")) field = keyword == "msgstr[0]" ? "msgstr" : "skip";
+                    else field = keyword;
+                    int q = line.IndexOf('"');
+                    if (q >= 0) sb.Append(Unquote(line.Substring(q)));
+                }
+                // msgid_plural and unknown keywords are ignored.
+            }
+            flushEntry();
+            return entries;
+        }
+
+        // "text with \"escapes\"" -> text with "escapes"
+        public static string Unquote(string s)
+        {
+            s = s.Trim();
+            if (s.Length >= 2 && s[0] == '"' && s[s.Length - 1] == '"') s = s.Substring(1, s.Length - 2);
+            var sb = new StringBuilder(s.Length);
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c != '\\' || i + 1 >= s.Length) { sb.Append(c); continue; }
+                char n = s[++i];
+                switch (n)
+                {
+                    case 'n': sb.Append('\n'); break;
+                    case 't': sb.Append('\t'); break;
+                    case 'r': sb.Append('\r'); break;
+                    case '"': sb.Append('"'); break;
+                    case '\\': sb.Append('\\'); break;
+                    default: sb.Append('\\').Append(n); break;
+                }
+            }
+            return sb.ToString();
+        }
+
+        public static string Quote(string s)
+        {
+            var sb = new StringBuilder(s.Length + 2);
+            sb.Append('"');
+            foreach (char c in s)
+            {
+                switch (c)
+                {
+                    case '"': sb.Append("\\\""); break;
+                    case '\\': sb.Append("\\\\"); break;
+                    case '\n': sb.Append("\\n"); break;
+                    case '\t': sb.Append("\\t"); break;
+                    case '\r': sb.Append("\\r"); break;
+                    default: sb.Append(c); break;
+                }
+            }
+            sb.Append('"');
+            return sb.ToString();
+        }
+    }
+
+    public static class Localization
+    {
+        const char ContextSeparator = '\u0004'; // gettext's own msgctxt/msgid separator
+
+        static Dictionary<string, string> _map = new Dictionary<string, string>(StringComparer.Ordinal);
+        static readonly HashSet<string> _warned = new HashSet<string>(StringComparer.Ordinal);
+
+        /// <summary>Active language code ("en" = original, no translation).</summary>
+        public static string Language = "en";
+
+        public static bool Active { get { return Language != "en" && _map.Count > 0; } }
+
+        public static string BaseDir { get { return AppDomain.CurrentDomain.BaseDirectory; } }
+        public static string LangDir { get { return Path.Combine(BaseDir, "lang"); } }
+
+        /// <summary>Picks the language (flag, then AuroraSkin.ini, then "en") and loads its .po file.</summary>
+        public static void Init(string flagLanguage)
+        {
+            string lang = flagLanguage;
+            if (string.IsNullOrEmpty(lang)) lang = ReadIni(Path.Combine(BaseDir, "AuroraSkin.ini"), "Language");
+            if (string.IsNullOrEmpty(lang)) lang = "en";
+            lang = lang.Trim().ToLowerInvariant();
+            Language = lang;
+            _map = new Dictionary<string, string>(StringComparer.Ordinal);
+            if (lang == "en") return;
+
+            string file = Path.Combine(LangDir, lang + ".po");
+            if (!File.Exists(file)) { Skin.Log("language '" + lang + "': " + file + " not found, using English"); Language = "en"; return; }
+            int n = Load(file);
+            Skin.Log("language '" + lang + "': " + n + " translations from " + file);
+            string events = Path.Combine(LangDir, "events." + lang + ".po");
+            if (File.Exists(events)) Skin.Log("event messages: " + LoadEvents(events) + " templates and fragments from " + events);
+            string names = Path.Combine(LangDir, "db." + lang + ".po");
+            if (File.Exists(names)) Skin.Log("event messages: " + LoadNames(names) + " names from " + names);
+        }
+
+        /// <summary>Loads translations from a .po file, replacing the current ones. Returns the count.</summary>
+        public static int Load(string poFile)
+        {
+            var map = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (PoEntry e in PoFile.Parse(poFile))
+            {
+                if (e.Id.Length == 0 || e.Fuzzy || string.IsNullOrEmpty(e.Str)) continue; // header / untranslated
+                map[Key(e.Context, e.Id)] = e.Str;
+            }
+            _map = map;
+            return map.Count;
+        }
+
+        static string Key(string context, string id)
+        {
+            return string.IsNullOrEmpty(context) ? id : context + ContextSeparator + id;
+        }
+
+        /// <summary>Raw msgstr for the text (context-specific first), or null if untranslated.</summary>
+        public static string Lookup(string context, string text)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0) return null;
+            string s = LookupExact(context, text);
+            if (s != null) return s;
+            // The game pads some strings with spaces for alignment ("Enter Ship Names      "):
+            // fall back to the trimmed text so one translation covers every padding.
+            string trimmed = text.Trim();
+            return trimmed.Length > 0 && trimmed.Length != text.Length ? LookupExact(context, trimmed) : null;
+        }
+
+        static string LookupExact(string context, string text)
+        {
+            string s;
+            if (!string.IsNullOrEmpty(context) && _map.TryGetValue(Key(context, text), out s)) return s;
+            return _map.TryGetValue(text, out s) ? s : null;
+        }
+
+        /// <summary>Splits a msgstr into its variants ('|' separates, "||" is a literal '|').</summary>
+        public static List<string> Variants(string msgstr)
+        {
+            var list = new List<string>();
+            var sb = new StringBuilder();
+            for (int i = 0; i < msgstr.Length; i++)
+            {
+                char c = msgstr[i];
+                if (c == '|')
+                {
+                    if (i + 1 < msgstr.Length && msgstr[i + 1] == '|') { sb.Append('|'); i++; continue; }
+                    list.Add(sb.ToString()); sb.Length = 0; continue;
+                }
+                sb.Append(c);
+            }
+            list.Add(sb.ToString());
+            list.RemoveAll(v => v.Length == 0);
+            return list;
+        }
+
+        /// <summary>
+        /// Text to show instead of <paramref name="text"/>: the first translation variant for which
+        /// <paramref name="fits"/> returns true; if none fits, the last (shortest) variant, with a
+        /// one-time warning in the log; without <paramref name="fits"/>, the first (full) variant;
+        /// the original text if there is no translation.
+        /// </summary>
+        public static string Translate(string context, string text, Func<string, bool> fits)
+        {
+            if (_map.Count == 0) return text; // English / no language file: the fast path
+            string msgstr = Lookup(context, text);
+            if (msgstr == null) return text;
+            List<string> variants = Variants(msgstr);
+            if (variants.Count == 0) return text;
+            // The game indents sub-rows with leading spaces ("   Construction Workers"); a translation
+            // written without them keeps the original indent.
+            int indent = 0;
+            while (indent < text.Length && text[indent] == ' ') indent++;
+            if (indent > 0)
+                for (int i = 0; i < variants.Count; i++)
+                    if (variants[i].Length > 0 && variants[i][0] != ' ') variants[i] = text.Substring(0, indent) + variants[i];
+            if (fits == null) return variants[0]; // no space limit: the full variant
+            {
+                foreach (string v in variants) if (fits(v)) return v;
+                string key = Key(context, text);
+                lock (_warned)
+                    if (_warned.Add(key))
+                        Skin.Log("translation does not fit: [" + (context ?? "") + "] \"" + text + "\" -> \"" + variants[variants.Count - 1] + "\"");
+            }
+            return variants[variants.Count - 1];
+        }
+
+        public static string Translate(string context, string text)
+        {
+            return Translate(context, text, null);
+        }
+
+        // ---------- event messages (lang/events.<lang>.po) ----------
+        // The game builds event texts in code from pieces: "Research into " + name + " completed".
+        // Entries with msgctxt "template" are whole messages with {0}, {1}… for the variable parts
+        // ("Research into {0} completed"); entries with msgctxt "fragment" are the pieces themselves,
+        // spaces included (" has completed an orbital survey of "). A message is translated by its
+        // exact entry, else by the first template that matches (the parts filled in are translated
+        // by fragments too), else piece by piece, longest pieces first.
+
+        sealed class EventTemplate { public Regex Pattern; public string Result; public int[] Order; }
+        static List<EventTemplate> _templates = new List<EventTemplate>();
+        static List<KeyValuePair<string, string>> _fragments = new List<KeyValuePair<string, string>>();
+        static Dictionary<char, List<KeyValuePair<string, string>>> _fragIndex = new Dictionary<char, List<KeyValuePair<string, string>>>();
+        static readonly Dictionary<string, string> _eventCache = new Dictionary<string, string>(StringComparer.Ordinal);
+        static Dictionary<string, string> _names = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        /// <summary>
+        /// Names from the database translation (lang/db.&lt;lang&gt;.po: technologies, installations…):
+        /// a template part that is such a name is shown translated, also in messages written before
+        /// the database was translated.
+        /// </summary>
+        public static int LoadNames(string poFile)
+        {
+            var names = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (PoEntry e in PoFile.Parse(poFile))
+                if (e.Id.Length > 0 && !e.Fuzzy && !string.IsNullOrEmpty(e.Str) && !e.Id.Contains("\n") && e.Id.Length < 80)
+                    names[e.Id.Trim()] = Variants(e.Str)[0];
+            lock (_eventCache) { _names = names; _eventCache.Clear(); }
+            return names.Count;
+        }
+
+        static string Part(string text)
+        {
+            string n;
+            return _names.TryGetValue(text.Trim(), out n) ? n : Fragments(text);
+        }
+
+        /// <summary>Loads lang/events.&lt;lang&gt;.po (templates and fragments). Returns the entry count.</summary>
+        public static int LoadEvents(string poFile)
+        {
+            var templates = new List<EventTemplate>();
+            var fragments = new List<KeyValuePair<string, string>>();
+            foreach (PoEntry e in PoFile.Parse(poFile))
+            {
+                if (e.Id.Length == 0 || e.Fuzzy || string.IsNullOrEmpty(e.Str)) continue;
+                if (e.Context == "template")
+                {
+                    var order = new List<int>();
+                    string re = "^" + Regex.Replace(Regex.Escape(e.Id), @"\\\{(\d+)}", m => { order.Add(int.Parse(m.Groups[1].Value)); return "(.+?)"; }) + "$";
+                    templates.Add(new EventTemplate { Pattern = new Regex(re, RegexOptions.Singleline), Result = e.Str, Order = order.ToArray() });
+                }
+                else if (e.Context == "fragment" && e.Id.Trim().Length > 0) fragments.Add(new KeyValuePair<string, string>(e.Id, e.Str));
+            }
+            fragments.Sort((a, b) => b.Key.Length.CompareTo(a.Key.Length));
+            var index = new Dictionary<char, List<KeyValuePair<string, string>>>();
+            foreach (var f in fragments)
+            {
+                List<KeyValuePair<string, string>> l;
+                if (!index.TryGetValue(f.Key[0], out l)) index[f.Key[0]] = l = new List<KeyValuePair<string, string>>();
+                l.Add(f);   // longest first, as sorted above
+            }
+            lock (_eventCache) { _templates = templates; _fragments = fragments; _fragIndex = index; _eventCache.Clear(); }
+            return templates.Count + fragments.Count;
+        }
+
+        /// <summary>An event message in the active language (see LoadEvents).</summary>
+        public static string TranslateEvent(string text)
+        {
+            if (string.IsNullOrEmpty(text) || (_templates.Count == 0 && _fragments.Count == 0)) return Translate(null, text);
+            lock (_eventCache)
+            {
+                string done;
+                if (_eventCache.TryGetValue(text, out done)) return done;
+                string exact = Lookup(null, text);
+                string result = exact != null ? Variants(exact)[0] : null;
+                if (result == null)
+                    foreach (EventTemplate t in _templates)
+                    {
+                        Match m = t.Pattern.Match(text);
+                        if (!m.Success) continue;
+                        var parts = new string[t.Order.Length == 0 ? 0 : t.Order.Max() + 1];
+                        for (int i = 0; i < t.Order.Length; i++) parts[t.Order[i]] = Part(m.Groups[i + 1].Value);
+                        result = Regex.Replace(t.Result, @"\{(\d+)}", x => { int k = int.Parse(x.Groups[1].Value); return k < parts.Length ? parts[k] : x.Value; });
+                        break;
+                    }
+                if (result == null) result = Fragments(text);
+                if (_eventCache.Count > 20000) _eventCache.Clear();
+                _eventCache[text] = result;
+                return result;
+            }
+        }
+
+        static string Fragments(string text)
+        {
+            if (_fragments.Count == 0) return text;
+            var sb = new StringBuilder(text.Length + 16);
+            int i = 0;
+            while (i < text.Length)
+            {
+                KeyValuePair<string, string> hit = default(KeyValuePair<string, string>);
+                List<KeyValuePair<string, string>> candidates;
+                if (_fragIndex.TryGetValue(text[i], out candidates))
+                    foreach (var f in candidates)
+                        if (f.Key.Length <= text.Length - i && string.CompareOrdinal(text, i, f.Key, 0, f.Key.Length) == 0) { hit = f; break; }
+                if (hit.Key == null) { sb.Append(text[i]); i++; continue; }
+                sb.Append(hit.Value);
+                i += hit.Key.Length;
+            }
+            return sb.ToString();
+        }
+
+        // Minimal INI reader: "key=value" lines, sections ignored, ';' / '#' comments.
+        static string ReadIni(string path, string key)
+        {
+            try
+            {
+                if (!File.Exists(path)) return null;
+                foreach (string raw in File.ReadAllLines(path, Encoding.UTF8))
+                {
+                    string line = raw.Trim();
+                    if (line.Length == 0 || line[0] == ';' || line[0] == '#' || line[0] == '[') continue;
+                    int eq = line.IndexOf('=');
+                    if (eq > 0 && string.Equals(line.Substring(0, eq).Trim(), key, StringComparison.OrdinalIgnoreCase))
+                        return line.Substring(eq + 1).Trim();
+                }
+            }
+            catch (Exception ex) { Skin.Log("ini: " + ex.Message); }
+            return null;
+        }
+    }
+}

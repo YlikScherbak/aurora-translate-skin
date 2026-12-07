@@ -1,0 +1,4 @@
+﻿# Whole event messages; {0}, {1}... are variable parts (names, numbers).
+Research into {0} completed
+{0} assigned as {1} of {2}
+The {0} bonus of {1} has increased to {2}

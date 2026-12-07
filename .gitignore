@@ -1,0 +1,12 @@
+# build output and release archives
+dist/
+*.exe
+*.pdb
+# never commit game files or local state
+*.db
+*.dll
+AuroraSkin.log
+AuroraSkin.ini
+AuroraSkin.progress.json
+_backup/
+content/_work/

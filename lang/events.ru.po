@@ -1,0 +1,5409 @@
+# Russian translation of Aurora 4X event messages (templates and pieces). Source: events.pot.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "template"
+msgid "Research into {0} completed"
+msgstr "Исследование «{0}» завершено"
+
+msgctxt "template"
+msgid "{0} assigned as {1} of {2}"
+msgstr "{0} — назначение: {1}, {2}"
+
+msgctxt "fragment"
+msgid "An Aether Gate has been detected in "
+msgstr "Обнаружены Эфирные врата: "
+
+msgctxt "fragment"
+msgid "The system of "
+msgstr "Система "
+
+msgctxt "fragment"
+msgid " has been discovered"
+msgstr " обнаружена"
+
+msgctxt "fragment"
+msgid "Forces of the "
+msgstr "Силы "
+
+msgctxt "fragment"
+msgid " have been detected in "
+msgstr " обнаружены: "
+
+msgctxt "fragment"
+msgid "', an appropriate message has been sent. Current contacts are "
+msgstr "', соответствующее сообщение отправлено. Текущие контакты: "
+
+msgctxt "fragment"
+msgid " has rejected our claim on "
+msgstr " отклоняет наши притязания на "
+
+msgctxt "fragment"
+msgid " on the basis they have not detected sufficient evidence of a permament presence that would warrant such a claim. They warn that repeated claims without justification will damage relations."
+msgstr " на том основании, что не видит достаточных свидетельств постоянного присутствия, оправдывающего такие притязания. Повторные необоснованные притязания ухудшат отношения."
+
+msgctxt "fragment"
+msgid " has accepted our sovereignty of "
+msgstr " признаёт наш суверенитет над "
+
+msgctxt "fragment"
+msgid " as they have no significant interest in the system"
+msgstr " — у них нет значимых интересов в этой системе"
+
+msgctxt "fragment"
+msgid " but warn that claims on additional systems will damage relations"
+msgstr " — но предупреждает, что притязания на другие системы ухудшат отношения"
+
+msgctxt "fragment"
+msgid " has receieved an unintelligible communication orginating from "
+msgstr " — получено неразборчивое сообщение из "
+
+msgctxt "fragment"
+msgid " suggesting that our forces leave "
+msgstr " с предложением нашим силам покинуть "
+
+msgctxt "fragment"
+msgid " in the near future as the system lies within their territory"
+msgstr " в ближайшее время, поскольку система находится на их территории"
+
+msgctxt "fragment"
+msgid " demanding that our forces leave "
+msgstr " с требованием нашим силам покинуть "
+
+msgctxt "fragment"
+msgid " immediately or they will be fired upon"
+msgstr " немедленно, иначе по ним будет открыт огонь"
+
+msgctxt "fragment"
+msgid " requesting that our forces leave "
+msgstr " с просьбой к нашим силам покинуть "
+
+msgctxt "fragment"
+msgid " as a matter of urgency"
+msgstr " в срочном порядке"
+
+msgctxt "fragment"
+msgid " as the system lies within their territory"
+msgstr " — поскольку система находится на их территории"
+
+msgctxt "fragment"
+msgid " has sent a message to "
+msgstr " направляет сообщение: "
+
+msgctxt "fragment"
+msgid ". Origin of message was "
+msgstr ". Источник сообщения: "
+
+msgctxt "fragment"
+msgid " requesting"
+msgstr " с просьбой"
+
+msgctxt "fragment"
+msgid " that we remove all sensor buoys from "
+msgstr " убрать все наши сенсорные буи из "
+
+msgctxt "fragment"
+msgid "Refit to "
+msgstr "Переоборудование: "
+
+msgctxt "fragment"
+msgid " refitted to "
+msgstr " переоборудован в "
+
+msgctxt "fragment"
+msgid "Move To "
+msgstr "Двигаться к "
+
+msgctxt "fragment"
+msgid " Strikegroup"
+msgstr " ударная группа"
+
+msgctxt "fragment"
+msgid " Escape Point"
+msgstr " точка отхода"
+
+msgctxt "fragment"
+msgid " Manoeuvre Point"
+msgstr " точка манёвра"
+
+msgctxt "fragment"
+msgid " contact:  "
+msgstr " контакт:  "
+
+msgctxt "fragment"
+msgid " has changed strength from "
+msgstr " — мощность изменилась с "
+
+msgctxt "fragment"
+msgid "Contact re-established with "
+msgstr "Контакт восстановлен: "
+
+msgctxt "fragment"
+msgid "Ground Forces Signature "
+msgstr "Сигнатура наземных войск "
+
+msgctxt "fragment"
+msgid " tons"
+msgstr " т"
+
+msgctxt "fragment"
+msgid "STO Ground Forces Signature "
+msgstr "Сигнатура наземных войск STO "
+
+msgctxt "fragment"
+msgid "Shipyard Complex Signature: "
+msgstr "Сигнатура верфей: "
+
+msgctxt "fragment"
+msgid "Population Thermal Signature: "
+msgstr "Тепловая сигнатура колонии: "
+
+msgctxt "fragment"
+msgid "Population EM Signature: "
+msgstr "ЭМ-сигнатура колонии: "
+
+msgctxt "fragment"
+msgid "Alien Class Intelligence - "
+msgstr "Разведданные о классе чужих - "
+
+msgctxt "fragment"
+msgid "   Thermal "
+msgstr "   Тепловая "
+
+msgctxt "fragment"
+msgid " km/s"
+msgstr " км/с"
+
+msgctxt "fragment"
+msgid "   Shields "
+msgstr "   Щиты "
+
+msgctxt "fragment"
+msgid "   Active Jammer "
+msgstr "   Активный глушитель "
+
+msgctxt "fragment"
+msgid "   FC Jammer "
+msgstr "   Глушитель FC "
+
+msgctxt "fragment"
+msgid "   Missile Jammer "
+msgstr "   Глушитель ракет "
+
+msgctxt "fragment"
+msgid "Total Known Tonnage "
+msgstr "Известный общий тоннаж "
+
+msgctxt "fragment"
+msgid "ELINT data reveals that the alien sensor "
+msgstr "Данные ELINT показывают, что чужой сенсор "
+
+msgctxt "fragment"
+msgid " has a resolution of "
+msgstr " имеет разрешение "
+
+msgctxt "fragment"
+msgid " atm"
+msgstr " атм"
+
+msgctxt "fragment"
+msgid " km"
+msgstr " км"
+
+msgctxt "fragment"
+msgid "  (Fixed)"
+msgstr "  (фикс.)"
+
+msgctxt "fragment"
+msgid "Sensor data reveals that the alien class "
+msgstr "Данные сенсоров показывают, что чужой класс "
+
+msgctxt "fragment"
+msgid " has an Active Jammer rating of "
+msgstr " имеет рейтинг активного глушителя "
+
+msgctxt "fragment"
+msgid " has a Fire Control Jammer rating of "
+msgstr " имеет рейтинг глушителя управления огнём "
+
+msgctxt "fragment"
+msgid " has a Missile Jammer rating of "
+msgstr " имеет рейтинг глушителя ракет "
+
+msgctxt "fragment"
+msgid " has been detected in "
+msgstr " — обнаружение: "
+
+msgctxt "fragment"
+msgid " for the first time"
+msgstr " (впервые)"
+
+msgctxt "fragment"
+msgid "A new alien ship of the "
+msgstr "Обнаружен новый чужой корабль класса "
+
+msgctxt "fragment"
+msgid " class from the "
+msgstr " — раса: "
+
+msgctxt "fragment"
+msgid "A new alien ground unit from the "
+msgstr "Обнаружено новое чужое наземное подразделение, раса: "
+
+msgctxt "fragment"
+msgid ". Designation: "
+msgstr ". Обозначение: "
+
+msgctxt "fragment"
+msgid "A new alien population of the "
+msgstr "Новая чужая колония, раса: "
+
+msgctxt "fragment"
+msgid " has been detected on "
+msgstr " — обнаружена на "
+
+msgctxt "fragment"
+msgid "A new alien ship class of the "
+msgstr "Новый класс чужих кораблей, раса: "
+
+msgctxt "fragment"
+msgid "New Alien Race Detected in "
+msgstr "Обнаружена новая чужая раса: "
+
+msgctxt "fragment"
+msgid "Technical details of "
+msgstr "Технические данные "
+
+msgctxt "fragment"
+msgid " have been acquired from the "
+msgstr " получены, источник: "
+
+msgctxt "fragment"
+msgid "Full gravitational survey information for the "
+msgstr "Полные данные гравитационной разведки системы "
+
+msgctxt "fragment"
+msgid " system has been acquired from the "
+msgstr " получены, источник: "
+
+msgctxt "fragment"
+msgid "Full geological survey information for the "
+msgstr "Полные данные геологической разведки системы "
+
+msgctxt "fragment"
+msgid ". This class was previously idenitifed by our intelligence services as the "
+msgstr ". Ранее наша разведка идентифицировала этот класс как "
+
+msgctxt "fragment"
+msgid " Summary information on the "
+msgstr " Сводные данные о классе "
+
+msgctxt "fragment"
+msgid " class has been acquired from the "
+msgstr " получены, источник: "
+
+msgctxt "fragment"
+msgid "Knowledge of a previously unknown system named "
+msgstr "Сведения о ранее неизвестной системе "
+
+msgctxt "fragment"
+msgid " has been acquired from the "
+msgstr " получены, источник: "
+
+msgctxt "fragment"
+msgid "Detailed intelligence information has been obtained (200 IP) on the "
+msgstr "Получены подробные разведданные (200 IP) о "
+
+msgctxt "fragment"
+msgid ". This sensor is known to us as the "
+msgstr ". У нас этот сенсор известен как "
+
+msgctxt "fragment"
+msgid " is at war with "
+msgstr " находится в состоянии войны с "
+
+msgctxt "fragment"
+msgid " has a negative relationship with "
+msgstr " имеет негативные отношения с "
+
+msgctxt "fragment"
+msgid " has a neutral relationship with "
+msgstr " имеет нейтральные отношения с "
+
+msgctxt "fragment"
+msgid " has a positive relationship with "
+msgstr " имеет положительные отношения с "
+
+msgctxt "fragment"
+msgid " has a friendly relationship with "
+msgstr " имеет дружественные отношения с "
+
+msgctxt "fragment"
+msgid " ia allied with "
+msgstr " в союзе с "
+
+msgctxt "fragment"
+msgid "Intelligence data has revealed that the "
+msgstr "Разведданные показали, что "
+
+msgctxt "fragment"
+msgid "Weapon Template for "
+msgstr "Шаблон оружия для "
+
+msgctxt "fragment"
+msgid " cannot be found"
+msgstr " не найден"
+
+msgctxt "fragment"
+msgid "Total Formations: "
+msgstr "Всего соединений: "
+
+msgctxt "fragment"
+msgid "Total Transport Size: "
+msgstr "Общий транспортный размер: "
+
+msgctxt "fragment"
+msgid "Total Cost: "
+msgstr "Общая стоимость: "
+
+msgctxt "fragment"
+msgid "Alien Autopsy - "
+msgstr "Вскрытие пришельца - "
+
+msgctxt "fragment"
+msgid "Alien Autopsy of the "
+msgstr "Вскрытие пришельца, раса: "
+
+msgctxt "fragment"
+msgid "Known Systems: "
+msgstr "Известные системы: "
+
+msgctxt "fragment"
+msgid "   Surveyed Systems: "
+msgstr "   Разведанные системы: "
+
+msgctxt "fragment"
+msgid "CIWS:   Shots "
+msgstr "CIWS:   Выстрелы "
+
+msgctxt "fragment"
+msgid "      Tracking "
+msgstr "      Скорость сопровождения "
+
+msgctxt "fragment"
+msgid " km/s      ECCM-"
+msgstr " км/с      ECCM-"
+
+msgctxt "fragment"
+msgid "      Size "
+msgstr "      Размер "
+
+msgctxt "fragment"
+msgid "      Cost "
+msgstr "      Стоимость "
+
+msgctxt "fragment"
+msgid "Assigned to "
+msgstr "Назначение: "
+
+msgctxt "fragment"
+msgid "Admin Rating "
+msgstr "Рейтинг администрирования "
+
+msgctxt "fragment"
+msgid "Promoted to "
+msgstr "Повышение: "
+
+msgctxt "fragment"
+msgid " promoted to "
+msgstr " — повышение: "
+
+msgctxt "fragment"
+msgid "Demoted to "
+msgstr "Понижение: "
+
+msgctxt "fragment"
+msgid " demoted to "
+msgstr " — понижение: "
+
+msgctxt "fragment"
+msgid " is too junior to effectively command "
+msgstr " имеет слишком низкое звание для эффективного командования "
+
+msgctxt "fragment"
+msgid ". For this Admin Command to provide bonuses, a commander with the rank of "
+msgstr ". Чтобы это адм. командование давало бонусы, нужен командир в звании "
+
+msgctxt "fragment"
+msgid " is required"
+msgstr " или выше"
+
+msgctxt "fragment"
+msgid "As a result of capturing "
+msgstr "В результате захвата "
+
+msgctxt "fragment"
+msgid " crewmen have been rescued"
+msgstr " членов экипажа спасено"
+
+msgctxt "fragment"
+msgid "As a result of capturing of "
+msgstr "В результате захвата "
+
+msgctxt "fragment"
+msgid " has been rescued from captivity"
+msgstr " освобождён из плена"
+
+msgctxt "fragment"
+msgid "Rescued from captivity aboard "
+msgstr "Освобождён из плена на борту "
+
+msgctxt "fragment"
+msgid "Survey Data from "
+msgstr "Данные разведки: "
+
+msgctxt "fragment"
+msgid " discovered on "
+msgstr " — обнаружено на "
+
+msgctxt "fragment"
+msgid "Ancient Construct discovered on "
+msgstr "Обнаружен древний конструкт на "
+
+msgctxt "fragment"
+msgid "Information on "
+msgstr "Сведения о "
+
+msgctxt "fragment"
+msgid " has been provided to us by "
+msgstr " предоставлены нам. Источник: "
+
+msgctxt "fragment"
+msgid "A science team led by "
+msgstr "Научная группа под руководством "
+
+msgctxt "fragment"
+msgid " working on "
+msgstr " — проект "
+
+msgctxt "fragment"
+msgid " has completed research into "
+msgstr " — завершено исследование: "
+
+msgctxt "fragment"
+msgid "Research into "
+msgstr "Исследование: "
+
+msgctxt "fragment"
+msgid " completed on "
+msgstr " — завершено на "
+
+msgctxt "fragment"
+msgid "A Prototype of "
+msgstr "Прототип: "
+
+msgctxt "fragment"
+msgid " has been created"
+msgstr " — создан"
+
+msgctxt "fragment"
+msgid ", commander of "
+msgstr ", командир "
+
+msgctxt "fragment"
+msgid ", was killed in the destruction of "
+msgstr ", погиб при уничтожении "
+
+msgctxt "fragment"
+msgid "Killed during the destruction of "
+msgstr "Погиб при уничтожении "
+
+msgctxt "fragment"
+msgid "Constructed at "
+msgstr "Построен: "
+
+msgctxt "fragment"
+msgid "Created on "
+msgstr "Создан: "
+
+msgctxt "fragment"
+msgid " does not have an image"
+msgstr " — нет изображения"
+
+msgctxt "fragment"
+msgid "Dormant: "
+msgstr "Неактивно: "
+
+msgctxt "fragment"
+msgid " tons): "
+msgstr " т): "
+
+msgctxt "fragment"
+msgid "Size Difference Cost "
+msgstr "Стоимость разницы размеров "
+
+msgctxt "fragment"
+msgid " - Copy"
+msgstr " - копия"
+
+msgctxt "fragment"
+msgid "Capacity Remaining: "
+msgstr "Осталось ёмкости: "
+
+msgctxt "fragment"
+msgid "Intended Deployment Time: "
+msgstr "Расчётное время развёртывания: "
+
+msgctxt "fragment"
+msgid " months    "
+msgstr " мес.    "
+
+msgctxt "fragment"
+msgid " days    "
+msgstr " дн.    "
+
+msgctxt "fragment"
+msgid "Flight Crew Berths "
+msgstr "Места лётного экипажа "
+
+msgctxt "fragment"
+msgid "Deployment: "
+msgstr "Развёртывание: "
+
+msgctxt "fragment"
+msgid "Control Rating "
+msgstr "Рейтинг управления "
+
+msgctxt "fragment"
+msgid "Hangar Deck Capacity "
+msgstr "Вместимость ангаров "
+
+msgctxt "fragment"
+msgid " tons     "
+msgstr " т     "
+
+msgctxt "fragment"
+msgid "Troop Capacity "
+msgstr "Вместимость десанта "
+
+msgctxt "fragment"
+msgid "Magazine "
+msgstr "Магазин "
+
+msgctxt "fragment"
+msgid "Cargo "
+msgstr "Груз "
+
+msgctxt "fragment"
+msgid "Cryogenic Berths "
+msgstr "Криогенные места "
+
+msgctxt "fragment"
+msgid "Colonist Berths "
+msgstr "Места колонистов "
+
+msgctxt "fragment"
+msgid "Habitation Capacity "
+msgstr "Жилая вместимость "
+
+msgctxt "fragment"
+msgid "Passengers "
+msgstr "Пассажиры "
+
+msgctxt "fragment"
+msgid "Cargo Shuttle Multiplier "
+msgstr "Множитель грузовых челноков "
+
+msgctxt "fragment"
+msgid " tons       "
+msgstr " т       "
+
+msgctxt "fragment"
+msgid " Crew       "
+msgstr " экипаж       "
+
+msgctxt "fragment"
+msgid " tons      "
+msgstr " т      "
+
+msgctxt "fragment"
+msgid "      No Armour       Shields "
+msgstr "      Без брони       Щиты "
+
+msgctxt "fragment"
+msgid "      Armour "
+msgstr "      Броня "
+
+msgctxt "fragment"
+msgid "       Shields "
+msgstr "       Щиты "
+
+msgctxt "fragment"
+msgid "      Sensors "
+msgstr "      Сенсоры "
+
+msgctxt "fragment"
+msgid "      No Armour       SH "
+msgstr "      Без брони       SH "
+
+msgctxt "fragment"
+msgid "    Max Repair "
+msgstr "    Макс. ремонт "
+
+msgctxt "fragment"
+msgid "Maint Life "
+msgstr "Срок ТО "
+
+msgctxt "fragment"
+msgid " Years     "
+msgstr " лет     "
+
+msgctxt "fragment"
+msgid "Jump Point Stabilisation: "
+msgstr "Стабилизация точки перехода: "
+
+msgctxt "fragment"
+msgid " days"
+msgstr " дн."
+
+msgctxt "fragment"
+msgid "Repair Capacity: "
+msgstr "Ремонтная мощность: "
+
+msgctxt "fragment"
+msgid "Fuel Harvester: "
+msgstr "Газодобытчик: "
+
+msgctxt "fragment"
+msgid " modules producing "
+msgstr " модул., производство "
+
+msgctxt "fragment"
+msgid " litres per annum"
+msgstr " л в год"
+
+msgctxt "fragment"
+msgid "Terraformer: "
+msgstr "Терраформер: "
+
+msgctxt "fragment"
+msgid " atm per annum"
+msgstr " атм в год"
+
+msgctxt "fragment"
+msgid "Orbital Miner: "
+msgstr "Орбитальная шахта: "
+
+msgctxt "fragment"
+msgid " tons per mineral per annum"
+msgstr " т каждого минерала в год"
+
+msgctxt "fragment"
+msgid "Ordnance Production: "
+msgstr "Производство боеприпасов: "
+
+msgctxt "fragment"
+msgid " build points per annum"
+msgstr " очков строительства в год"
+
+msgctxt "fragment"
+msgid "Maintenance Modules: "
+msgstr "Модули ТО: "
+
+msgctxt "fragment"
+msgid " module(s) capable of supporting ships of "
+msgstr " модул. для обслуживания кораблей до "
+
+msgctxt "fragment"
+msgid "Salvager: "
+msgstr "Утилизатор: "
+
+msgctxt "fragment"
+msgid " module(s) capable of salvaging "
+msgstr " модул. для утилизации "
+
+msgctxt "fragment"
+msgid " tons per day"
+msgstr " т в день"
+
+msgctxt "fragment"
+msgid "Bio-Energy Capacity "
+msgstr "Запас биоэнергии "
+
+msgctxt "fragment"
+msgid " Bio-Joules"
+msgstr " биоджоулей"
+
+msgctxt "fragment"
+msgid "Refuelling Capability: "
+msgstr "Скорость заправки: "
+
+msgctxt "fragment"
+msgid " litres per hour"
+msgstr " л в час"
+
+msgctxt "fragment"
+msgid "     Complete Refuel "
+msgstr "     Полная заправка "
+
+msgctxt "fragment"
+msgid " hours"
+msgstr " ч"
+
+msgctxt "fragment"
+msgid "Ordnance Transfer Rate: "
+msgstr "Скорость перегрузки боеприпасов: "
+
+msgctxt "fragment"
+msgid " MSP per hour"
+msgstr " MSP в час"
+
+msgctxt "fragment"
+msgid "     Complete Transfer "
+msgstr "     Полная перегрузка "
+
+msgctxt "fragment"
+msgid "Cloaking Device: Class cross-section reduced to "
+msgstr "Маскировочное устройство: сечение класса снижено до "
+
+msgctxt "fragment"
+msgid "This design is classed as a "
+msgstr "Этот проект классифицируется как "
+
+msgctxt "fragment"
+msgid " for auto-assignment purposes"
+msgstr " для целей автоназначения"
+
+msgctxt "fragment"
+msgid "Fuel Capacity "
+msgstr "Запас топлива "
+
+msgctxt "fragment"
+msgid " Litres    Range "
+msgstr " л    Дальность "
+
+msgctxt "fragment"
+msgid " billion km ("
+msgstr " млрд км ("
+
+msgctxt "fragment"
+msgid " hours at full power)"
+msgstr " ч на полной мощности)"
+
+msgctxt "fragment"
+msgid " days at full power)"
+msgstr " дн. на полной мощности)"
+
+msgctxt "fragment"
+msgid " Litres    Range N/A"
+msgstr " л    Дальность н/д"
+
+msgctxt "fragment"
+msgid " Infantry Support Tank"
+msgstr " танк поддержки пехоты"
+
+msgctxt "fragment"
+msgid "  (Max "
+msgstr "  (макс. "
+
+msgctxt "fragment"
+msgid " is preparing for offensive fire but her weapons are not yet ready."
+msgstr " готовится открыть огонь, но оружие ещё не готово."
+
+msgctxt "fragment"
+msgid " has an active target that cannot be attacked. It may be an invalid target or out of range of the assigned fire control or weapons"
+msgstr " имеет активную цель, которую нельзя атаковать. Возможно, цель недопустима или вне дальности назначенного управления огнём или оружия"
+
+msgctxt "fragment"
+msgid " has suffered "
+msgstr " — получено "
+
+msgctxt "fragment"
+msgid " armour damage as a result of previous attacks from acid-based weapons."
+msgstr " ед. урона броне в результате предыдущих атак кислотным оружием."
+
+msgctxt "fragment"
+msgid "Destroyed "
+msgstr "Уничтожено: "
+
+msgctxt "fragment"
+msgid " tons) in "
+msgstr " т) в "
+
+msgctxt "fragment"
+msgid " tons) while in command of "
+msgstr " т) при командовании "
+
+msgctxt "fragment"
+msgid ":    Shots "
+msgstr ":    Выстрелы "
+
+msgctxt "fragment"
+msgid "    Missile Kills "
+msgstr "    Ракет сбито "
+
+msgctxt "fragment"
+msgid "    Decoy Hits "
+msgstr "    Попаданий в ложные цели "
+
+msgctxt "fragment"
+msgid "    Overkill "
+msgstr "    Избыточные "
+
+msgctxt "fragment"
+msgid "    Avg CTH "
+msgstr "    Ср. шанс "
+
+msgctxt "fragment"
+msgid "%    Hit "
+msgstr "%    Попадания "
+
+msgctxt "fragment"
+msgid "%    Kill "
+msgstr "%    Уничтожено "
+
+msgctxt "fragment"
+msgid " has launched "
+msgstr " — запуск: "
+
+msgctxt "fragment"
+msgid " targeted on "
+msgstr " по цели "
+
+msgctxt "fragment"
+msgid ".   Range "
+msgstr ".   Дальность "
+
+msgctxt "fragment"
+msgid " km   Estimated Chance to Hit "
+msgstr " км   Расчётный шанс попадания "
+
+msgctxt "fragment"
+msgid " attacked "
+msgstr " атакует "
+
+msgctxt "fragment"
+msgid ".    Range "
+msgstr ".    Дальность "
+
+msgctxt "fragment"
+msgid " km    Chance to Hit "
+msgstr " км    Шанс попадания "
+
+msgctxt "fragment"
+msgid "%    Shots "
+msgstr "%    Выстрелы "
+
+msgctxt "fragment"
+msgid "   Missiles Destroyed "
+msgstr "   Ракет уничтожено "
+
+msgctxt "fragment"
+msgid "   Decoys Destroyed "
+msgstr "   Ложных целей уничтожено "
+
+msgctxt "fragment"
+msgid "    Warheads "
+msgstr "    Боеголовки "
+
+msgctxt "fragment"
+msgid ".    Chance to Hit "
+msgstr ".    Шанс попадания "
+
+msgctxt "fragment"
+msgid "   Missiles Hit "
+msgstr "   Попаданий ракет "
+
+msgctxt "fragment"
+msgid "    The target was destroyed by "
+msgstr "    Цель уничтожена за "
+
+msgctxt "fragment"
+msgid " hits"
+msgstr " попад."
+
+msgctxt "fragment"
+msgid "    No hits"
+msgstr "    Нет попаданий"
+
+msgctxt "fragment"
+msgid "    Shield Hits "
+msgstr "    Попаданий в щиты "
+
+msgctxt "fragment"
+msgid "    Armour Hits "
+msgstr "    Попаданий в броню "
+
+msgctxt "fragment"
+msgid "    Penetrating Hits "
+msgstr "    Пробивающих попаданий "
+
+msgctxt "fragment"
+msgid " internal damage suffered during engagement in "
+msgstr " ед. внутренних повреждений получено в бою: "
+
+msgctxt "fragment"
+msgid "    Ship Decoy Hits "
+msgstr "    Попаданий в ложные цели корабля "
+
+msgctxt "fragment"
+msgid "    Damage per Hit "
+msgstr "    Урон за попадание "
+
+msgctxt "fragment"
+msgid "    New Target Speed "
+msgstr "    Новая скорость цели "
+
+msgctxt "fragment"
+msgid "%     Damage per Hit "
+msgstr "%     Урон за попадание "
+
+msgctxt "fragment"
+msgid " rammed "
+msgstr " таранит "
+
+msgctxt "fragment"
+msgid "%     Damage Caused "
+msgstr "%     Нанесённый урон "
+
+msgctxt "fragment"
+msgid " was rammed by "
+msgstr " протаранен: "
+
+msgctxt "fragment"
+msgid ". Damage caused to Ramming Ship "
+msgstr ". Урон таранящему кораблю "
+
+msgctxt "fragment"
+msgid " attacked by surface-based energy weapons based on "
+msgstr " атакован наземным энергетическим оружием с поверхности "
+
+msgctxt "fragment"
+msgid " km    Shots "
+msgstr " км    Выстрелы "
+
+msgctxt "fragment"
+msgid " attacked by unknown energy weapons.   Damage per Hit "
+msgstr " атакован неизвестным энергетическим оружием.   Урон за попадание "
+
+msgctxt "fragment"
+msgid " (Electronic Damage)"
+msgstr " (электронный урон)"
+
+msgctxt "fragment"
+msgid " attacked by "
+msgstr " атакован: "
+
+msgctxt "fragment"
+msgid " using energy weapons.    Range "
+msgstr " с использованием энергетического оружия.    Дальность "
+
+msgctxt "fragment"
+msgid " attacked by missiles.   Damage per Hit "
+msgstr " атакован ракетами.   Урон за попадание "
+
+msgctxt "fragment"
+msgid " rammed by "
+msgstr " протаранен: "
+
+msgctxt "fragment"
+msgid "    Damage caused "
+msgstr "    Нанесённый урон "
+
+msgctxt "fragment"
+msgid " receiving "
+msgstr " — получено "
+
+msgctxt "fragment"
+msgid " damage as a result."
+msgstr " ед. урона в ответ."
+
+msgctxt "fragment"
+msgid " was attacked by AA fire.   Damage per Hit "
+msgstr " атакован зенитным огнём.   Урон за попадание "
+
+msgctxt "fragment"
+msgid " suffered collateral damage as a result of boarding combat.   Total Damage "
+msgstr " получил побочные повреждения в ходе абордажного боя.   Общий урон "
+
+msgctxt "fragment"
+msgid " suffered internal damage as a result of previous acid-based attacks.   Total Damage "
+msgstr " получил внутренние повреждения от предыдущих кислотных атак.   Общий урон "
+
+msgctxt "fragment"
+msgid "    Slipways Destroyed: "
+msgstr "    Стапелей уничтожено: "
+
+msgctxt "fragment"
+msgid "    Shipyard Destroyed"
+msgstr "    Верфь уничтожена"
+
+msgctxt "fragment"
+msgid "Due to the destruction of a slipway at the "
+msgstr "Из-за уничтожения стапеля верфи "
+
+msgctxt "fragment"
+msgid " in orbit of "
+msgstr " на орбите "
+
+msgctxt "fragment"
+msgid ", the shipyard task to "
+msgstr ", задача верфи "
+
+msgctxt "fragment"
+msgid " has been abandoned."
+msgstr " отменена."
+
+msgctxt "fragment"
+msgid ".    Shots "
+msgstr ".    Выстрелы "
+
+msgctxt "fragment"
+msgid ".    Damage per Hit "
+msgstr ".    Урон за попадание "
+
+msgctxt "fragment"
+msgid " km    Hits "
+msgstr " км    Попадания "
+
+msgctxt "fragment"
+msgid " attacked by unknown ship using energy weapons.   Hits "
+msgstr " атакован неизвестным кораблём с энергетическим оружием.   Попадания "
+
+msgctxt "fragment"
+msgid " attacked by missiles.   Hits "
+msgstr " атакован ракетами.   Попадания "
+
+msgctxt "fragment"
+msgid "    Chance to Hit: "
+msgstr "    Шанс попадания: "
+
+msgctxt "fragment"
+msgid "%    Ground Units Hit "
+msgstr "%    Поражено наземных подразделений "
+
+msgctxt "fragment"
+msgid "    Ground Units Hit  "
+msgstr "    Поражено наземных подразделений  "
+
+msgctxt "fragment"
+msgid "    Ground Units Destroyed "
+msgstr "    Уничтожено наземных подразделений "
+
+msgctxt "fragment"
+msgid "    Civilian deaths "
+msgstr "    Гибель мирных жителей "
+
+msgctxt "fragment"
+msgid "    Estimated Civilian deaths "
+msgstr "    Оценка гибели мирных жителей "
+
+msgctxt "fragment"
+msgid "    Destroyed Installations:"
+msgstr "    Уничтожено сооружений:"
+
+msgctxt "fragment"
+msgid "    Destroyed Installations: "
+msgstr "    Уничтожено сооружений: "
+
+msgctxt "fragment"
+msgid "Due to the destruction of a ground unit training facility "
+msgstr "Из-за уничтожения учебного центра наземных войск "
+
+msgctxt "fragment"
+msgid ", the training of "
+msgstr ", обучение "
+
+msgctxt "fragment"
+msgid " suffered collateral damage.   Total Damage "
+msgstr " получил побочные повреждения.   Общий урон "
+
+msgctxt "fragment"
+msgid " Damage Report:"
+msgstr " — отчёт о повреждениях:"
+
+msgctxt "fragment"
+msgid "    Total Hits "
+msgstr "    Всего попаданий "
+
+msgctxt "fragment"
+msgid " Attack Report:"
+msgstr " — отчёт об атаке:"
+
+msgctxt "fragment"
+msgid "   Target Destroyed"
+msgstr "   Цель уничтожена"
+
+msgctxt "fragment"
+msgid "    Shield Damage "
+msgstr "    Урон щитам "
+
+msgctxt "fragment"
+msgid "    Armour Damage "
+msgstr "    Урон броне "
+
+msgctxt "fragment"
+msgid "    Components Hit "
+msgstr "    Поражено компонентов "
+
+msgctxt "fragment"
+msgid "     Components Destroyed:"
+msgstr "     Уничтожено компонентов:"
+
+msgctxt "fragment"
+msgid " Colonists"
+msgstr " колонистов"
+
+msgctxt "fragment"
+msgid " Shield Capacity"
+msgstr " ёмкость щитов"
+
+msgctxt "fragment"
+msgid "   Crew Casualties "
+msgstr "   Потери экипажа "
+
+msgctxt "fragment"
+msgid "    Current Shields "
+msgstr "    Текущие щиты "
+
+msgctxt "fragment"
+msgid "    Current Armour "
+msgstr "    Текущая броня "
+
+msgctxt "fragment"
+msgid "    Maximum Speed "
+msgstr "    Максимальная скорость "
+
+msgctxt "fragment"
+msgid "  (Detached from parent fleet due to damage)"
+msgstr "  (отделён от флота из-за повреждений)"
+
+msgctxt "fragment"
+msgid "   Ship Destroyed"
+msgstr "   Корабль уничтожен"
+
+msgctxt "fragment"
+msgid " is waiting for other ships in the same fleet to confirm their readiness before firing."
+msgstr " ожидает подтверждения готовности других кораблей флота перед открытием огня."
+
+msgctxt "fragment"
+msgid " held fire with one or more weapons that were in range as the chance to hit was zero"
+msgstr " не стреляет из части оружия в зоне досягаемости: шанс попадания нулевой"
+
+msgctxt "fragment"
+msgid " cannot lauch a "
+msgstr " не может запустить "
+
+msgctxt "fragment"
+msgid " as the ordnance is too large for the launcher."
+msgstr " — боеприпас слишком велик для пусковой установки."
+
+msgctxt "fragment"
+msgid " as no missiles of the required type are available in the ship's magazines."
+msgstr " — в магазинах корабля нет ракет нужного типа."
+
+msgctxt "fragment"
+msgid " did not launch "
+msgstr " не запускает "
+
+msgctxt "fragment"
+msgid " as there was no chance to hit the target"
+msgstr " — шанса попасть в цель нет"
+
+msgctxt "fragment"
+msgid "Salvo ID "
+msgstr "ID залпа "
+
+msgctxt "fragment"
+msgid "Surface Nuclear Detonation: Strength "
+msgstr "Наземный ядерный взрыв: мощность "
+
+msgctxt "fragment"
+msgid "Nuclear Detonation: Strength "
+msgstr "Ядерный взрыв: мощность "
+
+msgctxt "fragment"
+msgid "Secondary Power System Explosion: Strength "
+msgstr "Вторичный взрыв энергосистемы: мощность "
+
+msgctxt "fragment"
+msgid "Secondary Magazine Explosion: Strength "
+msgstr "Вторичный взрыв магазина: мощность "
+
+msgctxt "fragment"
+msgid "Surface Energy Weapon Impact: Strength "
+msgstr "Попадание наземного энергетического оружия: мощность "
+
+msgctxt "fragment"
+msgid "Energy Weapon Impact: Strength "
+msgstr "Попадание энергетического оружия: мощность "
+
+msgctxt "fragment"
+msgid "A salvo with "
+msgstr "Залп из "
+
+msgctxt "fragment"
+msgid " has no sensors, no second stage and no method of movement. Therefore it has self-destructed"
+msgstr " — нет сенсоров, второй ступени и средств передвижения. Залп самоуничтожен"
+
+msgctxt "fragment"
+msgid " has no target and no onboard sensors and will therefore self-destruct"
+msgstr " — нет цели и бортовых сенсоров. Залп будет самоуничтожен"
+
+msgctxt "fragment"
+msgid " cannot locate its target. it will continue to the last known target location and use onboard sensors to search for a new target"
+msgstr " не может найти цель. Залп продолжит движение к последней известной позиции цели и будет искать новую цель бортовыми сенсорами"
+
+msgctxt "fragment"
+msgid " cannot launch a "
+msgstr " не может запустить "
+
+msgctxt "fragment"
+msgid " as no decoys of the required type are available"
+msgstr " — нет ложных целей нужного типа"
+
+msgctxt "fragment"
+msgid " discovered minerals on "
+msgstr " — обнаружены минералы на "
+
+msgctxt "fragment"
+msgid "Minerals discovered on "
+msgstr "Минералы обнаружены на "
+
+msgctxt "fragment"
+msgid " discovered Ancient Construct on "
+msgstr " — обнаружен древний конструкт на "
+
+msgctxt "fragment"
+msgid " has conducted an orbital survey of "
+msgstr " — орбитальная разведка: "
+
+msgctxt "fragment"
+msgid " that revealed the potential for a ground survey is "
+msgstr " — потенциал наземной разведки: "
+
+msgctxt "fragment"
+msgid "Jump Point discovered in "
+msgstr "Обнаружена точка перехода в "
+
+msgctxt "fragment"
+msgid " cannot complete jump point stabilisation as there are no ships within the fleet that have stabilisation capability"
+msgstr " не может завершить стабилизацию точки перехода: во флоте нет кораблей со способностью стабилизации"
+
+msgctxt "fragment"
+msgid " cannot complete salvage as there are no ships within the fleet that have salvage capability"
+msgstr " не может завершить утилизацию: во флоте нет кораблей со способностью утилизации"
+
+msgctxt "fragment"
+msgid "Destination fleet of "
+msgstr "Флот назначения для "
+
+msgctxt "fragment"
+msgid " cannot be found. Please issue new orders"
+msgstr " не найден. Отдайте новые приказы"
+
+msgctxt "fragment"
+msgid " is in a different system. Please issue new orders"
+msgstr " находится в другой системе. Отдайте новые приказы"
+
+msgctxt "fragment"
+msgid "Destination of "
+msgstr "Пункт назначения для "
+
+msgctxt "fragment"
+msgid " cannot complete its current order due to a fuel shortage"
+msgstr " не может выполнить текущий приказ из-за нехватки топлива"
+
+msgctxt "fragment"
+msgid " has an order to join with itself. While it would be entertaining to watch the attempt, this is not actually possible"
+msgstr " — приказ присоединиться к самому себе. Было бы забавно посмотреть на попытку, но это невозможно"
+
+msgctxt "fragment"
+msgid " has an order to join a sub-fleet that no longer exists. Therefore, the fleet will join with the original parent fleet of the sub-fleet"
+msgstr " — приказ присоединиться к несуществующему подфлоту. Поэтому флот присоединится к исходному родительскому флоту этого подфлота"
+
+msgctxt "fragment"
+msgid " has an order to begin an overhaul after joining "
+msgstr " — приказ начать капитальный ремонт после присоединения к "
+
+msgctxt "fragment"
+msgid " has carried out orders to divide into single ships"
+msgstr " выполнил приказ разделиться на одиночные корабли"
+
+msgctxt "fragment"
+msgid " cannot stabilise a jump point as no ships within the fleet have stabilisation capability"
+msgstr " не может стабилизировать точку перехода: во флоте нет кораблей со способностью стабилизации"
+
+msgctxt "fragment"
+msgid " cannot stabilise a new lagrange point as no ships within the fleet have stabilisation capability"
+msgstr " не может стабилизировать новую точку Лагранжа: во флоте нет кораблей со способностью стабилизации"
+
+msgctxt "fragment"
+msgid " cannot salvage the target wreck as no ships within the fleet have salvage capability"
+msgstr " не может утилизировать обломки: во флоте нет кораблей со способностью утилизации"
+
+msgctxt "fragment"
+msgid " cannot salvage the target ship as no ships within the fleet have salvage capability"
+msgstr " не может утилизировать целевой корабль: во флоте нет кораблей со способностью утилизации"
+
+msgctxt "fragment"
+msgid " has completed orders. "
+msgstr " выполнил приказы. "
+
+msgctxt "fragment"
+msgid " has completed orders and joined "
+msgstr " выполнил приказы и присоединился к "
+
+msgctxt "fragment"
+msgid " has completed orders and landed on mothership(s) within "
+msgstr " выполнил приказы и сел на носитель(и) в "
+
+msgctxt "fragment"
+msgid " has scrapped the "
+msgstr " разобрал на лом "
+
+msgctxt "fragment"
+msgid " due to its replacement by a newer vessel"
+msgstr " в связи с заменой более новым кораблём"
+
+msgctxt "fragment"
+msgid " Assault Group #"
+msgstr " штурмовая группа #"
+
+msgctxt "fragment"
+msgid "New jump point detected in "
+msgstr "Новая точка перехода обнаружена в "
+
+msgctxt "fragment"
+msgid " due to ship transit"
+msgstr " благодаря транзиту корабля"
+
+msgctxt "fragment"
+msgid "No Image found for Medal: "
+msgstr "Не найдено изображение медали: "
+
+msgctxt "fragment"
+msgid "Tech system does not exist for "
+msgstr "Технологическая система не существует для "
+
+msgctxt "fragment"
+msgid " so it cannot be loaded"
+msgstr " — загрузка невозможна"
+
+msgctxt "fragment"
+msgid "Increment length adjusted due to active fire controls on "
+msgstr "Длина шага скорректирована из-за активных систем управления огнём: "
+
+msgctxt "fragment"
+msgid " research points for "
+msgstr " очков исследований для "
+
+msgctxt "fragment"
+msgid " have been downloaded from "
+msgstr " загружено из "
+
+msgctxt "fragment"
+msgid ") has successfully repaired "
+msgstr ") успешно отремонтировал "
+
+msgctxt "fragment"
+msgid " is unable to carry out its standing orders: "
+msgstr " не может выполнить постоянные приказы: "
+
+msgctxt "fragment"
+msgid " has been killed in an accident. Assignment prior to death: "
+msgstr " погиб в результате несчастного случая. Должность перед смертью: "
+
+msgctxt "fragment"
+msgid " was killed in an accident"
+msgstr " погиб в результате несчастного случая"
+
+msgctxt "fragment"
+msgid " has developed a medical problem that will affect his long term health. Current Assignment: "
+msgstr " — медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: "
+
+msgctxt "fragment"
+msgid " has developed a significant medical problem that will affect his long term health. Current Assignment: "
+msgstr " — значительная медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: "
+
+msgctxt "fragment"
+msgid " has developed a serious medical problem that will affect his long term health. Current Assignment: "
+msgstr " — серьёзная медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: "
+
+msgctxt "fragment"
+msgid " was forced to retire due to ill health"
+msgstr " вынужден уйти в отставку по состоянию здоровья"
+
+msgctxt "fragment"
+msgid " has developed a severe medical problem that has forced him to retire. Assignment prior to retirement: "
+msgstr " — тяжёлая медицинская проблема, вынудившая уйти в отставку. Должность перед отставкой: "
+
+msgctxt "fragment"
+msgid " died of natural causes"
+msgstr " умер естественной смертью"
+
+msgctxt "fragment"
+msgid " has died of natural causes. Assignment prior to death: "
+msgstr " умер естественной смертью. Должность перед смертью: "
+
+msgctxt "fragment"
+msgid " has retired from the service at the age of "
+msgstr " вышел в отставку в возрасте "
+
+msgctxt "fragment"
+msgid ". Current Assignment: "
+msgstr ". Текущая должность: "
+
+msgctxt "fragment"
+msgid " has retired from government service at the age of "
+msgstr " ушёл с государственной службы в возрасте "
+
+msgctxt "fragment"
+msgid " retired from service at the age of "
+msgstr " вышел в отставку в возрасте "
+
+msgctxt "fragment"
+msgid "Due to worsening diplomatic relations, the "
+msgstr "Из-за ухудшения дипломатических отношений "
+
+msgctxt "fragment"
+msgid " has revoked our trade access"
+msgstr " отзывает наш торговый доступ"
+
+msgctxt "fragment"
+msgid " has revoked our access to their geological survey data"
+msgstr " отзывает наш доступ к своим данным геологической разведки"
+
+msgctxt "fragment"
+msgid " has revoked our access to their gravitational survey data"
+msgstr " отзывает наш доступ к своим данным гравитационной разведки"
+
+msgctxt "fragment"
+msgid " has revoked our access to their research data"
+msgstr " отзывает наш доступ к своим исследовательским данным"
+
+msgctxt "fragment"
+msgid " has informed us they no longer regard us as an ally, although they still believe we are a friendly power"
+msgstr " сообщает, что больше не считает нас союзником, но по-прежнему считает дружественной державой"
+
+msgctxt "fragment"
+msgid " has informed us they no longer regard us as a friendly race. Our relationship is now neutral"
+msgstr " сообщает, что больше не считает нас дружественной расой. Наши отношения теперь нейтральные"
+
+msgctxt "fragment"
+msgid "Due to improving diplomatic relations, the "
+msgstr "Благодаря улучшению дипломатических отношений "
+
+msgctxt "fragment"
+msgid " has granted us trade access"
+msgstr " предоставляет нам торговый доступ"
+
+msgctxt "fragment"
+msgid " has granted us access to their future geological survey data"
+msgstr " предоставляет нам доступ к своим будущим данным геологической разведки"
+
+msgctxt "fragment"
+msgid " has granted us access to their future gravitational survey data"
+msgstr " предоставляет нам доступ к своим будущим данным гравитационной разведки"
+
+msgctxt "fragment"
+msgid " has granted us access to their future research data"
+msgstr " предоставляет нам доступ к своим будущим исследовательским данным"
+
+msgctxt "fragment"
+msgid " has informed us we are no longer regarded as hostile. We now have a neutral relationship."
+msgstr " сообщает, что больше не считает нас враждебными. Теперь наши отношения нейтральные."
+
+msgctxt "fragment"
+msgid " has informed us we are regarded as a friendly power. They will allow our ships to use any of their jump ships stationed at jump points"
+msgstr " сообщает, что считает нас дружественной державой. Наши корабли могут пользоваться любыми их прыжковыми кораблями на точках перехода"
+
+msgctxt "fragment"
+msgid " has informed us we are regarded as an allied power. Their ships will protect ours with point blank fire if we are under missile attack"
+msgstr " сообщает, что считает нас союзной державой. Их корабли будут защищать наши огнём в упор при ракетной атаке"
+
+msgctxt "fragment"
+msgid "Diplomatic contact from the "
+msgstr "Дипломатический контакт от "
+
+msgctxt "fragment"
+msgid " is originating at "
+msgstr " исходит из "
+
+msgctxt "fragment"
+msgid " system. Diplomatic Rating: "
+msgstr " (система). Дипломатический рейтинг: "
+
+msgctxt "fragment"
+msgid " is originating at the ship "
+msgstr " исходит от корабля "
+
+msgctxt "fragment"
+msgid " system. Intelligence has therefore flagged the "
+msgstr " (система). Поэтому разведка пометила класс "
+
+msgctxt "fragment"
+msgid " class as a diplomatic vessel. The ambassador on the ship identifies as "
+msgstr " как дипломатическое судно. Посол на корабле представляется как "
+
+msgctxt "fragment"
+msgid ". Diplomatic Rating: "
+msgstr ". Дипломатический рейтинг: "
+
+msgctxt "fragment"
+msgid " system. The ambassador on the ship identifies as "
+msgstr " (система). Посол на корабле представляется как "
+
+msgctxt "fragment"
+msgid "Communication attempts with the "
+msgstr "Попытки связи с "
+
+msgctxt "fragment"
+msgid " are stalled as they are refusing to exchange information."
+msgstr " зашли в тупик: они отказываются обмениваться информацией."
+
+msgctxt "fragment"
+msgid "Communication attempts from the "
+msgstr "Попытки связи от "
+
+msgctxt "fragment"
+msgid " are originating at "
+msgstr " исходят из "
+
+msgctxt "fragment"
+msgid " system."
+msgstr " (система)."
+
+msgctxt "fragment"
+msgid " are originating at the ship "
+msgstr " исходят от корабля "
+
+msgctxt "fragment"
+msgid " class as a diplomatic vessel."
+msgstr " как дипломатическое судно."
+
+msgctxt "fragment"
+msgid "Full communication established with the "
+msgstr "Установлена полная связь с "
+
+msgctxt "fragment"
+msgid ". This race identifies itself as the "
+msgstr ". Эта раса называет себя "
+
+msgctxt "fragment"
+msgid " due to their translation of our language. This race identifies itself as the "
+msgstr " благодаря тому, что они перевели наш язык. Эта раса называет себя "
+
+msgctxt "fragment"
+msgid " have failed. The contact team believe this race is too alien for communication to ever be established"
+msgstr " провалились. Группа контакта считает, что эта раса слишком чужда для установления связи"
+
+msgctxt "fragment"
+msgid "Communications attempts with the "
+msgstr "Попытки связи с "
+
+msgctxt "fragment"
+msgid " have resulted in "
+msgstr " — результат: "
+
+msgctxt "fragment"
+msgid " has run out of fuel"
+msgstr " — закончилось топливо"
+
+msgctxt "fragment"
+msgid " has only "
+msgstr " — осталось лишь "
+
+msgctxt "fragment"
+msgid " percent of its maximum fuel ("
+msgstr " % от максимального запаса топлива ("
+
+msgctxt "fragment"
+msgid " litres)"
+msgstr " л)"
+
+msgctxt "fragment"
+msgid " percent of its specified minimum fuel ("
+msgstr " % от заданного минимального запаса топлива ("
+
+msgctxt "fragment"
+msgid " Mech Regiment"
+msgstr " механизированный полк"
+
+msgctxt "fragment"
+msgid " Planetary Defence Regiment"
+msgstr " полк планетарной обороны"
+
+msgctxt "fragment"
+msgid " has been expanded to "
+msgstr " — расширено до "
+
+msgctxt "fragment"
+msgid "  mining complexes"
+msgstr "  горнодобывающих комплексов"
+
+msgctxt "fragment"
+msgid " Garrison"
+msgstr " гарнизон"
+
+msgctxt "fragment"
+msgid "A civilian mining operation, "
+msgstr "Гражданская горнодобывающая операция, "
+
+msgctxt "fragment"
+msgid ", has been established on "
+msgstr ", создана на "
+
+msgctxt "fragment"
+msgid " has completed an orbital survey of "
+msgstr " завершил орбитальную разведку: "
+
+msgctxt "fragment"
+msgid " has completed a ground survey of "
+msgstr " завершил наземную разведку: "
+
+msgctxt "fragment"
+msgid " have been fully surveyed. The alien race which inhabited the planet has been identified as the "
+msgstr " полностью исследованы. Раса, населявшая планету, идентифицирована как "
+
+msgctxt "fragment"
+msgid " abandoned installations were identified as suitable for potential recovery by a construction brigade"
+msgstr " заброшенных сооружений признаны пригодными для восстановления строительной бригадой"
+
+msgctxt "fragment"
+msgid "The ancient construct at "
+msgstr "Древний конструкт на "
+
+msgctxt "fragment"
+msgid " has been fully surveyed. The construct will improve "
+msgstr " полностью исследован. Конструкт улучшит исследования "
+
+msgctxt "fragment"
+msgid " research on this body by "
+msgstr " на этом теле на "
+
+msgctxt "fragment"
+msgid " gained from study of the ancient construct on "
+msgstr " получено при изучении древнего конструкта на "
+
+msgctxt "fragment"
+msgid " gained from study of alien artifacts at "
+msgstr " получено при изучении артефактов чужих на "
+
+msgctxt "fragment"
+msgid "Fuel storage for harvester "
+msgstr "Хранилище топлива сборщика "
+
+msgctxt "fragment"
+msgid " is more than 90% full"
+msgstr " заполнено более чем на 90%"
+
+msgctxt "fragment"
+msgid "Deposits of Sorium have been exhausted on "
+msgstr "Месторождения сориума исчерпаны на "
+
+msgctxt "fragment"
+msgid "The system primary of "
+msgstr "Главная звезда системы "
+
+msgctxt "fragment"
+msgid " has suffered a catastrophic event, which has destroyed the entire system. Any jump point connections have been severed."
+msgstr " — катастрофическое событие уничтожило всю систему. Все связи через точки перехода разорваны."
+
+msgctxt "fragment"
+msgid " life pods have exhausted their endurance. All "
+msgstr " спасательных капсул исчерпали ресурс. Все "
+
+msgctxt "fragment"
+msgid " crew have perished"
+msgstr " членов экипажа погибли"
+
+msgctxt "fragment"
+msgid " died due to expiry of his lifepod"
+msgstr " погиб из-за истечения ресурса спасательной капсулы"
+
+msgctxt "fragment"
+msgid " is in a shipyard and will not benefit from fleet training"
+msgstr " находится на верфи и не получает пользы от подготовки флота"
+
+msgctxt "fragment"
+msgid " has reached the maximum level of fleet training"
+msgstr " достиг максимального уровня подготовки флота"
+
+msgctxt "fragment"
+msgid " is unable to gain access to "
+msgstr " не может проникнуть в "
+
+msgctxt "fragment"
+msgid " as the target's armour has not yet been penetrated. A breaching charge is being prepared and should be ready in "
+msgstr " — броня цели ещё не пробита. Готовится пробивной заряд, он будет готов через "
+
+msgctxt "fragment"
+msgid " seconds"
+msgstr " с"
+
+msgctxt "fragment"
+msgid " as the target's armour has not yet been penetrated. A breaching charge has been detonated and further updates will follow."
+msgstr " — броня цели ещё не пробита. Пробивной заряд подорван, ожидайте дальнейших сообщений."
+
+msgctxt "fragment"
+msgid " has successfully penetrated the hull of "
+msgstr " успешно проник в корпус "
+
+msgctxt "fragment"
+msgid "Hostile boarding parties have successfully penetrated the hull of "
+msgstr "Вражеские абордажные группы успешно проникли в корпус "
+
+msgctxt "fragment"
+msgid " has been boarded and captured by "
+msgstr " — абордаж и захват: "
+
+msgctxt "fragment"
+msgid "Our forces have successfully boarded and captured the alien ships "
+msgstr "Наши силы успешно взяли на абордаж и захватили чужие корабли "
+
+msgctxt "fragment"
+msgid " discovered on board "
+msgstr " — обнаружен на борту "
+
+msgctxt "fragment"
+msgid "Rescued from alien ship in "
+msgstr "Спасён с чужого корабля в "
+
+msgctxt "fragment"
+msgid "Unknown Unit Types: "
+msgstr "Неизвестные типы подразделений: "
+
+msgctxt "fragment"
+msgid "Due to a lack of forward fire direction from "
+msgstr "Из-за отсутствия передовой корректировки огня от "
+
+msgctxt "fragment"
+msgid " has been reassigned to support "
+msgstr " переназначен на поддержку "
+
+msgctxt "fragment"
+msgid " can no longer provide support"
+msgstr " больше не может оказывать поддержку"
+
+msgctxt "fragment"
+msgid "Estimated Hostile Force (Error Range: "
+msgstr "Оценка сил противника (погрешность: "
+
+msgctxt "fragment"
+msgid " has achieved a breakthough in ground combat and is pressing the attack"
+msgstr " добился прорыва в наземном бою и развивает наступление"
+
+msgctxt "fragment"
+msgid "Attack Report vs "
+msgstr "Отчёт об атаке против "
+
+msgctxt "fragment"
+msgid "   Shots "
+msgstr "   Выстрелы "
+
+msgctxt "fragment"
+msgid "   Hits "
+msgstr "   Попадания "
+
+msgctxt "fragment"
+msgid "   Armour Penetrated "
+msgstr "   Пробито брони "
+
+msgctxt "fragment"
+msgid "   Destroyed "
+msgstr "   Уничтожено "
+
+msgctxt "fragment"
+msgid "Attack Report for "
+msgstr "Отчёт об атаке для "
+
+msgctxt "fragment"
+msgid " vs "
+msgstr " против "
+
+msgctxt "fragment"
+msgid " Attack Report for "
+msgstr " Отчёт об атаке для "
+
+msgctxt "fragment"
+msgid " Attack Report vs "
+msgstr " Отчёт об атаке против "
+
+msgctxt "fragment"
+msgid "Orbital Support Report vs "
+msgstr "Отчёт об орбитальной поддержке против "
+
+msgctxt "fragment"
+msgid "Attack Summary for "
+msgstr "Сводка атак для "
+
+msgctxt "fragment"
+msgid "Ground Attack Summary for "
+msgstr "Сводка наземных атак для "
+
+msgctxt "fragment"
+msgid "Boarding Combat Summary for "
+msgstr "Сводка абордажного боя для "
+
+msgctxt "fragment"
+msgid "   Hits Taken "
+msgstr "   Получено попаданий "
+
+msgctxt "fragment"
+msgid "   Units Lost "
+msgstr "   Потеряно подразделений "
+
+msgctxt "fragment"
+msgid "   All units in this formation element have been lost."
+msgstr "   Все подразделения этого элемента соединения потеряны."
+
+msgctxt "fragment"
+msgid " All units in the parent formation have been lost."
+msgstr " Все подразделения родительского соединения потеряны."
+
+msgctxt "fragment"
+msgid "   Remaining Units "
+msgstr "   Оставшиеся подразделения "
+
+msgctxt "fragment"
+msgid "   Morale changed from "
+msgstr "   Мораль изменилась с "
+
+msgctxt "fragment"
+msgid "Losses Summary for "
+msgstr "Сводка потерь для "
+
+msgctxt "fragment"
+msgid "Losses Suffered on "
+msgstr "Потери: "
+
+msgctxt "fragment"
+msgid " forces on "
+msgstr " — силы на "
+
+msgctxt "fragment"
+msgid " have been defeated. Our forces did not find any installations or useful materials."
+msgstr " разбиты. Наши войска не обнаружили ни сооружений, ни полезных материалов."
+
+msgctxt "fragment"
+msgid " has completed her overhaul"
+msgstr " — капитальный ремонт завершён"
+
+msgctxt "fragment"
+msgid "Size "
+msgstr "Размер "
+
+msgctxt "fragment"
+msgid " Miscellaneous Component"
+msgstr " (вспомогательный компонент)"
+
+msgctxt "fragment"
+msgid "Component Size "
+msgstr "Размер компонента "
+
+msgctxt "fragment"
+msgid " tons)     HTK "
+msgstr " т)     HTK "
+
+msgctxt "fragment"
+msgid "Cost "
+msgstr "Стоимость "
+
+msgctxt "fragment"
+msgid "    Crew 0"
+msgstr "    Экипаж 0"
+
+msgctxt "fragment"
+msgid "Development Cost "
+msgstr "Стоимость разработки "
+
+msgctxt "fragment"
+msgid "Single "
+msgstr "Одинарная "
+
+msgctxt "fragment"
+msgid " Turret"
+msgstr " (турель)"
+
+msgctxt "fragment"
+msgid "Twin "
+msgstr "Спаренная "
+
+msgctxt "fragment"
+msgid "Triple "
+msgstr "Строенная "
+
+msgctxt "fragment"
+msgid "Quad "
+msgstr "Счетверённая "
+
+msgctxt "fragment"
+msgid "Damage Output "
+msgstr "Урон "
+
+msgctxt "fragment"
+msgid "    Rate of Fire "
+msgstr "    Скорострельность "
+
+msgctxt "fragment"
+msgid " seconds     Range Modifier "
+msgstr " с     Модификатор дальности "
+
+msgctxt "fragment"
+msgid "Max Range "
+msgstr "Макс. дальность "
+
+msgctxt "fragment"
+msgid "     Turret Size "
+msgstr "     Размер турели "
+
+msgctxt "fragment"
+msgid "Power Requirement "
+msgstr "Потребляемая мощность "
+
+msgctxt "fragment"
+msgid "    Recharge Rate "
+msgstr "    Скорость перезарядки "
+
+msgctxt "fragment"
+msgid "    Crew "
+msgstr "    Экипаж "
+
+msgctxt "fragment"
+msgid "Maximum Tracking Speed: "
+msgstr "Макс. скорость слежения: "
+
+msgctxt "fragment"
+msgid "Max Ship Size "
+msgstr "Макс. размер корабля "
+
+msgctxt "fragment"
+msgid " tons)"
+msgstr " т)"
+
+msgctxt "fragment"
+msgid " tons)      Efficiency "
+msgstr " т)      Эффективность "
+
+msgctxt "fragment"
+msgid "Breathable Gas: "
+msgstr "Дыхательный газ: "
+
+msgctxt "fragment"
+msgid "Ideal Temperature: "
+msgstr "Идеальная температура: "
+
+msgctxt "fragment"
+msgid "C to "
+msgstr "C до "
+
+msgctxt "fragment"
+msgid "Ideal Oxygen Level: "
+msgstr "Идеальный уровень кислорода: "
+
+msgctxt "fragment"
+msgid " atm    Oxygen Range  "
+msgstr " атм    Диапазон кислорода  "
+
+msgctxt "fragment"
+msgid " atm to "
+msgstr " атм до "
+
+msgctxt "fragment"
+msgid "Ideal Gravity: "
+msgstr "Идеальная гравитация: "
+
+msgctxt "fragment"
+msgid "G to "
+msgstr "G до "
+
+msgctxt "fragment"
+msgid "Development Cost for Project: "
+msgstr "Стоимость разработки проекта: "
+
+msgctxt "fragment"
+msgid " Missile Launcher ("
+msgstr " пусковая установка ракет ("
+
+msgctxt "fragment"
+msgid " Missile Launcher"
+msgstr " пусковая установка ракет"
+
+msgctxt "fragment"
+msgid " Box Launcher"
+msgstr " пусковой контейнер"
+
+msgctxt "fragment"
+msgid " Decoy Launcher"
+msgstr " пусковая установка ложных целей"
+
+msgctxt "fragment"
+msgid "Maximum Missile Size "
+msgstr "Макс. размер ракеты "
+
+msgctxt "fragment"
+msgid "     Explosion Chance "
+msgstr "     Вероятность взрыва "
+
+msgctxt "fragment"
+msgid "Maximum Decoy Size "
+msgstr "Макс. размер ложной цели "
+
+msgctxt "fragment"
+msgid "Hangar Reload "
+msgstr "Перезарядка в ангаре "
+
+msgctxt "fragment"
+msgid " minutes     MF Reload: "
+msgstr " мин     Перезарядка MF: "
+
+msgctxt "fragment"
+msgid "     Rate of Fire "
+msgstr "     Скорострельность "
+
+msgctxt "fragment"
+msgid " tons)    HTK "
+msgstr " т)    HTK "
+
+msgctxt "fragment"
+msgid "Engine Power "
+msgstr "Мощность двигателя "
+
+msgctxt "fragment"
+msgid "      Fuel Use Per Hour "
+msgstr "      Расход топлива в час "
+
+msgctxt "fragment"
+msgid " Litres"
+msgstr " л"
+
+msgctxt "fragment"
+msgid "Fuel Consumption per Engine Power Hour "
+msgstr "Расход топлива на единицу мощности в час "
+
+msgctxt "fragment"
+msgid " Litres "
+msgstr " л "
+
+msgctxt "fragment"
+msgid " tons)      Cost "
+msgstr " т)      Стоимость "
+
+msgctxt "fragment"
+msgid "Shield Strength "
+msgstr "Мощность щита "
+
+msgctxt "fragment"
+msgid "Recharge Rate "
+msgstr "Скорость перезарядки "
+
+msgctxt "fragment"
+msgid "     Recharge Time "
+msgstr "     Время перезарядки "
+
+msgctxt "fragment"
+msgid " tons)      Max Squadron Size "
+msgstr " т)      Макс. размер эскадрильи "
+
+msgctxt "fragment"
+msgid "      Max Jump Radius "
+msgstr "      Макс. радиус прыжка "
+
+msgctxt "fragment"
+msgid "Jump Engine Size "
+msgstr "Размер прыжкового двигателя "
+
+msgctxt "fragment"
+msgid " tons)      HTK "
+msgstr " т)      HTK "
+
+msgctxt "fragment"
+msgid "      Crew "
+msgstr "      Экипаж "
+
+msgctxt "fragment"
+msgid "Modified Efficiency "
+msgstr "Скорректированная эффективность "
+
+msgctxt "fragment"
+msgid "Thermal Signature "
+msgstr "Тепловая сигнатура "
+
+msgctxt "fragment"
+msgid "      Explosion Chance "
+msgstr "      Вероятность взрыва "
+
+msgctxt "fragment"
+msgid "%      Max Explosion Size "
+msgstr "%      Макс. сила взрыва "
+
+msgctxt "fragment"
+msgid "Capacity "
+msgstr "Ёмкость "
+
+msgctxt "fragment"
+msgid " Magazine: Exp "
+msgstr " Магазин: взрыв "
+
+msgctxt "fragment"
+msgid "     Internal Armour "
+msgstr "     Внутренняя броня "
+
+msgctxt "fragment"
+msgid " HS     Explosion Chance "
+msgstr " HS     Вероятность взрыва "
+
+msgctxt "fragment"
+msgid "Power Output "
+msgstr "Выходная мощность "
+
+msgctxt "fragment"
+msgid "     Power per HS "
+msgstr "     Мощность на HS "
+
+msgctxt "fragment"
+msgid "Explosion Chance "
+msgstr "Вероятность взрыва "
+
+msgctxt "fragment"
+msgid "%     Max Explosion Size "
+msgstr "%     Макс. сила взрыва "
+
+msgctxt "fragment"
+msgid "Rate of Fire "
+msgstr "Скорострельность "
+
+msgctxt "fragment"
+msgid " shots every 5 seconds"
+msgstr " выстр. за 5 секунд"
+
+msgctxt "fragment"
+msgid "Dual Cannon: 5 HS    Turret: "
+msgstr "Спаренная пушка: 5 HS    Турель: "
+
+msgctxt "fragment"
+msgid " HS    Fire Control: "
+msgstr " HS    Управление огнём: "
+
+msgctxt "fragment"
+msgid " HS    Sensor: "
+msgstr " HS    Сенсор: "
+
+msgctxt "fragment"
+msgid "Overall Size "
+msgstr "Общий размер "
+
+msgctxt "fragment"
+msgid "Tracking Speed: "
+msgstr "Скорость слежения: "
+
+msgctxt "fragment"
+msgid " km/s     ECCM-"
+msgstr " км/с     ECCM-"
+
+msgctxt "fragment"
+msgid " km      Rate of Fire "
+msgstr " км      Скорострельность "
+
+msgctxt "fragment"
+msgid " seconds     Focus Modifier "
+msgstr " с     Модификатор фокусировки "
+
+msgctxt "fragment"
+msgid "HPM Size "
+msgstr "Размер HPM "
+
+msgctxt "fragment"
+msgid " km     Tracking Speed "
+msgstr " км     Скорость слежения "
+
+msgctxt "fragment"
+msgid " km/s   ECCM-"
+msgstr " км/с   ECCM-"
+
+msgctxt "fragment"
+msgid "Chance of destruction by electronic damage "
+msgstr "Вероятность уничтожения электронным уроном "
+
+msgctxt "fragment"
+msgid "Active Sensor Strength "
+msgstr "Мощность активного сенсора "
+
+msgctxt "fragment"
+msgid "   Sensitivity Modifier: "
+msgstr "   Модификатор чувствительности: "
+
+msgctxt "fragment"
+msgid "Sensor Size "
+msgstr "Размер сенсора "
+
+msgctxt "fragment"
+msgid "Resolution "
+msgstr "Разрешение "
+
+msgctxt "fragment"
+msgid "     Maximum Range vs "
+msgstr "     Макс. дальность против объекта "
+
+msgctxt "fragment"
+msgid " ton object (or larger): "
+msgstr " т (или крупнее): "
+
+msgctxt "fragment"
+msgid "Range vs Size 6 Missile (or smaller): "
+msgstr "Дальность против ракеты размера 6 (или меньше): "
+
+msgctxt "fragment"
+msgid "Range vs Size 8 Missile: "
+msgstr "Дальность против ракеты размера 8: "
+
+msgctxt "fragment"
+msgid "Range vs Size 12 Missile: "
+msgstr "Дальность против ракеты размера 12: "
+
+msgctxt "fragment"
+msgid "Range vs 1000 ton object: "
+msgstr "Дальность против объекта 1000 т: "
+
+msgctxt "fragment"
+msgid "Range vs 250 ton object: "
+msgstr "Дальность против объекта 250 т: "
+
+msgctxt "fragment"
+msgid "Thermal Sensor Sensitivity "
+msgstr "Чувствительность теплового сенсора "
+
+msgctxt "fragment"
+msgid "EM Sensor Sensitivity "
+msgstr "Чувствительность ЭМ-сенсора "
+
+msgctxt "fragment"
+msgid "Damage Output 1      Rate of Fire "
+msgstr "Урон 1      Скорострельность "
+
+msgctxt "fragment"
+msgid " / 5s     Range Modifier "
+msgstr " / 5 с     Модификатор дальности "
+
+msgctxt "fragment"
+msgid " km     Size "
+msgstr " км     Размер "
+
+msgctxt "fragment"
+msgid "Beam Strength "
+msgstr "Мощность луча "
+
+msgctxt "fragment"
+msgid " seconds     Maximum Range "
+msgstr " с     Макс. дальность "
+
+msgctxt "fragment"
+msgid "Particle Beam Size "
+msgstr "Размер пучкового орудия "
+
+msgctxt "fragment"
+msgid " Meson Cannon"
+msgstr " мезонная пушка"
+
+msgctxt "fragment"
+msgid "Meson Cannon Size "
+msgstr "Размер мезонной пушки "
+
+msgctxt "fragment"
+msgid " tons)    Meson Cannon HTK "
+msgstr " т)    HTK мезонной пушки "
+
+msgctxt "fragment"
+msgid "    Armour Retardation "
+msgstr "    Замедление бронёй "
+
+msgctxt "fragment"
+msgid " Plasma Carronade"
+msgstr " плазменная карронада"
+
+msgctxt "fragment"
+msgid " km     Carronade Size "
+msgstr " км     Размер карронады "
+
+msgctxt "fragment"
+msgid " tons)    Carronade HTK "
+msgstr " т)    HTK карронады "
+
+msgctxt "fragment"
+msgid " tons)     Laser HTK "
+msgstr " т)     HTK лазера "
+
+msgctxt "fragment"
+msgid " km     Railgun Size "
+msgstr " км     Размер рельсотрона "
+
+msgctxt "fragment"
+msgid " tons)    Railgun HTK "
+msgstr " т)    HTK рельсотрона "
+
+msgctxt "fragment"
+msgid "Bio-Acid Cannon: Strength "
+msgstr "Биокислотная пушка: мощность "
+
+msgctxt "fragment"
+msgid " Acid vs Armour) "
+msgstr " кислоты против брони) "
+
+msgctxt "fragment"
+msgid " km     Laser Size "
+msgstr " км     Размер лазера "
+
+msgctxt "fragment"
+msgid "Miscellaneous Component Size: "
+msgstr "Размер вспомогательного компонента: "
+
+msgctxt "fragment"
+msgid "Jump Capability: "
+msgstr "Прыжковая способность: "
+
+msgctxt "fragment"
+msgid "Power Plant Size: "
+msgstr "Размер реактора: "
+
+msgctxt "fragment"
+msgid "    Power Adjustment: "
+msgstr "    Корректировка мощности: "
+
+msgctxt "fragment"
+msgid "Resolution: "
+msgstr "Разрешение: "
+
+msgctxt "fragment"
+msgid " tons  ("
+msgstr " т  ("
+
+msgctxt "fragment"
+msgid "Sensor Size: "
+msgstr "Размер сенсора: "
+
+msgctxt "fragment"
+msgid "Cloaking Device Size: "
+msgstr "Размер маскировочного устройства: "
+
+msgctxt "fragment"
+msgid "Railgun Shots: "
+msgstr "Выстрелов рельсотрона: "
+
+msgctxt "fragment"
+msgid "Magazine Extra HTK + "
+msgstr "Доп. HTK магазина + "
+
+msgctxt "fragment"
+msgid "Magazine Size: "
+msgstr "Размер магазина: "
+
+msgctxt "fragment"
+msgid "   Base HTK "
+msgstr "   Базовый HTK "
+
+msgctxt "fragment"
+msgid "Launcher for Missile Size: "
+msgstr "Пусковая установка для ракет размера: "
+
+msgctxt "fragment"
+msgid "Launcher for Decoy Size: "
+msgstr "Пусковая установка для ложных целей размера: "
+
+msgctxt "fragment"
+msgid "Shield Generator Size: "
+msgstr "Размер генератора щита: "
+
+msgctxt "fragment"
+msgid "    Strength Modifier: "
+msgstr "    Модификатор мощности: "
+
+msgctxt "fragment"
+msgid "Engine Size: "
+msgstr "Размер двигателя: "
+
+msgctxt "fragment"
+msgid " HS.  Fuel Consumption "
+msgstr " HS.  Расход топлива "
+
+msgctxt "fragment"
+msgid "Engine Power: "
+msgstr "Мощность двигателя: "
+
+msgctxt "fragment"
+msgid "%    Fuel Consumption: "
+msgstr "%    Расход топлива: "
+
+msgctxt "fragment"
+msgid " MSP.   Fuel Consumption "
+msgstr " MSP.   Расход топлива "
+
+msgctxt "fragment"
+msgid "A formation element of "
+msgstr "Элемент соединения "
+
+msgctxt "fragment"
+msgid ") has increased to "
+msgstr "): повышение до "
+
+msgctxt "fragment"
+msgid " morale"
+msgstr " ед. боевого духа"
+
+msgctxt "fragment"
+msgid "Ruins on "
+msgstr "Руины на "
+
+msgctxt "fragment"
+msgid " have been fully exploited"
+msgstr " полностью исследованы"
+
+msgctxt "fragment"
+msgid " alien artifacts"
+msgstr " инопланетных артефактов"
+
+msgctxt "fragment"
+msgid " has recovered "
+msgstr " — извлечено "
+
+msgctxt "fragment"
+msgid "Armour Thickness "
+msgstr "Толщина брони "
+
+msgctxt "fragment"
+msgid "Deployment Time: "
+msgstr "Время развёртывания: "
+
+msgctxt "fragment"
+msgid " months"
+msgstr " мес."
+
+msgctxt "fragment"
+msgid "Min Fuel "
+msgstr "Мин. топливо "
+
+msgctxt "fragment"
+msgid "Min Supplies "
+msgstr "Мин. запасы "
+
+msgctxt "fragment"
+msgid "Refuel Priority "
+msgstr "Приоритет заправки "
+
+msgctxt "fragment"
+msgid "Resupply Priority "
+msgstr "Приоритет снабжения "
+
+msgctxt "fragment"
+msgid "Commander Priority "
+msgstr "Приоритет командира "
+
+msgctxt "fragment"
+msgid "Maintenance Priority "
+msgstr "Приоритет техобслуживания "
+
+msgctxt "fragment"
+msgid "PD Protection Priority "
+msgstr "Приоритет защиты PD "
+
+msgctxt "fragment"
+msgid "The bombardment of "
+msgstr "Бомбардировка: "
+
+msgctxt "fragment"
+msgid " resulted in civilian deaths of "
+msgstr " — погибло мирных жителей: "
+
+msgctxt "fragment"
+msgid "m and the destruction of "
+msgstr "млн; уничтожено "
+
+msgctxt "fragment"
+msgid " installations"
+msgstr " сооружений"
+
+msgctxt "fragment"
+msgid "Last Time Increment "
+msgstr "Последний шаг времени "
+
+msgctxt "fragment"
+msgid " seconds ("
+msgstr " с ("
+
+msgctxt "fragment"
+msgid " has discovered the new system of "
+msgstr " — обнаружена новая система: "
+
+msgctxt "fragment"
+msgid " has discovered a new connection to the known system of "
+msgstr " — обнаружена новая связь с известной системой: "
+
+msgctxt "fragment"
+msgid "A new connection to the known system of "
+msgstr "Новая связь с известной системой: "
+
+msgctxt "fragment"
+msgid "A deposit of "
+msgstr "Месторождение: "
+
+msgctxt "fragment"
+msgid " tons of "
+msgstr " т — "
+
+msgctxt "fragment"
+msgid " accessibility has been discovered on "
+msgstr " доступности — обнаружено на "
+
+msgctxt "fragment"
+msgid " by a ground-based survey"
+msgstr " наземной разведкой"
+
+msgctxt "fragment"
+msgid "Additional deposits of "
+msgstr "Дополнительные запасы: "
+
+msgctxt "fragment"
+msgid " have been discovered on "
+msgstr " — обнаружены на "
+
+msgctxt "fragment"
+msgid " by a ground-based survey. The total amount available has increased from "
+msgstr " наземной разведкой. Общий объём увеличен с "
+
+msgctxt "fragment"
+msgid " tons to "
+msgstr " т до "
+
+msgctxt "fragment"
+msgid "As a result of a ground-based survey, the accessibility of "
+msgstr "В результате наземной разведки доступность: "
+
+msgctxt "fragment"
+msgid " has increased from "
+msgstr " — повышена с "
+
+msgctxt "fragment"
+msgid " LY"
+msgstr " св. лет"
+
+msgctxt "fragment"
+msgid " has been killed due to the destruction of "
+msgstr " погиб при уничтожении "
+
+msgctxt "fragment"
+msgid "Killed due to the destruction of "
+msgstr "Погиб при уничтожении "
+
+msgctxt "fragment"
+msgid " has been destroyed"
+msgstr " уничтожен"
+
+msgctxt "fragment"
+msgid " by energy weapon fire from ["
+msgstr " огнём энергетического оружия: ["
+
+msgctxt "fragment"
+msgid " by energy weapon fire from STO weapons based at ["
+msgstr " огнём энергетического оружия STO, базирующегося на: ["
+
+msgctxt "fragment"
+msgid " Maintenance Clock: "
+msgstr " Счётчик ТО: "
+
+msgctxt "fragment"
+msgid " years. Average Class Maintenance Life: "
+msgstr " лет. Средний срок без ТО для класса: "
+
+msgctxt "fragment"
+msgid " years. Current Deployment: "
+msgstr " лет. Текущее развёртывание: "
+
+msgctxt "fragment"
+msgid " has suffered a maintenance failure. Repairs have been carried out that required "
+msgstr " — техническая неисправность. Проведён ремонт, израсходовано "
+
+msgctxt "fragment"
+msgid " maintenance supplies. The ship has "
+msgstr " MSP. Остаток на корабле: "
+
+msgctxt "fragment"
+msgid " maintenance supplies remaining."
+msgstr " MSP."
+
+msgctxt "fragment"
+msgid " was struck by enemy fire but continued functioning due to the efforts of damage control teams. "
+msgstr " поражён вражеским огнём, но продолжил работу благодаря аварийным командам. "
+
+msgctxt "fragment"
+msgid " maintenance supplies were expended. The ship has "
+msgstr " MSP израсходовано. Остаток на корабле: "
+
+msgctxt "fragment"
+msgid " Current Maintenance Clock: "
+msgstr " Текущий счётчик ТО: "
+
+msgctxt "fragment"
+msgid " years"
+msgstr " лет"
+
+msgctxt "fragment"
+msgid " has been damaged due to a maintenance failure. Insufficient maintenance supplies were available to effect an immediate repair. The ship has "
+msgstr " повреждён из-за технической неисправности. Недостаточно MSP для немедленного ремонта. Остаток на корабле: "
+
+msgctxt "fragment"
+msgid " attacked by unknown ship using energy weapons.   Damage per Hit "
+msgstr " атакован неизвестным кораблём с энергетическим оружием.   Урон за попадание "
+
+msgctxt "fragment"
+msgid " rammed by enemy ship.   Damage received "
+msgstr " протаранен вражеским кораблём.   Получено урона "
+
+msgctxt "fragment"
+msgid " rammed enemy ship. Self-inflicted damage "
+msgstr " протаранил вражеский корабль. Собственный урон "
+
+msgctxt "fragment"
+msgid " has suffered a catastrophic failure and exploded!"
+msgstr " — катастрофическая авария и взрыв!"
+
+msgctxt "fragment"
+msgid "Due to damage to the jump point stabilisation module of "
+msgstr "Из-за повреждения модуля стабилизации точки перехода: "
+
+msgctxt "fragment"
+msgid " cannot complete its mission"
+msgstr " не может выполнить задание"
+
+msgctxt "fragment"
+msgid "   Loss of Cargo:"
+msgstr "   Потеря груза:"
+
+msgctxt "fragment"
+msgid "Ground Unit Formations suffering approximately "
+msgstr "Соединения наземных войск с потерями около "
+
+msgctxt "fragment"
+msgid "Due to damage to the troop transport bays on "
+msgstr "Из-за повреждения десантных отсеков на "
+
+msgctxt "fragment"
+msgid ", approximately "
+msgstr ", примерно "
+
+msgctxt "fragment"
+msgid " percent of the embarked ground forces has been destroyed"
+msgstr " % находившихся на борту наземных войск уничтожено"
+
+msgctxt "fragment"
+msgid "Executive Officer "
+msgstr "Старший помощник "
+
+msgctxt "fragment"
+msgid "Tactical Officer "
+msgstr "Тактический офицер "
+
+msgctxt "fragment"
+msgid "Chief Engineer "
+msgstr "Старший инженер "
+
+msgctxt "fragment"
+msgid "Flag Officer "
+msgstr "Флагманский офицер "
+
+msgctxt "fragment"
+msgid ") has been killed due to the destruction of "
+msgstr ") погиб при уничтожении "
+
+msgctxt "fragment"
+msgid " killed due to the destruction of "
+msgstr " погиб при уничтожении "
+
+msgctxt "fragment"
+msgid " cannot locate its designated missile salvo target"
+msgstr " не может обнаружить назначенную цель (ракетный залп)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated population target"
+msgstr " не может обнаружить назначенную цель (колония)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated shipyard target"
+msgstr " не может обнаружить назначенную цель (верфь)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated ground forces target"
+msgstr " не может обнаружить назначенную цель (наземные войска)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated STO ground forces target"
+msgstr " не может обнаружить назначенную цель (наземные войска STO)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated waypoint target"
+msgstr " не может обнаружить назначенную цель (путевая точка)"
+
+msgctxt "fragment"
+msgid " cannot locate its designated target: "
+msgstr " не может обнаружить назначенную цель: "
+
+msgctxt "fragment"
+msgid " cannot locate its designated ship target"
+msgstr " не может обнаружить назначенную цель (корабль)"
+
+msgctxt "fragment"
+msgid ", Minimum Range "
+msgstr ", мин. дальность "
+
+msgctxt "fragment"
+msgid " seconds)"
+msgstr " с)"
+
+msgctxt "fragment"
+msgid " power)"
+msgstr " мощн.)"
+
+msgctxt "fragment"
+msgid "Decoy Launchers. Threshold: "
+msgstr "Пусковые установки ложных целей. Порог: "
+
+msgctxt "fragment"
+msgid "Pop: "
+msgstr "Нас.: "
+
+msgctxt "fragment"
+msgid "Ground Forces: "
+msgstr "Наземные войска: "
+
+msgctxt "fragment"
+msgid "STO Ground Forces: "
+msgstr "Наземные войска STO: "
+
+msgctxt "fragment"
+msgid "Shipyards: "
+msgstr "Верфи: "
+
+msgctxt "fragment"
+msgid " detected in "
+msgstr " обнаружен в "
+
+msgctxt "fragment"
+msgid " escaped to a lifepod before the destruction of "
+msgstr " спасся в спасательной капсуле перед уничтожением "
+
+msgctxt "fragment"
+msgid "Escaped the destruction of "
+msgstr "Спасся при уничтожении "
+
+msgctxt "fragment"
+msgid " escaped from the destruction of "
+msgstr " спасся при уничтожении "
+
+msgctxt "fragment"
+msgid " failed to escape the destruction of "
+msgstr " не спасся при уничтожении "
+
+msgctxt "fragment"
+msgid "Lifepods launched prior to the destruction of "
+msgstr "Спасательные капсулы запущены перед уничтожением "
+
+msgctxt "fragment"
+msgid " have survived from an original crew of "
+msgstr " выжили из исходного экипажа численностью "
+
+msgctxt "fragment"
+msgid " scrapped on "
+msgstr " разобран на лом: "
+
+msgctxt "fragment"
+msgid ". Recovered "
+msgstr ". Получено "
+
+msgctxt "fragment"
+msgid " wealth and "
+msgstr " ед. казны и "
+
+msgctxt "fragment"
+msgid " tons of minerals"
+msgstr " т минералов"
+
+msgctxt "fragment"
+msgid " has surrended to "
+msgstr " сдался силам "
+
+msgctxt "fragment"
+msgid "The alien ship "
+msgstr "Инопланетный корабль "
+
+msgctxt "fragment"
+msgid " has surrended to our forces"
+msgstr " сдался нашим силам"
+
+msgctxt "fragment"
+msgid "Surrendered to "
+msgstr "Сдался силам "
+
+msgctxt "fragment"
+msgid " suffered a maintenance failure while firing. Immediate repairs have been carried out that required "
+msgstr " — техническая неисправность при стрельбе. Проведён немедленный ремонт, израсходовано "
+
+msgctxt "fragment"
+msgid " maintenance supplies remaining ("
+msgstr " MSP в запасе ("
+
+msgctxt "fragment"
+msgid " has suffered a maintenance failure. Insufficient maintenance supplies were available to effect an immediate repair. The ship has "
+msgstr " — техническая неисправность. Недостаточно MSP для немедленного ремонта. Остаток на корабле: "
+
+msgctxt "fragment"
+msgid "The crew of "
+msgstr "Экипаж корабля "
+
+msgctxt "fragment"
+msgid " has completed shore leave and is fully rested"
+msgstr " завершил увольнение и полностью отдохнул"
+
+msgctxt "fragment"
+msgid "Due to the complete failure of the life support systems on board "
+msgstr "Из-за полного отказа систем жизнеобеспечения на борту "
+
+msgctxt "fragment"
+msgid " crew members have died. The remaining "
+msgstr " членов экипажа погибли. Оставшиеся "
+
+msgctxt "fragment"
+msgid " crew members are struggling to stay alive."
+msgstr " членов экипажа борются за жизнь."
+
+msgctxt "fragment"
+msgid " prisoners of the "
+msgstr " пленных расы "
+
+msgctxt "fragment"
+msgid " have died. The remaining "
+msgstr " погибли. Оставшиеся "
+
+msgctxt "fragment"
+msgid " prisoners are struggling to stay alive."
+msgstr " пленных борются за жизнь."
+
+msgctxt "fragment"
+msgid "Died due to life support failure on board "
+msgstr "Погиб из-за отказа систем жизнеобеспечения на борту "
+
+msgctxt "fragment"
+msgid " died due to life support failure"
+msgstr " погиб из-за отказа систем жизнеобеспечения"
+
+msgctxt "fragment"
+msgid " has died. Assignment prior to death: "
+msgstr " погиб. Должность перед смертью: "
+
+msgctxt "fragment"
+msgid " has insufficient crew accomodation for the personnel on board (including any survivors not in cryo). This will increase the rate at which time passes for deployment purposes by "
+msgstr " — недостаточно жилых помещений для находящегося на борту персонала (включая выживших вне криокамер). Время развёртывания будет идти быстрее на "
+
+msgctxt "fragment"
+msgid " has suffered a maintenance failure due to strain on life support systems. Repairs have been carried out that required "
+msgstr " — техническая неисправность из-за перегрузки систем жизнеобеспечения. Проведён ремонт, израсходовано "
+
+msgctxt "fragment"
+msgid " has suffered a maintenance failure due to strain on life support systems. Insufficient maintenance supplies were available to effect an immediate repair. The ship has "
+msgstr " — техническая неисправность из-за перегрузки систем жизнеобеспечения. Недостаточно MSP для немедленного ремонта. Остаток на корабле: "
+
+msgctxt "fragment"
+msgid " (FLT: "
+msgstr " (флот: "
+
+msgctxt "fragment"
+msgid ") was unable to load colonists from "
+msgstr "): не удалось загрузить колонистов: "
+
+msgctxt "fragment"
+msgid " due to a lack of capacity"
+msgstr " — недостаточно вместимости"
+
+msgctxt "fragment"
+msgid " due to a lack of cargo shuttles"
+msgstr " — нет грузовых челноков"
+
+msgctxt "fragment"
+msgid " as none were available for pickup"
+msgstr " — нет доступных для посадки"
+
+msgctxt "fragment"
+msgid ") was unable to unload minerals to "
+msgstr "): не удалось выгрузить минералы: "
+
+msgctxt "fragment"
+msgid ") was unable to load "
+msgstr "): не удалось загрузить "
+
+msgctxt "fragment"
+msgid "All units of "
+msgstr "Все подразделения "
+
+msgctxt "fragment"
+msgid " were lost in a boarding attempt launched from "
+msgstr " потеряны при абордаже с корабля "
+
+msgctxt "fragment"
+msgid " unloaded to "
+msgstr " выгружен на "
+
+msgctxt "fragment"
+msgid ") was unable to unload "
+msgstr "): не удалось выгрузить "
+
+msgctxt "fragment"
+msgid ") was unable to transfer "
+msgstr "): не удалось передать "
+
+msgctxt "fragment"
+msgid ") was unable to unload colonists at "
+msgstr "): не удалось выгрузить колонистов: "
+
+msgctxt "fragment"
+msgid " has exceeded its deployment time."
+msgstr " превысил время развёртывания."
+
+msgctxt "fragment"
+msgid " Parasites"
+msgstr " палубные корабли"
+
+msgctxt "fragment"
+msgid "   [LOST]"
+msgstr "   [ПОТЕРЯН]"
+
+msgctxt "fragment"
+msgid "   [PARTIAL]"
+msgstr "   [ЧАСТИЧНО]"
+
+msgctxt "fragment"
+msgid " formation(s) with this as their minimum rank"
+msgstr " соединение(-й) с этим минимальным званием"
+
+msgctxt "fragment"
+msgid " formation template(s) with this as their minimum rank"
+msgstr " шаблон(-ов) соединений с этим минимальным званием"
+
+msgctxt "fragment"
+msgid " ship class(es) with this as their required rank"
+msgstr " класс(-ов) кораблей с этим требуемым званием"
+
+msgctxt "fragment"
+msgid " naval admin command(s) with this as their required rank"
+msgstr " адм. командование(-й) с этим требуемым званием"
+
+msgctxt "fragment"
+msgid "Restored to "
+msgstr "Восстановлен: "
+
+msgctxt "fragment"
+msgid " restored to "
+msgstr " восстановлен: "
+
+msgctxt "fragment"
+msgid " restored to active service"
+msgstr " восстановлен на действительной службе"
+
+msgctxt "fragment"
+msgid "Your race will allow friendly and allied races to use your jump ships stationed at jump points. "
+msgstr "Ваша раса позволит дружественным и союзным расам использовать ваши прыжковые корабли, находящиеся у точек перехода. "
+
+msgctxt "fragment"
+msgid "Ships of allied races will display encrypted transponder signals so you will be able to see their location on the system map. Your ships will defend allied ships with point blank missile defence. "
+msgstr "Корабли союзных рас будут передавать зашифрованные сигналы транспондеров, и вы сможете видеть их положение на карте системы. Ваши корабли будут защищать союзные корабли противоракетной обороной на ближней дистанции. "
+
+msgctxt "fragment"
+msgid "Remove all tacical data for the class, such as weapons, speed, sensor signatures, etc.. "
+msgstr "Удалить все тактические данные класса: вооружение, скорость, сигнатуры сенсоров и т. д. "
+
+msgctxt "fragment"
+msgid " Please select an alien class"
+msgstr " Выберите инопланетный класс"
+
+msgctxt "fragment"
+msgid " Please select an alien ground unit"
+msgstr " Выберите инопланетное наземное подразделение"
+
+msgctxt "fragment"
+msgid " Please select an alien ship"
+msgstr " Выберите инопланетный корабль"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete "
+msgstr " Вы уверены, что хотите удалить "
+
+msgctxt "fragment"
+msgid " Are you sure you want to clear all data for "
+msgstr " Вы уверены, что хотите очистить все данные: "
+
+msgctxt "fragment"
+msgid " Please select an alien sensor to rename"
+msgstr " Выберите инопланетный сенсор для переименования"
+
+msgctxt "fragment"
+msgid "Fleet Commander "
+msgstr "Командующий флотом "
+
+msgctxt "fragment"
+msgid " Are you sure you want to award the "
+msgstr " Вы уверены, что хотите вручить "
+
+msgctxt "fragment"
+msgid " to all officers with the selected command types in "
+msgstr " всем офицерам с выбранными типами командования в "
+
+msgctxt "fragment"
+msgid " Are you sure you want to restrict the "
+msgstr " Вы уверены, что хотите ограничить систему "
+
+msgctxt "fragment"
+msgid " system to military traffic? Any civilian freighters scheduled to enter this system will abandon their cargo and seek new trade runs. Colony ships will be diverted."
+msgstr " только военным движением? Все гражданские грузовые корабли, направляющиеся в эту систему, бросят груз и будут искать новые торговые маршруты. Колониальные корабли будут перенаправлены."
+
+msgctxt "fragment"
+msgid " Are you sure you want to trigger a supernova in "
+msgstr " Вы уверены, что хотите вызвать сверхновую в "
+
+msgctxt "fragment"
+msgid " - Tactical"
+msgstr " - Тактическая карта"
+
+msgctxt "fragment"
+msgid "Minimum fuel capacity set to "
+msgstr "Минимальный запас топлива установлен на "
+
+msgctxt "fragment"
+msgid " Are you sure you want all ship classes to replace lower priority ordnance in the same series with the  "
+msgstr " Вы уверены, что все классы кораблей должны заменить менее приоритетные боеприпасы той же серии на  "
+
+msgctxt "fragment"
+msgid " awarded the "
+msgstr " награждён: "
+
+msgctxt "fragment"
+msgid "Awarded the "
+msgstr "Награждён: "
+
+msgctxt "fragment"
+msgid " based on the condition: "
+msgstr " по условию: "
+
+msgctxt "fragment"
+msgid ". Citation: "
+msgstr ". Формулировка: "
+
+msgctxt "fragment"
+msgid ". This is the "
+msgstr ". Это "
+
+msgctxt "fragment"
+msgid " award of this medal"
+msgstr " награждение этой медалью"
+
+msgctxt "fragment"
+msgid " bonus of "
+msgstr " бонус "
+
+msgctxt "fragment"
+msgid " has increased to "
+msgstr " — повышение до "
+
+msgctxt "fragment"
+msgid "   Current Assignment:  "
+msgstr "   Текущее назначение:  "
+
+msgctxt "fragment"
+msgid "   Current Bonuses:  "
+msgstr "   Текущие бонусы:  "
+
+msgctxt "fragment"
+msgid "Science Officer "
+msgstr "Научный офицер "
+
+msgctxt "fragment"
+msgid "Commander, Air Group "
+msgstr "Командир авиагруппы "
+
+msgctxt "fragment"
+msgid "Assigned as "
+msgstr "Назначен: "
+
+msgctxt "fragment"
+msgid " assigned as "
+msgstr " назначен: "
+
+msgctxt "fragment"
+msgid "Assigned as Commanding Officer of "
+msgstr "Назначен командиром корабля "
+
+msgctxt "fragment"
+msgid " assigned as Commanding Officer of "
+msgstr " назначен командиром корабля "
+
+msgctxt "fragment"
+msgid "The Admin Rating of "
+msgstr "Административный рейтинг "
+
+msgctxt "fragment"
+msgid " is too low for this assignment"
+msgstr " слишком низок для этого назначения"
+
+msgctxt "fragment"
+msgid " is already assigned to this role"
+msgstr " уже назначен на эту должность"
+
+msgctxt "fragment"
+msgid "Assigned as Academy Commandant on "
+msgstr "Назначен начальником академии на "
+
+msgctxt "fragment"
+msgid " is too junior for this assignment"
+msgstr " слишком младший по званию для этого назначения"
+
+msgctxt "fragment"
+msgid " is not the required rank for this assignment"
+msgstr " не имеет требуемого звания для этого назначения"
+
+msgctxt "fragment"
+msgid "The rank of "
+msgstr "Звание "
+
+msgctxt "fragment"
+msgid " Life Pods:  "
+msgstr " Спас. капсулы:  "
+
+msgctxt "fragment"
+msgid "Orbiting "
+msgstr "На орбите: "
+
+msgctxt "fragment"
+msgid "Stationed at "
+msgstr "Базируется: "
+
+msgctxt "fragment"
+msgid " - Ground Forces Signature: "
+msgstr " - сигнатура наземных войск: "
+
+msgctxt "fragment"
+msgid " - STO Ground Forces Signature "
+msgstr " - сигнатура наземных войск STO "
+
+msgctxt "fragment"
+msgid " - Shipyard Complex Signature "
+msgstr " - сигнатура комплекса верфей "
+
+msgctxt "fragment"
+msgid " Are you sure you want to reset all events to their default interrupt status?"
+msgstr " Вы уверены, что хотите сбросить для всех событий статус прерывания по умолчанию?"
+
+msgctxt "fragment"
+msgid "   Speed: "
+msgstr "   Скорость: "
+
+msgctxt "fragment"
+msgid " km/s    Size: "
+msgstr " км/с    Размер: "
+
+msgctxt "fragment"
+msgid "   Size: "
+msgstr "   Размер: "
+
+msgctxt "fragment"
+msgid " assigned as commander of "
+msgstr " назначен командующим "
+
+msgctxt "fragment"
+msgid "Due to the destruction of its current headquarters on "
+msgstr "Из-за уничтожения штаба на "
+
+msgctxt "fragment"
+msgid " has been moved to "
+msgstr " перенесено на "
+
+msgctxt "fragment"
+msgid " is currently ineffective due to the destruction of its current headquarters. No other headquarters facilities are currently available"
+msgstr " сейчас неэффективно из-за уничтожения штаба. Других штабов в данный момент нет"
+
+msgctxt "fragment"
+msgid " has been transferred to "
+msgstr " передан: "
+
+msgctxt "fragment"
+msgid " has been transferred to us"
+msgstr " передан нам"
+
+msgctxt "fragment"
+msgid " failed in its attempt to ram "
+msgstr " — попытка тарана не удалась: "
+
+msgctxt "fragment"
+msgid " under the command of "
+msgstr " под командованием "
+
+msgctxt "fragment"
+msgid "Discovered "
+msgstr "Обнаружено: "
+
+msgctxt "fragment"
+msgid "Discovered Ancient Construct on "
+msgstr "Обнаружен Древний конструкт на "
+
+msgctxt "fragment"
+msgid "Discovered new system: "
+msgstr "Обнаружена новая система: "
+
+msgctxt "fragment"
+msgid "Discovered habitable world in: "
+msgstr "Обнаружен пригодный для жизни мир в: "
+
+msgctxt "fragment"
+msgid "Stabilised "
+msgstr "Стабилизирована "
+
+msgctxt "fragment"
+msgid " jump point in "
+msgstr " точка перехода в "
+
+msgctxt "fragment"
+msgid " lagrange point in "
+msgstr " точка Лагранжа в "
+
+msgctxt "fragment"
+msgid " has cycle orders set but only has one order set up. As this can lead to an endless loop the cycle orders request has been removed"
+msgstr " — для приказов включён цикл, но задан только один приказ. Это может привести к бесконечному циклу, поэтому цикл отменён"
+
+msgctxt "fragment"
+msgid " cannot cycle order "
+msgstr " не может зациклить приказ "
+
+msgctxt "fragment"
+msgid " as it does not start in the same system as the last current order ends. The cycle orders request has been removed"
+msgstr " — приказ начинается не в той системе, где заканчивается последний текущий приказ. Цикл отменён"
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the target ship does not exist."
+msgstr " не может выполнить приказ буксировки: целевой корабль не существует."
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the target fleet does not contain any ships."
+msgstr " не может выполнить приказ буксировки: в целевом флоте нет кораблей."
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the destination fleet does not contain the target ship."
+msgstr " не может выполнить приказ буксировки: во флоте назначения нет целевого корабля."
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the target ship is already linked by a tractor beam."
+msgstr " не может выполнить приказ буксировки: целевой корабль уже взят на буксир."
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the fleet does not contain any ship eligible to establish a tractor link."
+msgstr " не может выполнить приказ буксировки: во флоте нет кораблей, способных установить буксировочную связь."
+
+msgctxt "fragment"
+msgid " cannot complete tractor order as the target shipyard does not exist."
+msgstr " не может выполнить приказ буксировки: целевая верфь не существует."
+
+msgctxt "fragment"
+msgid " cannot complete order as the destination fleet does not exist. Current orders have been rescinded."
+msgstr " не может выполнить приказ: флот назначения не существует. Текущие приказы отменены."
+
+msgctxt "fragment"
+msgid " cannot complete order as the destination fleet is either moving or has movement orders. Current orders have been rescinded."
+msgstr " не может выполнить приказ: флот назначения движется или имеет приказы на движение. Текущие приказы отменены."
+
+msgctxt "fragment"
+msgid " survivors rescued by "
+msgstr " выживших спасено: "
+
+msgctxt "fragment"
+msgid " life pods"
+msgstr " спасательных капсул"
+
+msgctxt "fragment"
+msgid " rescued by "
+msgstr " спасён: "
+
+msgctxt "fragment"
+msgid "Rescued from life pod in "
+msgstr "Спасён из спасательной капсулы в "
+
+msgctxt "fragment"
+msgid "Rescued from alien life pod in "
+msgstr "Спасён из инопланетной спасательной капсулы в "
+
+msgctxt "fragment"
+msgid "Captured by "
+msgstr "Захвачен: "
+
+msgctxt "fragment"
+msgid " is unable to land as the destination fleet does not contain the specified mothership"
+msgstr " не может сесть: во флоте назначения нет указанного носителя"
+
+msgctxt "fragment"
+msgid " is unable to land as the destination squadron does not exist"
+msgstr " не может сесть: эскадрилья назначения не существует"
+
+msgctxt "fragment"
+msgid " cannot carry out detachment order as no ships qualify for detachment"
+msgstr " не может выполнить приказ на отделение: нет подходящих кораблей"
+
+msgctxt "fragment"
+msgid " cannot carry out detachment order as no ships would remain in fleet"
+msgstr " не может выполнить приказ на отделение: во флоте не останется кораблей"
+
+msgctxt "fragment"
+msgid " - Detached"
+msgstr " - отделённые"
+
+msgctxt "fragment"
+msgid "Salvage of "
+msgstr "Разбор обломков: "
+
+msgctxt "fragment"
+msgid "Salvaged "
+msgstr "Разобраны обломки: "
+
+msgctxt "fragment"
+msgid " completed by "
+msgstr " — выполнено: "
+
+msgctxt "fragment"
+msgid "Recovery of "
+msgstr "Извлечение: "
+
+msgctxt "fragment"
+msgid " could not be completed by "
+msgstr " — не удалось выполнить: "
+
+msgctxt "fragment"
+msgid "  Components Recovered:"
+msgstr "  Извлечено компонентов:"
+
+msgctxt "fragment"
+msgid "  Minerals Recovered: "
+msgstr "  Извлечено минералов: "
+
+msgctxt "fragment"
+msgid " has disappeared from sensors. "
+msgstr " исчез с сенсоров. "
+
+msgctxt "fragment"
+msgid "Salvage of intact "
+msgstr "Разбор целого объекта: "
+
+msgctxt "fragment"
+msgid " has salvaged "
+msgstr " — разобрано: "
+
+msgctxt "fragment"
+msgid " was unable to load ground formations as there are no troop transports in the fleet"
+msgstr " — не удалось загрузить наземные соединения: во флоте нет десантных транспортов"
+
+msgctxt "fragment"
+msgid " was unable to execute the order: "
+msgstr " — не удалось выполнить приказ: "
+
+msgctxt "fragment"
+msgid " was unable to load "
+msgstr " — не удалось загрузить "
+
+msgctxt "fragment"
+msgid " was unable to load ship components from "
+msgstr " — не удалось загрузить компоненты кораблей с "
+
+msgctxt "fragment"
+msgid "Surveying "
+msgstr "Разведка: "
+
+msgctxt "fragment"
+msgid " System     "
+msgstr " (система)     "
+
+msgctxt "fragment"
+msgid "     No Orders"
+msgstr "     Нет приказов"
+
+msgctxt "fragment"
+msgid "     In Overhaul     Maint "
+msgstr "     На кап. ремонте     ТО "
+
+msgctxt "fragment"
+msgid "     All Ships in Overhaul"
+msgstr "     Все корабли на кап. ремонте"
+
+msgctxt "fragment"
+msgid " Ships in Overhaul"
+msgstr " кораблей на кап. ремонте"
+
+msgctxt "fragment"
+msgid "      Orders: "
+msgstr "      Приказы: "
+
+msgctxt "fragment"
+msgid "      All Orders Distance: "
+msgstr "      Дистанция всех приказов: "
+
+msgctxt "fragment"
+msgid "      Travel Time Required: "
+msgstr "      Требуемое время в пути: "
+
+msgctxt "fragment"
+msgid "Speed "
+msgstr "Скорость "
+
+msgctxt "fragment"
+msgid " km/s    "
+msgstr " км/с    "
+
+msgctxt "fragment"
+msgid "Max Speed "
+msgstr "Макс. скорость "
+
+msgctxt "fragment"
+msgid "Annual MSP "
+msgstr "MSP в год "
+
+msgctxt "fragment"
+msgid "Missile Range "
+msgstr "Дальность ракет "
+
+msgctxt "fragment"
+msgid "Beam Range "
+msgstr "Дальность лучевого оружия "
+
+msgctxt "fragment"
+msgid "Sensor Range "
+msgstr "Дальность сенсоров "
+
+msgctxt "fragment"
+msgid "Geo Survey "
+msgstr "Геол. разведка "
+
+msgctxt "fragment"
+msgid "Grav Survey "
+msgstr "Грав. разведка "
+
+msgctxt "fragment"
+msgid "Annual Fuel Production "
+msgstr "Годовое производство топлива "
+
+msgctxt "fragment"
+msgid " m litres"
+msgstr " млн л"
+
+msgctxt "fragment"
+msgid "Annual Terraforming "
+msgstr "Терраформирование в год "
+
+msgctxt "fragment"
+msgid "  atm"
+msgstr "  атм"
+
+msgctxt "fragment"
+msgid "Annual Mining "
+msgstr "Добыча в год "
+
+msgctxt "fragment"
+msgid "  tons"
+msgstr "  т"
+
+msgctxt "fragment"
+msgid "Fuel "
+msgstr "Топливо "
+
+msgctxt "fragment"
+msgid "Cargo Capacity "
+msgstr "Грузоподъёмность "
+
+msgctxt "fragment"
+msgid "Colonist Capacity "
+msgstr "Вместимость колонистов "
+
+msgctxt "fragment"
+msgid "Maintenance Support "
+msgstr "Поддержка ТО "
+
+msgctxt "fragment"
+msgid "Military Hulls "
+msgstr "Военные корпуса "
+
+msgctxt "fragment"
+msgid "Total Crew "
+msgstr "Всего экипажа "
+
+msgctxt "fragment"
+msgid "Fleet Cost "
+msgstr "Стоимость флота "
+
+msgctxt "fragment"
+msgid "Cargo: "
+msgstr "Груз: "
+
+msgctxt "fragment"
+msgid "   Assigned Mothership: "
+msgstr "   Назначенный носитель: "
+
+msgctxt "fragment"
+msgid " tons)   "
+msgstr " т)   "
+
+msgctxt "fragment"
+msgid "Ground Forces "
+msgstr "Наземные войска "
+
+msgctxt "fragment"
+msgid " tons   "
+msgstr " т   "
+
+msgctxt "fragment"
+msgid "  SP Required: "
+msgstr "  Требуется SP: "
+
+msgctxt "fragment"
+msgid "  Time Required: "
+msgstr "  Требуется времени: "
+
+msgctxt "fragment"
+msgid "  Heading "
+msgstr "  Курс "
+
+msgctxt "fragment"
+msgid "  (Time Required: "
+msgstr "  (Требуется времени: "
+
+msgctxt "fragment"
+msgid "Distance "
+msgstr "Расстояние "
+
+msgctxt "fragment"
+msgid "  ETA "
+msgstr "  Прибытие "
+
+msgctxt "fragment"
+msgid "As per standing orders "
+msgstr "Согласно постоянным приказам "
+
+msgctxt "fragment"
+msgid " is moving to join "
+msgstr " движется на соединение с "
+
+msgctxt "fragment"
+msgid "As per conditional orders "
+msgstr "Согласно условным приказам "
+
+msgctxt "fragment"
+msgid " is moving to "
+msgstr " движется к "
+
+msgctxt "fragment"
+msgid " to transfer fuel"
+msgstr " для передачи топлива"
+
+msgctxt "fragment"
+msgid " to begin an overhaul"
+msgstr " для начала капитального ремонта"
+
+msgctxt "fragment"
+msgid " to refuel, resupply and load ordnance"
+msgstr " для заправки, пополнения снабжения и загрузки боеприпасов"
+
+msgctxt "fragment"
+msgid " to refuel, resupply, load ordnance and begin an overhaul"
+msgstr " для заправки, снабжения, загрузки боеприпасов и капитального ремонта"
+
+msgctxt "fragment"
+msgid " to refuel"
+msgstr " для заправки"
+
+msgctxt "fragment"
+msgid " to refuel and resupply"
+msgstr " для заправки и снабжения"
+
+msgctxt "fragment"
+msgid " to resupply"
+msgstr " для пополнения снабжения"
+
+msgctxt "fragment"
+msgid " is moving to land on assigned mothership within "
+msgstr " движется для посадки на назначенный носитель в пределах "
+
+msgctxt "fragment"
+msgid " has a standing order to return to its entry jump point. However, the entry jump point is not known"
+msgstr " имеет постоянный приказ вернуться к точке перехода входа, однако эта точка перехода неизвестна"
+
+msgctxt "fragment"
+msgid " to stabilise a jump point"
+msgstr " для стабилизации точки перехода"
+
+msgctxt "fragment"
+msgid " to stabliise a jump point"
+msgstr " для стабилизации точки перехода"
+
+msgctxt "fragment"
+msgid " is unable to carry out its standing order ("
+msgstr " не может выполнить постоянный приказ ("
+
+msgctxt "fragment"
+msgid " cannot carry out a squadron transit as there is no available jump drive capable of escorting the sub-fleet through the jump point"
+msgstr " не может выполнить переход эскадрильи: нет прыжкового двигателя, способного провести подфлот через точку перехода"
+
+msgctxt "fragment"
+msgid " cannot conduct a transit as there are one or more ships suffering from jump shock"
+msgstr " не может выполнить переход: один или несколько кораблей находятся в прыжковом шоке"
+
+msgctxt "fragment"
+msgid " cannot carry out a transit as there is no available jump drive capable of allowing the fleet's military-engined ships to enter the jump point"
+msgstr " не может выполнить переход: нет прыжкового двигателя, способного провести корабли флота с военными двигателями через точку перехода"
+
+msgctxt "fragment"
+msgid " cannot carry out a transit as there is no available jump drive capable of allowing the fleet's commercial-engined ships to enter the jump point"
+msgstr " не может выполнить переход: нет прыжкового двигателя, способного провести корабли флота с коммерческими двигателями через точку перехода"
+
+msgctxt "fragment"
+msgid " cannot carry out a squadron transit as there is no available jump drive capable of escorting the fleet through the jump point"
+msgstr " не может выполнить переход эскадрильи: нет прыжкового двигателя, способного провести флот через точку перехода"
+
+msgctxt "fragment"
+msgid " has insufficient fuel to complete the orders of its parent fleet"
+msgstr " — недостаточно топлива для выполнения приказов родительского флота"
+
+msgctxt "fragment"
+msgid ": Intra-system Jump to "
+msgstr ": Внутрисистемный прыжок к "
+
+msgctxt "fragment"
+msgid " (Neutral)"
+msgstr " (нейтральный)"
+
+msgctxt "fragment"
+msgid " (Min "
+msgstr " (мин. "
+
+msgctxt "fragment"
+msgid ": Orbit "
+msgstr ": Орбита "
+
+msgctxt "fragment"
+msgid "  (Neutral)"
+msgstr "  (нейтральный)"
+
+msgctxt "fragment"
+msgid "Wreck: "
+msgstr "Обломки: "
+
+msgctxt "fragment"
+msgid " tons   ID "
+msgstr " т   ID "
+
+msgctxt "fragment"
+msgid "Life Pods: "
+msgstr "Спасательные капсулы: "
+
+msgctxt "fragment"
+msgid " (Planet)"
+msgstr " (планета)"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the fleet '"
+msgstr " Вы уверены, что хотите удалить флот '"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the sub fleet '"
+msgstr " Вы уверены, что хотите удалить подфлот '"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete '"
+msgstr " Вы уверены, что хотите удалить '"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the Admin Command '"
+msgstr " Вы уверены, что хотите удалить административное командование '"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the Shipping Line '"
+msgstr " Вы уверены, что хотите удалить судоходную компанию '"
+
+msgctxt "fragment"
+msgid " Are you sure you want to abandon "
+msgstr " Вы уверены, что хотите покинуть "
+
+msgctxt "fragment"
+msgid " to all officers of "
+msgstr " всем офицерам "
+
+msgctxt "fragment"
+msgid " with the selected command types?"
+msgstr " с выбранными типами командования?"
+
+msgctxt "fragment"
+msgid "Please select a fleet to transfer "
+msgstr "Выберите флот для передачи "
+
+msgctxt "fragment"
+msgid "Hull number "
+msgstr "Бортовой номер "
+
+msgctxt "fragment"
+msgid " is already assigned to "
+msgstr " уже присвоен: "
+
+msgctxt "fragment"
+msgid "Are you sure you want to scrap all components in "
+msgstr "Вы уверены, что хотите разобрать все компоненты в "
+
+msgctxt "fragment"
+msgid " Are you sure you want to replace the existing standing and conditional orders with "
+msgstr " Вы уверены, что хотите заменить текущие постоянные и условные приказы на "
+
+msgctxt "fragment"
+msgid " Are you sure you want to copy "
+msgstr " Вы уверены, что хотите скопировать "
+
+msgctxt "fragment"
+msgid "Commander: "
+msgstr "Командир: "
+
+msgctxt "fragment"
+msgid "      Shots "
+msgstr "      Выстрелы "
+
+msgctxt "fragment"
+msgid "      Penetration "
+msgstr "      Пробитие "
+
+msgctxt "fragment"
+msgid "      Damage "
+msgstr "      Урон "
+
+msgctxt "fragment"
+msgid "      AA Value "
+msgstr "      Значение ПВО "
+
+msgctxt "fragment"
+msgid "      Construction Factory Equivalent "
+msgstr "      Эквивалент строительных заводов "
+
+msgctxt "fragment"
+msgid "      Ground Supply Points "
+msgstr "      Очки наземного снабжения "
+
+msgctxt "fragment"
+msgid "      Geo Survey Points "
+msgstr "      Очки геологоразведки "
+
+msgctxt "fragment"
+msgid "      Xenoarchaeology Points "
+msgstr "      Очки ксеноархеологии "
+
+msgctxt "fragment"
+msgid "      Decontamination Rate "
+msgstr "      Скорость дезактивации "
+
+msgctxt "fragment"
+msgid "Transport Size (tons) "
+msgstr "Транспортный размер (т) "
+
+msgctxt "fragment"
+msgid "     Cost "
+msgstr "     Стоимость "
+
+msgctxt "fragment"
+msgid "     Armour "
+msgstr "     Броня "
+
+msgctxt "fragment"
+msgid "     Hit Points "
+msgstr "     Очки прочности "
+
+msgctxt "fragment"
+msgid "Annual Maintenance Cost "
+msgstr "Годовая стоимость ТО "
+
+msgctxt "fragment"
+msgid "     Resupply Cost "
+msgstr "     Стоимость пополнения "
+
+msgctxt "fragment"
+msgid "Range "
+msgstr "Дальность "
+
+msgctxt "fragment"
+msgid " km      Tracking "
+msgstr " км      Скорость слежения "
+
+msgctxt "fragment"
+msgid " km/s      Damage "
+msgstr " км/с      Урон "
+
+msgctxt "fragment"
+msgid "     Shots "
+msgstr "     Выстрелы "
+
+msgctxt "fragment"
+msgid "Maximum Fire Control Range "
+msgstr "Максимальная дальность управления огнём "
+
+msgctxt "fragment"
+msgid "km      Chance to Hit at Max Range "
+msgstr "км      Шанс попадания на макс. дальности "
+
+msgctxt "fragment"
+msgid "Maximum Sensor Range "
+msgstr "Максимальная дальность сенсора "
+
+msgctxt "fragment"
+msgid "km      Max Range vs Missile "
+msgstr "км      Макс. дальность против ракет "
+
+msgctxt "fragment"
+msgid "Headquarters:    Capacity "
+msgstr "Штаб:    Ёмкость "
+
+msgctxt "fragment"
+msgid "Transport Size: "
+msgstr "Транспортный размер: "
+
+msgctxt "fragment"
+msgid "Build Cost: "
+msgstr "Стоимость постройки: "
+
+msgctxt "fragment"
+msgid "Due to external damage during boarding combat, "
+msgstr "Из-за внешних повреждений во время абордажного боя: "
+
+msgctxt "fragment"
+msgid " have been lost"
+msgstr " потеряны"
+
+msgctxt "fragment"
+msgid ") has been killed during a boarding attempt on "
+msgstr ") погиб при попытке абордажа: "
+
+msgctxt "fragment"
+msgid "Killed during a boarding attempt on "
+msgstr "Погиб при попытке абордажа: "
+
+msgctxt "fragment"
+msgid " were lost in the boarding attempt by "
+msgstr " потеряны при попытке абордажа: "
+
+msgctxt "fragment"
+msgid " of this type remain within the formation"
+msgstr " такого типа остаются в соединении"
+
+msgctxt "fragment"
+msgid " to all officers in the hierarchy of "
+msgstr " всем офицерам в иерархии "
+
+msgctxt "fragment"
+msgid " to all officers in formations based on "
+msgstr " всем офицерам в соединениях, базирующихся на "
+
+msgctxt "fragment"
+msgid "Are you sure you want to instantly create a "
+msgstr "Вы уверены, что хотите мгновенно создать "
+
+msgctxt "fragment"
+msgid "Are you sure you want to delete all formations located at "
+msgstr "Вы уверены, что хотите удалить все соединения на "
+
+msgctxt "fragment"
+msgid "Are you sure you want to scrap all formations located at "
+msgstr "Вы уверены, что хотите расформировать все соединения на "
+
+msgctxt "fragment"
+msgid "Analysis of emissions from the "
+msgstr "Анализ излучения: "
+
+msgctxt "fragment"
+msgid " colony on "
+msgstr " колония на "
+
+msgctxt "fragment"
+msgid " reveals it has a population of "
+msgstr " — население "
+
+msgctxt "fragment"
+msgid "m and "
+msgstr "млн и "
+
+msgctxt "fragment"
+msgid " reveals it has "
+msgstr " — обнаружено: "
+
+msgctxt "fragment"
+msgid " factories and "
+msgstr " заводов и "
+
+msgctxt "fragment"
+msgid " mines"
+msgstr " шахт"
+
+msgctxt "fragment"
+msgid " reveals it has a spaceport"
+msgstr " — обнаружен космопорт"
+
+msgctxt "fragment"
+msgid " reveals it has a cargo shuttle station"
+msgstr " — обнаружена станция грузовых челноков"
+
+msgctxt "fragment"
+msgid " refineries and "
+msgstr " топливных заводов и "
+
+msgctxt "fragment"
+msgid " maintenance facilities"
+msgstr " баз техобслуживания"
+
+msgctxt "fragment"
+msgid " reveals it has an ordnance transfer station"
+msgstr " — обнаружена станция перегрузки боеприпасов"
+
+msgctxt "fragment"
+msgid " reveals it has a refuelling station"
+msgstr " — обнаружена заправочная станция"
+
+msgctxt "fragment"
+msgid " research facilities and "
+msgstr " исследовательских центров и "
+
+msgctxt "fragment"
+msgid " ground force construction complexes"
+msgstr " центров подготовки войск"
+
+msgctxt "fragment"
+msgid " reveals it has an naval headquarters"
+msgstr " — обнаружен штаб флота"
+
+msgctxt "fragment"
+msgid " reveals it has a sector command"
+msgstr " — обнаружено командование сектора"
+
+msgctxt "fragment"
+msgid ":  Shots "
+msgstr ":  Выстрелы "
+
+msgctxt "fragment"
+msgid "  Penetration "
+msgstr "  Пробитие "
+
+msgctxt "fragment"
+msgid "  Damage "
+msgstr "  Урон "
+
+msgctxt "fragment"
+msgid "The weapons of the alien ground unit "
+msgstr "Вооружение инопланетного наземного подразделения "
+
+msgctxt "fragment"
+msgid " have been classified as: "
+msgstr " классифицировано как: "
+
+msgctxt "fragment"
+msgid "The basic type of the alien ground unit "
+msgstr "Базовый тип инопланетного наземного подразделения "
+
+msgctxt "fragment"
+msgid " has been identified as "
+msgstr " определён как "
+
+msgctxt "fragment"
+msgid "The armour strength of the alien ground unit "
+msgstr "Прочность брони инопланетного наземного подразделения "
+
+msgctxt "fragment"
+msgid " has been calculated as "
+msgstr " составляет "
+
+msgctxt "fragment"
+msgid "The 'hit point value' of the alien ground unit "
+msgstr "«Очки прочности» инопланетного наземного подразделения "
+
+msgctxt "fragment"
+msgid " have been calculated as "
+msgstr " составляют "
+
+msgctxt "fragment"
+msgid "Based on observation of "
+msgstr "По результатам наблюдения за "
+
+msgctxt "fragment"
+msgid ", intelligence on the weapons of the "
+msgstr ", данные разведки о вооружении класса "
+
+msgctxt "fragment"
+msgid " class has been updated: "
+msgstr " обновлены: "
+
+msgctxt "fragment"
+msgid " As per the system-level auto-protection setting, the protection status for "
+msgstr " Согласно настройке автозащиты на уровне системы, статус защиты для "
+
+msgctxt "fragment"
+msgid " has been set to '"
+msgstr " установлен: '"
+
+msgctxt "fragment"
+msgid " This system has a protection status set to '"
+msgstr " У этой системы статус защиты '"
+
+msgctxt "fragment"
+msgid " for the first time."
+msgstr " впервые."
+
+msgctxt "fragment"
+msgid "m km  RES "
+msgstr "млн км  RES "
+
+msgctxt "fragment"
+msgid "Shortage of "
+msgstr "Нехватка "
+
+msgctxt "fragment"
+msgid " in Production of "
+msgstr " при производстве: "
+
+msgctxt "fragment"
+msgid " in shipyard task: "
+msgstr " в задаче верфи: "
+
+msgctxt "fragment"
+msgid " in ground formation training task for "
+msgstr " в задаче подготовки соединения: "
+
+msgctxt "fragment"
+msgid " in replacement of ground units at "
+msgstr " при пополнении наземных подразделений на "
+
+msgctxt "fragment"
+msgid "Mineral Packet to "
+msgstr "Минеральный пакет для "
+
+msgctxt "fragment"
+msgid "   Racial Wealth "
+msgstr "   Казна расы "
+
+msgctxt "fragment"
+msgid " is ship-based and cannot be modified"
+msgstr " базируется на корабле и не может быть изменена"
+
+msgctxt "fragment"
+msgid " already has a task in progress. Are you sure you want to cancel the existing shipyard activity?"
+msgstr " уже выполняет задачу. Вы уверены, что хотите отменить текущую работу верфи?"
+
+msgctxt "fragment"
+msgid " Are you sure you want to cancel the shipyard activity for "
+msgstr " Вы уверены, что хотите отменить работу верфи "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the shipyard task: "
+msgstr " Вы уверены, что хотите удалить задачу верфи: "
+
+msgctxt "fragment"
+msgid "Too many facilities selected. There are only "
+msgstr "Выбрано слишком много центров. Доступно только "
+
+msgctxt "fragment"
+msgid " facilities available at this population"
+msgstr " центров в этой колонии"
+
+msgctxt "fragment"
+msgid "Are you sure you want to remove "
+msgstr "Вы уверены, что хотите удалить "
+
+msgctxt "fragment"
+msgid "Are you sure you want to delete "
+msgstr "Вы уверены, что хотите удалить "
+
+msgctxt "fragment"
+msgid " Are you really sure you want to delete "
+msgstr " Вы действительно уверены, что хотите удалить "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the demand request for "
+msgstr " Вы уверены, что хотите удалить заявку на получение для "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the supply request for "
+msgstr " Вы уверены, что хотите удалить заявку на поставку для "
+
+msgctxt "fragment"
+msgid "Enter New "
+msgstr "Новое значение: "
+
+msgctxt "fragment"
+msgid " Reserve Amount"
+msgstr " (резерв)"
+
+msgctxt "fragment"
+msgid " Stockpile Amount"
+msgstr " (запас)"
+
+msgctxt "fragment"
+msgid " Are you sure you want to restrict "
+msgstr " Вы уверены, что хотите ограничить "
+
+msgctxt "fragment"
+msgid " to military traffic? Any civilian freighters scheduled to visit this colony will abandon their cargo and seek new trade runs. Colony ships will be diverted"
+msgstr " только военным движением? Все гражданские грузовые суда, направлявшиеся в эту колонию, бросят груз и найдут новые торговые маршруты. Колониальные корабли будут перенаправлены"
+
+msgctxt "fragment"
+msgid " Are you sure you want to grant independence to "
+msgstr " Вы уверены, что хотите предоставить независимость колонии "
+
+msgctxt "fragment"
+msgid " Are you really sure you want to grant independence to "
+msgstr " Вы действительно уверены, что хотите предоставить независимость колонии "
+
+msgctxt "fragment"
+msgid "Are you sure you want to change your capital to "
+msgstr "Вы уверены, что хотите перенести столицу в "
+
+msgctxt "fragment"
+msgid "Are you sure you want to transfer this population to the "
+msgstr "Вы уверены, что хотите передать эту колонию расе "
+
+msgctxt "fragment"
+msgid "Are you sure you want to scrap all components at "
+msgstr "Вы уверены, что хотите разобрать все компоненты в "
+
+msgctxt "fragment"
+msgid "Are you sure you want to remove all items in the ground construction queue for "
+msgstr "Вы уверены, что хотите удалить все элементы из очереди наземного строительства для "
+
+msgctxt "fragment"
+msgid "The video could not be saved. "
+msgstr "Не удалось сохранить видео. "
+
+msgctxt "fragment"
+msgid " You can save an animated GIF instead."
+msgstr " Вместо этого можно сохранить анимированный GIF."
+
+msgctxt "fragment"
+msgid "Fuel Warning "
+msgstr "Предупреждение о топливе "
+
+msgctxt "fragment"
+msgid " Stage Flight Time: "
+msgstr " ступень, время полёта: "
+
+msgctxt "fragment"
+msgid " hours    "
+msgstr " ч    "
+
+msgctxt "fragment"
+msgid " Stage Range: "
+msgstr " ступень, дальность: "
+
+msgctxt "fragment"
+msgid " minutes    "
+msgstr " мин    "
+
+msgctxt "fragment"
+msgid " seconds    "
+msgstr " с    "
+
+msgctxt "fragment"
+msgid "Missile Size: "
+msgstr "Размер ракеты: "
+
+msgctxt "fragment"
+msgid " Tons)     Laser Warhead: "
+msgstr " т)     Лазерная боеголовка: "
+
+msgctxt "fragment"
+msgid "Minimum Detonation Range: "
+msgstr "Мин. дальность подрыва: "
+
+msgctxt "fragment"
+msgid "    Impact Damage: "
+msgstr "    Урон при попадании: "
+
+msgctxt "fragment"
+msgid "Maximum Detonation Range: "
+msgstr "Макс. дальность подрыва: "
+
+msgctxt "fragment"
+msgid "Decoy Missile Size: "
+msgstr "Размер ракеты-ложной цели: "
+
+msgctxt "fragment"
+msgid " Tons)     Decoy Signature: "
+msgstr " т)     Сигнатура ложной цели: "
+
+msgctxt "fragment"
+msgid " tons    ECM-"
+msgstr " т    ECM-"
+
+msgctxt "fragment"
+msgid " Tons)     Warhead: "
+msgstr " т)     Боеголовка: "
+
+msgctxt "fragment"
+msgid "    Radiation Damage: "
+msgstr "    Радиационный урон: "
+
+msgctxt "fragment"
+msgid "Speed: "
+msgstr "Скорость: "
+
+msgctxt "fragment"
+msgid " km/s     Fuel: "
+msgstr " км/с     Топливо: "
+
+msgctxt "fragment"
+msgid "Flight Time: "
+msgstr "Время полёта: "
+
+msgctxt "fragment"
+msgid " hours     Range: "
+msgstr " ч     Дальность: "
+
+msgctxt "fragment"
+msgid " minutes     Range: "
+msgstr " мин     Дальность: "
+
+msgctxt "fragment"
+msgid " seconds     Range: "
+msgstr " с     Дальность: "
+
+msgctxt "fragment"
+msgid "Active Sensor Strength: "
+msgstr "Мощность активного сенсора: "
+
+msgctxt "fragment"
+msgid "   EM Sensitivity Modifier: "
+msgstr "   Модификатор ЭМ-чувствительности: "
+
+msgctxt "fragment"
+msgid "    Maximum Range vs "
+msgstr "    Макс. дальность против "
+
+msgctxt "fragment"
+msgid "Thermal Sensor Strength: "
+msgstr "Мощность теплового сенсора: "
+
+msgctxt "fragment"
+msgid "    Detect Sig Strength 1000:  "
+msgstr "    Обнаружение сигнатуры 1000:  "
+
+msgctxt "fragment"
+msgid "EM Sensor Strength: "
+msgstr "Мощность ЭМ-сенсора: "
+
+msgctxt "fragment"
+msgid "Geo Sensor Strength: "
+msgstr "Мощность геологического сенсора: "
+
+msgctxt "fragment"
+msgid "     Geo Points Per Day: "
+msgstr "     Геоочков в день: "
+
+msgctxt "fragment"
+msgid "Decoys: "
+msgstr "Ложные цели: "
+
+msgctxt "fragment"
+msgid "Cost Per Missile: "
+msgstr "Стоимость ракеты: "
+
+msgctxt "fragment"
+msgid "     Development Cost: "
+msgstr "     Стоимость разработки: "
+
+msgctxt "fragment"
+msgid "Second Stage: "
+msgstr "Вторая ступень: "
+
+msgctxt "fragment"
+msgid "Second Stage Separation Range: "
+msgstr "Дальность отделения второй ступени: "
+
+msgctxt "fragment"
+msgid "100% Chance to Hit: "
+msgstr "100% шанс попадания: "
+
+msgctxt "fragment"
+msgid " km/s   50% Chance: "
+msgstr " км/с   50% шанс: "
+
+msgctxt "fragment"
+msgid " km/s   25% Chance: "
+msgstr " км/с   25% шанс: "
+
+msgctxt "fragment"
+msgid " Tons)     Laser Warhead"
+msgstr " т)     Лазерная боеголовка"
+
+msgctxt "fragment"
+msgid ")    Armour Penetration "
+msgstr ")    Бронепробитие "
+
+msgctxt "fragment"
+msgid "     Damage "
+msgstr "     Урон "
+
+msgctxt "fragment"
+msgid ")    Signature "
+msgstr ")    Сигнатура "
+
+msgctxt "fragment"
+msgid "    Size "
+msgstr "    Размер "
+
+msgctxt "fragment"
+msgid ")    Speed "
+msgstr ")    Скорость "
+
+msgctxt "fragment"
+msgid " km/s    Range "
+msgstr " км/с    Дальность "
+
+msgctxt "fragment"
+msgid "m km    WH "
+msgstr "млн км    WH "
+
+msgctxt "fragment"
+msgid " km/s   Range "
+msgstr " км/с   Дальность "
+
+msgctxt "fragment"
+msgid "m km   WH "
+msgstr "млн км   WH "
+
+msgctxt "fragment"
+msgid "   Size "
+msgstr "   Размер "
+
+msgctxt "fragment"
+msgid " Decoys)"
+msgstr " ложных целей)"
+
+msgctxt "fragment"
+msgid "The fuel stockpile on "
+msgstr "Запас топлива на "
+
+msgctxt "fragment"
+msgid " litres. This is below the warning level of "
+msgstr " л. Это ниже порога предупреждения: "
+
+msgctxt "fragment"
+msgid "The maintenance stockpile on "
+msgstr "Запас MSP на "
+
+msgctxt "fragment"
+msgid " MSP. This is below the warning level of "
+msgstr " MSP. Это ниже порога предупреждения: "
+
+msgctxt "fragment"
+msgid ". Unrest reduced due to "
+msgstr ". Беспорядки снижены благодаря: "
+
+msgctxt "fragment"
+msgid "Unrest is rising on "
+msgstr "Беспорядки растут на "
+
+msgctxt "fragment"
+msgid ". Political stability now "
+msgstr ". Политическая стабильность теперь "
+
+msgctxt "fragment"
+msgid " has moved to a political status of "
+msgstr " — новый политический статус: "
+
+msgctxt "fragment"
+msgid " inactive research facilities on "
+msgstr " неактивных исследовательских центров на "
+
+msgctxt "fragment"
+msgid " has too few research facilities for its assigned projects. Appropriate adjustments will be made"
+msgstr " — недостаточно исследовательских центров для назначенных проектов. Будут внесены соответствующие изменения"
+
+msgctxt "fragment"
+msgid " has begun research into "
+msgstr " начинает исследование: "
+
+msgctxt "fragment"
+msgid "Addition of "
+msgstr "Добавление "
+
+msgctxt "fragment"
+msgid " to the atmosphere of "
+msgstr " в атмосферу "
+
+msgctxt "fragment"
+msgid " has reached the required level"
+msgstr " достигло требуемого уровня"
+
+msgctxt "fragment"
+msgid "All traces of "
+msgstr "Все следы "
+
+msgctxt "fragment"
+msgid " have been removed from the atmosphere of "
+msgstr " удалены из атмосферы "
+
+msgctxt "fragment"
+msgid "Removal of "
+msgstr "Удаление "
+
+msgctxt "fragment"
+msgid "The atmosphere of "
+msgstr "Атмосфера "
+
+msgctxt "fragment"
+msgid " is now breathable"
+msgstr " теперь пригодна для дыхания"
+
+msgctxt "fragment"
+msgid " has exhausted all mineral deposits. Therefore, the civilian mining complexes at "
+msgstr " — все месторождения минералов исчерпаны. Поэтому гражданские горнодобывающие комплексы на "
+
+msgctxt "fragment"
+msgid " have been disbanded and the colony has been removed."
+msgstr " расформированы, а колония удалена."
+
+msgctxt "fragment"
+msgid " have been disbanded."
+msgstr " расформированы."
+
+msgctxt "fragment"
+msgid "Deposits of "
+msgstr "Месторождения "
+
+msgctxt "fragment"
+msgid " have been exhausted on "
+msgstr " исчерпаны на "
+
+msgctxt "fragment"
+msgid "Shortage of Sorium in fuel production at "
+msgstr "Нехватка Sorium при производстве топлива на "
+
+msgctxt "fragment"
+msgid "Mineral shortage in maintenance supply production at "
+msgstr "Нехватка минералов при производстве запчастей (MSP) на "
+
+msgctxt "fragment"
+msgid "All ground formations at "
+msgstr "Все наземные соединения на "
+
+msgctxt "fragment"
+msgid " have their designated TOE"
+msgstr " укомплектованы по штату (TOE)"
+
+msgctxt "fragment"
+msgid " trained on "
+msgstr " подготовлено на "
+
+msgctxt "fragment"
+msgid "New formation training task started for "
+msgstr "Начата подготовка нового соединения: "
+
+msgctxt "fragment"
+msgid " is not possible because the ship-based shipyard is no longer in orbit"
+msgstr " невозможно: корабельная верфь больше не на орбите"
+
+msgctxt "fragment"
+msgid ") built at "
+msgstr ") построен на "
+
+msgctxt "fragment"
+msgid "Repair completed at "
+msgstr "Ремонт завершён на "
+
+msgctxt "fragment"
+msgid " repaired at "
+msgstr " отремонтирован на "
+
+msgctxt "fragment"
+msgid ". Due to replacement crew, grade points have been reduced from "
+msgstr ". Из-за замены экипажа очки подготовки снижены с "
+
+msgctxt "fragment"
+msgid "As a result of repairs to "
+msgstr "В результате ремонта "
+
+msgctxt "fragment"
+msgid ", her maintenance clock has been reduced by "
+msgstr ", её счётчик ТО уменьшен на "
+
+msgctxt "fragment"
+msgid " scrapped at "
+msgstr " разобран на "
+
+msgctxt "fragment"
+msgid " completed at "
+msgstr " завершено на "
+
+msgctxt "fragment"
+msgid " additional crew required, changing grade points to "
+msgstr " дополнительных членов экипажа требуется; очки подготовки изменены на "
+
+msgctxt "fragment"
+msgid " officers were reassigned due to the rank requirements of the new design"
+msgstr " офицеров переназначено из-за требований к званию в новом проекте"
+
+msgctxt "fragment"
+msgid " class at "
+msgstr " класса на "
+
+msgctxt "fragment"
+msgid "As a result of the refit to "
+msgstr "В результате переоборудования "
+
+msgctxt "fragment"
+msgid " can no longer support the auto-refit task for "
+msgstr " больше не может выполнять задачу автопереоборудования для "
+
+msgctxt "fragment"
+msgid " cannot repeat the "
+msgstr " не может повторить задачу: "
+
+msgctxt "fragment"
+msgid " task for "
+msgstr " для "
+
+msgctxt "fragment"
+msgid " as the shipyard can longer build the required ship class."
+msgstr " — верфь больше не может строить требуемый класс кораблей."
+
+msgctxt "fragment"
+msgid " as there are no more eligible ships."
+msgstr " — подходящих кораблей больше нет."
+
+msgctxt "fragment"
+msgid " as it requires alien components that are not available in the population stockpile."
+msgstr " — требуются инопланетные компоненты, которых нет в запасе колонии."
+
+msgctxt "fragment"
+msgid "Shortage of Duranium for shipyard upgrade of "
+msgstr "Нехватка Duranium для модернизации верфи "
+
+msgctxt "fragment"
+msgid "Shortage of Neutronium for shipyard upgrade of "
+msgstr "Нехватка Neutronium для модернизации верфи "
+
+msgctxt "fragment"
+msgid "Slipway added to "
+msgstr "Добавлен стапель на верфи "
+
+msgctxt "fragment"
+msgid "500 tons of capacity added to "
+msgstr "Ёмкость увеличена на 500 т на верфи "
+
+msgctxt "fragment"
+msgid "1000 tons of capacity added to "
+msgstr "Ёмкость увеличена на 1000 т на верфи "
+
+msgctxt "fragment"
+msgid "2000 tons of capacity added to "
+msgstr "Ёмкость увеличена на 2000 т на верфи "
+
+msgctxt "fragment"
+msgid "5000 tons of capacity added to "
+msgstr "Ёмкость увеличена на 5000 т на верфи "
+
+msgctxt "fragment"
+msgid "10000 tons of capacity added to "
+msgstr "Ёмкость увеличена на 10000 т на верфи "
+
+msgctxt "fragment"
+msgid "Retooling for "
+msgstr "Переоснастка под класс "
+
+msgctxt "fragment"
+msgid " class completed at "
+msgstr " завершена на "
+
+msgctxt "fragment"
+msgid "The continual capacity task for "
+msgstr "Задача непрерывного расширения верфи "
+
+msgctxt "fragment"
+msgid " has reached its target capacity"
+msgstr " — целевая ёмкость достигнута"
+
+msgctxt "fragment"
+msgid "There is insufficient population to complete "
+msgstr "Недостаточно населения для завершения: "
+
+msgctxt "fragment"
+msgid "Fuel shortage in Production of "
+msgstr "Нехватка топлива при производстве: "
+
+msgctxt "fragment"
+msgid "Cannot continue installation conversion at "
+msgstr "Невозможно продолжить конверсию сооружений на "
+
+msgctxt "fragment"
+msgid " due to a lack of source installations"
+msgstr " из-за нехватки исходных сооружений"
+
+msgctxt "fragment"
+msgid "New Fighters - "
+msgstr "Новые истребители - "
+
+msgctxt "fragment"
+msgid " constructed at "
+msgstr " построено на "
+
+msgctxt "fragment"
+msgid "Production of "
+msgstr "Производство "
+
+msgctxt "fragment"
+msgid " has begun at "
+msgstr " начато на "
+
+msgctxt "fragment"
+msgid "Enlisted prisoner interrogations on "
+msgstr "Допросы пленных рядовых на "
+
+msgctxt "fragment"
+msgid " have yielded "
+msgstr " дали "
+
+msgctxt "fragment"
+msgid " intelligence points on the "
+msgstr " очков разведданных о расе "
+
+msgctxt "fragment"
+msgid "Interrogation of "
+msgstr "Допрос "
+
+msgctxt "fragment"
+msgid ") of the "
+msgstr ") из "
+
+msgctxt "fragment"
+msgid " has concluded, yielding "
+msgstr " завершён, получено "
+
+msgctxt "fragment"
+msgid "Population: "
+msgstr "Население: "
+
+msgctxt "fragment"
+msgid "Naval Shipyard Capacity: "
+msgstr "Ёмкость военных верфей: "
+
+msgctxt "fragment"
+msgid "Commercial Shipyard Capacity: "
+msgstr "Ёмкость коммерческих верфей: "
+
+msgctxt "fragment"
+msgid "Repair Yard Capacity: "
+msgstr "Ёмкость ремонтных доков: "
+
+msgctxt "fragment"
+msgid "Maintenance Capacity: "
+msgstr "Мощность техобслуживания: "
+
+msgctxt "fragment"
+msgid " gained from disassembly of "
+msgstr " получено при разборке "
+
+msgctxt "fragment"
+msgid " wealth, "
+msgstr " казны, "
+
+msgctxt "fragment"
+msgid " litres of fuel and "
+msgstr " л топлива и "
+
+msgctxt "fragment"
+msgid "As a result of conquering a hostile pop on "
+msgstr "В результате захвата враждебной колонии на "
+
+msgctxt "fragment"
+msgid ", suitable reparations to the value of "
+msgstr ", репарации на сумму "
+
+msgctxt "fragment"
+msgid " have been appropriated and added to total racial wealth."
+msgstr " изъяты и добавлены в казну расы."
+
+msgctxt "fragment"
+msgid "Due to the loss of "
+msgstr "Из-за потери "
+
+msgctxt "fragment"
+msgid " wealth has been looted by the conquering barbarians"
+msgstr " ед. казны разграблено захватчиками-варварами"
+
+msgctxt "fragment"
+msgid "The population of the "
+msgstr "Население "
+
+msgctxt "fragment"
+msgid " has been transferred to the "
+msgstr " передано расе "
+
+msgctxt "fragment"
+msgid " has been rescued"
+msgstr " спасено"
+
+msgctxt "fragment"
+msgid " prisoners of war have been rescued"
+msgstr " военнопленных спасено"
+
+msgctxt "fragment"
+msgid "Enemy forces on "
+msgstr "Вражеские силы на "
+
+msgctxt "fragment"
+msgid " have been defeated and the population has been liberated."
+msgstr " разгромлены, население освобождено."
+
+msgctxt "fragment"
+msgid " have been defeated and the colony has been liberated."
+msgstr " разгромлены, колония освобождена."
+
+msgctxt "fragment"
+msgid " have been defeated and the enemy population has surrendered."
+msgstr " разгромлены, вражеское население капитулировало."
+
+msgctxt "fragment"
+msgid " have been defeated and the enemy colony has been occupied."
+msgstr " разгромлены, вражеская колония оккупирована."
+
+msgctxt "fragment"
+msgid " have been defeated but the population refuses to surrender. Current occupation strength is "
+msgstr " разгромлены, но население отказывается сдаваться. Текущая сила оккупации: "
+
+msgctxt "fragment"
+msgid ". Required strength to force surrender is "
+msgstr ". Сила, необходимая для принуждения к капитуляции: "
+
+msgctxt "fragment"
+msgid "Ground Attack In Progress vs "
+msgstr "Идёт наземная атака против "
+
+msgctxt "fragment"
+msgid " Capacity Available: "
+msgstr " Доступная мощность: "
+
+msgctxt "fragment"
+msgid "Retool: "
+msgstr "Переоснастка: "
+
+msgctxt "fragment"
+msgid "CC Upgrade: "
+msgstr "Расширение CC: "
+
+msgctxt "fragment"
+msgid " assigned as governor of "
+msgstr " назначен губернатором: "
+
+msgctxt "fragment"
+msgid "        Annual Production  "
+msgstr "        Годовое производство  "
+
+msgctxt "fragment"
+msgid "        Annual Production  0m"
+msgstr "        Годовое производство  0 млн"
+
+msgctxt "fragment"
+msgid "        Fuel Reserves  "
+msgstr "        Запас топлива  "
+
+msgctxt "fragment"
+msgid "        Annual Modification Rate  "
+msgstr "        Годовая скорость модификации  "
+
+msgctxt "fragment"
+msgid "        Annual Modification Rate  0m"
+msgstr "        Годовая скорость модификации  0 млн"
+
+msgctxt "fragment"
+msgid "        Annual Production  0 MSP"
+msgstr "        Годовое производство  0 MSP"
+
+msgctxt "fragment"
+msgid "        Maintenance Stockpile  "
+msgstr "        Запас MSP  "
+
+msgctxt "fragment"
+msgid " deg)"
+msgstr " град.)"
+
+msgctxt "fragment"
+msgid "   Agriculture / Environmental ("
+msgstr "   Сельское хозяйство / экология ("
+
+msgctxt "fragment"
+msgid "   Service Industries ("
+msgstr "   Сфера услуг ("
+
+msgctxt "fragment"
+msgid "   Manufacturing ("
+msgstr "   Производство ("
+
+msgctxt "fragment"
+msgid "Supported Population "
+msgstr "Поддерживаемое население "
+
+msgctxt "fragment"
+msgid "  Radius "
+msgstr "  Радиус "
+
+msgctxt "fragment"
+msgid "Tracking Station Strength "
+msgstr "Мощность станций слежения "
+
+msgctxt "fragment"
+msgid "   Engineer Contribution "
+msgstr "   Вклад инженеров "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete this race?"
+msgstr " Вы уверены, что хотите удалить эту расу?"
+
+msgctxt "fragment"
+msgid " Are you really sure?"
+msgstr " Вы действительно уверены?"
+
+msgctxt "fragment"
+msgid " litres of fuel"
+msgstr " л топлива"
+
+msgctxt "fragment"
+msgid " maintenance supplies"
+msgstr " ед. MSP"
+
+msgctxt "fragment"
+msgid " wealth"
+msgstr " ед. казны"
+
+msgctxt "fragment"
+msgid " plus technical information on "
+msgstr " а также техническая информация о "
+
+msgctxt "fragment"
+msgid " is unable to repair "
+msgstr " не может отремонтировать "
+
+msgctxt "fragment"
+msgid " so they have transferred it to our control."
+msgstr " — поэтому корабль передан под наш контроль."
+
+msgctxt "fragment"
+msgid " has launched a new "
+msgstr " — спущен на воду новый корабль: "
+
+msgctxt "fragment"
+msgid "That name is already in use for a unit of the "
+msgstr "Это имя уже используется подразделением "
+
+msgctxt "fragment"
+msgid "m km from "
+msgstr "млн км от "
+
+msgctxt "fragment"
+msgid " at bearing "
+msgstr " по азимуту "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the game "
+msgstr " Вы уверены, что хотите удалить игру "
+
+msgctxt "fragment"
+msgid " Are you really, really sure?"
+msgstr " Вы действительно-действительно уверены?"
+
+msgctxt "fragment"
+msgid "  Unexplored"
+msgstr "  Не исследовано"
+
+msgctxt "fragment"
+msgid "Gravitational survey completed in "
+msgstr "Гравитационная разведка завершена: "
+
+msgctxt "fragment"
+msgid " discovered a new jump point in "
+msgstr " — обнаружена новая точка перехода: "
+
+msgctxt "fragment"
+msgid " as a result of survey data provided by "
+msgstr " по данным разведки, предоставленным "
+
+msgctxt "fragment"
+msgid " has been destroyed due to the destruction of the body on which it is based"
+msgstr " — уничтожено вместе с небесным телом, на котором находилось"
+
+msgctxt "fragment"
+msgid "The pressure of "
+msgstr "Давление "
+
+msgctxt "fragment"
+msgid " is too low to be breathable. The minimum is 0.05 atm."
+msgstr " слишком низкое для дыхания. Минимум — 0.05 атм."
+
+msgctxt "fragment"
+msgid " is too high to be breathable. The maximum is 10 atm for Sulphur Dioxide and 0.5 atm for other breathable gases."
+msgstr " слишком высокое для дыхания. Максимум — 10 атм для диоксида серы и 0.5 атм для прочих дыхательных газов."
+
+msgctxt "fragment"
+msgid " is frozen on the surface."
+msgstr " замерзает на поверхности."
+
+msgctxt "fragment"
+msgid "The concentration of "
+msgstr "Концентрация "
+
+msgctxt "fragment"
+msgid " is too high to be breathable. The maximum is 30%."
+msgstr " слишком высока для дыхания. Максимум — 30%."
+
+msgctxt "fragment"
+msgid "The minimum temperature for oxygen breathers is "
+msgstr "Минимальная температура для дышащих кислородом: "
+
+msgctxt "fragment"
+msgid "The maximum temperature for oxygen breathers is "
+msgstr "Максимальная температура для дышащих кислородом: "
+
+msgctxt "fragment"
+msgid "The minimum temperature for sulphur dioxide breathers is "
+msgstr "Минимальная температура для дышащих диоксидом серы: "
+
+msgctxt "fragment"
+msgid "The maximum temperature for sulphur dioxide breathers at this pressure is "
+msgstr "Максимальная температура для дышащих диоксидом серы при этом давлении: "
+
+msgctxt "fragment"
+msgid "The minimum temperature for "
+msgstr "Минимальная температура при дыхательном газе "
+
+msgctxt "fragment"
+msgid " breathers is "
+msgstr " составляет "
+
+msgctxt "fragment"
+msgid "The maximum temperature for "
+msgstr "Максимальная температура при дыхательном газе "
+
+msgctxt "fragment"
+msgid " breathers at this pressure is "
+msgstr " при этом давлении составляет "
+
+msgctxt "fragment"
+msgid " cannot be used as a breathable gas due to the presence of a dangerous gas."
+msgstr " нельзя использовать как дыхательный газ из-за присутствия опасного газа."
+
+msgctxt "fragment"
+msgid ", the dominant terrain on "
+msgstr ", преобладающая местность на "
+
+msgctxt "fragment"
+msgid " has changed from "
+msgstr " изменилась с "
+
+msgctxt "fragment"
+msgid "Due to increasing temperature the ice sheet on "
+msgstr "Из-за роста температуры ледяной покров на "
+
+msgctxt "fragment"
+msgid " has melted, raising the Albedo from "
+msgstr " растаял, альбедо выросло с "
+
+msgctxt "fragment"
+msgid ". This has caused a sudden temperature increase from "
+msgstr ". Это вызвало резкий рост температуры с "
+
+msgctxt "fragment"
+msgid "Due to decreasing temperature the ice sheet on "
+msgstr "Из-за снижения температуры ледяной покров на "
+
+msgctxt "fragment"
+msgid " has frozen, lowering the Albedo from "
+msgstr " замёрз, альбедо снизилось с "
+
+msgctxt "fragment"
+msgid ". This has caused a sudden temperature decrease from "
+msgstr ". Это вызвало резкое падение температуры с "
+
+msgctxt "fragment"
+msgid " Survey Report"
+msgstr " — отчёт о разведке"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the system "
+msgstr " Вы уверены, что хотите удалить систему "
+
+msgctxt "fragment"
+msgid " Are you really sure? This will delete all populations and military forces in the system"
+msgstr " Вы действительно уверены? Будут удалены все колонии и военные силы в системе"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the selected jump point?"
+msgstr " Вы уверены, что хотите удалить выбранную точку перехода?"
+
+msgctxt "fragment"
+msgid " Are you really sure? This will delete all populations on bodies orbiting the star"
+msgstr " Вы действительно уверены? Будут удалены все колонии на телах, обращающихся вокруг звезды"
+
+msgctxt "fragment"
+msgid " Are you really sure? This will delete all populations on the system body or on any orbiting moons"
+msgstr " Вы действительно уверены? Будут удалены все колонии на этом теле и на его спутниках"
+
+msgctxt "fragment"
+msgid " Are you really sure? This will delete all populations in the asteroid belt"
+msgstr " Вы действительно уверены? Будут удалены все колонии в поясе астероидов"
+
+msgctxt "fragment"
+msgid " Are you really sure? This will delete all populations on the trojan asteroids"
+msgstr " Вы действительно уверены? Будут удалены все колонии на троянских астероидах"
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete the Lagrange Point for "
+msgstr " Вы уверены, что хотите удалить точку Лагранжа для "
+
+msgctxt "fragment"
+msgid " Are you sure you want to remove and regenerate the minerals on "
+msgstr " Вы уверены, что хотите удалить и заново сгенерировать минералы на "
+
+msgctxt "fragment"
+msgid " Are you sure you want to remove and regenerate the jump points in "
+msgstr " Вы уверены, что хотите удалить и заново сгенерировать точки перехода в "
+
+msgctxt "fragment"
+msgid "Are you sure you want to remove and regenerate the minerals, ruins and constructs on all system bodies in "
+msgstr "Вы уверены, что хотите удалить и заново сгенерировать минералы, руины и конструкты на всех телах системы "
+
+msgctxt "fragment"
+msgid " to military traffic? Any civilian freighters scheduled to enter this jump point will abandon their cargo and seek new trade runs. Colony ships will be diverted."
+msgstr " только военным движением? Все гражданские грузовые суда, направлявшиеся к этой точке перехода, бросят груз и найдут новые торговые маршруты. Колониальные корабли будут перенаправлены."
+
+msgctxt "fragment"
+msgid " Colony Cost"
+msgstr " Стоимость колонизации"
+
+msgctxt "fragment"
+msgid " Population (m)"
+msgstr " Население (млн)"
+
+msgctxt "fragment"
+msgid " Hydro"
+msgstr " Гидросфера"
+
+msgctxt "fragment"
+msgid " Temp (C)"
+msgstr " Темп. (°C)"
+
+msgctxt "fragment"
+msgid " Gravity (G)"
+msgstr " Гравитация (G)"
+
+msgctxt "fragment"
+msgid " Tidal Lock"
+msgstr " Приливный захват"
+
+msgctxt "fragment"
+msgid " Max Pop"
+msgstr " Макс. население"
+
+msgctxt "fragment"
+msgid " Tectonics"
+msgstr " Тектоника"
+
+msgctxt "fragment"
+msgid " Mag Field"
+msgstr " Магн. поле"
+
+msgctxt "fragment"
+msgid " GH Factor"
+msgstr " Фактор GH"
+
+msgctxt "fragment"
+msgid " Albedo"
+msgstr " Альбедо"
+
+msgctxt "fragment"
+msgid " Esc Velocity"
+msgstr " Втор. космич. скорость"
+
+msgctxt "fragment"
+msgid " Axial Tilt"
+msgstr " Наклон оси"
+
+msgctxt "fragment"
+msgid " Base Temp"
+msgstr " Базовая темп."
+
+msgctxt "fragment"
+msgid " Dust Level"
+msgstr " Уровень пыли"
+
+msgctxt "fragment"
+msgid "                       Last Save "
+msgstr "                       Последнее сохранение "
+
+msgctxt "fragment"
+msgid "Population created on "
+msgstr "Колония создана на "
+
+msgctxt "fragment"
+msgid " Are you sure you want to delete all waypoints in this system?"
+msgstr " Вы уверены, что хотите удалить все путевые точки в этой системе?"
+
+msgctxt "fragment"
+msgid "Game Saved at "
+msgstr "Игра сохранена в "
+
+msgctxt "fragment"
+msgid " local time"
+msgstr " по местному времени"
+
+msgctxt "fragment"
+msgid "Create Colony on "
+msgstr "Создать колонию на "
+
+msgctxt "fragment"
+msgid ")    Range 1000 km     TS "
+msgstr ")    Дальность 1000 км     TS "
+
+msgctxt "fragment"
+msgid " km/s     ROF "
+msgstr " км/с     ROF "
+
+msgctxt "fragment"
+msgid ")    Range "
+msgstr ")    Дальность "
+
+msgctxt "fragment"
+msgid "km     TS "
+msgstr "км     TS "
+
+msgctxt "fragment"
+msgid " km/s     Power "
+msgstr " км/с     Мощность "
+
+msgctxt "fragment"
+msgid " km/s     Accuracy Modifier "
+msgstr " км/с     Модификатор точности "
+
+msgctxt "fragment"
+msgid "     Accuracy Modifier "
+msgstr "     Модификатор точности "
+
+msgctxt "fragment"
+msgid " km/s     PW "
+msgstr " км/с     PW "
+
+msgctxt "fragment"
+msgid " km/s     AM "
+msgstr " км/с     AM "
+
+msgctxt "fragment"
+msgid ")    Power "
+msgstr ")    Мощность "
+
+msgctxt "fragment"
+msgid "    Fuel Use "
+msgstr "    Расход топлива "
+
+msgctxt "fragment"
+msgid "%    Signature "
+msgstr "%    Сигнатура "
+
+msgctxt "fragment"
+msgid "    Exp "
+msgstr "    Шанс взрыва "
+
+msgctxt "fragment"
+msgid " Survey Points Per Hour"
+msgstr " очков разведки в час"
+
+msgctxt "fragment"
+msgid ")     Sensitivity "
+msgstr ")     Чувствительность "
+
+msgctxt "fragment"
+msgid "     Detect 1000  "
+msgstr "     Обнаружение 1000  "
+
+msgctxt "fragment"
+msgid "     Detect 1000:  "
+msgstr "     Обнаружение 1000:  "
+
+msgctxt "fragment"
+msgid ")     Strength "
+msgstr ")     Мощность "
+
+msgctxt "fragment"
+msgid "     Recharge "
+msgstr "     Перезарядка "
+
+msgctxt "fragment"
+msgid " per second)"
+msgstr " в секунду)"
+
+msgctxt "fragment"
+msgid "     Max Ship Size "
+msgstr "     Макс. размер корабля "
+
+msgctxt "fragment"
+msgid " tons    Distance "
+msgstr " т    Расстояние "
+
+msgctxt "fragment"
+msgid "k km     Squadron Size "
+msgstr "тыс. км     Размер эскадрильи "
+
+msgctxt "fragment"
+msgid ")     Total Power Output "
+msgstr ")     Общая выходная мощность "
+
+msgctxt "fragment"
+msgid ")     Range "
+msgstr ")     Дальность "
+
+msgctxt "fragment"
+msgid " km   TS "
+msgstr " км   TS "
+
+msgctxt "fragment"
+msgid ")     Missile Size: "
+msgstr ")     Размер ракеты: "
+
+msgctxt "fragment"
+msgid "    Hangar Reload "
+msgstr "    Перезарядка в ангаре "
+
+msgctxt "fragment"
+msgid " minutes    MF Reload "
+msgstr " мин    Перезарядка MF "
+
+msgctxt "fragment"
+msgid ")     Decoy Size: "
+msgstr ")     Размер ложной цели: "
+
+msgctxt "fragment"
+msgid "     Range "
+msgstr "     Дальность "
+
+msgctxt "fragment"
+msgid "m km    RES "
+msgstr "млн км    RES "
+
+msgctxt "fragment"
+msgid "k km    RES "
+msgstr "тыс. км    RES "
+
+msgctxt "fragment"
+msgid " per sec)"
+msgstr " в сек)"
+
+msgctxt "fragment"
+msgid "k km     Sqn Size "
+msgstr "тыс. км     Разм. эскадр. "
+
+msgctxt "fragment"
+msgid ")     Size: "
+msgstr ")     Размер: "
+
+msgctxt "fragment"
+msgid " km    Tracking Speed "
+msgstr " км    Скорость слежения "
+
+msgctxt "fragment"
+msgid "   Range vs "
+msgstr "   Дальность против "
+
+msgctxt "fragment"
+msgid " ton object (or larger) "
+msgstr " т (и более) "
+
+msgctxt "fragment"
+msgid "Range vs 1000 ton object "
+msgstr "Дальность против объекта 1000 т "
+
+msgctxt "fragment"
+msgid "Range vs 250 ton object "
+msgstr "Дальность против объекта 250 т "
+
+msgctxt "fragment"
+msgid "Signature vs Passive Detection: "
+msgstr "Сигнатура для пассивного обнаружения: "
+
+msgctxt "fragment"
+msgid "    Fuel Use Per Hour "
+msgstr "    Расход топлива в час "
+
+msgctxt "fragment"
+msgid " litres    Fuel per EPH "
+msgstr " л    Топливо на EPH "
+
+msgctxt "fragment"
+msgid "    Explosion Chance "
+msgstr "    Шанс взрыва "
+
+msgctxt "fragment"
+msgid "Electronic Hardening "
+msgstr "Электронная защита "
+
+msgctxt "fragment"
+msgid "    Recharge Time "
+msgstr "    Время перезарядки "
+
+msgctxt "fragment"
+msgid " tons    Jump Radius "
+msgstr " т    Радиус прыжка "
+
+msgctxt "fragment"
+msgid "Max Ship Size vs Drive Size Ratio "
+msgstr "Отношение макс. размера корабля к размеру двигателя "
+
+msgctxt "fragment"
+msgid "Total Power Output "
+msgstr "Общая выходная мощность "
+
+msgctxt "fragment"
+msgid " shots every five seconds"
+msgstr " выстрелов каждые пять секунд"
+
+msgctxt "fragment"
+msgid "Tracking Speed "
+msgstr "Скорость слежения "
+
+msgctxt "fragment"
+msgid " tons   Crew "
+msgstr " т   Экипаж "
+
+msgctxt "fragment"
+msgid "Base Chance to hit "
+msgstr "Базовый шанс попадания "
+
+msgctxt "fragment"
+msgid "Materials Required: "
+msgstr "Требуемые материалы: "
+
+msgctxt "fragment"
+msgid " km/s    ECCM-"
+msgstr " км/с    ECCM-"
+
+msgctxt "fragment"
+msgid " secs"
+msgstr " с"
+
+msgctxt "fragment"
+msgid "Wreck of "
+msgstr "Обломки "
+
+msgctxt "template"
+msgid "The {0} bonus of {1} has increased to {2}"
+msgstr "{1}: бонус «{0}» вырос до {2}"
+
+msgctxt "fragment"
+msgid "Unassigned"
+msgstr "без назначения"
+
+msgctxt "fragment"
+msgid "inactive research facilities on "
+msgstr "простаивающих исследовательских центров: "

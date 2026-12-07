@@ -1,0 +1,2354 @@
+{
+  "version": 1,
+  "game_version": "3.3.1",
+  "context_queries": {
+    "@GameID": "SELECT GameID FROM FCT_Game ORDER BY LastViewed DESC LIMIT 1 -- Assumption: the game the player last opened is the current one. If the UI session can read the current game id from the running game, use that instead.",
+    "@RaceID": "SELECT RaceID FROM FCT_Race WHERE GameID = @GameID AND NPR = 0 ORDER BY RaceID LIMIT 1 -- Assumption: one player race per game (NPR = 0). With several player races, use the race selected in the game."
+  },
+  "notes": [
+    "Every db check is a SELECT that returns one number; pass_if compares that number.",
+    "The database changes only when the player saves the game, so db checks are evaluated after a save.",
+    "Assumption for the tracker: an achievement stays completed once it has passed. Some checks look at state that can disappear later (a running training task, wealth records that the game keeps for one year only).",
+    "Game time in FCT_Game.GameTime is in seconds from the start of the game. One year = 31,536,000.",
+    "Capital colony of the player: (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1). Capital system: the same query with SystemID.",
+    "Installation ids (DIM_PlanetaryInstallation): 5 Construction Factory, 7 Mine, 8 Research Facility, 12 Automated Mine, 14 Military Academy, 24 Mass Driver.",
+    "Commander types (FCT_Commander.CommanderType): 0 naval, 1 ground, 2 administrator, 3 scientist. CommandType 1 = commanding officer of a ship (CommandID = ShipID).",
+    "Civilian ships of shipping lines have the player's RaceID and ShippingLineID > 0; checks about the player's own ships use ShippingLineID = 0."
+  ],
+  "categories": [
+    {
+      "id": "basics",
+      "title": "Basics: Interface and Time",
+      "order": 1,
+      "description": "Find the main windows, move time forward, read events and save your game."
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "order": 2,
+      "description": "Keep your research facilities busy, use your scientists well and design your own components."
+    },
+    {
+      "id": "economy",
+      "title": "Economy and Industry",
+      "order": 3,
+      "description": "Build installations, mine minerals and keep your empire's money healthy."
+    },
+    {
+      "id": "ships",
+      "title": "Ship Design and Shipyards",
+      "order": 4,
+      "description": "Design ship classes, prepare shipyards and build, expand and refit."
+    },
+    {
+      "id": "survey",
+      "title": "Survey and Exploration",
+      "order": 5,
+      "description": "Find minerals and jump points, and travel to other star systems."
+    },
+    {
+      "id": "colonies",
+      "title": "Colonization and Logistics",
+      "order": 6,
+      "description": "Found colonies, move people and installations, mine other worlds, and keep fuel flowing."
+    },
+    {
+      "id": "fleet",
+      "title": "Fleet and Naval Operations",
+      "order": 7,
+      "description": "Give orders, organise fleets, and prepare your first warships."
+    },
+    {
+      "id": "ground",
+      "title": "Ground Forces",
+      "order": 8,
+      "description": "Design ground units, train formations and defend your colonies."
+    },
+    {
+      "id": "commanders",
+      "title": "Commanders",
+      "order": 9,
+      "description": "Put the right people in the right posts: governors, captains and admin commands."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "basics.open-economics",
+      "category": "basics",
+      "order": 10,
+      "title": "Home Office",
+      "goal": "Open the Economics window.",
+      "why": "Almost everything about your colonies is controlled from this window: research, construction, mining and shipyards.",
+      "how": [
+        "Click the first icon of the toolbar at the top of the main window (buildings), or press F2.",
+        "Look at the list of colonies on the left. You have one: your capital."
+      ],
+      "hint_targets": ["Economics"],
+      "requires": [],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "Economics"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial1/"],
+      "notes": ""
+    },
+    {
+      "id": "basics.colony-summary",
+      "category": "basics",
+      "order": 20,
+      "title": "Know Your Home",
+      "goal": "Look at the Summary tab of your capital.",
+      "why": "The summary shows your people, your workers and every installation you own. It is the first place to look when something seems wrong with a colony.",
+      "how": [
+        "In [[Economics]], select your capital in the list on the left.",
+        "Open [[Economics/tabSummary]] and read the three tables: population, installations and stockpiles."
+      ],
+      "hint_targets": ["Economics/tabSummary", "Economics/lstvPopSummary"],
+      "requires": ["basics.open-economics"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabSummary"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "basics.open-events",
+      "category": "basics",
+      "order": 30,
+      "title": "What Happened?",
+      "goal": "Open the Events window.",
+      "why": "Every important thing that happens in your empire is reported here. Reading events after each time step is the main habit of an Aurora player.",
+      "how": [
+        "Open [[Events]] from the toolbar of the main window, or press Ctrl+F2.",
+        "Read the list. At the start of a game it shows the technologies your empire already has."
+      ],
+      "hint_targets": ["Events", "Events/lstvEvents"],
+      "requires": [],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "Events"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "basics.first-increment",
+      "category": "basics",
+      "order": 40,
+      "title": "Time Flies",
+      "goal": "Advance game time for the first time.",
+      "why": "The game is paused until you press a time button. Nothing is built, researched or moved until time passes.",
+      "how": [
+        "On the main window, press 5 Days in the row of time buttons that starts with \"Select Increment\".",
+        "Open [[Events]] and read what happened."
+      ],
+      "hint_targets": ["TacticalMap/cmdIncrement", "Events"],
+      "requires": ["basics.open-events"],
+      "check": {
+        "type": "manual"
+      },
+      "verified": "Manual check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial1/"],
+      "notes": "Manual because the time buttons of the main window are not in the windows inventory. Change to a ui click check when they are added."
+    },
+    {
+      "id": "basics.first-save",
+      "category": "basics",
+      "order": 50,
+      "title": "Safety First",
+      "goal": "Save the game after time has passed.",
+      "why": "Aurora never saves by itself. If the game closes, everything since your last save is lost.",
+      "how": [
+        "Press the floppy disk icon on the toolbar of the main window (the 24th icon from the left).",
+        "Wait for the \"Game Saved\" event in [[Events]]."
+      ],
+      "hint_targets": ["Events"],
+      "requires": ["basics.first-increment"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Game WHERE GameID = @GameID AND GameTime > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first week",
+      "sources": ["newcomer-path.md", "https://aurora4x.com/t/aurora-v3-0-0-patch-notes-november-1st-2026/49"],
+      "notes": "The database file changes only when the game is saved, so a game time above zero in the database means the player saved after advancing time."
+    },
+    {
+      "id": "basics.first-year",
+      "category": "basics",
+      "order": 60,
+      "title": "One Year On",
+      "goal": "Play one full game year.",
+      "why": "After a year you have seen the rhythm of the game: research and construction finish, ships are built, surveys report.",
+      "how": [
+        "Advance time in steps of 5 days or 30 days.",
+        "After each step, read [[Events]] and fix anything that became idle.",
+        "Save when the year is complete."
+      ],
+      "hint_targets": ["Events"],
+      "requires": ["basics.first-save"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT GameTime FROM FCT_Game WHERE GameID = @GameID",
+        "pass_if": ">= 31536000"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "basics.tame-interrupts",
+      "category": "basics",
+      "order": 70,
+      "title": "My Rules",
+      "goal": "Change whether an event type stops time.",
+      "why": "An {{Interrupt}} stops time early so that you can react. Turning off interrupts you do not need makes long time steps smoother.",
+      "how": [
+        "In [[Events]], tick [[Events/chkShowInterrupts]] to see which event types interrupt.",
+        "Select an event of a type you do not need to react to.",
+        "Press [[Events/cmdInterrupt]]. Press it again to undo, or use [[Events/cmdResetDefault]]."
+      ],
+      "hint_targets": ["Events/chkShowInterrupts", "Events/cmdInterrupt"],
+      "requires": ["basics.first-year"],
+      "check": {
+        "type": "ui",
+        "event": "click",
+        "window": "Events",
+        "control": "cmdInterrupt"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["https://aurora4x.com/t/aurora-v3-0-0-patch-notes-november-1st-2026/49"],
+      "notes": "Never turn off interrupts for new contacts or hostile ships."
+    },
+    {
+      "id": "research.open-tab",
+      "category": "research",
+      "order": 10,
+      "title": "The Lab Floor",
+      "goal": "Open the Research tab.",
+      "why": "All research of your empire is started and watched here.",
+      "how": ["In [[Economics]], select your capital.", "Open [[Economics/tabResearch]]."],
+      "hint_targets": ["Economics/tabResearch"],
+      "requires": ["basics.open-economics"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabResearch"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "research.instant-points",
+      "category": "research",
+      "order": 20,
+      "title": "Head Start",
+      "goal": "Spend your instant research points, keeping fewer than 5,000.",
+      "why": "{{Instant Research Points}} give you technologies at once. A new empire needs survey sensors, better engines and faster industry before its first ships.",
+      "how": [
+        "On [[Economics/tabResearch]], select a technology in [[Economics/lstvTechnology]].",
+        "Press [[Economics/cmdInstant]]. The counter [[Economics/lblInstant]] goes down.",
+        "Start with Geological and Gravitational Survey Sensors, Jump Point Theory and the first levels of engines, construction, mining and research rate."
+      ],
+      "hint_targets": ["Economics/cmdInstant", "Economics/lblInstant", "Economics/lstvTechnology"],
+      "requires": ["research.open-tab"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT StartTechPoints FROM FCT_Race WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": "< 5000"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 160,000, not passed, as expected. Computer race 904 in the same copy: returns -950, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": "Assumes FCT_Race.StartTechPoints is the remaining counter of instant research points (160,000 at the start of the Example Game). In a game that starts without instant points this passes at once."
+    },
+    {
+      "id": "research.first-project",
+      "category": "research",
+      "order": 30,
+      "title": "Eureka in Progress",
+      "goal": "Start a research project.",
+      "why": "Research facilities produce nothing until they have a project and a scientist.",
+      "how": [
+        "On [[Economics/tabResearch]], select a technology.",
+        "Select a scientist in [[Economics/lstvScientists]]. Keep [[Economics/chkMatchOnly]] ticked to see scientists of the right field.",
+        "Enter the number of facilities in [[Economics/label18]] and press [[Economics/cmdCreateResearch]]."
+      ],
+      "hint_targets": [
+        "Economics/lstvScientists",
+        "Economics/chkMatchOnly",
+        "Economics/label18",
+        "Economics/cmdCreateResearch"
+      ],
+      "requires": ["research.open-tab"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ResearchProject WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "research.no-idle-labs",
+      "category": "research",
+      "order": 40,
+      "title": "Full Employment",
+      "goal": "Assign every research facility on your capital to a project.",
+      "why": "An idle {{Research Facility}} wastes the work of a million people. Full use of your facilities is the fastest way to better technology.",
+      "how": [
+        "On [[Economics/tabResearch]], look at [[Economics/label15]]: it shows how many facilities are free.",
+        "Start more projects, or give running projects more facilities, until no facility is free.",
+        "Each scientist can lead only up to their \"Max Labs\" facilities."
+      ],
+      "hint_targets": ["Economics/label15", "Economics/lstvResearchProjects", "Economics/cmdCreateResearch"],
+      "requires": ["research.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT CASE WHEN COALESCE((SELECT SUM(Amount) FROM FCT_PopulationInstallations WHERE GameID = @GameID AND PopID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND PlanetaryInstallationID = 8), 0) > 0 AND COALESCE((SELECT SUM(Facilities) FROM FCT_ResearchProject WHERE GameID = @GameID AND RaceID = @RaceID AND PopulationID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1)), 0) >= COALESCE((SELECT SUM(Amount) FROM FCT_PopulationInstallations WHERE GameID = @GameID AND PopID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND PlanetaryInstallationID = 8), 0) THEN 1 ELSE 0 END",
+        "pass_if": "= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "research.queue",
+      "category": "research",
+      "order": 50,
+      "title": "Thinking Ahead",
+      "goal": "Queue a technology behind a running project.",
+      "why": "When a project finishes, its scientist and facilities move to the next technology in the queue. Nothing stands idle between two events.",
+      "how": [
+        "On [[Economics/tabResearch]], select a running project in [[Economics/lstvResearchProjects]].",
+        "Select the next technology in [[Economics/lstvTechnology]].",
+        "Press [[Economics/cmdAddToQueue]]."
+      ],
+      "hint_targets": ["Economics/lstvResearchProjects", "Economics/cmdAddToQueue"],
+      "requires": ["research.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ResearchQueue q JOIN FCT_Population p ON p.PopulationID = q.PopulationID WHERE q.GameID = @GameID AND p.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "research.first-component",
+      "category": "research",
+      "order": 60,
+      "title": "Made to Order",
+      "goal": "Design your own component and research it.",
+      "why": "Engines, sensors, weapons and jump drives must be designed before ships can use them. A new technology does nothing until you design a component with it.",
+      "how": [
+        "Open [[CreateProject]] and choose the component type, for example an engine.",
+        "Set the options, read the result, and press [[CreateProject/cmdCreate]].",
+        "Research the new project on [[Economics/tabResearch]], or finish it with [[Economics/cmdInstant]]."
+      ],
+      "hint_targets": ["CreateProject", "CreateProject/cmdCreate", "Economics/cmdInstant"],
+      "requires": ["research.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_TechSystem t JOIN FCT_RaceTech rt ON rt.TechID = t.TechSystemID AND rt.GameID = @GameID AND rt.RaceID = @RaceID WHERE t.GameID = @GameID AND t.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 93, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "day zero",
+      "sources": [
+        "newcomer-path.md",
+        "https://aurora4x.com/t/babbys-first-warship-a-walkthrough-of-military-ship-design-for-new-players/1310"
+      ],
+      "notes": "Counts technologies designed by the player race and already known to it. Missile and ground unit designs count too."
+    },
+    {
+      "id": "research.rate-up",
+      "category": "research",
+      "order": 70,
+      "title": "Faster Thinking",
+      "goal": "Research the first Research Rate technology.",
+      "why": "Research Rate makes every research facility produce more. It pays back on every future project.",
+      "how": [
+        "On [[Economics/tabResearch]], choose the Construction / Production field.",
+        "Start the Research Rate technology with a scientist of that field."
+      ],
+      "hint_targets": ["Economics/tabResearch", "Economics/lstvTechnology"],
+      "requires": ["research.no-idle-labs"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceTech rt JOIN FCT_TechSystem t ON t.TechSystemID = rt.TechID WHERE rt.GameID = @GameID AND rt.RaceID = @RaceID AND t.Name LIKE 'Research Rate %'",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-1"],
+      "notes": ""
+    },
+    {
+      "id": "research.five-fields",
+      "category": "research",
+      "order": 80,
+      "title": "Broad Mind",
+      "goal": "Run research projects in five different fields at the same time.",
+      "why": "Each {{Research Field}} needs its own scientists. Spreading research keeps all your best scientists working in their own field.",
+      "how": [
+        "On [[Economics/tabResearch]], switch between research fields.",
+        "For each field, pick a scientist of that field and start a project.",
+        "Use [[Economics/rdoAllProjects]] to see all projects of the empire."
+      ],
+      "hint_targets": ["Economics/tabResearch", "Economics/lstvScientists", "Economics/rdoAllProjects"],
+      "requires": ["research.no-idle-labs"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(DISTINCT tt.FieldID) FROM FCT_ResearchProject rp JOIN FCT_TechSystem t ON t.TechSystemID = rp.TechID JOIN DIM_TechType tt ON tt.TechTypeID = t.TechTypeID WHERE rp.GameID = @GameID AND rp.RaceID = @RaceID",
+        "pass_if": ">= 5"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "first year",
+      "sources": ["https://7w1.github.io/posts/tutorial2/"],
+      "notes": "Projects for player-designed components may be counted in a separate component field."
+    },
+    {
+      "id": "research.sixty-labs",
+      "category": "research",
+      "order": 90,
+      "title": "Science City",
+      "goal": "Own 60 research facilities.",
+      "why": "More facilities mean more research every year. Each one needs a million workers, so grow your population too.",
+      "how": [
+        "On [[Economics/tabIndustry]], select Research Facility in [[Economics/lstPI]].",
+        "Check {{Duranium}} and {{Mercassium}} in [[Economics/lstvMinerals]].",
+        "Set an amount and a percentage and press [[Economics/cmdCreate]]."
+      ],
+      "hint_targets": ["Economics/lstPI", "Economics/lstvMinerals", "Economics/cmdCreate"],
+      "requires": ["research.rate-up", "economy.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(pi.Amount), 0) FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND pi.PlanetaryInstallationID = 8",
+        "pass_if": ">= 60"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 40, not passed, as expected. Computer race 904 in the same copy: returns 44, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 3-6",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-1"],
+      "notes": "The Example Game starts with 40."
+    },
+    {
+      "id": "economy.open-industry",
+      "category": "economy",
+      "order": 10,
+      "title": "The Factory Floor",
+      "goal": "Open the Industry tab.",
+      "why": "Your construction factories produce build points every year. This tab decides what they build.",
+      "how": [
+        "In [[Economics]], select your capital.",
+        "Open [[Economics/tabIndustry]] and look at the construction capacity at the top."
+      ],
+      "hint_targets": ["Economics/tabIndustry"],
+      "requires": ["basics.open-economics"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabIndustry"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "economy.first-project",
+      "category": "economy",
+      "order": 20,
+      "title": "Break Ground",
+      "goal": "Start a construction project.",
+      "why": "A {{Construction Factory}} without a project does nothing. Every installation you will ever need starts here.",
+      "how": [
+        "On [[Economics/tabIndustry]], select an item in [[Economics/lstPI]], for example Mine.",
+        "Enter the amount in [[Economics/label3]] and the share of capacity in [[Economics/label5]].",
+        "Press [[Economics/cmdCreate]]."
+      ],
+      "hint_targets": ["Economics/lstPI", "Economics/label3", "Economics/label5", "Economics/cmdCreate"],
+      "requires": ["economy.open-industry"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_IndustrialProjects WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "economy.full-queue",
+      "category": "economy",
+      "order": 30,
+      "title": "No Idle Hands",
+      "goal": "On your capital, run at least three construction projects that use 100 percent of factory capacity together.",
+      "why": "Projects run at the same time, each with its share of capacity. If the shares add up to less than 100, part of your industry is idle.",
+      "how": [
+        "On [[Economics/tabIndustry]], look at the percentages in [[Economics/lstvConstruction]].",
+        "Add projects, or select one and change its share with [[Economics/cmdModify]], until the total is 100."
+      ],
+      "hint_targets": ["Economics/lstvConstruction", "Economics/cmdModify", "Economics/cmdCreate"],
+      "requires": ["economy.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT CASE WHEN COUNT(*) >= 3 AND COALESCE(SUM(Percentage), 0) >= 100 THEN 1 ELSE 0 END FROM FCT_IndustrialProjects WHERE GameID = @GameID AND RaceID = @RaceID AND PopulationID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND Pause = 0 AND Queue = 0",
+        "pass_if": "= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": "Paused and queued projects are not counted."
+    },
+    {
+      "id": "economy.read-mining",
+      "category": "economy",
+      "order": 40,
+      "title": "Count Your Rocks",
+      "goal": "Open the Mining tab of your capital.",
+      "why": "This tab shows how long each mineral will last. Some minerals on Earth run out in about ten years, so you need to plan early.",
+      "how": [
+        "In [[Economics]], select your capital and open [[Economics/tabMining]].",
+        "Read the Depletion column of [[Economics/lstvMining]]. Find the mineral that runs out first."
+      ],
+      "hint_targets": ["Economics/tabMining", "Economics/lstvMining"],
+      "requires": ["basics.open-economics"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabMining"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://www.aurora4x.net/wiki/index.php/Minerals"],
+      "notes": ""
+    },
+    {
+      "id": "economy.more-mines",
+      "category": "economy",
+      "order": 50,
+      "title": "Digging In",
+      "goal": "Own 1,000 mines and automated mines together.",
+      "why": "Every ship, installation and research facility costs minerals. More mines mean more of everything.",
+      "how": [
+        "On [[Economics/tabIndustry]], queue Mines for colonies with people and Automated Mines for colonies without people.",
+        "Check {{Corundium}}: mines are made from it."
+      ],
+      "hint_targets": ["Economics/lstPI", "Economics/lstvMinerals", "Economics/cmdCreate"],
+      "requires": ["economy.first-project", "economy.read-mining"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(pi.Amount), 0) FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND pi.PlanetaryInstallationID IN (7, 12)",
+        "pass_if": ">= 1000"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 960, not passed, as expected. Computer race 904 in the same copy: returns 1,066, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 1-3",
+      "sources": ["newcomer-path.md", "https://www.aurora4x.net/wiki/index.php/Minerals"],
+      "notes": "The Example Game starts with 960."
+    },
+    {
+      "id": "economy.more-factories",
+      "category": "economy",
+      "order": 60,
+      "title": "Industrial Base",
+      "goal": "Own 1,000 construction factories.",
+      "why": "Factories build everything else. More factories make every later project faster.",
+      "how": [
+        "On [[Economics/tabIndustry]], queue Construction Factories.",
+        "Check {{Duranium}} and {{Neutronium}}: factories are made from them."
+      ],
+      "hint_targets": ["Economics/lstPI", "Economics/lstvMinerals", "Economics/cmdCreate"],
+      "requires": ["economy.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(pi.Amount), 0) FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND pi.PlanetaryInstallationID = 5",
+        "pass_if": ">= 1000"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 800, not passed, as expected. Computer race 904 in the same copy: returns 888, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 2-5",
+      "sources": ["newcomer-path.md"],
+      "notes": "The Example Game starts with 800."
+    },
+    {
+      "id": "economy.production-tech",
+      "category": "economy",
+      "order": 70,
+      "title": "Better Tools",
+      "goal": "Research the first Construction Rate and the first Mining Production technology.",
+      "why": "These two technologies make every factory and every mine produce more, now and forever.",
+      "how": [
+        "On [[Economics/tabResearch]], choose the Construction / Production field.",
+        "Research Construction Rate and Mining Production, or buy them with [[Economics/cmdInstant]] on day zero."
+      ],
+      "hint_targets": ["Economics/tabResearch", "Economics/cmdInstant"],
+      "requires": ["research.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT CASE WHEN EXISTS (SELECT 1 FROM FCT_RaceTech rt JOIN FCT_TechSystem t ON t.TechSystemID = rt.TechID WHERE rt.GameID = @GameID AND rt.RaceID = @RaceID AND t.Name LIKE 'Construction Rate %') AND EXISTS (SELECT 1 FROM FCT_RaceTech rt JOIN FCT_TechSystem t ON t.TechSystemID = rt.TechID WHERE rt.GameID = @GameID AND rt.RaceID = @RaceID AND t.Name LIKE 'Mining Production %') THEN 1 ELSE 0 END",
+        "pass_if": "= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-1"],
+      "notes": ""
+    },
+    {
+      "id": "economy.wealth-check",
+      "category": "economy",
+      "order": 80,
+      "title": "Follow the Money",
+      "goal": "Open the Wealth tab.",
+      "why": "Construction, research and shipbuilding all cost {{Wealth}}. If you spend more than you earn for long, your economy slows down.",
+      "how": [
+        "In [[Economics]], open [[Economics/tabWealth]].",
+        "Compare [[Economics/lstvIncome]] with [[Economics/lstvExpenditure]]."
+      ],
+      "hint_targets": ["Economics/tabWealth", "Economics/lstvIncome", "Economics/lstvExpenditure"],
+      "requires": ["basics.first-year"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabWealth"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "economy.in-the-black",
+      "category": "economy",
+      "order": 90,
+      "title": "In the Black",
+      "goal": "After five game years, have more wealth than at the start.",
+      "why": "A growing treasury means your economy can afford its plans. If wealth falls, build Financial Centres or spend less.",
+      "how": [
+        "Check [[Economics/tabWealth]] once a year.",
+        "If the balance falls, queue Financial Centres on [[Economics/tabIndustry]] or slow down expensive projects."
+      ],
+      "hint_targets": ["Economics/tabWealth", "Economics/lstvWealthHistory"],
+      "requires": ["economy.wealth-check"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT CASE WHEN r.WealthPoints > r.StartingWealth AND g.GameTime >= 157680000 THEN 1 ELSE 0 END FROM FCT_Race r JOIN FCT_Game g ON g.GameID = r.GameID WHERE r.GameID = @GameID AND r.RaceID = @RaceID",
+        "pass_if": "= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "year 5",
+      "sources": ["newcomer-path.md"],
+      "notes": "Five years = 157,680,000 seconds of game time."
+    },
+    {
+      "id": "economy.empire-mining",
+      "category": "economy",
+      "order": 100,
+      "title": "The Big Picture",
+      "goal": "Open the Empire Mining tab once you have a mining colony.",
+      "why": "With several colonies, the mining of one colony no longer tells the whole story. This tab shows every mineral for the whole empire.",
+      "how": [
+        "In [[Economics]], open [[Economics/tabEmpireMining]].",
+        "Read the Change column of [[Economics/lstvEmpireStockpiles]]: which mineral is falling?"
+      ],
+      "hint_targets": ["Economics/tabEmpireMining", "Economics/lstvEmpireStockpiles"],
+      "requires": ["colonies.mining-colony"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "Economics",
+        "tab": "tabEmpireMining"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "years 2-5",
+      "sources": ["newcomer-path.md", "https://www.aurora4x.net/wiki/index.php/Minerals"],
+      "notes": ""
+    },
+    {
+      "id": "ships.open-design",
+      "category": "ships",
+      "order": 10,
+      "title": "The Drawing Board",
+      "goal": "Open the Class Design window.",
+      "why": "Every ship belongs to a class, and every class is designed here.",
+      "how": [
+        "Open [[ClassDesign]] from the toolbar of the main window, or press F5.",
+        "Look at the component tree in the middle and the class summary on the right."
+      ],
+      "hint_targets": ["ClassDesign"],
+      "requires": [],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "ClassDesign"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial4/"],
+      "notes": ""
+    },
+    {
+      "id": "ships.first-class",
+      "category": "ships",
+      "order": 20,
+      "title": "First Blueprint",
+      "goal": "Create a ship class.",
+      "why": "The Example Game starts with no ship designs at all. You need classes before any ship can be built.",
+      "how": [
+        "In [[ClassDesign]], press [[ClassDesign/cmdNew]].",
+        "Keep [[ClassDesign/rdoRace]] selected and double-click components to add them.",
+        "Read the warnings at the end of the class summary."
+      ],
+      "hint_targets": ["ClassDesign/cmdNew", "ClassDesign/rdoRace"],
+      "requires": ["ships.open-design"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ShipClass WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 23, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial4/"],
+      "notes": ""
+    },
+    {
+      "id": "ships.survey-class",
+      "category": "ships",
+      "order": 30,
+      "title": "Eyes and Ears",
+      "goal": "Design a class with geological survey sensors.",
+      "why": "Survey ships find the minerals your empire will need. Without them you do not know where to mine.",
+      "how": [
+        "In [[ClassDesign]], create a class and add Geological Survey Sensors, engines, fuel and {{Engineering Spaces}}.",
+        "Set [[ClassDesign/label6]] (Deployment Time) to 36 months or more.",
+        "Keep the Maint Life in the summary longer than the deployment time."
+      ],
+      "hint_targets": ["ClassDesign/cmdNew", "ClassDesign/label6"],
+      "requires": ["ships.first-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ShipClass WHERE GameID = @GameID AND RaceID = @RaceID AND GeoSurvey > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 1, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "day zero",
+      "sources": [
+        "newcomer-path.md",
+        "https://7w1.github.io/posts/tutorial4/",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-2"
+      ],
+      "notes": "Survey sensors are military components, so this class needs a naval shipyard."
+    },
+    {
+      "id": "ships.freighter-class",
+      "category": "ships",
+      "order": 40,
+      "title": "Heavy Lifter",
+      "goal": "Design a commercial freighter with at least one standard cargo hold and a cargo shuttle bay.",
+      "why": "Freighters carry installations and minerals between colonies. One standard cargo hold carries one factory or one mine.",
+      "how": [
+        "Design a {{Commercial Engine}} in [[CreateProject]]: size 25 or more and power modifier 0.5 or less.",
+        "In [[ClassDesign]], add a standard cargo hold, a {{Cargo Shuttle Bay}}, the commercial engines and fuel.",
+        "Check that the summary calls the class commercial."
+      ],
+      "hint_targets": ["ClassDesign/cmdNew", "CreateProject"],
+      "requires": ["ships.first-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ShipClass WHERE GameID = @GameID AND RaceID = @RaceID AND Commercial = 1 AND CargoCapacity >= 25000 AND CargoShuttleStrength > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 1, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "day zero",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-2",
+        "https://aurora4x.com/t/the-trial-lessons-learned/1038"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ships.colony-class",
+      "category": "ships",
+      "order": 50,
+      "title": "Ark",
+      "goal": "Design a colony ship with cryogenic transport and a cargo shuttle bay.",
+      "why": "Colony ships move people to new colonies. Without a shuttle bay they cannot unload at a colony that has no spaceport.",
+      "how": [
+        "In [[ClassDesign]], create a class with {{Cryogenic Transport}} modules, a {{Cargo Shuttle Bay}}, commercial engines and fuel.",
+        "One Cryogenic Transport module carries 10,000 colonists."
+      ],
+      "hint_targets": ["ClassDesign/cmdNew", "ClassDesign/cmdCopy"],
+      "requires": ["ships.first-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ShipClass WHERE GameID = @GameID AND RaceID = @RaceID AND ColonistCapacity > 0 AND CargoShuttleStrength > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 1, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-2"],
+      "notes": ""
+    },
+    {
+      "id": "ships.instant-build",
+      "category": "ships",
+      "order": 60,
+      "title": "Ready-Made Fleet",
+      "goal": "Own your first ship.",
+      "why": "In a new game, {{Instant Build Points}} let you place finished ships in orbit at once, so you do not wait years for the first survey ships.",
+      "how": [
+        "In [[ClassDesign]], select a class and open [[ClassDesign/tabPage4]].",
+        "Enter the number of ships in [[ClassDesign/label3]] and choose the fleet.",
+        "Press [[ClassDesign/cmdInstantBuild]]."
+      ],
+      "hint_targets": ["ClassDesign/tabPage4", "ClassDesign/label3", "ClassDesign/cmdInstantBuild"],
+      "requires": ["ships.first-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship WHERE GameID = @GameID AND RaceID = @RaceID AND ShippingLineID = 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 136, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": "Any way of getting a ship counts."
+    },
+    {
+      "id": "ships.retool",
+      "category": "ships",
+      "order": 70,
+      "title": "Tooling Up",
+      "goal": "Assign a class to a shipyard.",
+      "why": "A {{Shipyard}} can build only the class it is tooled for. In the Example Game no shipyard has a class yet.",
+      "how": [
+        "In [[Economics]], open [[Economics/tabShipyards]] and select a shipyard large enough for the class.",
+        "Choose the retool activity and the class, and press [[Economics/cmdSetActivity]].",
+        "Military classes need a naval shipyard; commercial classes can use a commercial one."
+      ],
+      "hint_targets": ["Economics/tabShipyards", "Economics/lstvShipyards", "Economics/cmdSetActivity"],
+      "requires": ["ships.first-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Shipyard WHERE GameID = @GameID AND RaceID = @RaceID AND (BuildClassID > 0 OR RetoolClassID > 0)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 6, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": ""
+    },
+    {
+      "id": "ships.first-task",
+      "category": "ships",
+      "order": 80,
+      "title": "Keel Laid",
+      "goal": "Start building a ship in a shipyard.",
+      "why": "After the instant points are gone, shipyards are the only way to get large ships.",
+      "how": [
+        "On [[Economics/tabShipyards]], select a shipyard that is tooled for a class.",
+        "Choose the task type, the class in [[Economics/lblEligible]] and the fleet in [[Economics/lblFleet]].",
+        "Press [[Economics/cmdAddShipyardTask]]. The task appears on [[Economics/tabSYTasks]]."
+      ],
+      "hint_targets": [
+        "Economics/lblEligible",
+        "Economics/lblFleet",
+        "Economics/cmdAddShipyardTask",
+        "Economics/tabSYTasks"
+      ],
+      "requires": ["ships.retool"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_ShipyardTask WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": "Passes while a task is running; the tracker keeps it as completed afterwards."
+    },
+    {
+      "id": "ships.expand-yard",
+      "category": "ships",
+      "order": 90,
+      "title": "Bigger Docks",
+      "goal": "Start a continual capacity upgrade on a shipyard.",
+      "why": "Larger ships need larger shipyards. A continual upgrade grows the shipyard step by step up to the target you set.",
+      "how": [
+        "On [[Economics/tabShipyards]], select a shipyard.",
+        "Choose the continual capacity upgrade activity and enter the target in [[Economics/lblCT]].",
+        "Press [[Economics/cmdSetActivity]]."
+      ],
+      "hint_targets": ["Economics/lblCT", "Economics/cmdSetActivity"],
+      "requires": ["ships.first-task"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Shipyard WHERE GameID = @GameID AND RaceID = @RaceID AND CapacityTarget > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "first year",
+      "sources": ["https://7w1.github.io/posts/tutorial2/"],
+      "notes": "Assumes FCT_Shipyard.CapacityTarget is set by the continual capacity upgrade. Positive case not seen in the database copy."
+    },
+    {
+      "id": "ships.ten-ships",
+      "category": "ships",
+      "order": 100,
+      "title": "A Proper Navy",
+      "goal": "Own ten ships of your own.",
+      "why": "Ten ships means several jobs running at once: survey, transport and fuel.",
+      "how": [
+        "Keep your shipyards busy on [[Economics/tabShipyards]].",
+        "Since version 3.0, enter a number next to [[Economics/cmdAddShipyardTask]] to repeat a task."
+      ],
+      "hint_targets": ["Economics/cmdAddShipyardTask", "Economics/tabSYTasks"],
+      "requires": ["ships.first-task"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship WHERE GameID = @GameID AND RaceID = @RaceID AND ShippingLineID = 0",
+        "pass_if": ">= 10"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 136, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 1-3",
+      "sources": ["newcomer-path.md"],
+      "notes": "Civilian shipping line ships are not counted."
+    },
+    {
+      "id": "ships.refit",
+      "category": "ships",
+      "order": 110,
+      "title": "Good as New",
+      "goal": "Refit a ship to a newer class.",
+      "why": "A {{Refit}} upgrades an existing ship. It is much cheaper than a new ship when the two designs are similar.",
+      "how": [
+        "In [[ClassDesign]], copy the old class with [[ClassDesign/cmdCopy]] and replace the old components.",
+        "On [[Economics/tabShipyards]], choose the Refit task type, the ship and the new class, and check [[Economics/cmdRefitDetails]].",
+        "Press [[Economics/cmdAddShipyardTask]] with the ship in orbit of the shipyard."
+      ],
+      "hint_targets": ["ClassDesign/cmdCopy", "Economics/cmdRefitDetails", "Economics/cmdAddShipyardTask"],
+      "requires": ["ships.ten-ships"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_WealthData WHERE GameID = @GameID AND RaceID = @RaceID AND UseID = 50 AND Amount <> 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 5-15",
+      "sources": ["newcomer-path.md"],
+      "notes": "Uses the wealth record \"Ship Refits\" (DIM_WealthUse 50). The game keeps wealth records for one year, so the tracker must keep the achievement once passed. Positive case not seen in the database copy."
+    },
+    {
+      "id": "survey.standing-orders",
+      "category": "survey",
+      "order": 10,
+      "title": "Autopilot",
+      "goal": "Give a fleet a standing order.",
+      "why": "{{Standing Orders}} let survey ships work for years without your attention. They choose the next target by themselves.",
+      "how": [
+        "In [[FleetWindow]], select the fleet of a survey ship.",
+        "Open [[FleetWindow/tabStandingOrders]], select a survey order such as \"SV: Five System Bodies\" and add it.",
+        "Put each survey ship in its own fleet, so that they do not survey the same targets."
+      ],
+      "hint_targets": ["FleetWindow", "FleetWindow/tabStandingOrders"],
+      "requires": ["ships.survey-class", "ships.instant-build"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_FleetStandingOrder so JOIN FCT_Fleet f ON f.FleetID = so.FleetID WHERE so.GameID = @GameID AND f.RaceID = @RaceID AND so.StandingOrderID > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 22, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "day zero",
+      "sources": [
+        "newcomer-path.md",
+        "https://aurora4x.com/t/aurora-v2-6-0-patch-notes-september-6th-2025/23",
+        "https://aurora4x.com/t/1218"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "survey.first-body",
+      "category": "survey",
+      "order": 20,
+      "title": "First Samples",
+      "goal": "Complete a geological survey of a body other than your homeworld.",
+      "why": "A {{Geological Survey}} reveals the minerals of a body. Until then you do not know what is there.",
+      "how": [
+        "Let a geological survey ship work with its standing order, or give it a \"Geological Survey\" order on [[FleetWindow/tabOrders]].",
+        "Advance time until [[Events]] reports a completed survey."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "Events"],
+      "requires": ["survey.standing-orders"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_SystemBodySurveys WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 2"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 1, not passed, as expected. Computer race 904 in the same copy: returns 1, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-3"],
+      "notes": "The homeworld counts as surveyed at the start."
+    },
+    {
+      "id": "survey.read-minerals",
+      "category": "survey",
+      "order": 30,
+      "title": "Prospector",
+      "goal": "Look at the minerals of a surveyed body on the main window.",
+      "why": "Amount and {{Accessibility}} decide whether a deposit is worth a mine. High accessibility matters as much as a large amount.",
+      "how": [
+        "On the main map, click a body that your ships have surveyed.",
+        "Open [[TacticalMap/tabMinerals]] and read amount and accessibility of each mineral.",
+        "[[TacticalMap/tabMineralText]] compares all surveyed bodies of the system."
+      ],
+      "hint_targets": ["TacticalMap/tabMinerals", "TacticalMap/tabMineralText"],
+      "requires": ["survey.first-body"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "TacticalMap",
+        "tab": "tabMinerals"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial5/"],
+      "notes": ""
+    },
+    {
+      "id": "survey.system-view",
+      "category": "survey",
+      "order": 40,
+      "title": "The Catalogue",
+      "goal": "Open the System View window.",
+      "why": "System View lists every body of a system with its environment and minerals. It is the best place to choose colonies and mining sites.",
+      "how": [
+        "Open [[SystemView]] from the toolbar, or press F9.",
+        "Tick [[SystemView/chkMinDep]] to add mineral deposits to the table."
+      ],
+      "hint_targets": ["SystemView", "SystemView/chkMinDep"],
+      "requires": ["survey.first-body"],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "SystemView"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "survey.inner-system",
+      "category": "survey",
+      "order": 50,
+      "title": "Inner System Charted",
+      "goal": "Complete geological surveys of 30 bodies.",
+      "why": "The more bodies you survey, the better your choice of mining colonies. Moons and asteroids often have richer deposits than planets.",
+      "how": [
+        "Keep your geological survey ships working with standing orders.",
+        "Add a conditional order to refuel when fuel is low, so that they come home in time."
+      ],
+      "hint_targets": ["FleetWindow/tabStandingOrders"],
+      "requires": ["survey.first-body"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_SystemBodySurveys WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 30"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 1, not passed, as expected. Computer race 904 in the same copy: returns 1, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-3"],
+      "notes": ""
+    },
+    {
+      "id": "survey.grav-sol",
+      "category": "survey",
+      "order": 60,
+      "title": "Doors Found",
+      "goal": "Complete the gravitational survey of your home system.",
+      "why": "A {{Gravitational Survey}} finds the {{Jump Point}}s of a system. They are the only way to other stars.",
+      "how": [
+        "Build a ship with Gravitational Survey Sensors.",
+        "Give it a standing order such as \"MV: Gravsurvey System\" in [[FleetWindow/tabStandingOrders]].",
+        "Tick [[TacticalMap/chkSL]] on the main window to watch the {{Survey Location}}s being visited."
+      ],
+      "hint_targets": ["FleetWindow/tabStandingOrders", "TacticalMap/chkSL", "TacticalMap/chkWP"],
+      "requires": ["ships.instant-build"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceSysSurvey WHERE GameID = @GameID AND RaceID = @RaceID AND SystemID = (SELECT SystemID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND SurveyDone = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-2",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-5"],
+      "notes": "Assumes FCT_RaceSysSurvey.SurveyDone marks a completed gravitational survey. Positive case not seen in the database copy."
+    },
+    {
+      "id": "survey.all-sol",
+      "category": "survey",
+      "order": 70,
+      "title": "Home Fully Mapped",
+      "goal": "Complete the geological survey of your home system.",
+      "why": "When every body of the home system is surveyed, you know all the minerals you can reach without jump travel.",
+      "how": [
+        "Keep geological survey ships working until they report that there are no more targets.",
+        "Then remove their survey standing orders, or they will interrupt you on every time step."
+      ],
+      "hint_targets": ["FleetWindow/tabStandingOrders", "FleetWindow/chkIgnoreSO"],
+      "requires": ["survey.inner-system"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceSysSurvey WHERE GameID = @GameID AND RaceID = @RaceID AND SystemID = (SELECT SystemID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND GeoSurveyDefaultDone = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 2-5",
+      "sources": ["newcomer-path.md"],
+      "notes": "Assumes FCT_RaceSysSurvey.GeoSurveyDefaultDone marks a completed geological survey. Positive case not seen in the database copy."
+    },
+    {
+      "id": "survey.jump-theory",
+      "category": "survey",
+      "order": 80,
+      "title": "The Theory of Doors",
+      "goal": "Research Jump Point Theory.",
+      "why": "Jump Point Theory opens the technologies of jump drives and jump point stabilisation.",
+      "how": [
+        "On [[Economics/tabResearch]], choose the Power and Propulsion field.",
+        "Research Jump Point Theory, or buy it with [[Economics/cmdInstant]] on day zero."
+      ],
+      "hint_targets": ["Economics/tabResearch", "Economics/cmdInstant"],
+      "requires": ["research.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceTech rt JOIN FCT_TechSystem t ON t.TechSystemID = rt.TechID WHERE rt.GameID = @GameID AND rt.RaceID = @RaceID AND t.Name = 'Jump Point Theory'",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 1, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "survey.first-jump",
+      "category": "survey",
+      "order": 90,
+      "title": "One Small Step",
+      "goal": "Explore a second star system.",
+      "why": "Other systems have new minerals, new worlds and, perhaps, other races.",
+      "how": [
+        "Design a {{Jump Drive}} in [[CreateProject]] for your survey ship, research it, and refit or build a jump-capable explorer.",
+        "Save the game. Then order the explorer to a jump point and add \"Standard Transit\" in [[FleetWindow/tabOrders]].",
+        "Look at the new system in [[GalacticMap]] before going further."
+      ],
+      "hint_targets": ["CreateProject", "FleetWindow/tabOrders", "GalacticMap"],
+      "requires": ["survey.grav-sol", "survey.jump-theory"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceSysSurvey WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 2"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 1, not passed, as expected. Computer race 904 in the same copy: returns 1, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 3-8",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-5"],
+      "notes": "Be careful: never send your only explorer through an unknown jump point."
+    },
+    {
+      "id": "survey.galactic-map",
+      "category": "survey",
+      "order": 100,
+      "title": "Star Charts",
+      "goal": "Open the Galactic Map after reaching a second system.",
+      "why": "The Galactic Map shows how systems connect. It becomes your strategic map for exploration and transport.",
+      "how": [
+        "Open [[GalacticMap]] from the toolbar, or press F11.",
+        "Drag the systems into a layout that is easy to read."
+      ],
+      "hint_targets": ["GalacticMap", "GalacticMap/tabOverview"],
+      "requires": ["survey.first-jump"],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "GalacticMap"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "years 3-8",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "survey.five-systems",
+      "category": "survey",
+      "order": 110,
+      "title": "Pathfinder",
+      "goal": "Explore five star systems.",
+      "why": "A wider map means more choice: the best worlds and the richest deposits are rarely next door.",
+      "how": [
+        "On [[GalacticMap]], tick [[GalacticMap/chkUnexJP]] to see jump points nobody has passed yet.",
+        "Send explorers through them one at a time, and save before each first jump."
+      ],
+      "hint_targets": ["GalacticMap/chkUnexJP", "FleetWindow/tabOrders"],
+      "requires": ["survey.first-jump"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceSysSurvey WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 5"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 1, not passed, as expected. Computer race 904 in the same copy: returns 1, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 5-12",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "survey.second-system-geo",
+      "category": "survey",
+      "order": 120,
+      "title": "Thorough",
+      "goal": "Complete both the geological and the gravitational survey of a system that is not your home.",
+      "why": "A fully surveyed system shows all its minerals and all its exits. Only then can you plan colonies and routes there.",
+      "how": [
+        "Send a geological and a gravitational survey ship into the system.",
+        "Give them their survey standing orders and a conditional refuel order.",
+        "Check the survey status in [[SystemView]] ([[SystemView/label13]] and [[SystemView/label12]])."
+      ],
+      "hint_targets": ["SystemView/label12", "SystemView/label13", "FleetWindow/tabStandingOrders"],
+      "requires": ["survey.first-jump"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_RaceSysSurvey WHERE GameID = @GameID AND RaceID = @RaceID AND SystemID <> (SELECT SystemID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1) AND SurveyDone = 1 AND GeoSurveyDefaultDone = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 5-12",
+      "sources": ["newcomer-path.md"],
+      "notes": "Same assumptions about the two survey flags as survey.grav-sol and survey.all-sol."
+    },
+    {
+      "id": "colonies.first-colony",
+      "category": "colonies",
+      "order": 10,
+      "title": "Plant the Flag",
+      "goal": "Create a colony on another body.",
+      "why": "A colony is a place where you can keep people, installations and minerals. It starts as a name on a body; ships fill it later.",
+      "how": [
+        "In [[SystemView]], select a surveyed body and press [[SystemView/cmdAddColony]].",
+        "Or right-click the body on the main map and create the colony there.",
+        "The new colony appears in the list of [[Economics]]."
+      ],
+      "hint_targets": ["SystemView/cmdAddColony", "Economics"],
+      "requires": ["survey.first-body"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 2"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 1, not passed, as expected. Computer race 904 in the same copy: returns 1, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": [
+        "newcomer-path.md",
+        "https://7w1.github.io/posts/tutorial5/",
+        "https://aurora4x.com/t/aurora-v3-0-0-patch-notes-november-1st-2026/49"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "colonies.cargo-run",
+      "category": "colonies",
+      "order": 20,
+      "title": "Special Delivery",
+      "goal": "Deliver an installation to a colony other than your capital.",
+      "why": "Installations are built on your capital and carried to where they are needed. This is the basic job of a freighter.",
+      "how": [
+        "In [[FleetWindow]], select a freighter fleet and open [[FleetWindow/tabOrders]].",
+        "Select your capital, choose the action to load an installation, and add the order.",
+        "Select the colony, choose the action to unload it, add the order, and advance time."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "FleetWindow/lblMaxItems"],
+      "requires": ["colonies.first-colony", "ships.freighter-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND p.Capital = 0 AND pi.Amount > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-3"],
+      "notes": ""
+    },
+    {
+      "id": "colonies.first-settlers",
+      "category": "colonies",
+      "order": 30,
+      "title": "New Home",
+      "goal": "Have people living on a colony other than your capital.",
+      "why": "People on a second world can work installations there, and your population grows faster on new worlds.",
+      "how": [
+        "Check {{Colony Cost}} on [[Economics/tabEnvironment]] and make sure the colony has enough {{Infrastructure}} ([[Economics/tabInfrastructure]]).",
+        "Order a colony ship to load colonists at your capital and unload them at the colony.",
+        "Or mark the colony as [[Economics/rdoDestination]] on [[Economics/tabCivilian]] and let civilian ships bring people."
+      ],
+      "hint_targets": [
+        "Economics/tabEnvironment",
+        "Economics/tabInfrastructure",
+        "FleetWindow/tabOrders",
+        "Economics/rdoDestination"
+      ],
+      "requires": ["colonies.cargo-run", "ships.colony-class"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 0 AND Population > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-2",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-3",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-4",
+        "https://www.aurora4x.net/wiki/index.php/Colonization_for_Beginners"
+      ],
+      "notes": "Send infrastructure before colonists."
+    },
+    {
+      "id": "colonies.cycle-route",
+      "category": "colonies",
+      "order": 40,
+      "title": "Regular Service",
+      "goal": "Set a fleet to repeat its orders.",
+      "why": "A cycling fleet runs a transport route forever, for example minerals from a mining colony to your capital.",
+      "how": [
+        "In [[FleetWindow/tabOrders]], give the fleet a complete round trip: load, travel, unload, return.",
+        "Tick [[FleetWindow/chkCycle]]."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "FleetWindow/chkCycle"],
+      "requires": ["colonies.cargo-run"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Fleet WHERE GameID = @GameID AND RaceID = @RaceID AND CycleMoves = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-3",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "colonies.mining-colony",
+      "category": "colonies",
+      "order": 50,
+      "title": "Remote Dig",
+      "goal": "Have ten or more mines or automated mines on a colony other than your capital.",
+      "why": "Your capital's deposits will run out. A mining colony on a body with high {{Accessibility}} keeps minerals coming.",
+      "how": [
+        "Choose a body with rich, accessible deposits in [[SystemView]] or on [[TacticalMap/tabMinerals]].",
+        "Create a colony there and carry {{Automated Mine}}s with freighters. Automated mines need no workers.",
+        "Watch production on [[Economics/tabMining]] of the new colony."
+      ],
+      "hint_targets": ["SystemView/chkMinDep", "Economics/tabMining", "FleetWindow/tabOrders"],
+      "requires": ["colonies.cargo-run", "survey.read-minerals"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(MAX(t.n), 0) FROM (SELECT SUM(pi.Amount) AS n FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND p.Capital = 0 AND pi.PlanetaryInstallationID IN (7, 12) GROUP BY p.PopulationID) t",
+        "pass_if": ">= 10"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-4",
+      "sources": [
+        "newcomer-path.md",
+        "https://7w1.github.io/posts/tutorial5/",
+        "https://www.aurora4x.net/wiki/index.php/Colonization_for_Beginners"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "colonies.mass-driver",
+      "category": "colonies",
+      "order": 60,
+      "title": "Catch!",
+      "goal": "Send minerals from a colony with a mass driver.",
+      "why": "A {{Mass Driver}} throws minerals to another colony in the same system for free. No freighters are needed.",
+      "how": [
+        "Carry a Mass Driver to the mining colony. The receiving colony needs one too; your capital already has one.",
+        "On [[Economics/tabMining]] of the mining colony, choose the destination in [[Economics/label17]]."
+      ],
+      "hint_targets": ["Economics/tabMining", "Economics/label17"],
+      "requires": ["colonies.mining-colony"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND MassDriverDest > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-4",
+      "sources": ["newcomer-path.md", "https://www.aurora4x.net/wiki/index.php/Colonization_for_Beginners"],
+      "notes": "Never remove the receiving mass driver while packets are flying."
+    },
+    {
+      "id": "colonies.civilians",
+      "category": "colonies",
+      "order": 70,
+      "title": "Private Enterprise",
+      "goal": "Have a civilian shipping line with its own ships.",
+      "why": "{{Shipping Line}}s move colonists and trade goods for you and pay taxes. They appear when you have two colonies with people.",
+      "how": [
+        "Keep at least two colonies with people.",
+        "Watch civilian ships appear in [[FleetWindow]] with [[FleetWindow/chkIncludeCivilians]] ticked."
+      ],
+      "hint_targets": ["FleetWindow/chkIncludeCivilians", "FleetWindow/tabShippingLine"],
+      "requires": ["colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship WHERE GameID = @GameID AND RaceID = @RaceID AND ShippingLineID > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 12, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "years 1-4",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-4",
+        "https://aurora4x.com/t/aurora-v2-6-0-patch-notes-september-6th-2025/23"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "colonies.contract",
+      "category": "colonies",
+      "order": 80,
+      "title": "Outsourcing",
+      "goal": "Create a civilian contract to move installations.",
+      "why": "A {{Civilian Contract}} lets civilian freighters move installations for a fee, so your own freighters can do other work.",
+      "how": [
+        "On [[Economics/tabCivilian]] of your capital, press [[Economics/cmdSupply]] and choose the installation type and amount.",
+        "On [[Economics/tabCivilian]] of the colony that needs them, press [[Economics/cmdDemand]] for the same type.",
+        "Do not ask for too much at once; civilian transport slows down."
+      ],
+      "hint_targets": ["Economics/tabCivilian", "Economics/cmdSupply", "Economics/cmdDemand"],
+      "requires": ["colonies.civilians"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_PopInstallationDemand d JOIN FCT_Population p ON p.PopulationID = d.PopulationID WHERE d.GameID = @GameID AND p.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 2-5",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-4"],
+      "notes": "Passes while a contract is open; the tracker keeps it as completed afterwards."
+    },
+    {
+      "id": "colonies.harvest",
+      "category": "colonies",
+      "order": 90,
+      "title": "Gas Station",
+      "goal": "Own a fuel harvester.",
+      "why": "A {{Sorium Harvester}} turns gas giant Sorium into fuel on board. Fuel from harvesters saves your refineries and your Sorium deposits.",
+      "how": [
+        "Research the Sorium Harvester technology.",
+        "Design a commercial class with harvester modules, large fuel tanks and a refuelling system, and tick [[ClassDesign/chkTanker]].",
+        "Send it to a gas giant with Sorium, for example with the standing order \"MV: Sorium Gas Giant\"."
+      ],
+      "hint_targets": ["ClassDesign/chkTanker", "FleetWindow/tabStandingOrders"],
+      "requires": ["ships.ten-ships"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship s JOIN FCT_ShipClass c ON c.ShipClassID = s.ShipClassID WHERE s.GameID = @GameID AND s.RaceID = @RaceID AND s.ShippingLineID = 0 AND c.Harvesters > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 5, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 2-6",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-12"],
+      "notes": ""
+    },
+    {
+      "id": "colonies.million",
+      "category": "colonies",
+      "order": 100,
+      "title": "Boom Town",
+      "goal": "Have a colony other than your capital with one million people.",
+      "why": "A million people can run installations. From here a colony starts to work for the empire.",
+      "how": [
+        "Keep colonists coming with colony ships or civilian ships.",
+        "Keep {{Infrastructure}} ahead of the population on [[Economics/tabInfrastructure]]."
+      ],
+      "hint_targets": ["Economics/tabInfrastructure", "Economics/rdoDestination"],
+      "requires": ["colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 0 AND Population >= 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 2-5",
+      "sources": ["newcomer-path.md"],
+      "notes": "FCT_Population.Population is in millions."
+    },
+    {
+      "id": "colonies.stabilise",
+      "category": "colonies",
+      "order": 110,
+      "title": "Open Road",
+      "goal": "Stabilise a jump point.",
+      "why": "A stabilised jump point can be used by every ship, including civilian ships and freighters without jump drives.",
+      "how": [
+        "Research the Jump Point Stabilisation Module. Put it on a large commercial ship, or on a station without engines that a tug tows.",
+        "Move the ship, or the tug with the station in tow, to the jump point and give the order \"Stabilise Jump Point\" in [[FleetWindow/tabOrders]].",
+        "Wait about 180 days. Then stabilise the other side too: civilian ships use the route only when both ends are stabilised."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "GalacticMap"],
+      "requires": ["survey.first-jump"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_JumpPoint WHERE GameID = @GameID AND JumpGateRaceID = @RaceID AND JumpGateStrength > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 5-10",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-5",
+        "https://aurora4x.com/t/aurora-v2-6-0-patch-notes-september-6th-2025/23",
+        "https://www.youtube.com/watch?v=t96c4G6J_eg"
+      ],
+      "notes": "Assumes stabilisation sets JumpGateStrength and JumpGateRaceID on FCT_JumpPoint. Positive case not seen in the database copy."
+    },
+    {
+      "id": "colonies.terraform",
+      "category": "colonies",
+      "order": 120,
+      "title": "Changing the Air",
+      "goal": "Start terraforming a colony.",
+      "why": "{{Terraforming}} lowers the colony cost of a body over many years, until people can live there freely.",
+      "how": [
+        "Carry Terraforming Installations to the colony, or send a ship with Terraforming Modules.",
+        "On [[Economics/tabEnvironment]] of the colony, choose a gas, tick [[Economics/chkAddGas]] to add it, and set the maximum in [[Economics/label10]].",
+        "Fix the worst factor first: it sets the colony cost. For humans: oxygen 0.1 to 0.3 atm and at most 30 percent of the air; about 20 percent hydrosphere."
+      ],
+      "hint_targets": ["Economics/tabEnvironment", "Economics/chkAddGas", "Economics/label10", "Economics/lstvAtmosphere"],
+      "requires": ["colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND TerraformingGasID > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 3-10",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-4",
+        "https://www.youtube.com/watch?v=JZeW73SlPhg"
+      ],
+      "notes": "Checks that a gas is chosen; installations or modules must also be present for anything to happen."
+    },
+    {
+      "id": "colonies.second-system",
+      "category": "colonies",
+      "order": 130,
+      "title": "Interstellar",
+      "goal": "Have people living on a colony outside your home system.",
+      "why": "A second populated system spreads your empire's risk and gives you new space to grow.",
+      "how": [
+        "Choose a body with low colony cost on a stabilised route.",
+        "Send infrastructure first, then colonists.",
+        "Mark the colony as [[Economics/rdoDestination]] so that civilian ships help."
+      ],
+      "hint_targets": ["Economics/rdoDestination", "SystemView/chkBelowMaxCC", "FleetWindow/tabOrders"],
+      "requires": ["colonies.stabilise", "colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Population > 0 AND SystemID <> (SELECT SystemID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 8-15",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "colonies.ten-million",
+      "category": "colonies",
+      "order": 140,
+      "title": "A Second Earth",
+      "goal": "Have a colony other than your capital with ten million people.",
+      "why": "Ten million people can staff research facilities, shipyards and factories. Such a colony is a second centre for your empire.",
+      "how": [
+        "Choose colonies with low colony cost; they need less infrastructure per person.",
+        "Keep colonists flowing and terraform where possible."
+      ],
+      "hint_targets": ["Economics/tabSummary", "Economics/tabEnvironment"],
+      "requires": ["colonies.million"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 0 AND Population >= 10",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 8-20",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.open-naval",
+      "category": "fleet",
+      "order": 10,
+      "title": "The Admiralty",
+      "goal": "Open the Naval Organization window.",
+      "why": "All your ships get their orders here. New ships arrive without orders.",
+      "how": [
+        "Open [[FleetWindow]] from the toolbar, or press F4.",
+        "Look at the tree on the left: your admin command and its fleets."
+      ],
+      "hint_targets": ["FleetWindow"],
+      "requires": [],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "FleetWindow"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.first-order",
+      "category": "fleet",
+      "order": 20,
+      "title": "Make It So",
+      "goal": "Move a ship for the first time.",
+      "why": "Movement orders are how every ship does its work: travel, load, unload, survey, refuel.",
+      "how": [
+        "In [[FleetWindow]], select a fleet and open [[FleetWindow/tabOrders]].",
+        "Select a destination and an action, for example \"Move to Location\", and add the order.",
+        "Advance time and watch the fleet move on the main map."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "FleetWindow/rdoSL"],
+      "requires": ["fleet.open-naval", "ships.instant-build"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(DistanceTravelled), 0) FROM FCT_Ship WHERE GameID = @GameID AND RaceID = @RaceID AND ShippingLineID = 0",
+        "pass_if": "> 0"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "first week",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial5/"],
+      "notes": "Uses the distance travelled by the player's own ships."
+    },
+    {
+      "id": "fleet.own-fleets",
+      "category": "fleet",
+      "order": 30,
+      "title": "Divide and Organise",
+      "goal": "Have six or more fleets that contain ships.",
+      "why": "Ships in one fleet move together. Survey ships, freighters and harvesters each need their own fleets to work in different places.",
+      "how": [
+        "In [[FleetWindow]], select a ship and detach it into a new fleet.",
+        "Or drag ships between fleets at the same place.",
+        "Rename fleets with [[FleetWindow/cmdRename]] so that you know their jobs."
+      ],
+      "hint_targets": ["FleetWindow", "FleetWindow/cmdRename"],
+      "requires": ["fleet.first-order"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(DISTINCT FleetID) FROM FCT_Ship WHERE GameID = @GameID AND RaceID = @RaceID AND ShippingLineID = 0",
+        "pass_if": ">= 6"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 32, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.conditional",
+      "category": "fleet",
+      "order": 40,
+      "title": "Low Fuel Light",
+      "goal": "Give a fleet a conditional order.",
+      "why": "{{Conditional Orders}} react to events by themselves, for example \"if fuel is below 30 percent, refuel at a colony\". Survey ships with this order come home before they run dry.",
+      "how": [
+        "In [[FleetWindow/tabStandingOrders]], select a condition such as \"Fuel: 30% or Less\" and an order such as \"LG: Refuel at Colony\".",
+        "Add it as a conditional order. Tick [[FleetWindow/chkSetFWP]] so that the fleet can return to where it was."
+      ],
+      "hint_targets": ["FleetWindow/tabStandingOrders", "FleetWindow/chkSetFWP"],
+      "requires": ["survey.standing-orders"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_FleetConditionalOrder c JOIN FCT_Fleet f ON f.FleetID = c.FleetID WHERE c.GameID = @GameID AND f.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "first month",
+      "sources": [
+        "https://aurora4x.com/t/aurora-v2-6-0-patch-notes-september-6th-2025/23",
+        "https://aurora4x.com/t/1218",
+        "https://aurora4x.com/t/976"
+      ],
+      "notes": "FCT_FleetConditionalOrder is the table of the order system introduced in version 2.6. Positive case not seen in the database copy."
+    },
+    {
+      "id": "fleet.logistics-check",
+      "category": "fleet",
+      "order": 50,
+      "title": "Check the Gauges",
+      "goal": "Open the Logistics Report.",
+      "why": "The report shows fuel, supplies, ammunition and deployment of every ship. Check it before a long trip and once a year.",
+      "how": [
+        "In [[FleetWindow]], select your top admin command.",
+        "Open [[FleetWindow/tabLogistics]] and look for low fuel or long deployment."
+      ],
+      "hint_targets": ["FleetWindow/tabLogistics", "FleetWindow/lstvLogisticsReport"],
+      "requires": ["fleet.first-order"],
+      "check": {
+        "type": "ui",
+        "event": "open_tab",
+        "window": "FleetWindow",
+        "tab": "tabLogistics"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.first-warship",
+      "category": "fleet",
+      "order": 60,
+      "title": "Teeth",
+      "goal": "Own a ship with weapons.",
+      "why": "Sooner or later you will need to protect your colonies and your survey ships. A small squadron of warships is the start.",
+      "how": [
+        "Research a weapon line, fire control and armour.",
+        "Design a 5,000 to 6,000 ton warship in [[ClassDesign]], with about 30 percent engines, a fire control with longer range than the weapons, and several layers of armour.",
+        "Build it in a naval shipyard."
+      ],
+      "hint_targets": ["ClassDesign", "CreateProject"],
+      "requires": ["ships.ten-ships"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship s WHERE s.GameID = @GameID AND s.RaceID = @RaceID AND s.ShippingLineID = 0 AND EXISTS (SELECT 1 FROM FCT_ClassComponent cc JOIN FCT_ShipDesignComponents d ON d.SDComponentID = cc.ComponentID WHERE cc.ClassID = s.ShipClassID AND d.Weapon = 1)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 123, passed, so the positive case works on real data.",
+      "difficulty": 3,
+      "est_game_time": "years 5-12",
+      "sources": [
+        "newcomer-path.md",
+        "https://aurora4x.com/t/babbys-first-warship-a-walkthrough-of-military-ship-design-for-new-players/1310"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "fleet.fire-control",
+      "category": "fleet",
+      "order": 70,
+      "title": "Aim First",
+      "goal": "Assign weapons to fire controls on a warship.",
+      "why": "A weapon fires only if it is assigned to a {{Fire Control}} and the fire control has a target.",
+      "how": [
+        "In [[FleetWindow]], select the warship and open [[FleetWindow/tabCombat]].",
+        "Press [[FleetWindow/cmdAutoAssign]], or drag the weapons onto a fire control."
+      ],
+      "hint_targets": ["FleetWindow/tabCombat", "FleetWindow/cmdAutoAssign"],
+      "requires": ["fleet.first-warship"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_WeaponAssignment w JOIN FCT_Ship s ON s.ShipID = w.ShipID WHERE w.GameID = @GameID AND s.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 1,831, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 5-12",
+      "sources": ["https://aurora4x.com/t/1091"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.squadron",
+      "category": "fleet",
+      "order": 80,
+      "title": "Strength in Numbers",
+      "goal": "Have four armed ships in one fleet.",
+      "why": "Several ships of one class are stronger than one large ship: they survive single hits and can split when needed.",
+      "how": [
+        "Build more ships of your warship class.",
+        "Drag them into one fleet in [[FleetWindow]] and keep them at a colony with enough maintenance facilities."
+      ],
+      "hint_targets": ["FleetWindow", "Economics/tabEmpireLogistics"],
+      "requires": ["fleet.first-warship"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM (SELECT s.FleetID FROM FCT_Ship s WHERE s.GameID = @GameID AND s.RaceID = @RaceID AND s.ShippingLineID = 0 AND EXISTS (SELECT 1 FROM FCT_ClassComponent cc JOIN FCT_ShipDesignComponents d ON d.SDComponentID = cc.ComponentID WHERE cc.ClassID = s.ShipClassID AND d.Weapon = 1) GROUP BY s.FleetID HAVING COUNT(*) >= 4) t",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 12, passed, so the positive case works on real data.",
+      "difficulty": 3,
+      "est_game_time": "years 8-15",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "fleet.overhaul",
+      "category": "fleet",
+      "order": 90,
+      "title": "Shore Leave",
+      "goal": "Complete an overhaul of a military ship.",
+      "why": "An {{Overhaul}} winds back the {{Maintenance Clock}}. Without overhauls, military ships fail more and more often.",
+      "how": [
+        "Bring the ship to a colony with enough {{Maintenance Facility}} capacity for all ships in orbit and a stock of maintenance supplies.",
+        "Give it the overhaul order in [[FleetWindow/tabOrders]], or the conditional order \"LG Replenish Overhaul\".",
+        "Wait until [[Events]] reports that the overhaul is complete."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "Economics/tabEmpireLogistics", "Events"],
+      "requires": ["fleet.first-warship"],
+      "check": {
+        "type": "manual"
+      },
+      "verified": "Manual check; nothing to run on the database.",
+      "difficulty": 3,
+      "est_game_time": "years 8-15",
+      "sources": [
+        "newcomer-path.md",
+        "https://www.navalgazing.net/Aurora-Tutorial-Part-12",
+        "https://www.youtube.com/watch?v=9USnvc88DKg"
+      ],
+      "notes": "Manual: no reliable database signal found yet. Candidate: an entry in FCT_ShipHistory or the \"Overhaul Complete\" event in FCT_GameLog once its text is known."
+    },
+    {
+      "id": "fleet.tanker",
+      "category": "fleet",
+      "order": 100,
+      "title": "Mobile Fuel",
+      "goal": "Own a tanker.",
+      "why": "A {{Tanker}} carries fuel to ships far from home. With tankers your fleets and explorers can work for much longer.",
+      "how": [
+        "Design a class with large fuel tanks and a refuelling system, and tick [[ClassDesign/chkTanker]].",
+        "Set the fuel it keeps for itself in [[ClassDesign/label17]]."
+      ],
+      "hint_targets": ["ClassDesign/chkTanker", "ClassDesign/label17"],
+      "requires": ["colonies.harvest"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Ship s JOIN FCT_ShipClass c ON c.ShipClassID = s.ShipClassID WHERE s.GameID = @GameID AND s.RaceID = @RaceID AND s.ShippingLineID = 0 AND c.FuelTanker = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 7, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 5-12",
+      "sources": ["https://www.navalgazing.net/Aurora-Tutorial-Part-12"],
+      "notes": "A fuel harvester with the Tanker flag counts too."
+    },
+    {
+      "id": "fleet.missiles",
+      "category": "fleet",
+      "order": 110,
+      "title": "Long Reach",
+      "goal": "Design your own missile and keep ten of them at a colony.",
+      "why": "Missiles hit from far beyond the range of direct fire weapons. Defending against them also needs missiles of your own.",
+      "how": [
+        "Design a missile in [[MissileDesign]] and research it.",
+        "Build missiles with Ordnance Factories on [[Economics/tabIndustry]].",
+        "Read \"Babby's First ASM\" on the official forum for a step-by-step design."
+      ],
+      "hint_targets": ["MissileDesign", "Economics/tabIndustry"],
+      "requires": ["fleet.first-warship"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(w.Amount), 0) FROM FCT_PopulationWeapon w JOIN FCT_Population p ON p.PopulationID = w.PopulationID JOIN FCT_TechSystem t ON t.TechSystemID = w.MissileID WHERE w.GameID = @GameID AND p.RaceID = @RaceID AND t.RaceID = @RaceID",
+        "pass_if": ">= 10"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 10-20",
+      "sources": [
+        "https://aurora4x.com/t/babbys-first-asm-a-walkthrough-of-missile-design-basics-for-new-players/1305",
+        "https://aurora4x.com/t/babbys-first-amm-a-walkthrough-of-anti-missile-missile-design-basics-for-new-players/1484"
+      ],
+      "notes": "Counts missiles stored at colonies only, not missiles loaded on ships. Assumes FCT_PopulationWeapon.MissileID matches the missile's FCT_TechSystem id, as FCT_MissileType.MissileID does."
+    },
+    {
+      "id": "fleet.point-defence",
+      "category": "fleet",
+      "order": 120,
+      "title": "Umbrella",
+      "goal": "Set up a ship to shoot down incoming missiles.",
+      "why": "{{Point Defence}} protects your fleet from missile attacks. Without it, a single salvo can destroy a ship.",
+      "how": [
+        "Design an {{Anti-Missile Missile}} and a launcher for it, or a fast-firing direct fire weapon in a turret ([[TurretDesign]]).",
+        "Give the ship a fire control with resolution 1 for missiles.",
+        "On [[FleetWindow/tabCombat]], set the fire control to point defence."
+      ],
+      "hint_targets": ["TurretDesign", "MissileDesign", "FleetWindow/tabCombat"],
+      "requires": ["fleet.missiles"],
+      "check": {
+        "type": "manual"
+      },
+      "verified": "Manual check; nothing to run on the database.",
+      "difficulty": 4,
+      "est_game_time": "years 12-25",
+      "sources": [
+        "https://aurora4x.com/t/babbys-first-amm-a-walkthrough-of-anti-missile-missile-design-basics-for-new-players/1484",
+        "https://aurora4x.com/t/babbys-first-warship-a-walkthrough-of-military-ship-design-for-new-players/1310"
+      ],
+      "notes": "Manual for now. Candidate db check: FCT_FireControlAssignment.PointDefenceMode > 0 for a ship of the player race, once the values are known."
+    },
+    {
+      "id": "ground.open",
+      "category": "ground",
+      "order": 10,
+      "title": "The Barracks",
+      "goal": "Open the Ground Forces window.",
+      "why": "Garrisons, planetary defence and invasion troops are all designed and organised here.",
+      "how": [
+        "Open [[GroundUnitDesign]] from the toolbar, or press F8.",
+        "Look at the tabs: unit design, templates, order of battle."
+      ],
+      "hint_targets": ["GroundUnitDesign"],
+      "requires": ["basics.first-year"],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "GroundUnitDesign"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "first year",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "ground.first-unit",
+      "category": "ground",
+      "order": 20,
+      "title": "Boots",
+      "goal": "Design a ground unit class and make it available.",
+      "why": "Every {{Ground Unit}} is built from a class you design: a base type, a weapon or equipment, and armour.",
+      "how": [
+        "Open [[GroundUnitDesign/tabUnitClassDesign]].",
+        "Choose the infantry base type, armour and personal weapons, and create the class.",
+        "Research it, or develop it as a ground unit project on [[Economics/tabIndustry]]."
+      ],
+      "hint_targets": ["GroundUnitDesign/tabUnitClassDesign", "Economics/tabIndustry"],
+      "requires": ["ground.open"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_GroundUnitClass g JOIN FCT_TechSystem t ON t.TechSystemID = g.TechSystemID WHERE g.GameID = @GameID AND t.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 21, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 3-10",
+      "sources": [
+        "https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567",
+        "https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268"
+      ],
+      "notes": "Ground unit classes are linked to the race through their technology (FCT_TechSystem.RaceID). This also counts designs not yet researched."
+    },
+    {
+      "id": "ground.template",
+      "category": "ground",
+      "order": 30,
+      "title": "Order of Battle",
+      "goal": "Create a formation template.",
+      "why": "A {{Formation Template}} is the recipe for one formation: which unit classes and how many. Training always uses a template.",
+      "how": [
+        "Open [[GroundUnitDesign/tabTemplates]] and create a template.",
+        "Add your infantry class and a headquarters unit large enough for the formation ([[GroundUnitDesign/lblHQ]])."
+      ],
+      "hint_targets": ["GroundUnitDesign/tabTemplates", "GroundUnitDesign/lblHQ"],
+      "requires": ["ground.first-unit"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_GroundUnitFormationTemplate WHERE GameID = @GameID AND RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 9, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 3-10",
+      "sources": ["https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567"],
+      "notes": ""
+    },
+    {
+      "id": "ground.train",
+      "category": "ground",
+      "order": 40,
+      "title": "Basic Training",
+      "goal": "Start training a formation.",
+      "why": "Your Ground Force Construction Complexes turn templates into real formations.",
+      "how": [
+        "In [[Economics]], select the colony and open [[Economics/tabGUTraining]].",
+        "Select the template in [[Economics/lstvTemplate]] and press [[Economics/cmdAddGUTask]]."
+      ],
+      "hint_targets": ["Economics/tabGUTraining", "Economics/lstvTemplate", "Economics/cmdAddGUTask"],
+      "requires": ["ground.template"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT (SELECT COUNT(*) FROM FCT_GroundUnitTraining WHERE GameID = @GameID AND RaceID = @RaceID) + (SELECT COUNT(*) FROM FCT_GroundUnitFormation WHERE GameID = @GameID AND RaceID = @RaceID)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 79, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "years 3-10",
+      "sources": ["https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567"],
+      "notes": "Passes while training runs or when any formation exists."
+    },
+    {
+      "id": "ground.garrison",
+      "category": "ground",
+      "order": 50,
+      "title": "Home Guard",
+      "goal": "Have three formations on your capital.",
+      "why": "A garrison keeps a large colony calm and makes it hard to invade.",
+      "how": [
+        "Train more formations on [[Economics/tabGUTraining]].",
+        "See them in [[GroundUnitDesign/tabFormations]]."
+      ],
+      "hint_targets": ["Economics/tabGUTraining", "GroundUnitDesign/tabFormations"],
+      "requires": ["ground.train"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_GroundUnitFormation WHERE GameID = @GameID AND RaceID = @RaceID AND PopulationID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1)",
+        "pass_if": ">= 3"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 79, passed, so the positive case works on real data.",
+      "difficulty": 2,
+      "est_game_time": "years 5-12",
+      "sources": ["https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567"],
+      "notes": ""
+    },
+    {
+      "id": "ground.sto",
+      "category": "ground",
+      "order": 60,
+      "title": "Planetary Guns",
+      "goal": "Have a formation with surface-to-orbit weapons.",
+      "why": "A {{Surface-to-Orbit Weapon}} lets a colony shoot at ships near it. It is the main ground defence against attack from space.",
+      "how": [
+        "Design a unit class with a surface-to-orbit weapon on [[GroundUnitDesign/tabUnitClassDesign]].",
+        "Make a template of them and train it at the colony to protect.",
+        "Choose targets on [[GroundUnitDesign/tabPage1]]."
+      ],
+      "hint_targets": ["GroundUnitDesign/tabUnitClassDesign", "GroundUnitDesign/tabPage1"],
+      "requires": ["ground.garrison", "fleet.first-warship"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_GroundUnitFormationElement e JOIN FCT_GroundUnitFormation f ON f.FormationID = e.FormationID JOIN FCT_GroundUnitClass c ON c.GroundUnitClassID = e.ClassID WHERE e.GameID = @GameID AND f.RaceID = @RaceID AND c.STOWeapon > 0",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 18, passed, so the positive case works on real data.",
+      "difficulty": 3,
+      "est_game_time": "years 8-15",
+      "sources": ["https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567"],
+      "notes": ""
+    },
+    {
+      "id": "ground.transport",
+      "category": "ground",
+      "order": 70,
+      "title": "Boots on Another Ground",
+      "goal": "Have a formation on a colony other than your capital.",
+      "why": "Colonies far from home need their own garrison and defence.",
+      "how": [
+        "Design a ship with troop transport bays; cargo holds cannot carry troops.",
+        "Order it to load the formation at your capital and unload it at the colony in [[FleetWindow/tabOrders]].",
+        "Or train the formation at a colony that has its own Ground Force Construction Complex."
+      ],
+      "hint_targets": ["FleetWindow/tabOrders", "FleetWindow/chkLoadSubUnits"],
+      "requires": ["ground.garrison", "colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_GroundUnitFormation WHERE GameID = @GameID AND RaceID = @RaceID AND PopulationID > 0 AND PopulationID <> (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 3,
+      "est_game_time": "years 8-15",
+      "sources": ["https://aurora4x.com/t/tutorial-make-an-army-plus-boarding/1567"],
+      "notes": ""
+    },
+    {
+      "id": "commanders.open",
+      "category": "commanders",
+      "order": 10,
+      "title": "Who's Who",
+      "goal": "Open the Commanders window.",
+      "why": "Your naval officers, ground officers, administrators and scientists all have skills that make ships, colonies and research better.",
+      "how": [
+        "Open [[CommandersWindow]] from the toolbar, or press F3.",
+        "Open the groups in the tree on the left and click a few people to see their bonuses."
+      ],
+      "hint_targets": ["CommandersWindow"],
+      "requires": [],
+      "check": {
+        "type": "ui",
+        "event": "open_window",
+        "window": "CommandersWindow"
+      },
+      "verified": "Interface check; nothing to run on the database.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    },
+    {
+      "id": "commanders.auto-assign",
+      "category": "commanders",
+      "order": 20,
+      "title": "Human Resources",
+      "goal": "Turn on automated assignment of commanders.",
+      "why": "{{Automated Assignment}} puts officers on ships, administrators on colonies and commanders on admin commands for you. In the Example Game it starts switched off.",
+      "how": [
+        "In [[CommandersWindow]], tick [[CommandersWindow/chkAutoAssign]].",
+        "Advance time: empty posts are filled at the next update."
+      ],
+      "hint_targets": ["CommandersWindow/chkAutoAssign"],
+      "requires": ["commanders.open"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Race WHERE GameID = @GameID AND RaceID = @RaceID AND chkAutoAssign = 1",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://aurora4x.com/t/aurora-v3-3-0-patch-notes-november-10th-2026/1335"],
+      "notes": "Assumes FCT_Race.chkAutoAssign stores the Automated Assignments checkbox (0 in the Example Game)."
+    },
+    {
+      "id": "commanders.governor",
+      "category": "commanders",
+      "order": 30,
+      "title": "Someone in Charge",
+      "goal": "Have an administrator in a post on your capital.",
+      "why": "A {{Governor}} with production, mining or wealth bonuses makes your most important colony noticeably stronger.",
+      "how": [
+        "In [[Economics]], select your capital and open [[Economics/tabGovernor]].",
+        "Press [[Economics/cmdSelectGovernor]], or choose [[Economics/rdoYes]] to let the game assign one."
+      ],
+      "hint_targets": ["Economics/tabGovernor", "Economics/cmdSelectGovernor", "Economics/rdoYes"],
+      "requires": ["commanders.open"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Commander WHERE GameID = @GameID AND RaceID = @RaceID AND CommanderType = 2 AND CommandType > 0 AND CommandID = (SELECT PopulationID FROM FCT_Population WHERE GameID = @GameID AND RaceID = @RaceID AND Capital = 1)",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "day zero",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial2/"],
+      "notes": "The command type code of a governor is not known yet, so the check accepts any post of an administrator whose CommandID is the capital. The academy commandant may also count. Positive case not seen in the database copy."
+    },
+    {
+      "id": "commanders.ship-captains",
+      "category": "commanders",
+      "order": 40,
+      "title": "Captains on Deck",
+      "goal": "Have commanding officers on five of your ships.",
+      "why": "A captain's bonuses improve the ship: survey speed on survey ships, crew training and tactics on warships.",
+      "how": [
+        "Keep automated assignment on, or assign officers by hand in [[CommandersWindow]].",
+        "A class with [[ClassDesign/chkNoOfficers]] gets no officers."
+      ],
+      "hint_targets": ["CommandersWindow/chkAutoAssign", "CommandersWindow/cmdAssign"],
+      "requires": ["commanders.auto-assign", "ships.instant-build"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Commander WHERE GameID = @GameID AND RaceID = @RaceID AND CommandType = 1",
+        "pass_if": ">= 5"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 134, passed, so the positive case works on real data.",
+      "difficulty": 1,
+      "est_game_time": "first month",
+      "sources": ["newcomer-path.md"],
+      "notes": "CommandType 1 is the commanding officer of a ship (checked on the computer race in the database copy)."
+    },
+    {
+      "id": "commanders.survey-admin",
+      "category": "commanders",
+      "order": 50,
+      "title": "Survey Command",
+      "goal": "Create a Survey admin command.",
+      "why": "Fleets under a {{Naval Admin Command}} of the right type get its bonuses. A Survey command speeds up your survey ships.",
+      "how": [
+        "In [[FleetWindow]], select your top admin command and open [[FleetWindow/tabAdminCommand]].",
+        "Choose the Survey type and press [[FleetWindow/cmdCreateAdmin]].",
+        "Drag your survey fleets into the new command."
+      ],
+      "hint_targets": ["FleetWindow/tabAdminCommand", "FleetWindow/cmdCreateAdmin", "FleetWindow/lstvNACTypes"],
+      "requires": ["fleet.own-fleets"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_NavalAdminCommand WHERE GameID = @GameID AND RaceID = @RaceID AND AdminCommandTypeID = 2",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 1-5",
+      "sources": ["newcomer-path.md", "https://7w1.github.io/posts/tutorial5/"],
+      "notes": "Admin command type 2 = Survey (DIM_NavalAdminCommandType)."
+    },
+    {
+      "id": "commanders.colony-governors",
+      "category": "commanders",
+      "order": 60,
+      "title": "Local Government",
+      "goal": "Have three administrators in posts.",
+      "why": "Administrators gain experience by governing. Giving them colonies early makes them better for important posts later.",
+      "how": [
+        "For each colony, open [[Economics/tabGovernor]] and assign a governor.",
+        "Or press [[Economics/cmdAssignGovernors]] to fill all empty posts at once."
+      ],
+      "hint_targets": ["Economics/tabGovernor", "Economics/cmdAssignGovernors"],
+      "requires": ["commanders.governor", "colonies.first-settlers"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_Commander WHERE GameID = @GameID AND RaceID = @RaceID AND CommanderType = 2 AND CommandType > 0",
+        "pass_if": ">= 3"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 2,
+      "est_game_time": "years 2-6",
+      "sources": ["newcomer-path.md"],
+      "notes": "Counts any post of an administrator (colony governor, sector governor, academy commandant)."
+    },
+    {
+      "id": "commanders.academy",
+      "category": "commanders",
+      "order": 70,
+      "title": "Officer School",
+      "goal": "Own three military academies.",
+      "why": "A {{Military Academy}} produces new commanders every year. A growing empire needs more officers, administrators and scientists.",
+      "how": [
+        "On [[Economics/tabIndustry]], select Military Academy in [[Economics/lstPI]].",
+        "Queue one with [[Economics/cmdCreate]]."
+      ],
+      "hint_targets": ["Economics/lstPI", "Economics/cmdCreate"],
+      "requires": ["economy.first-project"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COALESCE(SUM(pi.Amount), 0) FROM FCT_PopulationInstallations pi JOIN FCT_Population p ON p.PopulationID = pi.PopID WHERE pi.GameID = @GameID AND p.RaceID = @RaceID AND pi.PlanetaryInstallationID = 14",
+        "pass_if": ">= 3"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 2, not passed, as expected. Computer race 904 in the same copy: returns 2, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "years 1-3",
+      "sources": ["newcomer-path.md", "https://www.navalgazing.net/Aurora-Tutorial-Part-1"],
+      "notes": "The Example Game starts with 2."
+    },
+    {
+      "id": "commanders.medal",
+      "category": "commanders",
+      "order": 80,
+      "title": "For Service",
+      "goal": "Award a medal to a commander.",
+      "why": "Medals raise a commander's promotion score. They also make your empire's story more personal.",
+      "how": [
+        "In [[CommandersWindow]], press [[CommandersWindow/cmdCreateMedal]] and create a medal in [[frmMedals]].",
+        "Select a commander and press [[CommandersWindow/cmdAwardMedal]]."
+      ],
+      "hint_targets": ["CommandersWindow/cmdCreateMedal", "CommandersWindow/cmdAwardMedal", "frmMedals"],
+      "requires": ["commanders.ship-captains"],
+      "check": {
+        "type": "db",
+        "sql": "SELECT COUNT(*) FROM FCT_CommanderMedal m JOIN FCT_Commander c ON c.CommanderID = m.CommanderID WHERE m.GameID = @GameID AND c.RaceID = @RaceID",
+        "pass_if": ">= 1"
+      },
+      "verified": "Runs without errors on the start-of-game copy (GameID 160). Player race 903: returns 0, not passed, as expected. Computer race 904 in the same copy: returns 0, not passed; the positive case is not tested yet and needs a saved game with this progress.",
+      "difficulty": 1,
+      "est_game_time": "any time",
+      "sources": ["newcomer-path.md"],
+      "notes": ""
+    }
+  ]
+}
