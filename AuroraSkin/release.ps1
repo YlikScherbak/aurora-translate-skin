@@ -17,7 +17,7 @@ $starters = [ordered]@{
 }
 
 # --- source and tools ---
-Copy-Set "$game\AuroraSkin" "$Repo\AuroraSkin" @('*.cs', 'build.ps1', 'db-translate.ps1', 'lang-tool.ps1', 'release.ps1')
+Copy-Set "$game\AuroraSkin" "$Repo\AuroraSkin" @('*.cs', 'build.ps1', 'db-translate.ps1', 'lang-tool.ps1', 'release.ps1', 'make-icon.ps1', 'icon.ico')
 Copy-Set "$game\AuroraSkin\tests" "$Repo\AuroraSkin\tests" @('*.cs', '*.ps1', 'sample.po', 'templates.txt')
 # --- translations: templates + languages that have translations (lang\<code>\*.po) ---
 if (Test-Path "$Repo\lang") { Remove-Item "$Repo\lang" -Recurse -Force }
@@ -33,7 +33,7 @@ Copy-Set "$game\content\achievements" "$Repo\content\achievements" @('achievemen
 # --- colour themes ---
 if (Test-Path "$Repo\themes") { Remove-Item "$Repo\themes" -Recurse -Force }
 # only the themes we ship (imported or third-party themes in the local folder stay out)
-$shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-navy', 'black-white'
+$shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-navy', 'black-white', 'aqua'
 Copy-Set "$game\themes" "$Repo\themes" (@('README.md') + ($shippedThemes | % { "$_.ini" }))
 foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) { throw "theme missing: $id" } }
 "repository updated: $Repo"
@@ -42,7 +42,7 @@ foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) {
 $stage = Join-Path $env:TEMP "AuroraTranslateSkin-$Version"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Force "$stage\AuroraSkin" | Out-Null
-& "$game\AuroraSkin\build.ps1" -Game $game -Out "$stage\AuroraSkin.exe" | Out-Null
+& "$game\AuroraSkin\build.ps1" -Game $game -Out "$stage\AuroraSkin.exe" -Version $Version | Out-Null
 Copy-Item "$game\AuroraSkin\db-translate.ps1", "$game\AuroraSkin\lang-tool.ps1" "$stage\AuroraSkin\"
 Copy-Item "$Repo\lang" "$stage\lang" -Recurse
 foreach ($code in $starters.Keys) {

@@ -12,7 +12,7 @@ Shared with the permission of Aurora's author, Steve Walmsley, on the official f
 
 ## What it does
 
-- **Colour themes** for all windows and the game's own colours (map, text, buttons): six included,
+- **Colour themes** for all windows and the game's own colours (map, text, buttons): seven included,
   import and export of `AuroraConfig.xml` themes shared on the forum.
 - **High-DPI fix**: text stays sharp at 125–200% Windows scaling (the plain game is stretched and blurry).
 - **Interface language**: window titles, tabs, buttons, labels, tables, lists and drop-downs; the
@@ -57,6 +57,7 @@ script `AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` for English) still wor
 | Deep Blue | dark navy with pale yellow text, after the 2.x Cristo / Deep Blue mods |
 | Classic Navy | the bright navy look of Aurora before 3.0 |
 | Black and White | pure black and white, after the 2.x T2D mod |
+| Aqua | slate blue-grey windows with aqua highlights, by Droll12 |
 
 A theme sets the colours of the skin and the game's own colours in `AuroraConfig.xml`. The
 launcher writes them before the game starts; the original file is kept in
@@ -117,6 +118,7 @@ Windows; references `System.Data.SQLite.dll` from the Aurora folder). Tests:
 
 The newcomer content is written for this project; its sources are listed in `content\sources.md`.
 Theme palettes: Deep Blue after CountCristo's Cristotheme (based on simast's SolarisTheme and
-Jorgen_CAB's DeepBlueTheme), Black and White after twice2double's T2DTheme.
+Jorgen_CAB's DeepBlueTheme), Black and White after twice2double's T2DTheme. The Aqua theme is
+Droll12's, included with permission (forum thread "Aurora 3.X.X Visual Themes").
 Code and texts: MIT license (see `LICENSE`). Aurora 4X is © Steve Walmsley; this project contains
 no game files.

@@ -328,7 +328,7 @@ namespace AuroraSkin
             BackColor = Brand.Bg;
             ForeColor = Brand.Text;
             ClientSize = new Size(560, 560);
-            try { Icon = Icon.ExtractAssociatedIcon(Path.Combine(Localization.BaseDir, "Aurora.exe")); } catch { }
+            try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
 
             _banner.SetBounds(0, 0, 560, 160);
@@ -448,6 +448,9 @@ namespace AuroraSkin
         {
             try
             {
+                // the version built into the exe (build.ps1), else the changelog next to it
+                string v = Application.ProductVersion;
+                if (!string.IsNullOrEmpty(v) && !v.StartsWith("0.0.0")) return "v" + v + " · unofficial tool";
                 string log = Path.Combine(Localization.BaseDir, "CHANGELOG.md");
                 if (File.Exists(log))
                 {
