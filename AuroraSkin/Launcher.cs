@@ -240,7 +240,7 @@ namespace AuroraSkin
             }
             else
             {
-                string err = EnsureDatabase(ini, delegate { });
+                string err = EnsureGameColours(ini) ?? EnsureDatabase(ini, delegate { });
                 if (err != null) MessageBox.Show(err, "Aurora Translate Skin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
             return Flags(ini);
@@ -249,17 +249,47 @@ namespace AuroraSkin
         public static List<string> Flags(Dictionary<string, string> ini)
         {
             var flags = new List<string>();
-            if (Settings.Get(ini, "Theme", "dark") == "original") { flags.Add("--no-skin"); return flags; }
+            string theme = ThemeId(ini);
+            if (theme == null) { flags.Add("--no-skin"); return flags; }
+            flags.Add("--theme=" + theme);
             flags.Add("--lang=" + Settings.Get(ini, "Language", "en"));
             if (Settings.Get(ini, "Help", "1") == "0") flags.Add("--no-help");
             if (Settings.Get(ini, "Achievements", "1") == "0") flags.Add("--no-achievements");
             return flags;
         }
 
+        /// <summary>The chosen theme id, or null for the original game (no skin).</summary>
+        public static string ThemeId(Dictionary<string, string> ini)
+        {
+            string t = Settings.Get(ini, "Theme", Themes.Default).ToLowerInvariant();
+            if (t == "original") return null;
+            // "dark" = version 1.0.2 name of the default; a deleted theme falls back to the default too
+            return t == "dark" || !Themes.Exists(t) ? Themes.Default : t;
+        }
+
+        /// <summary>Writes the game colours of the chosen theme into AuroraConfig.xml when they changed.</summary>
+        public static string EnsureGameColours(Dictionary<string, string> ini)
+        {
+            string theme = ThemeId(ini);
+            string want = theme ?? "original", stamp = Themes.Stamp(theme);
+            if (Settings.Get(ini, "ConfigTheme", "") == want && Settings.Get(ini, "ConfigStamp", "") == stamp) return null;
+            if (Process.GetProcessesByName("Aurora").Length > 0) return "Aurora is running: the theme colours of the game can be changed only when the game is closed.";
+            try
+            {
+                string err = Themes.ApplyGame(theme);
+                if (err != null) return err;
+                ini["ConfigTheme"] = want;
+                ini["ConfigStamp"] = stamp;
+                Settings.Save(ini);
+                return null;
+            }
+            catch (Exception ex) { Skin.Log("game colours: " + ex); return "Could not change the game colours: " + ex.Message; }
+        }
+
         /// <summary>Brings the database to the language the settings ask for. Returns an error or null.</summary>
         public static string EnsureDatabase(Dictionary<string, string> ini, Action<string> progress)
         {
-            bool skin = Settings.Get(ini, "Theme", "dark") != "original";
+            bool skin = ThemeId(ini) != null;
             string lang = Settings.Get(ini, "Language", "en");
             string want = skin && Settings.Get(ini, "TranslateDatabase", "1") == "1" && System.IO.File.Exists(Localization.LangFile(lang, "database")) ? lang : "en";
             // the language now in the database, and when its file was written (an edited
@@ -281,137 +311,4 @@ namespace AuroraSkin
         }
     }
 
-    sealed class LauncherWindow : Form
-    {
-        readonly Dictionary<string, string> _ini;
-        readonly ComboBox _lang = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList };
-        readonly ComboBox _theme = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList };
-        readonly CheckBox _help = new CheckBox { Text = "\"?\" buttons and help (F1)", AutoSize = true };
-        readonly CheckBox _ach = new CheckBox { Text = "Achievements (Shift+F1)", AutoSize = true };
-        readonly CheckBox _db = new CheckBox { Text = "Translate database texts (technologies, orders…)", AutoSize = true };
-        readonly CheckBox _hide = new CheckBox { Text = "Don't show this window (hold Shift when starting to see it)", AutoSize = true };
-        readonly Label _note = new Label { AutoSize = false };
-        readonly Button _play = new Button { Text = "Play" };
-        readonly Button _quit = new Button { Text = "Quit" };
-
-        public LauncherWindow(Dictionary<string, string> ini)
-        {
-            _ini = ini;
-            Text = "Aurora Translate Skin";
-            FormBorderStyle = FormBorderStyle.FixedDialog;
-            MaximizeBox = MinimizeBox = false;
-            StartPosition = FormStartPosition.CenterScreen;
-            // layout below is in 96-dpi units; scaled to the screen at the end of the constructor
-            AutoScaleMode = AutoScaleMode.None;
-            Font = new Font("Segoe UI", 9.5f);
-            BackColor = Palette.Bg;
-            ForeColor = Palette.Text;
-            ClientSize = new Size(470, 300);
-            try { Icon = Icon.ExtractAssociatedIcon(Path.Combine(Localization.BaseDir, "Aurora.exe")); } catch { }
-
-            var lblLang = new Label { Text = "Language", AutoSize = true, Location = new Point(20, 24) };
-            var lblTheme = new Label { Text = "Theme", AutoSize = true, Location = new Point(20, 62) };
-            _lang.SetBounds(120, 20, 330, 26);
-            _theme.SetBounds(120, 58, 330, 26);
-            _help.Location = new Point(120, 100);
-            _ach.Location = new Point(120, 126);
-            _db.Location = new Point(120, 152);
-            _hide.Location = new Point(20, 196);
-            _note.SetBounds(20, 222, 430, 36);
-            _note.ForeColor = Palette.Muted;
-            _play.SetBounds(256, 262, 94, 28);
-            _quit.SetBounds(356, 262, 94, 28);
-            foreach (ComboBox c in new[] { _lang, _theme })
-            {
-                c.BackColor = Palette.Panel; c.ForeColor = Palette.Text; c.FlatStyle = FlatStyle.Flat;
-                c.DrawMode = DrawMode.OwnerDrawFixed; c.ItemHeight = 20;
-                ComboBox cb = c;
-                cb.DrawItem += delegate(object s, DrawItemEventArgs e)
-                {
-                    bool sel = (e.State & DrawItemState.Selected) != 0 && (e.State & DrawItemState.ComboBoxEdit) == 0;
-                    using (var b = new SolidBrush(sel ? Palette.RowSel : Palette.Panel)) e.Graphics.FillRectangle(b, e.Bounds);
-                    if (e.Index >= 0)
-                        TextRenderer.DrawText(e.Graphics, cb.Items[e.Index].ToString(), cb.Font, Rectangle.Inflate(e.Bounds, -4, 0), cb.Enabled ? Palette.Text : Palette.Muted,
-                            TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis);
-                };
-            }
-            HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
-            foreach (Button b in new[] { _play, _quit })
-            {
-                b.FlatStyle = FlatStyle.Flat; b.BackColor = Palette.Panel; b.ForeColor = Palette.Text;
-                b.FlatAppearance.BorderColor = Palette.Border; b.FlatAppearance.MouseOverBackColor = Palette.Hover;
-            }
-            _play.BackColor = Palette.Accent; _play.FlatAppearance.BorderColor = Palette.Accent;
-            Controls.AddRange(new Control[] { lblLang, lblTheme, _lang, _theme, _help, _ach, _db, _hide, _note, _play, _quit });
-            AcceptButton = _play;
-            CancelButton = _quit;
-
-            List<LanguageInfo> langs = Languages.Discover();
-            Skin.Log("launcher: languages " + string.Join(", ", langs.Select(l => l.Code + " " + l.Percent + "%" + (l.Draft ? " draft" : ""))));
-            foreach (LanguageInfo l in langs) _lang.Items.Add(l);
-            string cur = Settings.Get(ini, "Language", "en");
-            _lang.SelectedItem = langs.FirstOrDefault(l => l.Code == cur) ?? langs[0];
-            _theme.Items.AddRange(new object[] { "Dark (skin)", "Original game (no skin, no translation)" });
-            _theme.SelectedIndex = Settings.Get(ini, "Theme", "dark") == "original" ? 1 : 0;
-            _help.Checked = Settings.Get(ini, "Help", "1") != "0";
-            _ach.Checked = Settings.Get(ini, "Achievements", "1") != "0";
-            _db.Checked = Settings.Get(ini, "TranslateDatabase", "1") != "0";
-            _hide.Checked = Settings.Get(ini, "ShowLauncher", "1") == "0";
-
-            _lang.SelectedIndexChanged += delegate { UpdateState(); };
-            _theme.SelectedIndexChanged += delegate { UpdateState(); };
-            _play.Click += delegate { Play(); };
-            UpdateState();
-            using (Graphics g = CreateGraphics())
-            {
-                float f = g.DpiX / 96f;
-                if (f > 1.01f) Scale(new SizeF(f, f));
-            }
-        }
-
-        LanguageInfo Lang { get { return (LanguageInfo)_lang.SelectedItem; } }
-
-        void UpdateState()
-        {
-            bool skin = _theme.SelectedIndex == 0;
-            _lang.Enabled = _help.Enabled = _ach.Enabled = skin;
-            _db.Enabled = skin && Lang.HasDatabase;
-            if (!skin) _note.Text = "The original game: no theme, translation, help or achievements.";
-            else if (Lang.Draft) _note.Text = "This translation is a draft (machine translated). Corrections are welcome: see lang\\README.md.";
-            else if (Lang.Code != "en" && !Lang.HasDatabase) _note.Text = "This language has no database texts yet: technologies and orders stay in English.";
-            else _note.Text = "";
-        }
-
-        void Play()
-        {
-            _ini["Language"] = Lang.Code;
-            _ini["Theme"] = _theme.SelectedIndex == 0 ? "dark" : "original";
-            _ini["Help"] = _help.Checked ? "1" : "0";
-            _ini["Achievements"] = _ach.Checked ? "1" : "0";
-            _ini["TranslateDatabase"] = _db.Checked ? "1" : "0";
-            _ini["ShowLauncher"] = _hide.Checked ? "0" : "1";
-            try { Settings.Save(_ini); }
-            catch (Exception ex) { MessageBox.Show(this, "Cannot save the settings: " + ex.Message, Text); return; }
-
-            // the database is changed before the game starts, in the background (a few seconds)
-            foreach (Control c in Controls) c.Enabled = false;
-            Cursor = Cursors.WaitCursor;
-            var t = new Thread(() =>
-            {
-                string err = Launcher.EnsureDatabase(_ini, msg => BeginInvoke((MethodInvoker)delegate { _note.Text = msg; }));
-                BeginInvoke((MethodInvoker)delegate
-                {
-                    Cursor = Cursors.Default;
-                    if (err != null)
-                    {
-                        foreach (Control c in Controls) c.Enabled = true;
-                        UpdateState();
-                        if (MessageBox.Show(this, err + "\n\nStart the game anyway?", Text, MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
-                    }
-                    DialogResult = DialogResult.OK;
-                });
-            }) { IsBackground = true };
-            t.Start();
-        }
-    }
 }

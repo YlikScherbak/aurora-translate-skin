@@ -350,7 +350,7 @@ namespace AuroraSkin
 
         protected override void OnPaint(PaintEventArgs e)
         {
-            Color c = _ticks % 2 == 0 ? Color.FromArgb(0xFF, 0xB0, 0x20) : Palette.Accent;
+            Color c = _ticks % 2 == 0 ? Palette.Flash : Palette.Accent;
             using (var p = new Pen(c, 4)) e.Graphics.DrawRectangle(p, 2, 2, Width - 5, Height - 5);
         }
 
@@ -381,8 +381,8 @@ namespace AuroraSkin
         readonly Font _h2 = new Font("Segoe UI", 12.5f, FontStyle.Bold);
         readonly Font _h3 = new Font("Segoe UI", 10.75f, FontStyle.Bold);
         readonly Font _code = new Font("Consolas", 9.5f);
-        static readonly Color LinkColor = Color.FromArgb(0x7A, 0xA7, 0xFF);
-        static readonly Color TermColor = Color.FromArgb(0xE8, 0xC3, 0x6A);
+        static Color LinkColor { get { return Palette.Link; } }
+        static Color TermColor { get { return Palette.Term; } }
 
         public event Action<Run> LinkClicked;
 

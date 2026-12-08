@@ -1,4 +1,4 @@
-# Builds AuroraSkin.exe with the built-in .NET Framework compiler.
+﻿# Builds AuroraSkin.exe with the built-in .NET Framework compiler.
 #   -Dev   development build with the local testing API (Api.cs, flag --api). Releases are built without it.
 #   -Game  the Aurora folder (default: the parent of this folder); System.Data.SQLite.dll is referenced from it.
 #   -Out   where to write the exe (default: <Game>\AuroraSkin.exe).
@@ -12,7 +12,7 @@ $define = if ($Dev) { "/define:API" } else { "/define:RELEASE" }
 
 & $csc /nologo /target:winexe /platform:anycpu /optimize+ $define `
     /out:"$Out" `
-    /codepage:65001 /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Web.Extensions.dll /r:System.Data.dll `
+    /codepage:65001 /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Web.Extensions.dll /r:System.Data.dll /r:System.Xml.dll `
     /r:"$Game\System.Data.SQLite.dll" `
     "$src\*.cs"
 if ($LASTEXITCODE -ne 0) { throw "csc failed ($LASTEXITCODE)" }

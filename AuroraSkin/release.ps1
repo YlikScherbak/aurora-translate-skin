@@ -1,4 +1,4 @@
-# Copies the shareable files from the game folder into the repository folder and builds the
+﻿# Copies the shareable files from the game folder into the repository folder and builds the
 # release zip (release build, no testing API). Game files (Aurora.exe, the database, DLLs) and
 # working files are never copied. ASCII-only script (PowerShell 5.1).
 #
@@ -30,6 +30,12 @@ Copy-Item "$game\lang\README.md" "$Repo\lang\"
 Copy-Set "$game\content" "$Repo\content" @('glossary.json', 'newcomer-path.md', 'sources.md')
 Copy-Set "$game\content\help" "$Repo\content\help" @('*.md')
 Copy-Set "$game\content\achievements" "$Repo\content\achievements" @('achievements.json')
+# --- colour themes ---
+if (Test-Path "$Repo\themes") { Remove-Item "$Repo\themes" -Recurse -Force }
+# only the themes we ship (imported or third-party themes in the local folder stay out)
+$shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-navy', 'black-white'
+Copy-Set "$game\themes" "$Repo\themes" (@('README.md') + ($shippedThemes | % { "$_.ini" }))
+foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) { throw "theme missing: $id" } }
 "repository updated: $Repo"
 
 # --- release zip: what a player unpacks into the Aurora folder ---
@@ -43,6 +49,7 @@ foreach ($code in $starters.Keys) {
   if (-not (Test-Path "$stage\lang\$code")) { & "$game\AuroraSkin\lang-tool.ps1" -New $code -Name $starters[$code] -Lang "$stage\lang" | Out-Null }
 }
 Copy-Item "$Repo\content" "$stage\content" -Recurse
+Copy-Item "$Repo\themes" "$stage\themes" -Recurse
 foreach ($f in 'README.md', 'README.ru.md', 'LICENSE', 'CHANGELOG.md') { if (Test-Path "$Repo\$f") { Copy-Item "$Repo\$f" $stage } }
 New-Item -ItemType Directory -Force "$Repo\dist" | Out-Null
 $zip = "$Repo\dist\AuroraTranslateSkin-$Version.zip"

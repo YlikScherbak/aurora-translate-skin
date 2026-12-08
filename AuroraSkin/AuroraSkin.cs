@@ -14,6 +14,7 @@
 //        --lang=xx  interface language (lang/xx.po); default: AuroraSkin.ini, else en
 //        --collect  record shown English strings + available width into lang/aurora.pot
 //        --api      local HTTP API on 127.0.0.1:47100 (see Api.cs; development builds only, build.ps1 -Dev); --api-port=N
+//        --theme=id colour theme themes\<id>.ini (Themes.cs; default graphite)
 //        --no-help  no "?" caption buttons or F1 help (HelpWindow.cs); --no-achievements: no achievements (Achievements.cs)
 //        (no arguments: the launcher window, Launcher.cs; settings in AuroraSkin.ini)
 //
@@ -35,19 +36,24 @@ using System.Windows.Forms;
 
 namespace AuroraSkin
 {
+    // The skin's colours. Defaults = the Graphite theme; a theme file (themes\<id>.ini, [Skin])
+    // replaces them before any window is styled (Themes.Apply, see Themes.cs).
     static class Palette
     {
-        // Must stay in sync with the "General Colours" block in AuroraConfig.xml.
-        public static readonly Color Bg      = Color.FromArgb(0x1E, 0x1F, 0x22);
-        public static readonly Color Panel   = Color.FromArgb(0x2B, 0x2D, 0x30);
-        public static readonly Color Hover   = Color.FromArgb(0x39, 0x3B, 0x40);
-        public static readonly Color Border  = Color.FromArgb(0x43, 0x45, 0x4A);
-        public static readonly Color Text    = Color.FromArgb(0xDF, 0xE1, 0xE5);
-        public static readonly Color Muted   = Color.FromArgb(0x86, 0x8A, 0x91);
-        public static readonly Color Accent  = Color.FromArgb(0x35, 0x74, 0xF0);
-        public static readonly Color Pressed = Color.FromArgb(0x24, 0x4F, 0xA8);
-        public static readonly Color RowAlt  = Color.FromArgb(0x26, 0x28, 0x2B);
-        public static readonly Color RowSel  = Color.FromArgb(0x2E, 0x43, 0x6E);
+        public static Color Bg       = Color.FromArgb(0x1E, 0x1F, 0x22);
+        public static Color Panel    = Color.FromArgb(0x2B, 0x2D, 0x30);
+        public static Color Hover    = Color.FromArgb(0x39, 0x3B, 0x40);
+        public static Color Border   = Color.FromArgb(0x43, 0x45, 0x4A);
+        public static Color Text     = Color.FromArgb(0xDF, 0xE1, 0xE5);
+        public static Color Muted    = Color.FromArgb(0x86, 0x8A, 0x91);
+        public static Color Accent   = Color.FromArgb(0x35, 0x74, 0xF0);
+        public static Color Pressed  = Color.FromArgb(0x24, 0x4F, 0xA8);
+        public static Color RowAlt   = Color.FromArgb(0x26, 0x28, 0x2B);
+        public static Color RowSel   = Color.FromArgb(0x2E, 0x43, 0x6E);
+        public static Color RowHover = Color.FromArgb(0x32, 0x35, 0x3B);
+        public static Color Link     = Color.FromArgb(0x7A, 0xA7, 0xFF);
+        public static Color Term     = Color.FromArgb(0xE8, 0xC3, 0x6A);
+        public static Color Flash    = Color.FromArgb(0xFF, 0xB0, 0x20);
 
         public static int ToColorRef(Color c) { return c.R | (c.G << 8) | (c.B << 16); }
     }
@@ -115,9 +121,13 @@ namespace AuroraSkin
                 Environment.SetEnvironmentVariable("APPDOMAIN_MANAGER_TYPE", null);
                 Environment.SetEnvironmentVariable("AURORASKIN_FLAGS", null);
 
-                string lang = null;
+                string lang = null, theme = Themes.Default;
                 foreach (string f in flags.Split(' '))
+                {
                     if (f.StartsWith("--lang=")) lang = f.Substring("--lang=".Length);
+                    if (f.StartsWith("--theme=")) theme = f.Substring("--theme=".Length);
+                }
+                Themes.ApplySkin(theme);   // colours first: nothing is styled yet
                 Localization.Init(lang);
                 if (flags.Contains(" --collect ")) Collector.Start();
 #if API
@@ -1851,7 +1861,7 @@ namespace AuroraSkin
         }
 
         static readonly ConditionalWeakTable<ListView, int[]> Hot = new ConditionalWeakTable<ListView, int[]>();
-        static readonly Color HoverRow = Color.FromArgb(0x32, 0x35, 0x3B);
+
 
         static int HotIndex(ListView lv)
         {
@@ -1984,7 +1994,7 @@ namespace AuroraSkin
             bool highlighted = !gameBack.IsEmpty && gameBack.GetBrightness() >= 0.12f;
             Color bg;
             if (ShowsSelection(lv, item)) bg = Palette.RowSel;
-            else if (index == HotIndex(lv) && !title) bg = HoverRow;
+            else if (index == HotIndex(lv) && !title) bg = Palette.RowHover;
             else if (highlighted) bg = DarkTint(gameBack, item.ForeColor);
             else if (title || IsBlank(item)) bg = lv.BackColor;
             else bg = StripeIndex(lv, index) % 2 == 1 ? Palette.RowAlt : lv.BackColor;

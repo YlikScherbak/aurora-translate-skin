@@ -1,6 +1,6 @@
 # Aurora Translate Skin
 
-A cosmetic launcher for **Aurora 4X C# 3.3.1**: a dark theme, sharp text on high-DPI screens, the
+A cosmetic launcher for **Aurora 4X C# 3.3.1**: colour themes, sharp text on high-DPI screens, the
 interface in other languages, and in-game help for new players. Languages: Russian, and Brazilian Portuguese (draft machine translation, review welcome).
 
 Shared with the permission of Aurora's author, Steve Walmsley, on the official forum
@@ -12,7 +12,8 @@ Shared with the permission of Aurora's author, Steve Walmsley, on the official f
 
 ## What it does
 
-- **Dark theme** for all windows, with readable colours for the game's own highlights.
+- **Colour themes** for all windows and the game's own colours (map, text, buttons): six included,
+  import and export of `AuroraConfig.xml` themes shared on the forum.
 - **High-DPI fix**: text stays sharp at 125–200% Windows scaling (the plain game is stretched and blurry).
 - **Interface language**: window titles, tabs, buttons, labels, tables, lists and drop-downs; the
   event log; database texts (technologies, orders, installations, hull types…). Russian is included.
@@ -30,10 +31,10 @@ calculation or save, and has no network features.
 Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (part of Windows).
 
 1. Unpack the zip into your Aurora folder (next to `Aurora.exe`). You get `AuroraSkin.exe`,
-   `AuroraSkin\`, `lang\` and `content\`.
+   `AuroraSkin\`, `lang\`, `content\` and `themes\`.
 2. Start `AuroraSkin.exe` (make a desktop shortcut to it). A small window opens:
    - **Language**: English or any installed translation (with how complete it is);
-   - **Theme**: the dark skin, or the original game without any change;
+   - **Theme**: one of the colour themes (see below), or the original game without any change;
    - **"?" buttons and help**, **Achievements**: on or off;
    - **Translate database texts**: technology names, orders, installations, hull types. The
      launcher writes them into `AuroraDB.db` before the game starts (only text columns; numbers and
@@ -46,11 +47,34 @@ Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (par
 Starting `AuroraSkin.exe` with options (for example `--lang=ru`) skips the window. The database
 script `AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` for English) still works for that case.
 
+## Themes
+
+| Theme | Look |
+|---|---|
+| Graphite (default) | neutral dark grey with a blue accent |
+| Classic | the original Aurora colours: black, navy buttons, cyan highlights |
+| Aurora Forum | deep teal, the colours of the Aurora forum |
+| Deep Blue | dark navy with pale yellow text, after the 2.x Cristo / Deep Blue mods |
+| Classic Navy | the bright navy look of Aurora before 3.0 |
+| Black and White | pure black and white, after the 2.x T2D mod |
+
+A theme sets the colours of the skin and the game's own colours in `AuroraConfig.xml`. The
+launcher writes them before the game starts; the original file is kept in
+`_backup\AuroraConfig.xml.orig`, and choosing "Original game" puts it back exactly.
+
+- **Import…** (next to the theme list) turns any `AuroraConfig.xml` shared on the forum into a
+  theme; the skin colours are derived from it.
+- **Export…** saves a theme as a complete `AuroraConfig.xml`: it works in the game without the
+  launcher, and imports back with the same skin colours.
+
+Themes are small text files in `themes\`; the format is described in `themes\README.md`.
+
 ## Options
 
 | Option | Effect |
 |---|---|
-| `--lang=xx` | interface language (`lang\xx.po`); `en` = original English |
+| `--lang=xx` | interface language (`lang\xx\`); `en` = original English |
+| `--theme=id` | colour theme (`themes\id.ini`) |
 | `--no-help` | no "?" buttons or help |
 | `--no-achievements` | no achievements |
 | `--no-font` | keep the game's original fonts |
@@ -58,7 +82,7 @@ script `AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` for English) still wor
 | `--no-tables` | keep native table drawing |
 | `--no-dpi-fix` | no high-DPI fix |
 | `--no-skin` | start the plain game (nothing loaded) |
-| `--collect` | record shown English strings into `lang\aurora.pot` (for translators) |
+| `--collect` | record shown English strings into `lang\templates\interface.pot` (for translators) |
 
 ## Translating into your language
 
@@ -73,8 +97,10 @@ markup, updating after a new version). Pull requests with new languages are welc
 
 ## Uninstall
 
-Delete `AuroraSkin.exe`, `AuroraSkin\`, `lang\`, `content\` and `AuroraSkin.*` files. If you
-translated the database, run the script with `-Restore` first (or restore a backup).
+First start the launcher, choose **Original game** and press **Play** once: the game's colours
+and database texts go back to the original. Then delete `AuroraSkin.exe`, `AuroraSkin\`, `lang\`,
+`content\`, `themes\` and `AuroraSkin.*` files. (By hand: copy `_backup\AuroraConfig.xml.orig` over
+`AuroraConfig.xml` and run `AuroraSkin\db-translate.ps1 -Restore`.)
 
 ## How it works (for the curious)
 
@@ -90,5 +116,7 @@ Windows; references `System.Data.SQLite.dll` from the Aurora folder). Tests:
 ## Credits and license
 
 The newcomer content is written for this project; its sources are listed in `content\sources.md`.
+Theme palettes: Deep Blue after CountCristo's Cristotheme (based on simast's SolarisTheme and
+Jorgen_CAB's DeepBlueTheme), Black and White after twice2double's T2DTheme.
 Code and texts: MIT license (see `LICENSE`). Aurora 4X is © Steve Walmsley; this project contains
 no game files.

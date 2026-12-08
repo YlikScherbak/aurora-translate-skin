@@ -523,7 +523,7 @@ namespace AuroraSkin
                 {
                     var n = new TreeNode(Mark(a) + Content.T(a.Title)) { Tag = a };
                     if (Achievements.IsDone(a)) n.ForeColor = Palette.Muted;
-                    else if (Achievements.IsLocked(a)) n.ForeColor = Color.FromArgb(0x6A, 0x6E, 0x75);
+                    else if (Achievements.IsLocked(a)) n.ForeColor = Color.FromArgb((Palette.Muted.R + Palette.Bg.R) / 2, (Palette.Muted.G + Palette.Bg.G) / 2, (Palette.Muted.B + Palette.Bg.B) / 2);
                     cn.Nodes.Add(n);
                     if (a.Id == select) pick = n;
                 }

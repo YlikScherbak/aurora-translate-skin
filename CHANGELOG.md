@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3 (not released yet)
+
+- **Colour themes**: `themes\<id>.ini` sets both the skin colours and the game's own colours (map, text, buttons). Six themes: **Graphite** (default, the former dark skin), **Classic** (the original Aurora colours, translation and help included), **Aurora Forum** (deep teal of the forum), **Deep Blue** (after the 2.x Cristo / Deep Blue mods), **Classic Navy** (the look before 3.0) and **Black and White** (after the T2D mod). Pick one in the launcher; the game colours in `AuroraConfig.xml` are written before the game starts and the originals are kept in `_backup\AuroraConfig.xml.orig` ("Original game" puts them back exactly). Format for your own themes: `themes\README.md`.
+- **Import and export of themes** in the launcher: import any `AuroraConfig.xml` shared on the forum as a theme (the skin colours are derived from it), export a theme as `AuroraConfig.xml` that works in the game without the launcher and imports back exactly.
+- The launcher got the look of the Aurora forum (banner, colours, version and links).
+
 ## 1.0.2
 
 - **Launcher window** when `AuroraSkin.exe` starts without options: language (with completeness), theme (dark skin or original game), help and achievements on/off, database translation done automatically before the game starts (with backups, switching between languages). Shift at start shows the window again.

@@ -1,5 +1,6 @@
-using System;
+﻿using System;
 using System.IO;
+using System.Xml;
 using AuroraSkin;
 
 static class LocTest
@@ -13,6 +14,20 @@ static class LocTest
         Console.WriteLine("FAIL " + name + ": expected [" + expected + "] got [" + actual + "]");
     }
 
+    static XmlElement Colour(string file, string name)
+    {
+        var d = new XmlDocument(); d.Load(file);
+        return (XmlElement)d.SelectSingleNode("/AuroraConfig/Colours/" + name);
+    }
+    static string Rgb(string file, string name) { var e = Colour(file, name); return e.GetAttribute("R") + "," + e.GetAttribute("G") + "," + e.GetAttribute("B"); }
+    static string Attr(string file, string name, string a) { return Colour(file, name).GetAttribute(a); }
+    static string Colours(string xml) { var d = new XmlDocument(); d.LoadXml(xml); return d.SelectSingleNode("/AuroraConfig/Colours").OuterXml; }
+    static string Section(string file, string name)
+    {
+        var sb = new System.Text.StringBuilder();
+        foreach (var kv in Themes.Read(file)[name]) sb.Append(kv.Key + "=" + kv.Value + ";");
+        return sb.ToString();
+    }
     static int Main(string[] args)
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
@@ -151,6 +166,82 @@ static class LocTest
         Eq("bad condition never passes", false, Achievements.Passes(5, "about 5"));
         Eq("context sql comment stripped", "SELECT 1 FROM T LIMIT 1", Achievements.StripComment("SELECT 1 FROM T LIMIT 1 -- Assumption: x"));
 
+        // ---------- colour themes ----------
+        var themeIds = new System.Collections.Generic.List<string>();
+        foreach (var th in Themes.List()) themeIds.Add(th.Id);
+        Eq("themes listed: graphite", true, themeIds.Contains("graphite"));
+        Eq("themes listed: classic", true, themeIds.Contains("classic"));
+        Eq("themes listed: aurora-forum", true, themeIds.Contains("aurora-forum"));
+        System.Drawing.Color col;
+        Eq("colour #RRGGBB", true, Themes.TryColor("#1E1F22", out col) && col.R == 0x1E && col.B == 0x22 && col.A == 255);
+        Eq("colour #AARRGGBB", true, Themes.TryColor("#4B6E737D", out col) && col.A == 0x4B && col.R == 0x6E);
+        Eq("theme exists", true, Themes.Exists("aurora-forum"));
+        Eq("deleted theme does not exist", false, Themes.Exists("no-such-theme"));
+        Eq("colour bad", false, Themes.TryColor("blue", out col));
+        string cfg = Path.Combine(dir, "AuroraConfig.xml");
+        string origCfg = Path.Combine(dir, "_backup", "AuroraConfig.xml.orig");
+        string original = File.ReadAllText(cfg);
+        Eq("apply graphite", null, Themes.ApplyGame("graphite"));
+        Eq("original kept in _backup", original, File.ReadAllText(origCfg));
+        Eq("graphite background", "30,31,34", Rgb(cfg, "Background"));
+        Eq("graphite warning colour differs", true, Rgb(cfg, "WarningColour") != Rgb(origCfg, "WarningColour"));
+        Eq("graphite alpha", "75", Attr(cfg, "TacMapOrbitColour", "A"));
+        Eq("apply aurora-forum", null, Themes.ApplyGame("aurora-forum"));
+        Eq("forum background", "14,42,53", Rgb(cfg, "Background"));
+        Eq("graphite-only colour restored", Rgb(origCfg, "WarningColour"), Rgb(cfg, "WarningColour"));
+        Eq("apply classic", null, Themes.ApplyGame("classic"));
+        Eq("classic = original game colours", original, File.ReadAllText(cfg));
+        Eq("back to original", null, Themes.ApplyGame(null));
+        Eq("original colours restored exactly", Colours(original), Colours(File.ReadAllText(cfg)));
+        Eq("original file restored byte for byte", original, File.ReadAllText(cfg));
+        Eq("stamp changes with theme", false, Themes.Stamp("graphite") == Themes.Stamp("aurora-forum"));
+        // ---------- theme import / export ----------
+        string exported = Path.Combine(dir, "Deep Blue.AuroraConfig.xml");
+        Eq("export deep-blue", null, Themes.Export("deep-blue", exported));
+        Eq("exported file has the theme background", "13,23,41", Rgb(exported, "Background"));
+        Eq("exported file carries the skin", true, File.ReadAllText(exported).Contains("Aurora Translate Skin theme"));
+        var imp = Themes.Import(exported);
+        Eq("import exported: no error", null, imp.Error);
+        Eq("import exported: name kept", "Deep Blue", imp.Name);
+        Eq("import exported: free id", "deep-blue-2", imp.Id);
+        Eq("import exported: skin exact", Section(Path.Combine(dir, "themes", "deep-blue.ini"), "Skin"), Section(Path.Combine(dir, "themes", "deep-blue-2.ini"), "Skin"));
+        Themes.ApplyGame("deep-blue"); string a1 = Colours(File.ReadAllText(cfg));
+        Themes.ApplyGame("deep-blue-2"); string a2 = Colours(File.ReadAllText(cfg));
+        Eq("import exported: game colours same", a1, a2);
+        Themes.ApplyGame(null);
+
+        string green = Path.Combine(dir, "My Green.AuroraConfig.xml");
+        File.WriteAllText(green, File.ReadAllText(origCfg)
+            .Replace("<Background R=\"12\" G=\"12\" B=\"12\"/>", "<Background R=\"16\" G=\"32\" B=\"16\"/>")
+            .Replace("<StandardTextColour R=\"220\" G=\"220\" B=\"220\"/>", "<StandardTextColour R=\"200\" G=\"180\" B=\"100\"/>")
+            .Replace("<TextHighlightColour R=\"0\" G=\"230\" B=\"230\"/>", "<TextHighlightColour R=\"64\" G=\"255\" B=\"64\"/>"));
+        imp = Themes.Import(green);
+        Eq("import forum file: id from file name", "my-green", imp.Id);
+        Eq("import forum file: dark, no warning", null, imp.Warning);
+        var gi = Themes.Read(Path.Combine(dir, "themes", "my-green.ini"));
+        Eq("import forum file: only changed game colours", 3, gi["Game"].Count);
+        Eq("import forum file: background", "#102010", gi["Game"]["Background"]);
+        System.Drawing.Color sText, sBg, sSel, sMuted;
+        Themes.TryColor(gi["Skin"]["Text"], out sText); Themes.TryColor(gi["Skin"]["Background"], out sBg);
+        Themes.TryColor(gi["Skin"]["RowSel"], out sSel); Themes.TryColor(gi["Skin"]["Muted"], out sMuted);
+        Eq("derived skin: 14 colours", 14, gi["Skin"].Count);
+        Eq("derived skin: text on selection >= 7", true, Themes.Contrast(sText, sSel) >= 7);
+        Eq("derived skin: muted on background >= 4.5", true, Themes.Contrast(sMuted, sBg) >= 4.5);
+        Eq("derived skin: button = background -> panel moved", true, gi["Skin"]["Panel"] != gi["Skin"]["Background"]);
+
+        string light = Path.Combine(dir, "Light.xml");
+        File.WriteAllText(light, File.ReadAllText(origCfg).Replace("<Background R=\"12\" G=\"12\" B=\"12\"/>", "<Background R=\"240\" G=\"240\" B=\"240\"/>"));
+        Eq("light theme warns", true, Themes.Import(light).Warning != null);
+        string junk = Path.Combine(dir, "junk.xml");
+        File.WriteAllText(junk, "not xml");
+        Eq("not xml: error", true, Themes.Import(junk).Error != null);
+        File.WriteAllText(junk, "<AuroraConfig><MapDisplay/></AuroraConfig>");
+        Eq("no colours: error", true, Themes.Import(junk).Error != null);
+        string plainDir = Path.Combine(dir, "forum"); Directory.CreateDirectory(plainDir);
+        string plain = Path.Combine(plainDir, "AuroraConfig.xml"); File.Copy(origCfg, plain, true);
+        var pi = Themes.Import(plain);
+        Eq("file named AuroraConfig.xml -> Imported", "imported", pi.Id);
+        Eq("original colours -> empty [Game]", false, Themes.Read(Path.Combine(dir, "themes", "imported.ini")).ContainsKey("Game") && Themes.Read(Path.Combine(dir, "themes", "imported.ini"))["Game"].Count > 0);
         Console.WriteLine(_pass + " passed, " + _fail + " failed");
         return _fail == 0 ? 0 : 1;
     }
