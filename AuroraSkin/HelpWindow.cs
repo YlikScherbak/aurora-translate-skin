@@ -224,7 +224,7 @@ namespace AuroraSkin
                 else if (e.Button == MouseButtons.Right) Achievements.ShowWindow();
             };
             var tip = new ToolTip();
-            tip.SetToolTip(this, Content.T("Help for this window (F1). Right-click: achievements (Shift+F1)."));
+            tip.SetToolTip(this, Skin.AchievementsOn ? Content.T("Help for this window (F1). Right-click: achievements (Shift+F1).") : Content.T("Help for this window (F1)."));
             FormClosed += delegate { tip.Dispose(); };
         }
 
@@ -680,6 +680,7 @@ namespace AuroraSkin
             _open.SetBounds(312, 5, 100, 24);
             _ach.SetBounds(418, 5, 110, 24);
             _top.Location = new Point(538, 8);
+            _ach.Visible = Skin.AchievementsOn;
             bar.Controls.AddRange(new Control[] { _back, _pick, _open, _ach, _top });
 
             _toc.Dock = DockStyle.Left;

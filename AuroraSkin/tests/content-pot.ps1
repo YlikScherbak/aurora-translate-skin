@@ -1,7 +1,7 @@
-# Builds lang\content.pot: the translatable text of the newcomer content (help, glossary,
+# Builds lang\templates\help.pot: the translatable text of the newcomer content (help, glossary,
 # achievements) and of the skin's own help/achievement windows. One entry per paragraph, list item
 # or heading, exactly as the skin looks it up (see Content.T in Content.cs). ASCII-only script.
-param([string]$Out = "C:\Games\Aurora\lang\content.pot")
+param([string]$Out = "C:\Games\Aurora\lang\templates\help.pot")
 $root = "C:\Games\Aurora\content"
 $src = "C:\Games\Aurora\AuroraSkin"
 $enc = New-Object Text.UTF8Encoding $false

@@ -171,6 +171,35 @@ namespace AuroraSkin
         public static string BaseDir { get { return AppDomain.CurrentDomain.BaseDirectory; } }
         public static string LangDir { get { return Path.Combine(BaseDir, "lang"); } }
 
+        // Layout: lang\<code>\interface.po, database.po, events.po, help.po; templates in
+        // lang\templates\<kind>.pot. Version 1.0.1 and earlier used flat names (lang\ru.po,
+        // db.ru.po, events.ru.po, content.ru.po; aurora.pot, db.pot…), still read when present.
+        static readonly Dictionary<string, string[]> Legacy = new Dictionary<string, string[]>
+        {
+            { "interface", new[] { "{0}.po", "aurora.pot" } },
+            { "database",  new[] { "db.{0}.po", "db.pot" } },
+            { "events",    new[] { "events.{0}.po", "events.pot" } },
+            { "help",      new[] { "content.{0}.po", "content.pot" } },
+        };
+
+        /// <summary>The translation file of one kind (interface, database, events, help) for a language.</summary>
+        public static string LangFile(string lang, string kind)
+        {
+            string file = Path.Combine(LangDir, lang, kind + ".po");
+            if (File.Exists(file)) return file;
+            string old = Path.Combine(LangDir, string.Format(Legacy[kind][0], lang));
+            return File.Exists(old) ? old : file;
+        }
+
+        /// <summary>The template (.pot) of one kind.</summary>
+        public static string TemplateFile(string kind)
+        {
+            string file = Path.Combine(LangDir, "templates", kind + ".pot");
+            if (File.Exists(file)) return file;
+            string old = Path.Combine(LangDir, Legacy[kind][1]);
+            return File.Exists(old) ? old : file;
+        }
+
         /// <summary>Picks the language (flag, then AuroraSkin.ini, then "en") and loads its .po file.</summary>
         public static void Init(string flagLanguage)
         {
@@ -182,13 +211,22 @@ namespace AuroraSkin
             _map = new Dictionary<string, string>(StringComparer.Ordinal);
             if (lang == "en") return;
 
-            string file = Path.Combine(LangDir, lang + ".po");
-            if (!File.Exists(file)) { Skin.Log("language '" + lang + "': " + file + " not found, using English"); Language = "en"; return; }
-            int n = Load(file);
-            Skin.Log("language '" + lang + "': " + n + " translations from " + file);
-            string events = Path.Combine(LangDir, "events." + lang + ".po");
+            string file = LangFile(lang, "interface");
+            if (!File.Exists(file))
+            {
+                // a language may be started with any of its files (help or database first)
+                bool any = new[] { "database", "events", "help" }.Any(k => File.Exists(LangFile(lang, k)));
+                if (!any) { Skin.Log("language '" + lang + "': no translation files in " + Path.Combine(LangDir, lang) + ", using English"); Language = "en"; return; }
+                Skin.Log("language '" + lang + "': no interface translation (" + file + ")");
+            }
+            if (File.Exists(file))
+            {
+                int n = Load(file);
+                Skin.Log("language '" + lang + "': " + n + " translations from " + file);
+            }
+            string events = LangFile(lang, "events");
             if (File.Exists(events)) Skin.Log("event messages: " + LoadEvents(events) + " templates and fragments from " + events);
-            string names = Path.Combine(LangDir, "db." + lang + ".po");
+            string names = LangFile(lang, "database");
             if (File.Exists(names)) Skin.Log("event messages: " + LoadNames(names) + " names from " + names);
         }
 

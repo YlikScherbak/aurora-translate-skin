@@ -1,8 +1,4 @@
-# Russian translation of the Aurora 4X newcomer content (AuroraSkin). Source: content.pot.
-msgid ""
-msgstr ""
-"Language: ru\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+# ru translation of Aurora 4X (help), Aurora Translate Skin. # Template: lang\templates\help.pot. Leave a msgstr empty to keep the English text. msgid "" msgstr "" "Language: ru\n" "MIME-Version: 1.0\n" "Content-Type: text/plain; charset=UTF-8\n" "Content-Transfer-Encoding: 8bit\n"
 
 #: help/ClassDesign.md:3
 msgid "Class Design"

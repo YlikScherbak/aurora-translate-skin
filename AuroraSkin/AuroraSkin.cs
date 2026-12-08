@@ -14,7 +14,8 @@
 //        --lang=xx  interface language (lang/xx.po); default: AuroraSkin.ini, else en
 //        --collect  record shown English strings + available width into lang/aurora.pot
 //        --api      local HTTP API on 127.0.0.1:47100 (see Api.cs; development builds only, build.ps1 -Dev); --api-port=N
-//        --no-help  no "?" caption buttons, F1 help or achievements (see HelpWindow.cs, Achievements.cs)
+//        --no-help  no "?" caption buttons or F1 help (HelpWindow.cs); --no-achievements: no achievements (Achievements.cs)
+//        (no arguments: the launcher window, Launcher.cs; settings in AuroraSkin.ini)
 //
 // C# 5 only (built by the .NET Framework csc, see build.ps1).
 
@@ -67,6 +68,14 @@ namespace AuroraSkin
                 MessageBox.Show("AuroraSkin: Aurora.exe not found in " + dir, "AuroraSkin",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return 1;
+            }
+
+            // No arguments: the launcher window (or the saved settings) decides how to start.
+            if (args.Length == 0)
+            {
+                List<string> chosen = Launcher.Run();
+                if (chosen == null) return 0;
+                args = chosen.ToArray();
             }
 
             var psi = new ProcessStartInfo(game) { UseShellExecute = false, WorkingDirectory = dir };
@@ -125,7 +134,8 @@ namespace AuroraSkin
                 if (flags.Contains(" --no-font ")) Skin.ReplaceFonts = false;
                 if (flags.Contains(" --no-tabs ")) Skin.CustomTabs = false;
                 if (flags.Contains(" --no-tables ")) Skin.CustomTables = false;
-                if (flags.Contains(" --no-help ")) Skin.Newcomer = false;
+                if (flags.Contains(" --no-help ")) Skin.HelpOn = false;
+                if (flags.Contains(" --no-achievements ")) Skin.AchievementsOn = false;
                 if (flags.Contains(" --dump ")) Skin.Dump = true;                if (flags.Contains(" --trace "))
                     AppDomain.CurrentDomain.FirstChanceException += (s, e) =>
                         Skin.Log("first-chance " + e.Exception.GetType().Name + ": " + e.Exception.Message +
@@ -144,7 +154,9 @@ namespace AuroraSkin
         public static bool CustomTabs = true;
         public static bool CustomTables = true;
         public static string ListViewTheme = "DarkMode_Explorer";
-        public static bool Newcomer = true;   // help and achievements
+        public static bool HelpOn = true;           // "?" buttons, F1 help
+        public static bool AchievementsOn = true;   // achievements tracker
+        public static bool Newcomer { get { return HelpOn || AchievementsOn; } }
 
         // ---------- WinAPI ----------
         delegate IntPtr HookProc(int code, IntPtr wParam, IntPtr lParam);
@@ -238,7 +250,7 @@ namespace AuroraSkin
 #endif
             if (Newcomer && !Help.IsOwn(form))
             {
-                try { Help.Attach(form); Achievements.Attach(form); }
+                try { if (HelpOn) Help.Attach(form); if (AchievementsOn) Achievements.Attach(form); }
                 catch (Exception ex) { Log("newcomer: " + ex); }
             }
             DarkTitleBar(form);
@@ -348,7 +360,7 @@ namespace AuroraSkin
         static void StyleControl(Control c)
         {
             if (ReplaceFonts) ReplaceFont(c);
-            if (Newcomer && (c is TabControl || c is Button)) Achievements.AttachControl(c);
+            if (AchievementsOn && (c is TabControl || c is Button)) Achievements.AttachControl(c);
             // Buttons are excluded: unbuffered in GDI-scaled mode, WinForms' flat button renderer
             // mis-measures text, wraps it and paints the extra lines outside the button. Text
             // buttons are painted by ButtonPainter instead (see StyleButton).
@@ -951,6 +963,8 @@ namespace AuroraSkin
             }
             foreach (Control child in c.Controls) TranslateToolTips(child, tip, orig);
         }
+
+        public static void DarkTitleBarOf(Form f) { DarkTitleBar(f); }
 
         static void DarkTitleBar(Form f)
         {

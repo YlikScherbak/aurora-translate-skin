@@ -1,7 +1,7 @@
-# Builds lang\events.pot: pieces of the event messages the game builds in code (string literals of
+# Builds lang\templates\events.pot: pieces of the event messages the game builds in code (string literals of
 # Aurora.exe that look like sentence pieces), with the neighbouring literals as context, plus the
 # hand-written templates of templates.txt (one "{0} ..." English template per line). ASCII-only script.
-param([string]$Out = "C:\Games\Aurora\lang\events.pot")
+param([string]$Out = "C:\Games\Aurora\lang\templates\events.pot")
 $t = $PSScriptRoot
 $tool = Join-Path $env:TEMP "AuroraSkinUsHeap.exe"
 & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /out:$tool "$t\UsHeap.cs"

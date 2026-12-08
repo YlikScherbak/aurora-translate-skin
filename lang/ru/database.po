@@ -1,8 +1,4 @@
-# Russian translation of Aurora 4X database texts (see db.pot). Apply: AuroraSkin\db-translate.ps1 -Lang ru
-msgid ""
-msgstr ""
-"Language: ru\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+# ru translation of Aurora 4X (database), Aurora Translate Skin. # Template: lang\templates\database.pot. Leave a msgstr empty to keep the English text. msgid "" msgstr "" "Language: ru\n" "MIME-Version: 1.0\n" "Content-Type: text/plain; charset=UTF-8\n" "Content-Transfer-Encoding: 8bit\n"
 
 msgctxt "DIM_MoveAction.Description"
 msgid "Absorb"

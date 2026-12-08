@@ -1,103 +1,102 @@
-# Translating Aurora 4X (AuroraSkin)
+# Translating Aurora 4X (Aurora Translate Skin)
 
-AuroraSkin can show the Aurora 4X interface in other languages. `Aurora.exe` itself is not
-modified: the skin replaces English text with translations while the game runs. Translations are
-standard **gettext** files, so you can use any `.po` editor —
-[Poedit](https://poedit.net) (free, recommended), Weblate, Crowdin, or a plain text editor.
-
-## Files
+A language is a folder of plain text files in the standard **gettext** format. No code changes
+are needed. Edit the files with [Poedit](https://poedit.net) (free) or any text editor that
+saves UTF-8.
 
 ```
-lang/
-  aurora.pot   template: every English string the skin has seen (generated, do not translate here)
-  ru.po        Russian translation
-  xx.po        your language (xx = language code: fr, de, pl, ...)
-  README.md    this file
+lang\
+  templates\          English templates (.pot) - do not translate here
+  ru\                 Russian (complete)
+  pt-br\ de\ es\ ...  empty folders ready for translators
+  README.md           this file
 ```
 
-## Quick start: a new language
+Each language folder has four files. Translate in any order; whatever is empty stays English.
 
-1. Create the translation from the template:
-   - **Poedit:** *File → New from POT/PO file…* → choose `aurora.pot` → pick your language →
-     save as `lang/xx.po`.
-   - **By hand:** copy `aurora.pot` to `xx.po` and set `"Language: xx\n"` in the header.
-2. Translate. Leave an entry empty to keep the English text.
-3. Run the game in your language:
-   - once: `AuroraSkin.exe --lang=xx`
-   - permanently: create `AuroraSkin.ini` next to `AuroraSkin.exe` with the line `Language=xx`.
-   - `--lang=en` (or no setting) shows the original English.
-4. Edit, restart the game, check. No rebuilding is needed.
+| File | What it translates | Template |
+|---|---|---|
+| `interface.po` | windows, tabs, buttons, labels, tables, lists, tooltips | `interface.pot` |
+| `database.po` | technologies, orders, installations, hull types, event types... | `database.pot` |
+| `events.po` | the event log | `events.pot` |
+| `help.po` | the "?" help, glossary and achievements (optional) | `help.pot` |
 
-## Collecting strings
+## Start
 
-The template grows as you play with collection switched on:
+1. Open the folder of your language (for example `lang\pt-br\`). If it is not there, create it:
+   `powershell -ExecutionPolicy Bypass -File AuroraSkin\lang-tool.ps1 -New xx`
+   (`xx` = your language code; it becomes the folder name and the `--lang` value).
+2. Translate. Start with `interface.po`: it changes the most on screen.
+3. Run the game in your language: choose it in the launcher window (`AuroraSkin.exe`), or start
+   `AuroraSkin.exe --lang=xx`. A language appears in the launcher as soon as one of its files has a
+   translation. Restart the game after editing `interface.po` or `events.po`; `help.po` is re-read
+   when the help opens.
+4. `database.po` is written into the game database by the launcher before the game starts (when
+   "Translate database texts" is on), and again whenever you have changed the file. Without the
+   launcher use the script (close the game first):
+   `powershell -ExecutionPolicy Bypass -File AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` = English).
 
-```
-AuroraSkin.exe --collect
-```
+## interface.po
 
-Every English string the game shows (window titles, tabs, buttons, labels, check boxes, table
-cells, list items) is added to `lang/aurora.pot`, together with where it appeared and how much
-space it has. Each session adds to the file; nothing collected earlier is lost. Open the windows
-and tabs you want covered — only what has been on screen is collected.
-
-To bring new template strings into an existing translation:
-**Poedit:** *Catalog → Update from POT file…* · **command line:** `msgmerge -U xx.po aurora.pot`.
-
-## Space limits
-
-Aurora's layout is tight and most languages are longer than English. Each template entry shows the
-narrowest space the string has anywhere in the game:
+**Space is tight.** Each entry shows the narrowest space the text has in the game:
 
 ```
 #. max-width: 96px (~14 chars)
 #: Economics/cmdRenameShipyard
 msgid "Rename SY"
+msgstr "Renomear estaleiro|Renomear est."
 ```
 
-The character count is an estimate (letters differ in width), so give long texts a **shorter
-variant**. Write variants longest first, separated by `|`; the skin shows the first one that fits:
+Give long texts **shorter variants**, longest first, separated by `|`. The skin shows the first one
+that fits. A literal `|` is written `||`. The character count is an estimate; check on screen. The
+skin log (`AuroraSkin.log`) lists texts that did not fit even in their shortest variant.
+
+**One window only.** `#:` shows where a text appears (`Window/control`). To translate a text
+differently in one window, add an entry with that window as context:
 
 ```
-msgid "Rename SY"
-msgstr "Переименовать верфь|Переим. верфь"
+msgctxt "Events"
+msgid "Commander"
+msgstr "Comandantes"
 ```
 
-- A literal `|` is written as `||`.
-- If no variant fits, the shortest one is shown and `AuroraSkin.log` gets a line like
-  `translation does not fit: [Economics] "Mining" -> "..."` — a list of what still needs shortening.
-- Window titles have no limit; the first (full) variant is used.
+Leading spaces of the game's text (indented rows) are kept automatically.
 
-**Tabs:** Windows sizes tabs from the English text, so a tab translation must fit the English
-width — use short variants for tabs.
+## database.po
 
-## Same English, different meaning
+One text per entry: `|` variants are not used here (the database holds one text). Keep numbers,
+units and abbreviations exactly ("Laser Warhead Damage Efficiency 20%"). Mineral names and proper
+names usually stay English.
 
-By default one translation is used everywhere. If an English string needs a different translation
-in one window, add a second entry with that window's name as context (the part before `/` in the
-`#:` line):
+## events.po
 
-```
-msgctxt "Economics"
-msgid "Mine"
-msgstr "..."
-```
+The game builds event messages in code from pieces:
+`"Survey Ship " + name + " has completed an orbital survey of " + body`.
 
-The context entry wins in that window; the entry without context is used everywhere else.
+- `msgctxt "fragment"` entries are such pieces. **Keep their leading and trailing spaces.** The
+  pieces are glued in the game's order, so prefer neutral wording (a colon or a dash) when your
+  language would order the sentence differently. Leave generic pieces (" of ", " in ") empty.
+- `msgctxt "template"` entries are whole messages with `{0}`, `{1}` for the variable parts; you may
+  reorder them: `Research into {0} completed` -> `Pesquisa de {0} concluida`.
+- You may add your own templates for messages that read badly (same format).
 
-## What not to translate
+## help.po
 
-- **Proper names** collected along with the interface: race, ship, shipyard, company and
-  commander names. Leave them empty.
-- Project conventions for the Russian translation: mineral names (Duranium, Sorium, ...), proper
-  names and ship class names stay in English. Other languages may decide differently.
+Markdown text. Keep `**bold**`, `` `code` ``, `[[Window/control]]` links and `{{Term}}` glossary terms.
+A link shows the control's own caption; to show other words write `[[Window/control|your words]]`.
+A term may be shown in your words: `{{Wealth|riqueza}}` (the target stays English).
 
-## Good to know
+## When a new version of the skin comes out
 
-- Files are UTF-8. Entries marked *fuzzy* ("needs work" in Poedit) are ignored until confirmed.
-- Spaces the game pads some strings with are ignored: translate `"Enter Ship Names"` once.
-- Not covered yet: strings containing numbers ("Annual Production 8m"), combo box items, tree
-  views, event log and pop-up messages, and names stored in the game database (technologies,
-  components). They stay in English for now.
-- Keep terms consistent: a short glossary as translator comments (`# ...`) at the top of your `.po`
-  file helps everyone who works on it later.
+The templates may get new strings. Bring your files up to date (your translations are kept):
+`powershell -ExecutionPolicy Bypass -File AuroraSkin\lang-tool.ps1 -Update xx`
+
+## Collecting strings
+
+Some texts appear only in certain situations. `AuroraSkin.exe --collect` records every English text
+the game shows into `templates\interface.pot`; then run `lang-tool.ps1 -Update xx`.
+
+## Sharing your translation
+
+Send your folder as a pull request on GitHub, or post it in the forum thread. It will be included
+in the next release, with credit.

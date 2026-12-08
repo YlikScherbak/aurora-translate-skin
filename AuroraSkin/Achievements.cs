@@ -349,6 +349,7 @@ namespace AuroraSkin
 
         public static void ShowWindow(string select)
         {
+            if (!Skin.AchievementsOn) return;
             Load();
             if (_window == null || _window.IsDisposed) _window = new AchievementsWindow();
             if (!_window.Visible) _window.Show();

@@ -1,6 +1,6 @@
-# Builds lang\db.pot: the game database texts that the player sees, taken from the untouched
+# Builds lang\templates\database.pot: the game database texts that the player sees, taken from the untouched
 # backup of the database (English). msgctxt = "Table.Column". ASCII-only script.
-param([string]$Db = "C:\Games\Aurora\_backup\AuroraDB.db.orig", [string]$Out = "C:\Games\Aurora\lang\db.pot")
+param([string]$Db = "C:\Games\Aurora\_backup\AuroraDB.db.orig", [string]$Out = "C:\Games\Aurora\lang\templates\database.pot")
 $columns = @(
   'DIM_MoveAction.Description', 'DIM_StandingOrders.Description', 'DIM_Condition.Description',
   'DIM_EventType.Description', 'DIM_PlanetaryInstallation.Name', 'DIM_PlanetaryInstallation.WorkerDesciption',

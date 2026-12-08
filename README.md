@@ -1,7 +1,7 @@
 # Aurora Translate Skin
 
 A cosmetic launcher for **Aurora 4X C# 3.3.1**: a dark theme, sharp text on high-DPI screens, the
-interface in other languages, and in-game help for new players.
+interface in other languages, and in-game help for new players. Languages: Russian, and Brazilian Portuguese (draft machine translation, review welcome).
 
 Shared with the permission of Aurora's author, Steve Walmsley, on the official forum
 (aurora4x.com). **This is an unofficial tool, not supported by the author of Aurora.**
@@ -31,31 +31,28 @@ Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (par
 
 1. Unpack the zip into your Aurora folder (next to `Aurora.exe`). You get `AuroraSkin.exe`,
    `AuroraSkin\`, `lang\` and `content\`.
-2. Start the game with `AuroraSkin.exe` instead of `Aurora.exe`.
-3. Language: start `AuroraSkin.exe --lang=ru`, or create `AuroraSkin.ini` next to it with the line
-   `Language=ru`. Without a setting the interface stays English (help and theme still work).
+2. Start `AuroraSkin.exe` (make a desktop shortcut to it). A small window opens:
+   - **Language**: English or any installed translation (with how complete it is);
+   - **Theme**: the dark skin, or the original game without any change;
+   - **"?" buttons and help**, **Achievements**: on or off;
+   - **Translate database texts**: technology names, orders, installations, hull types. The
+     launcher writes them into `AuroraDB.db` before the game starts (only text columns; numbers and
+     rules are not touched), keeps the last five backups in `_backup\`, and switches between
+     languages by itself. After an Aurora update (new database) it is done again.
+   - **Don't show this window**: start straight away next time; hold **Shift** while starting to
+     see the window again.
+3. Press **Play**. Settings are saved in `AuroraSkin.ini`.
 
-Tip: make a desktop shortcut to `AuroraSkin.exe` and add `--lang=ru` to its target.
-
-### Translate the database texts (optional)
-
-Technology names, orders and similar texts live in `AuroraDB.db`. A script writes their
-translation into the database (only text columns; numbers and rules are not touched):
-
-1. Close the game.
-2. In the Aurora folder run (PowerShell):
-   `powershell -ExecutionPolicy Bypass -File AuroraSkin\db-translate.ps1 -Lang ru`
-3. To go back to English: the same with `-Restore`.
-
-The script copies the database to `_backup\AuroraDB.<date>.db` first. After an Aurora update
-(new database) run it again.
+Starting `AuroraSkin.exe` with options (for example `--lang=ru`) skips the window. The database
+script `AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` for English) still works for that case.
 
 ## Options
 
 | Option | Effect |
 |---|---|
 | `--lang=xx` | interface language (`lang\xx.po`); `en` = original English |
-| `--no-help` | no "?" buttons, help or achievements |
+| `--no-help` | no "?" buttons or help |
+| `--no-achievements` | no achievements |
 | `--no-font` | keep the game's original fonts |
 | `--no-tabs` | keep native tab drawing |
 | `--no-tables` | keep native table drawing |
@@ -65,17 +62,14 @@ The script copies the database to `_backup\AuroraDB.<date>.db` first. After an A
 
 ## Translating into your language
 
-A language is only text files in standard gettext format (edit them with Poedit or any text editor):
+A language is a folder of plain text files in standard gettext format (edit them with Poedit or
+any text editor): `lang\xx\interface.po`, `database.po`, `events.po` and `help.po`, made from the
+templates in `lang\templates\`. The download already contains empty folders for pt-br, es, de, fr,
+it, pl, uk, cs, tr, zh-cn, ja and ko; `AuroraSkin\lang-tool.ps1 -New xx` creates one for any other
+language. Start the game with `--lang=xx` to see your work.
 
-| File | What |
-|---|---|
-| `lang\xx.po` | the interface (template `aurora.pot`) |
-| `lang\db.xx.po` | database texts (template `db.pot`) |
-| `lang\events.xx.po` | event log messages (template `events.pot`) |
-| `lang\content.xx.po` | help, glossary and achievements (template `content.pot`), optional |
-
-See `lang\README.md` for details (shorter variants for tight space, collecting strings).
-Pull requests with new languages are welcome.
+See `lang\README.md` for the full guide (shorter variants for tight space, event pieces, help
+markup, updating after a new version). Pull requests with new languages are welcome.
 
 ## Uninstall
 

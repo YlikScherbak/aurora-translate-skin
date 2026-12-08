@@ -57,7 +57,7 @@ namespace AuroraSkin
         static Dictionary<string, GlossaryEntry> _glossary;   // term and aliases, lower case
         static Dictionary<string, string> _captions;          // "Window/control" -> English caption
 
-        // ---------- translation (lang\content.<lang>.po, built from lang\content.pot) ----------
+        // ---------- translation (lang\<lang>\help.po, template lang\templates\help.pot) ----------
 
         static Dictionary<string, string> _tr;
         static DateTime _trTime;
@@ -77,7 +77,7 @@ namespace AuroraSkin
         static void EnsureTranslation()
         {
             if (Localization.Language == "en") return;
-            string file = Path.Combine(Localization.LangDir, "content." + Localization.Language + ".po");
+            string file = Localization.LangFile(Localization.Language, "help");
             try
             {
                 DateTime t = File.Exists(file) ? File.GetLastWriteTimeUtc(file) : DateTime.MinValue;
@@ -203,7 +203,7 @@ namespace AuroraSkin
         static void LoadCaptions()
         {
             var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-            string pot = Path.Combine(Localization.LangDir, "aurora.pot");
+            string pot = Localization.TemplateFile("interface");
             try
             {
                 if (File.Exists(pot))

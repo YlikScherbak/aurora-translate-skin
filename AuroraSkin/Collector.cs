@@ -37,7 +37,7 @@ namespace AuroraSkin
         static bool _dirty;
         static System.Threading.Timer _timer;
 
-        public static string PotPath { get { return Path.Combine(Localization.LangDir, "aurora.pot"); } }
+        public static string PotPath { get { return Path.Combine(Localization.LangDir, "templates", "interface.pot"); } }
 
         public static void Start()
         {
@@ -183,7 +183,7 @@ namespace AuroraSkin
             }
             try
             {
-                Directory.CreateDirectory(Localization.LangDir);
+                Directory.CreateDirectory(Path.GetDirectoryName(PotPath));
                 // Grouped by window (first reference), then alphabetically: easier to translate.
                 snapshot.Sort((a, b) =>
                 {
