@@ -33,9 +33,10 @@ Copy-Set "$game\content\achievements" "$Repo\content\achievements" @('achievemen
 # --- colour themes ---
 if (Test-Path "$Repo\themes") { Remove-Item "$Repo\themes" -Recurse -Force }
 # only the themes we ship (imported or third-party themes in the local folder stay out)
-$shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-navy', 'black-white', 'aqua'
+$shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-navy', 'black-white', 'aqua', 'augur', 'rubrika'
 Copy-Set "$game\themes" "$Repo\themes" (@('README.md') + ($shippedThemes | % { "$_.ini" }))
 foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) { throw "theme missing: $id" } }
+Copy-Set "$game\themes\events" "$Repo\themes\events" @('default.ini')
 "repository updated: $Repo"
 
 # --- release zip: what a player unpacks into the Aurora folder ---

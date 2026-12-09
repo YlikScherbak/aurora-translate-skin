@@ -12,7 +12,7 @@ Shared with the permission of Aurora's author, Steve Walmsley, on the official f
 
 ## What it does
 
-- **Colour themes** for all windows and the game's own colours (map, text, buttons): seven included,
+- **Colour themes** for all windows and the game's own colours (map, text, buttons): nine included,
   import and export of `AuroraConfig.xml` themes shared on the forum.
 - **High-DPI fix**: text stays sharp at 125–200% Windows scaling (the plain game is stretched and blurry).
 - **Interface language**: window titles, tabs, buttons, labels, tables, lists and drop-downs; the
@@ -35,12 +35,14 @@ Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (par
 2. Start `AuroraSkin.exe` (make a desktop shortcut to it). A small window opens:
    - **Language**: English or any installed translation (with how complete it is);
    - **Theme**: one of the colour themes (see below), or the original game without any change;
+   - the **gear button** (next to Quit) opens the settings:
    - **"?" buttons and help**, **Achievements**: on or off;
+   - **Event log colours by category**: on or off, with "Edit…" and "Game CSV…";
    - **Translate database texts**: technology names, orders, installations, hull types. The
      launcher writes them into `AuroraDB.db` before the game starts (only text columns; numbers and
      rules are not touched), keeps the last five backups in `_backup\`, and switches between
      languages by itself. After an Aurora update (new database) it is done again.
-   - **Don't show this window**: start straight away next time; hold **Shift** while starting to
+   - **Start the game directly**: start straight away next time; hold **Shift** while starting to
      see the window again.
 3. Press **Play**. Settings are saved in `AuroraSkin.ini`.
 
@@ -58,6 +60,8 @@ script `AuroraSkin\db-translate.ps1 -Lang xx` (`-Restore` for English) still wor
 | Classic Navy | the bright navy look of Aurora before 3.0 |
 | Black and White | pure black and white, after the 2.x T2D mod |
 | Aqua | slate blue-grey windows with aqua highlights, by Droll12 |
+| Augur | phosphor green screen with brass text and crimson alerts, by Andromeda |
+| Rubrika | warm iron and vellum with ivory text and brass icons, by Andromeda |
 
 A theme sets the colours of the skin and the game's own colours in `AuroraConfig.xml`. The
 launcher writes them before the game starts; the original file is kept in
@@ -67,6 +71,11 @@ launcher writes them before the game starts; the original file is kept in
   theme; the skin colours are derived from it.
 - **Export…** saves a theme as a complete `AuroraConfig.xml`: it works in the game without the
   launcher, and imports back with the same skin colours.
+- **Event log colours by category**: the event type cell is coloured by what the event is about
+  (science blue, war red, construction green, exploration teal, colonies amber, personnel purple,
+  aliens orange, problems yellow). "Edit…" opens `themes\events\default.ini` (colours and which
+  event type goes where); colours you set in the game itself win. "Game CSV…" saves the same
+  colours for the game's own Import Colours button.
 
 Themes are small text files in `themes\`; the format is described in `themes\README.md`.
 
@@ -76,6 +85,7 @@ Themes are small text files in `themes\`; the format is described in `themes\REA
 |---|---|
 | `--lang=xx` | interface language (`lang\xx\`); `en` = original English |
 | `--theme=id` | colour theme (`themes\id.ini`) |
+| `--no-event-colours` | no category colours in the event log |
 | `--no-help` | no "?" buttons or help |
 | `--no-achievements` | no achievements |
 | `--no-font` | keep the game's original fonts |
@@ -118,7 +128,11 @@ Windows; references `System.Data.SQLite.dll` from the Aurora folder). Tests:
 
 The newcomer content is written for this project; its sources are listed in `content\sources.md`.
 Theme palettes: Deep Blue after CountCristo's Cristotheme (based on simast's SolarisTheme and
-Jorgen_CAB's DeepBlueTheme), Black and White after twice2double's T2DTheme. The Aqua theme is
-Droll12's, included with permission (forum thread "Aurora 3.X.X Visual Themes").
+Jorgen_CAB's DeepBlueTheme), Black and White after twice2double's T2DTheme.
+Russian translation: part of the event messages, ranks and theme titles come from Vityara3000's
+Russian translation (github.com/Vityara3000/RU-Translate-Aurora-4x), used with permission; these
+entries are marked "# Vityara3000" in `lang\ru\*.po`. The Aqua theme is
+Droll12's, Augur and Rubrika are Andromeda's, included with permission (forum thread "Aurora 3.X.X
+Visual Themes").
 Code and texts: MIT license (see `LICENSE`). Aurora 4X is © Steve Walmsley; this project contains
 no game files.

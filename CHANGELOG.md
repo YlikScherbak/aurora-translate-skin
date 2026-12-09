@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4
+
+- **Event log colours by category**: the event type cell of the event log is coloured by what the event is about: science blue, war red, construction green, exploration teal, colonies amber, personnel purple, aliens orange, problems yellow. Edit colours and categories in `themes\events\default.ini` ("Edit…" in the launcher); colours you set in the game itself still win. "Game CSV…" saves the same colours for the game's own Import Colours button. Switch off in the launcher.
+- **Russian: more of the game translated**, with texts from Vityara3000's Russian translation (used with permission): 114 event message pieces, fleet types, rank names and rank themes (seen in new games), name theme titles and design notes. English abbreviations (BP, RP, MSP…) and proper names stay as they were. New database columns in `lang\templates\database.pot` for every language.
+- **Portuguese (Brazil)** draft: the new database columns (rank names, rank and name themes), fleet types and more event message pieces translated (machine translation, 92%).
+- The launcher got a **settings window** (gear button next to Quit): help, achievements, database translation, event colours and "start the game directly" moved there; the main window keeps only language and theme.
+- `lang-tool.ps1 -Update` keeps translator comments (`# …`) and the translator's own header (the "DRAFT" mark), and repairs `.po` headers that older versions wrote on one line.
+- Two more themes by Andromeda, included with permission: **Augur** (phosphor green screen with brass text) and **Rubrika** (warm iron and vellum with ivory text).
+
 ## 1.0.3
 
 - **Colour themes**: `themes\<id>.ini` sets both the skin colours and the game's own colours (map, text, buttons). Seven themes: **Graphite** (default, the former dark skin), **Classic** (the original Aurora colours, translation and help included), **Aurora Forum** (deep teal of the forum), **Deep Blue** (after the 2.x Cristo / Deep Blue mods), **Classic Navy** (the look before 3.0), **Black and White** (after the T2D mod) and **Aqua** (by Droll12, with permission). Pick one in the launcher; the game colours in `AuroraConfig.xml` are written before the game starts and the originals are kept in `_backup\AuroraConfig.xml.orig` ("Original game" puts them back exactly). Format for your own themes: `themes\README.md`.

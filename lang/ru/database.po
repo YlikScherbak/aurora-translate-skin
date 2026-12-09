@@ -1,4 +1,11 @@
-# ru translation of Aurora 4X (database), Aurora Translate Skin. # Template: lang\templates\database.pot. Leave a msgstr empty to keep the English text. msgid "" msgstr "" "Language: ru\n" "MIME-Version: 1.0\n" "Content-Type: text/plain; charset=UTF-8\n" "Content-Transfer-Encoding: 8bit\n"
+# ru translation of Aurora 4X (database), Aurora Translate Skin.
+# Template: lang\templates\database.pot. Leave a msgstr empty to keep the English text.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgctxt "DIM_MoveAction.Description"
 msgid "Absorb"
@@ -14047,3 +14054,7834 @@ msgstr "Боевой крейсер"
 msgctxt "FCT_HullDescription.Description"
 msgid "War Cruiser Leader"
 msgstr "Лидер боевых крейсеров"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Adept"
+msgstr "Адепт"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiraal"
+msgstr "Адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral"
+msgstr "Адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral "
+msgstr "Адмирал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral flota"
+msgstr "Адмирал флота"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral of the Fleet"
+msgstr "Адмирал флота"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Albay"
+msgstr "Албай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante"
+msgstr "Альмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante general"
+msgstr "Альмиранте-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante-de-Esquadra"
+msgstr "Альмиранте-де-Эскадра"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aluf"
+msgstr "Алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aluf mishne"
+msgstr "Алуф-мишне"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amid"
+msgstr "Амид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amiraali"
+msgstr "Адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amiral"
+msgstr "Адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Armata"
+msgstr "Аммиральо ди Армата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Divisione"
+msgstr "Аммиральо ди Дивизионе"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Squadra"
+msgstr "Аммиральо ди Скуадра"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Antinavarchos"
+msgstr "Антинавархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Antiploiarchos"
+msgstr "Антиплоиархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aqid"
+msgstr "Акид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Arbanchi"
+msgstr "Арбанчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archdemon"
+msgstr "Архидемон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archdevil"
+msgstr "Архидьявол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archiploiarchos"
+msgstr "Архиплоиархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archon"
+msgstr "Архонт"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Axbearer"
+msgstr "Секироносец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Baron"
+msgstr "Барон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Berserkir"
+msgstr "Берсерк"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Binbasi"
+msgstr "Бинбаши"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Brave"
+msgstr "Храбрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Brigadier"
+msgstr "Бригадир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Byddin Gofod Marsial"
+msgstr "Биддин Гофод Марсиал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cadlywydd Gofod"
+msgstr "Кадлвидд Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Caliph"
+msgstr "Халиф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de corvette"
+msgstr "Капитан корвета"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de frégate"
+msgstr "Капитан фрегата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de vaisseau"
+msgstr "Капитан линейного корабля"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Corbeta"
+msgstr "Капитан де Корбета"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Fragata"
+msgstr "Капитан де Фрагата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Navio"
+msgstr "Капитан де Навио"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Corvetta"
+msgstr "Капитано ди Корветта"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Fregata"
+msgstr "Капитано ди Фрегата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Vascello"
+msgstr "Капитано ди Вашелло"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Corbeta"
+msgstr "Капитан де Корбета"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Fragata"
+msgstr "Капитан де Фрагата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Navío"
+msgstr "Капитан де Навио"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán general"
+msgstr "Капитан-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Corveta"
+msgstr "Капитан-де-Корвета"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Fragata"
+msgstr "Капитан-де-Фрагата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Mar-e-Guerra"
+msgstr "Капитан-де-Мар-и-Герра"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-tenente"
+msgstr "Капитан-теньенте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captaen"
+msgstr "Каптаэн"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain"
+msgstr "Капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain "
+msgstr "Капитан "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain (JG)"
+msgstr "Капитан (младший)"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain of the List"
+msgstr "Капитан списка"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain-General"
+msgstr "Капитан-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capten Gofod"
+msgstr "Каптен Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ceannasaí"
+msgstr "Кяннаси"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ceannasóir"
+msgstr "Кяннасоир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Centurion"
+msgstr "Центурион"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chancellor"
+msgstr "Канцлер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cheetah"
+msgstr "Гепард"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chief of Chiefs"
+msgstr "Вождь вождей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cho'Noth"
+msgstr "Чо'Нот"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cho'Rath"
+msgstr "Чо'Рат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chu-i"
+msgstr "Тю-и"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chu-sa"
+msgstr "Тю-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Civil Chief"
+msgstr "Гражданский вождь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cleric"
+msgstr "Клирик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Colonel"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Colonel "
+msgstr "Полковник "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commander "
+msgstr "Коммандер "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commandeur "
+msgstr "Командор "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commodore"
+msgstr "Коммодор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commodore "
+msgstr "Коммодор "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Comodor Gofod"
+msgstr "Комодор Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Comodoro de Marina"
+msgstr "Комодоро де Марина"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contra-Almirante"
+msgstr "Контра-альмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contraalmirante"
+msgstr "Контраальмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contralmirante"
+msgstr "Контральмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contrammiraglio"
+msgstr "Контраммиральо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contre-amiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Da Xiao"
+msgstr "Да Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Da'Jareth"
+msgstr "Да'Джарет"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daejang"
+msgstr "Дэджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daeryeong"
+msgstr "Дэрён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dahar Master"
+msgstr "Дахар-мастер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daimon"
+msgstr "Даймон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daimon-Ress"
+msgstr "Даймон-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dal"
+msgstr "Дал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dalin"
+msgstr "Далин"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dar'Garoth"
+msgstr "Дар'Гарот"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dar'Sol"
+msgstr "Дар'Сол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryaban"
+msgstr "Дарьябан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryadar"
+msgstr "Дарьядар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryadar Dovom"
+msgstr "Дарьядар Довом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryasalar"
+msgstr "Дарьясалар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon"
+msgstr "Демон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon Lord"
+msgstr "Демон-лорд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon Prince"
+msgstr "Демон-принц"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Devil"
+msgstr "Дьявол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dictator"
+msgstr "Управляющий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dirprwy Marsial Gofod"
+msgstr "Дирпрви Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Drengr"
+msgstr "Дренгр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Duke"
+msgstr "Герцог"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dwar"
+msgstr "Двар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Earl"
+msgstr "Граф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Earth Lord"
+msgstr "Лорд Земли"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental"
+msgstr "Элементаль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental Lord"
+msgstr "Лорд Элементалей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental Overlord"
+msgstr "Повелитель Элементалей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Emperor"
+msgstr "Император"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fariq"
+msgstr "Фарик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fariq’awal"
+msgstr "Фарик-авваль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Field Marshal"
+msgstr "Фельдмаршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fiend"
+msgstr "Бес"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fire Lord"
+msgstr "Лорд Огня"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "First Fang"
+msgstr "Первый Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "First Space Lord"
+msgstr "Первый космический лорд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral"
+msgstr "Адмирал флота"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral of the Green"
+msgstr "Адмирал флота Зелёного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral of the Red"
+msgstr "Адмирал флота Красного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flotilleadmiral"
+msgstr "Флотиллен-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flottiljamiral"
+msgstr "Флотилль-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flottillenadmiral"
+msgstr "Флотиллен-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Force Commander"
+msgstr "Командир сил"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fregattenkapitän"
+msgstr "Фрегаттен-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gangboss"
+msgstr "Банда-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gangleader"
+msgstr "Банда-лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "General"
+msgstr "Генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "General "
+msgstr "Генерал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gensui-Kaigun-Taishō"
+msgstr "Гэнсуй-Кайгун-Тайсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Glinn"
+msgstr "Глинн"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Admiral"
+msgstr "Гранд-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Ammiraglio"
+msgstr "Гранд-аммиральо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Master"
+msgstr "Великий магистр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Moff"
+msgstr "Гранд-мофф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Sheikh"
+msgstr "Великий шейх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Vizier"
+msgstr "Великий визирь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Axbearer"
+msgstr "Великий секироносец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Claw"
+msgstr "Великий Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Fang"
+msgstr "Великий Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Hunter"
+msgstr "Великий охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Khan"
+msgstr "Великий хан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Stalker"
+msgstr "Великий сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Greater Swordsman"
+msgstr "Великий мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Groupboss"
+msgstr "Групп-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gul"
+msgstr "Гул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Guru"
+msgstr "Гуру"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hauptmann-General"
+msgstr "Гауптман-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Admiral"
+msgstr "Верховный адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Hunter"
+msgstr "Высший охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Stalker"
+msgstr "Высший сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Swordsman"
+msgstr "Высший мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hueyteccatl"
+msgstr "Хуэйтеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hueytlatoani"
+msgstr "Хуэйтлатоани"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hunter"
+msgstr "Охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Huscarl"
+msgstr "Хускарл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Imperator"
+msgstr "Император"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ja'Gul"
+msgstr "Джа'Гул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jaghunchi"
+msgstr "Джагунчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jaguar"
+msgstr "Ягуар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jarl"
+msgstr "Ярл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jed"
+msgstr "Джед"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jeddak"
+msgstr "Джеддак"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jomsviking"
+msgstr "Йомсвикинг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jungjang"
+msgstr "Джунджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jungnyeong"
+msgstr "Джуннён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junior Captain"
+msgstr "Младший капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junior Kadar"
+msgstr "Младший кадар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junjang"
+msgstr "Джунджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kadar"
+msgstr "Кадар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun Chujo"
+msgstr "Кайгун Тюдзё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun Taisho"
+msgstr "Кайгун Тайсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Chōsa"
+msgstr "Кайгун-Тёса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Chūsa"
+msgstr "Кайгун-Тюса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Daisa"
+msgstr "Кайгун-Дайса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Shōshō"
+msgstr "Кайгун-Сёсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan pervogo ranga"
+msgstr "Капитан первого ранга"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan tret'yego ranga"
+msgstr "Капитан третьего ранга"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan vtorogo ranga"
+msgstr "Капитан второго ранга"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitein ter Zee "
+msgstr "Капитан цур зее "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitein-luitenant ter Zee "
+msgstr "Капитан-лейтенант цур зее "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitän zur See"
+msgstr "Капитан цур зее"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaptajnlojnant"
+msgstr "Капитан-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaptein"
+msgstr "Капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kar'Veth"
+msgstr "Кар'Вет"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Khan"
+msgstr "Хан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight"
+msgstr "Рыцарь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Captain"
+msgstr "Рыцарь-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Commander"
+msgstr "Рыцарь-командир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Grand Commander"
+msgstr "Рыцарь-великий командир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-General"
+msgstr "Рыцарь-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Lieutenant"
+msgstr "Рыцарь-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Marshal"
+msgstr "Рыцарь-маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Sergeant"
+msgstr "Рыцарь-сержант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kolonel Laut"
+msgstr "Колонел Лаут"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Komentaja"
+msgstr "Коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Komentajakapteen"
+msgstr "Коммандер-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandant-General"
+msgstr "Коммандант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandeur"
+msgstr "Коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandor"
+msgstr "Командор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandorkaptajn"
+msgstr "Командор-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommendör"
+msgstr "Коммодор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommendörkapten"
+msgstr "Коммандер-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommodori"
+msgstr "Коммодор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Konteradmiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Konteramiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontr-admiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontra-amiraali"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontreadmiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Koramiral"
+msgstr "Корамирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Korvettenkapitän"
+msgstr "Корветтен-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana"
+msgstr "Лаксамана"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Madya"
+msgstr "Лаксамана Мадья"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Muda"
+msgstr "Лаксамана Муда"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Pertama"
+msgstr "Лаксамана Пертама"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lay Magician"
+msgstr "Мирянин-маг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lay Priest"
+msgstr "Мирянин-жрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leas-Aimiréal"
+msgstr "Лейс-Аймирéал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Least Claw"
+msgstr "Младший Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Least Fang"
+msgstr "Младший Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leftenant Colonel"
+msgstr "Лейтенант-полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leftenant General"
+msgstr "Лейтенант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Legate"
+msgstr "Легат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Legatus"
+msgstr "Легат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leifteanant-Cheannasaí"
+msgstr "Лейфтенант-Хяннаси"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leopard"
+msgstr "Леопард"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Letek-Ress"
+msgstr "Летек-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Letnan Kolonel Laut"
+msgstr "Летнан Колонел Лаут"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leutnant-Colonel"
+msgstr "Лейтенант-полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leutnant-General"
+msgstr "Лейтенант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant"
+msgstr "Лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant Colonel"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant Commander"
+msgstr "Лейтенант-коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant General"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Line Captain"
+msgstr "Линейный капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lion"
+msgstr "Лев"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lippueamiraali"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Liwa"
+msgstr "Лива"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord"
+msgstr "Лорд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord Admiral"
+msgstr "Лорд-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord Militant Commander"
+msgstr "Лорд-командующий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord-Captain"
+msgstr "Лорд-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Luitenant-Admiraal "
+msgstr "Лейтенант-адмирал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Luitenant-Kommandeur"
+msgstr "Лейтенант-коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Magician"
+msgstr "Маг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major "
+msgstr "Майор "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major General"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Marshal"
+msgstr "Маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Marsial Gofod"
+msgstr "Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Master"
+msgstr "Магистр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mayor Laut"
+msgstr "Майор Лаут"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Medicine Man"
+msgstr "Знахарь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mekboy"
+msgstr "Мекбой"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mercenary"
+msgstr "Наёмник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Merkismaor"
+msgstr "Меркисмаор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Minghunchi"
+msgstr "Минхунчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Minister"
+msgstr "Министр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Moff"
+msgstr "Мофф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mufti"
+msgstr "Муфтий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Muqaddam"
+msgstr "Мукаддам"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mushir"
+msgstr "Мушир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Dovvom"
+msgstr "Наххода Доввом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Sevom"
+msgstr "Наххода Севом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Yekom"
+msgstr "Наххода Йеком"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Navarch"
+msgstr "Наварх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Navarchos"
+msgstr "Навархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nob"
+msgstr "Ноб"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "OddBoy"
+msgstr "Странный парень"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Odwar"
+msgstr "Одвар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ometeccatl"
+msgstr "Ометеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Oracle"
+msgstr "Оракул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Oramiral"
+msgstr "Орамирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Orlok"
+msgstr "Орлок"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Orlovskaptajn"
+msgstr "Орловскапитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Outlaw"
+msgstr "Разбойник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Overseer"
+msgstr "Надзиратель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Padwar"
+msgstr "Падвар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Panther"
+msgstr "Пантера"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Pen Marsial Gofod"
+msgstr "Пен Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Pirate"
+msgstr "Пират"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ploiarchos"
+msgstr "Плоиархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Plotarchis"
+msgstr "Плотархис"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Praefectus"
+msgstr "Префект"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Praetor"
+msgstr "Претор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "President"
+msgstr "Президент"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Priest"
+msgstr "Жрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Prime Minister"
+msgstr "Премьер-министр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Prince"
+msgstr "Принц"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Raidboss"
+msgstr "Рейд-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Raidleader"
+msgstr "Рейд-лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rav aluf"
+msgstr "Рав-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rav seren"
+msgstr "Рав-серен"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ra’id"
+msgstr "Раид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (JG)"
+msgstr "Контр-адмирал (младший)"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (Lower Half)"
+msgstr "Контр-адмирал (младший)"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (Upper Half)"
+msgstr "Контр-адмирал (старший)"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral of the Green"
+msgstr "Контр-адмирал Зелёного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral of the Red"
+msgstr "Контр-адмирал Красного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear-Admiral"
+msgstr "Контр-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear-Admiral "
+msgstr "Контр-адмирал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rig"
+msgstr "Риг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Samurai"
+msgstr "Самурай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Schout bij Nacht "
+msgstr "Шаут-бей-Нахт "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seachaimiréal"
+msgstr "Шахаймирéал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sectorboss"
+msgstr "Сектор-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seeker"
+msgstr "Искатель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Senior Captain"
+msgstr "Старший капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seren"
+msgstr "Серен"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sergeant "
+msgstr "Сержант "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sgan aluf"
+msgstr "Сган-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shaman"
+msgstr "Шаман"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shang Jiang"
+msgstr "Шан Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shang Xiao"
+msgstr "Шан Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shao Jiang"
+msgstr "Шао Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shao Xiao"
+msgstr "Шао Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sheikh"
+msgstr "Шейх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sho-Sa"
+msgstr "Сё-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sho-sho"
+msgstr "Сё-сё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Skout-Admiraal"
+msgstr "Скаут-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Skout-Admiraal (JR)"
+msgstr "Скаут-адмирал (младший)"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sky Marshal"
+msgstr "Небесный маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Small Claw"
+msgstr "Малый Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Small Fang"
+msgstr "Малый Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sojang"
+msgstr "Соджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Soldier"
+msgstr "Солдат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Son of the Khan"
+msgstr "Сын Хана"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sorcerer"
+msgstr "Колдун"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Soryeong"
+msgstr "Сорён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Squire"
+msgstr "Оруженосец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Stalker"
+msgstr "Сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "StormBoy"
+msgstr "Штурмовик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Admiral"
+msgstr "Суб-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Commander"
+msgstr "Суб-коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Taar"
+msgstr "Суб-Таар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Subcommander"
+msgstr "Субкоммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sultan"
+msgstr "Султан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swami"
+msgstr "Свами"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman"
+msgstr "Мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Many Stars"
+msgstr "Мечник многих звёзд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Many Worlds"
+msgstr "Мечник многих миров"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Stars"
+msgstr "Мечник звёзд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Worlds"
+msgstr "Мечник миров"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Taar"
+msgstr "Таар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Taar-Ress"
+msgstr "Таар-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-i"
+msgstr "Тай-и"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-sa"
+msgstr "Тай-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-sho"
+msgstr "Тай-сё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tat aluf"
+msgstr "Тат-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teacher"
+msgstr "Учитель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teccatl"
+msgstr "Теккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tecotequiua"
+msgstr "Текотекиуа"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tenente di Vascello"
+msgstr "Тененте ди Вашелло"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teniente de Navio"
+msgstr "Теньенте де Навио"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tiger"
+msgstr "Тигр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tlacteccatl"
+msgstr "Тлактеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tlamacatl"
+msgstr "Тламакатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tonteccatl"
+msgstr "Тонтеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Toteoteccatl"
+msgstr "Тотеотеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Trailer"
+msgstr "Загонщик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tribal Leader"
+msgstr "Племенной лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Trierarch"
+msgstr "Триерарх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tugamiral"
+msgstr "Тугамирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tumenchi"
+msgstr "Тумэнчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tümamiral"
+msgstr "Тюмамирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ulfhendar"
+msgstr "Ульфхендар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vara-amiraali"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral of the Green"
+msgstr "Вице-адмирал Зелёного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral of the Red"
+msgstr "Вице-адмирал Красного"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Chancellor"
+msgstr "Вице-канцлер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice President"
+msgstr "Вице-президент"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiraal "
+msgstr "Вице-адмирал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiral "
+msgstr "Вице-адмирал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Almirante"
+msgstr "Вице-альмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Amiral d'escadre"
+msgstr "Вице-адмирал эскадры"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-amiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Viceadmiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vicealmirante"
+msgstr "Вицеальмиранте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Viceamiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vise-Admiraal"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vitse-admiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vizeadmiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vizier"
+msgstr "Визирь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "War Chief"
+msgstr "Военный вождь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "WarBoss"
+msgstr "Военный босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warboss"
+msgstr "Военный босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warleader"
+msgstr "Военный лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warlord"
+msgstr "Военачальник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warrior"
+msgstr "Воин"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warrior "
+msgstr "Воин "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Water Lord"
+msgstr "Лорд Воды"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "WildBoy"
+msgstr "Дикий парень"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Wildcat"
+msgstr "Дикая кошка"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Wind Lord"
+msgstr "Лорд Воздуха"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Yarbay"
+msgstr "Ярбай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Yponavarchos"
+msgstr "Ипонавархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zhong Jiang"
+msgstr "Чжун Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zhong Xiao"
+msgstr "Чжун Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zok-Ress"
+msgstr "Зок-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.RankName"
+msgid "Örlogskapten"
+msgstr "Лейтенант-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Adept"
+msgstr "Адепт"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Admiral"
+msgstr "Адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Albay"
+msgstr "Албай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aluf"
+msgstr "Алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aluf mishne"
+msgstr "Алуф-мишне"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Amid"
+msgstr "Амид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Antistratigos"
+msgstr "Антистратигос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Antisyntagmatarchis"
+msgstr "Антисинтагматархис"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aqid"
+msgstr "Акид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Arbanchi"
+msgstr "Арбанчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archdemon"
+msgstr "Архидемон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archdevil"
+msgstr "Архидьявол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archon"
+msgstr "Архонт"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Axbearer"
+msgstr "Секироносец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Baron"
+msgstr "Барон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Berserkir"
+msgstr "Берсерк"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Binbasi"
+msgstr "Бинбаши"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brave"
+msgstr "Храбрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigade-generaal"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadegeneraal"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadegeneral"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadgeneral"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadier"
+msgstr "Бригадир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadier General"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadir Jenderal"
+msgstr "Бригадир Джендерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Briogáidire-Ghinearál"
+msgstr "Бригадир-Гинеарáл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Byddin Gofod Marsial"
+msgstr "Биддин Гофод Марсиал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cadlywydd Gofod"
+msgstr "Кадлвидд Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Caliph"
+msgstr "Халиф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capitán General"
+msgstr "Капитан-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capitão"
+msgstr "Капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain"
+msgstr "Капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain "
+msgstr "Капитан "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain-General"
+msgstr "Капитан-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capten Gofod"
+msgstr "Каптен Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ceannfort"
+msgstr "Кяннфорт"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Centurion"
+msgstr "Центурион"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cheetah"
+msgstr "Гепард"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chief of Chiefs"
+msgstr "Вождь вождей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cho'Noth"
+msgstr "Чо'Нот"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cho'Rath"
+msgstr "Чо'Рат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chu-i"
+msgstr "Тю-и"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chu-sa"
+msgstr "Тю-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Civil Chief"
+msgstr "Гражданский вождь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cleric"
+msgstr "Клирик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coirnéal"
+msgstr "Корнеал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonel"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonel "
+msgstr "Полковник "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonnello"
+msgstr "Колоннелло"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Comandante"
+msgstr "Команданте"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Commandant"
+msgstr "Командант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Commodore"
+msgstr "Коммодор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Comodor Gofod"
+msgstr "Комодор Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel Mayor"
+msgstr "Полковник-майор"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel Mayor\t"
+msgstr ""
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Da Xiao"
+msgstr "Да Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Da'Jareth"
+msgstr "Да'Джарет"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daejang"
+msgstr "Дэджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daeryeong"
+msgstr "Дэрён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dahar Master"
+msgstr "Дахар-мастер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daimon"
+msgstr "Даймон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daimon-Ress"
+msgstr "Даймон-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dal"
+msgstr "Дал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dalin"
+msgstr "Далин"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dar'Garoth"
+msgstr "Дар'Гарот"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dar'Sol"
+msgstr "Дар'Сол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryaban"
+msgstr "Дарьябан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryadar"
+msgstr "Дарьядар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryadar Dovom"
+msgstr "Дарьядар Довом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryasalar"
+msgstr "Дарьясалар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon"
+msgstr "Демон"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon Lord"
+msgstr "Демон-лорд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon Prince"
+msgstr "Демон-принц"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Devil"
+msgstr "Дьявол"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dirprwy Marsial Gofod"
+msgstr "Дирпрви Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Djenderal"
+msgstr "Джендерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Drengr"
+msgstr "Дренгр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Duke"
+msgstr "Герцог"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dwar"
+msgstr "Двар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Earl"
+msgstr "Граф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Earth Lord"
+msgstr "Лорд Земли"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental"
+msgstr "Элементаль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental Lord"
+msgstr "Лорд Элементалей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental Overlord"
+msgstr "Повелитель Элементалей"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Emperor"
+msgstr "Император"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Eversti"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Everstiluutnantti"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fariq"
+msgstr "Фарик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fariq’awal"
+msgstr "Фарик-авваль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Field Marshal"
+msgstr "Фельдмаршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fiend"
+msgstr "Бес"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fire Lord"
+msgstr "Лорд Огня"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "First Fang"
+msgstr "Первый Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fleet Admiral"
+msgstr "Адмирал флота"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Force Commander"
+msgstr "Командир сил"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gangboss"
+msgstr "Банда-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gangleader"
+msgstr "Банда-лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal"
+msgstr "Генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal-Majoor"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal-majoor"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General"
+msgstr "Генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General "
+msgstr "Генерал "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General Brigadier"
+msgstr "Генерал-бригадир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de Brigada"
+msgstr "Генерал бригады"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de División"
+msgstr "Генерал дивизии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de Ejército"
+msgstr "Генерал армии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General of the Army"
+msgstr "Генерал армии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General of the Lancers"
+msgstr "Генерал улан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Brigada"
+msgstr "Генерал бригады"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Divisão"
+msgstr "Генерал дивизии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Exército"
+msgstr "Генерал армии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale"
+msgstr "Генерале"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Brigata"
+msgstr "Генерале ди Бригата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Corpo d'Armata"
+msgstr "Генерале ди Корпо д'Армата"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Divisione"
+msgstr "Генерале ди Дивизионе"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalleutnant"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generallöjtnant"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalløjtnant"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalmajor"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál ármii"
+msgstr "Генерал армии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-leytenánt"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-mayór"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-polkóvnik"
+msgstr "Генерал-полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gensui-Rikugun-Taishō"
+msgstr "Гэнсуй-Рикугун-Тайсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Glinn"
+msgstr "Глинн"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Admiral"
+msgstr "Гранд-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand General"
+msgstr "Гранд-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Master"
+msgstr "Великий магистр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Moff"
+msgstr "Гранд-мофф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Sheikh"
+msgstr "Великий шейх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Vizier"
+msgstr "Великий визирь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Axbearer"
+msgstr "Великий секироносец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Claw"
+msgstr "Великий Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Fang"
+msgstr "Великий Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Hunter"
+msgstr "Великий охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Khan"
+msgstr "Великий хан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Stalker"
+msgstr "Великий сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Greater Swordsman"
+msgstr "Великий мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Groupboss"
+msgstr "Групп-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gul"
+msgstr "Гул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Guru"
+msgstr "Гуру"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général d'armée"
+msgstr "Генерал армии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de brigade"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de corps d´armée"
+msgstr "Генерал корпуса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de division"
+msgstr "Генерал дивизии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hauptmann-General"
+msgstr "Гауптман-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Colonel"
+msgstr "Верховный полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High General"
+msgstr "Верховный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Hunter"
+msgstr "Высший охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Stalker"
+msgstr "Высший сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Swordsman"
+msgstr "Высший мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hueyteccatl"
+msgstr "Хуэйтеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hueytlatoani"
+msgstr "Хуэйтлатоани"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hunter"
+msgstr "Охотник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Huscarl"
+msgstr "Хускарл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ja'Gul"
+msgstr "Джа'Гул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jaghunchi"
+msgstr "Джагунчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jaguar"
+msgstr "Ягуар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jarl"
+msgstr "Ярл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jed"
+msgstr "Джед"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jeddak"
+msgstr "Джеддак"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jomsviking"
+msgstr "Йомсвикинг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jungjang"
+msgstr "Джунджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jungnyeong"
+msgstr "Джуннён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junior Captain"
+msgstr "Младший капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junior Kadar"
+msgstr "Младший кадар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junjang"
+msgstr "Джунджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kadar"
+msgstr "Кадар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kar'Veth"
+msgstr "Кар'Вет"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraali"
+msgstr "Генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraaliluutnantti"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraalimajuri"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Khan"
+msgstr "Хан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight"
+msgstr "Рыцарь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Captain"
+msgstr "Рыцарь-капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Commander"
+msgstr "Рыцарь-командир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Grand Commander"
+msgstr "Рыцарь-великий командир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-General"
+msgstr "Рыцарь-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Lieutenant"
+msgstr "Рыцарь-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Marshal"
+msgstr "Рыцарь-маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Sergeant"
+msgstr "Рыцарь-сержант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kolonel"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kommandant-General"
+msgstr "Коммандант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Korgeneral"
+msgstr "Коргенерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lay Magician"
+msgstr "Мирянин-маг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lay Priest"
+msgstr "Мирянин-жрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Least Claw"
+msgstr "Младший Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Least Fang"
+msgstr "Младший Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leftenant Colonel"
+msgstr "Лейтенант-полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leftenant General"
+msgstr "Лейтенант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legate"
+msgstr "Легат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legatus Augusti"
+msgstr "Легат Август"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legatus Legionis"
+msgstr "Легат Легиона"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leifteanant-Choirnéal"
+msgstr "Лейфтенант-Корнеал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leifteanant-Ghinearál"
+msgstr "Лейфтенант-Гинеарáл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leopard"
+msgstr "Леопард"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letek-Ress"
+msgstr "Летек-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letnan Jenderal"
+msgstr "Летнан Джендерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letnan Kolonel"
+msgstr "Летнан Колонел"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leutnant-Colonel"
+msgstr "Лейтенант-полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leutnant-General"
+msgstr "Лейтенант-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant"
+msgstr "Лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant Colonel"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant General"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant-General"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant-colonel"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lion"
+msgstr "Лев"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Liwa"
+msgstr "Лива"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord"
+msgstr "Лорд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord Commander"
+msgstr "Лорд-командующий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord Commander Militant"
+msgstr "Лорд-командующий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord General"
+msgstr "Лорд-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord General Militant"
+msgstr "Лорд-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-Generaal"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-generaal"
+msgstr "Генерал-лейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-kolonel"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Maggiore"
+msgstr "Маджоре"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Magician"
+msgstr "Маг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Majoor"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major "
+msgstr "Майор "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major General"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major-General"
+msgstr "Генерал-майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Majuri"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Maor-Ghinearál"
+msgstr "Майор-Гинеарáл"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marechal"
+msgstr "Маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marshal"
+msgstr "Маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marshal of the Corps"
+msgstr "Маршал корпуса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marsial Gofod"
+msgstr "Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Master"
+msgstr "Магистр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayor"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayor Jenderal"
+msgstr "Майор Джендерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayór"
+msgstr "Майор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Medicine Man"
+msgstr "Знахарь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mekboy"
+msgstr "Мекбой"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mercenary"
+msgstr "Наёмник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Merkismaor"
+msgstr "Меркисмаор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Minghunchi"
+msgstr "Минхунчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Moff"
+msgstr "Мофф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mufti"
+msgstr "Муфтий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Muqaddam"
+msgstr "Мукаддам"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mushir"
+msgstr "Мушир"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Dovvom"
+msgstr "Наххода Доввом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Sevom"
+msgstr "Наххода Севом"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Yekom"
+msgstr "Наххода Йеком"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nob"
+msgstr "Ноб"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberst"
+msgstr "Оберст"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberstleutnant"
+msgstr "Оберстлейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberstløjtnant"
+msgstr "Оберстлейтенант"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "OddBoy"
+msgstr "Странный парень"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Odwar"
+msgstr "Одвар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ometeccatl"
+msgstr "Ометеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oracle"
+msgstr "Оракул"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Orgeneral"
+msgstr "Оргенерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Orlok"
+msgstr "Орлок"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Outlaw"
+msgstr "Разбойник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Overseer"
+msgstr "Надзиратель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Padwar"
+msgstr "Падвар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Panther"
+msgstr "Пантера"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Pen Marsial Gofod"
+msgstr "Пен Марсиал Гофод"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Pirate"
+msgstr "Пират"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Podpolkóvnik"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Polkóvnik"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Praefectus Castrorum"
+msgstr "Префект лагеря"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Praetor"
+msgstr "Претор"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Priest"
+msgstr "Жрец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Prikaatikenraali"
+msgstr "Бригадный генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Primo Capitano"
+msgstr "Примо Капитано"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Primus"
+msgstr "Примипил"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Prince"
+msgstr "Принц"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Raidboss"
+msgstr "Рейд-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Raidleader"
+msgstr "Рейд-лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rav seren"
+msgstr "Рав-серен"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rav-aluf"
+msgstr "Рав-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ra’id"
+msgstr "Раид"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rig"
+msgstr "Риг"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Chūjō"
+msgstr "Рикугун-Тюдзё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Chūsa"
+msgstr "Рикугун-Тюса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Shōsa"
+msgstr "Рикугун-Сёса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Shōshō"
+msgstr "Рикугун-Сёсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Taisa"
+msgstr "Рикугун-Тайса"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Taishō"
+msgstr "Рикугун-Тайсё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Samurai"
+msgstr "Самурай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sectorboss"
+msgstr "Сектор-босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Seeker"
+msgstr "Искатель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Senior Captain"
+msgstr "Старший капитан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Seren"
+msgstr "Серен"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sergeant "
+msgstr "Сержант "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sgan aluf"
+msgstr "Сган-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shaman"
+msgstr "Шаман"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shang Jiang"
+msgstr "Шан Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shang Xiao"
+msgstr "Шан Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shao Jiang"
+msgstr "Шао Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shao Xiao"
+msgstr "Шао Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sheikh"
+msgstr "Шейх"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sho-Sa"
+msgstr "Сё-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sho-sho"
+msgstr "Сё-сё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sky Marshal"
+msgstr "Небесный маршал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Small Claw"
+msgstr "Малый Коготь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Small Fang"
+msgstr "Малый Клык"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sojang"
+msgstr "Соджан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Soldier"
+msgstr "Солдат"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Son of the Khan"
+msgstr "Сын Хана"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sorcerer"
+msgstr "Колдун"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Soryeong"
+msgstr "Сорён"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Squire"
+msgstr "Оруженосец"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Stalker"
+msgstr "Сталкер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "StormBoy"
+msgstr "Штурмовик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Stratigos"
+msgstr "Стратигос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Admiral"
+msgstr "Суб-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Commander"
+msgstr "Суб-коммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Taar"
+msgstr "Суб-Таар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Subcommander"
+msgstr "Субкоммандер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sultan"
+msgstr "Султан"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Surface Marshal"
+msgstr "Маршал поверхности"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swami"
+msgstr "Свами"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman"
+msgstr "Мечник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Many Stars"
+msgstr "Мечник многих звёзд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Many Worlds"
+msgstr "Мечник многих миров"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Stars"
+msgstr "Мечник звёзд"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Worlds"
+msgstr "Мечник миров"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Syntagmatarchis"
+msgstr "Синтагматархис"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taar"
+msgstr "Таар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taar-Ress"
+msgstr "Таар-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tagmatarchis"
+msgstr "Тагматархис"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-i"
+msgstr "Тай-и"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-sa"
+msgstr "Тай-са"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-sho"
+msgstr "Тай-сё"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tat aluf"
+msgstr "Тат-алуф"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taxiarchos"
+msgstr "Таксиархос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teacher"
+msgstr "Учитель"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teccatl"
+msgstr "Теккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tecotequiua"
+msgstr "Текотекиуа"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tenente Colonnello"
+msgstr "Тененте Колоннелло"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tenente-coronel\t"
+msgstr ""
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente Coronel"
+msgstr "Подполковник"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente Coronel\t"
+msgstr ""
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente General"
+msgstr "Теньенте-генерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente coronel"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tiger"
+msgstr "Тигр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tlacteccatl"
+msgstr "Тлактеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tlamacatl"
+msgstr "Тламакатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tonteccatl"
+msgstr "Тонтеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Toteoteccatl"
+msgstr "Тотеотеккатль"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Trailer"
+msgstr "Загонщик"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribal Leader"
+msgstr "Племенной лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribuni Angusticlavii"
+msgstr "Трибуны Ангустиклавии"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribunus Laticlavius"
+msgstr "Трибун Лациклавий"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tumenchi"
+msgstr "Тумэнчи"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tuğgeneral"
+msgstr "Туггенерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tümgeneral"
+msgstr "Тюмгенерал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ulfhendar"
+msgstr "Ульфхендар"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Vice Admiral"
+msgstr "Вице-адмирал"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Vizier"
+msgstr "Визирь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "War Chief"
+msgstr "Военный вождь"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "WarBoss"
+msgstr "Военный босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warboss"
+msgstr "Военный босс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warleader"
+msgstr "Военный лидер"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warlord"
+msgstr "Военачальник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warmaster"
+msgstr "Военный магистр"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warrior"
+msgstr "Воин"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warrior "
+msgstr "Воин "
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Water Lord"
+msgstr "Лорд Воды"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "WildBoy"
+msgstr "Дикий парень"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Wildcat"
+msgstr "Дикая кошка"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Wind Lord"
+msgstr "Лорд Воздуха"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Yarbay"
+msgstr "Ярбай"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ypostratigos"
+msgstr "Ипостратигос"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zhong Jiang"
+msgstr "Чжун Цзян"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zhong Xiao"
+msgstr "Чжун Сяо"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zok-Ress"
+msgstr "Зок-Ресс"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Överste"
+msgstr "Полковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Överstelöjtnant"
+msgstr "Подполковник"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "ASEAN"
+msgstr "АСЕАН"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "African Union"
+msgstr "Африканский союз"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ancient Egypt"
+msgstr "Древний Египет"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ancient Greece"
+msgstr "Древняя Греция"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Andorian"
+msgstr "Андорианцы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Andromeda"
+msgstr "Андромеда"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Animal"
+msgstr "Животные"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Arabic"
+msgstr "Арабская"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Argentina"
+msgstr "Аргентина"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Australia"
+msgstr "Австралия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Aztec"
+msgstr "Ацтеки"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Bajoran"
+msgstr "Баджорцы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Barsoom"
+msgstr "Барсум"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Boer"
+msgstr "Бурская"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Brazil"
+msgstr "Бразилия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Canada"
+msgstr "Канада"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Cardassian"
+msgstr "Кардассианцы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "China"
+msgstr "Китай"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Clans of Shakar"
+msgstr "Кланы Шакара"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Danmark"
+msgstr "Дания"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Demonic Realm"
+msgstr "Демоническое царство"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Deutschland"
+msgstr "Германия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Deverry"
+msgstr "Деверри"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Egyptian"
+msgstr "Египет"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Elemental"
+msgstr "Элементали"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Fantasy"
+msgstr "Фэнтези"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ferengi"
+msgstr "Ференги"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "France"
+msgstr "Франция"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Galactic Empire"
+msgstr "Галактическая Империя"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Gorn"
+msgstr "Горны"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Hippy"
+msgstr "Хиппи"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Davion"
+msgstr "Дом Дэвион"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Kurita"
+msgstr "Дом Курита"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Liao"
+msgstr "Дом Ляо"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Marik"
+msgstr "Дом Марик"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Steiner"
+msgstr "Дом Штайнер"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "India"
+msgstr "Индия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Indonesia"
+msgstr "Индонезия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Iran"
+msgstr "Иран"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ireland (Gaelic)"
+msgstr "Ирландия (гэльская)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Israel"
+msgstr "Израиль"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Italia"
+msgstr "Италия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Khanate of Orion"
+msgstr "Ханство Ориона"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Klingon"
+msgstr "Клингоны"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Knights Templar"
+msgstr "Рыцари-тамплиеры"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Magician (R. Feist)"
+msgstr "Маг (Р. Фейст)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Manticore (RMN)"
+msgstr "Мантикора (КВМФ)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Mexico"
+msgstr "Мексика"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Mongol"
+msgstr "Монголы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Narn"
+msgstr "Нарн"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Nations of Earth"
+msgstr "Нации Земли"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Native American"
+msgstr "Коренные американцы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Netherlands"
+msgstr "Нидерланды"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Nihon (Japan)"
+msgstr "Нихон (Япония)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Norse"
+msgstr "Норвежская/Скандинавская"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Odd"
+msgstr "Необычное"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Orc"
+msgstr "Орки"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rebel Alliance"
+msgstr "Альянс повстанцев"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rigelian (Historical)"
+msgstr "Ригелиане (исторические)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rigellian (Steve)"
+msgstr "Ригеллиане (Стив)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Roman"
+msgstr "Рим"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Romulan"
+msgstr "Ромулане"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Russia"
+msgstr "Россия"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Shotgun"
+msgstr "Дробовик"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South Africa"
+msgstr "Южная Африка"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South America"
+msgstr "Южная Америка"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South Korea"
+msgstr "Южная Корея"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Spanish"
+msgstr "Испанская"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Suomi (Finland)"
+msgstr "Суоми (Финляндия)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Sverige (Sweden)"
+msgstr "Свериге (Швеция)"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Terran Federation"
+msgstr "Терранская Федерация"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Tolkien"
+msgstr "Толкин"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Turkey"
+msgstr "Турция"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "United Kingdom"
+msgstr "Великобритания"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "United States"
+msgstr "Соединённые Штаты"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Vulcan"
+msgstr "Вулканцы"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Warhammer 40K Empire"
+msgstr "Империя Warhammer 40К"
+
+# Vityara3000
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Welsh"
+msgstr "Валлийская"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Abbai"
+msgstr "Аббаи"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Afrikaans"
+msgstr "Африкаанс"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Albanian"
+msgstr "Албанские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Alien Race #1"
+msgstr "Инопланетная раса №1"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Alien Race #2"
+msgstr "Инопланетная раса №2"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ancient Egyptian"
+msgstr "Древнеегипетские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Andorian"
+msgstr "Андорианцы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Arabic"
+msgstr "Арабские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Armenian"
+msgstr "Армянские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Arthurian"
+msgstr "Артуровские / Легенды о короле Артуре"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Aurora Forum Members"
+msgstr "Участники форума Aurora"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Aztec"
+msgstr "Ацтекские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bajoran"
+msgstr "Баджиорцы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Battlestar Greek"
+msgstr "Звёздный крейсер \"Галактика\" (греческие)"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Belgian"
+msgstr "Бельгийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bengali"
+msgstr "Бенгальские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bosnian"
+msgstr "Боснийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Brakiri"
+msgstr "Бракири"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Burmese"
+msgstr "Бирманские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Cardassian"
+msgstr "Кардассианцы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Centauri"
+msgstr "Центавриане"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Chinese"
+msgstr "Китайские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Congolese"
+msgstr "Конголезские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Danish"
+msgstr "Датские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Dilgar"
+msgstr "Дилгары"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Drakh"
+msgstr "Дракхи"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Dutch"
+msgstr "Голландские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "English"
+msgstr "Английские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Estonian"
+msgstr "Эстонские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ethiopian"
+msgstr "Эфиопские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ferengi - New"
+msgstr "Ференги - Новые"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ferengi - Old"
+msgstr "Ференги - Древние"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Filipino"
+msgstr "Филиппинские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Finnish"
+msgstr "Финские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "French"
+msgstr "Французские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Gaim"
+msgstr "Гаимы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "German"
+msgstr "Немецкие"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Gorn"
+msgstr "Горны"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Greek - Ancient"
+msgstr "Греческие - Древние"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Greek - Modern"
+msgstr "Греческие - Современные"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Hobbit"
+msgstr "Хоббитские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Hungarian"
+msgstr "Венгерские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Indian"
+msgstr "Индийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Indonesian"
+msgstr "Индонезийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Italian"
+msgstr "Итальянские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Japanese"
+msgstr "! Японские (Переведено)"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Jewish"
+msgstr "Еврейские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Kenyan"
+msgstr "Кенийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Klingon"
+msgstr "Клингоны"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Korean"
+msgstr "Корейские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Markab"
+msgstr "Маркабы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Medieval English Names"
+msgstr "Средневековые английские имена"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Medieval France"
+msgstr "Средневековая Франция"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Minbari"
+msgstr "Минбари"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Mongolian"
+msgstr "Монгольские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Narn"
+msgstr "Нарн"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Nausicaan"
+msgstr "Наузиканцы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Norse"
+msgstr "Норвежские / Скандинавские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Persian/Iranian"
+msgstr "Персидские / Иранские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Polish - New"
+msgstr "Польские - Новые"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Polish - Old"
+msgstr "Польские - Старые"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Portuguese"
+msgstr "Португальские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Roman"
+msgstr "Римские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Romanian"
+msgstr "Румынские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Russian - New"
+msgstr "! Русские - (Переведено)"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Shadows"
+msgstr "Тени"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Spanish"
+msgstr "Испанские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Swedish"
+msgstr "Шведские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Tellarite"
+msgstr "Телариты"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Thai"
+msgstr "Тайские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Turkish"
+msgstr "Турецкие"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "United States"
+msgstr "Соединённые Штаты"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vietnamese"
+msgstr "Вьетнамские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vorlon"
+msgstr "Ворлонцы"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vulcan"
+msgstr "Вулканцы"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Warhammer 40k"
+msgstr ""
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Welsh"
+msgstr "Валлийские"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Zhodani"
+msgstr "Зходани"
+
+# Vityara3000
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Zulu"
+msgstr "Зулусские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "19th Century Italian Warships"
+msgstr "Итальянские военные корабли XIX века"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Abbai Ships"
+msgstr "Корабли Аббай"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives"
+msgstr "Прилагательные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives and Animals"
+msgstr "Прилагательные и животные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives and Concepts"
+msgstr "Прилагательные и понятия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adverbs"
+msgstr "Наречия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "African Cities"
+msgstr "Африканские города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aggressive Names"
+msgstr "Агрессивные имена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aircraft Nicknames"
+msgstr "Прозвища самолётов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alabama"
+msgstr "Алабама"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alaska"
+msgstr "Аляска"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alberta"
+msgstr "Альберта"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alliance - Union Merchanters & Transports"
+msgstr "Альянс - Торговцы и транспорты Союза"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ancient Cities"
+msgstr "Древние города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Angels and Demons"
+msgstr "Ангелы и демоны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Animals"
+msgstr "Животные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Antarctic Volcanoes"
+msgstr "Антарктические вулканы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Argentina"
+msgstr "Аргентина"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Arleigh Burke Class"
+msgstr "Тип \"Арли Бёрк\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Asia"
+msgstr "Азия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Astronomers"
+msgstr "Астрономы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aurora Forum Members"
+msgstr "Участники форума Aurora"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Australian Aboriginal Place Name"
+msgstr "Австралийские топонимы аборигенов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aztec Gods"
+msgstr "Ацтекские боги"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battles"
+msgstr "Сражения"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Civilian Ships"
+msgstr "Гражданские корабли Багглестара Галактики"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Episode Names"
+msgstr "Названия эпизодов Звёздного крейсера \"Галактика\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Names"
+msgstr "Имена базиликов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Biblical Idioms"
+msgstr "Библейские идиомы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Big Cats"
+msgstr "Большие кошки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Big Cities"
+msgstr "Крупные города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Birds"
+msgstr "Птицы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Birds of Prey (exc Eagles)"
+msgstr "Хищные птицы (кроме орлов)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Books of the Bible"
+msgstr "Книги Библии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Brazil"
+msgstr "Бразилия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Brazilian States"
+msgstr "Штаты Бразилии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Breeds of Dog"
+msgstr "Породы собак"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Bright Stars"
+msgstr "Яркие звёзды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Columbia Volcanoes"
+msgstr "Вулканы Британской Колумбии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Counties"
+msgstr "Британские графства"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British East India Company Ships"
+msgstr "Корабли Британской Ост-Индской компании"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Rivers"
+msgstr "Британские реки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Cats"
+msgstr "Кошки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Centauri Ships"
+msgstr "Кентаврийские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Chinese Cities"
+msgstr "Китайские города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Chinese Provinces"
+msgstr "Китайские провинции"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Cities"
+msgstr "Города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Name Only"
+msgstr "Только имя класса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - ASEAN"
+msgstr "Тема класса - АСЕАН"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - African Union"
+msgstr "Тема класса - Африканский союз"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Ancient Egypt"
+msgstr "Тема класса - Древний Египет"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Ancient Greece"
+msgstr "Тема класса - Древняя Греция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Andromeda"
+msgstr "Тема класса - Андромеда"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Animal"
+msgstr "Тема класса - Животные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Arabic"
+msgstr "Тема класса - Арабская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Argentina"
+msgstr "Тема класса - Аргентина"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Australia"
+msgstr "Тема класса - Австралия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Aztec"
+msgstr "Тема класса - Ацтеки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Barsoom"
+msgstr "Тема класса - Барсум"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Boer"
+msgstr "Тема класса - Бурская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Brazil"
+msgstr "Тема класса - Бразилия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Canada"
+msgstr "Тема класса - Канада"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Celtic"
+msgstr "Тема класса - Кельтская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - China"
+msgstr "Тема класса - Китай"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Clans of Shakar"
+msgstr "Тема класса - Кланы Шакара"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Demonic Realm"
+msgstr "Тема класса - Демоническое царство"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Denmark"
+msgstr "Тема класса - Дания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Deverry"
+msgstr "Тема класса - Деверри"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Elemental"
+msgstr "Тема класса - Элементали"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Fallen London"
+msgstr "Тема класса - Fallen London"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Fantasy"
+msgstr "Тема класса - Фэнтези"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Finland"
+msgstr "Тема класса - Финляндия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - France"
+msgstr "Тема класса - Франция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Gaelic"
+msgstr "Тема класса - Гэльская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Galactic Empire"
+msgstr "Тема класса - Галактическая Империя"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Germany"
+msgstr "Тема класса - Германия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Hippy"
+msgstr "Тема класса - Хиппи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Davion"
+msgstr "Тема класса - Дом Дэвион"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Kurita"
+msgstr "Тема класса - Дом Курита"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Liao"
+msgstr "Тема класса - Дом Ляо"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Marik"
+msgstr "Тема класса - Дом Марик"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Steiner"
+msgstr "Тема класса - Дом Штайнер"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - India"
+msgstr "Тема класса - Индия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Indonesia"
+msgstr "Тема класса - Индонезия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Iran"
+msgstr "Тема класса - Иран"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Israel"
+msgstr "Тема класса - Израиль"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Italia"
+msgstr "Тема класса - Италия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Japan"
+msgstr "Тема класса - Япония"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Khanate of Orion"
+msgstr "Тема класса - Ханство Ориона"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Knights Templar"
+msgstr "Тема класса - Рыцари-тамплиеры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Magician"
+msgstr "Тема класса - Маг"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Manticore (RMN)"
+msgstr "Тема класса - Мантикора (КВМФ)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Mexico"
+msgstr "Тема класса - Мексика"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Mongol"
+msgstr "Тема класса - Монголы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Nations of Earth"
+msgstr "Тема класса - Нации Земли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Native American"
+msgstr "Тема класса - Коренные американцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Netherlands"
+msgstr "Тема класса - Нидерланды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Norse"
+msgstr "Тема класса - Норвежская/Скандинавская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Odd"
+msgstr "Тема класса - Необычное"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Orc"
+msgstr "Тема класса - Орки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rebel Alliance"
+msgstr "Тема класса - Альянс повстанцев"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rigelian (Historical)"
+msgstr "Тема класса - Ригелиане (исторические)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rigellian (Steve)"
+msgstr "Тема класса - Ригеллиане (Стив)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Roman"
+msgstr "Тема класса - Рим"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Russia"
+msgstr "Тема класса - Россия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Shotgun"
+msgstr "Тема класса - Дробовик"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South Africa"
+msgstr "Тема класса - Южная Африка"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South America"
+msgstr "Тема класса - Южная Америка"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South Korea"
+msgstr "Тема класса - Южная Корея"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Spanish"
+msgstr "Тема класса - Испанская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Sweden"
+msgstr "Тема класса - Швеция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Terran Federation"
+msgstr "Тема класса - Терранская Федерация"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Tolkien"
+msgstr "Тема класса - Толкин"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Traveller"
+msgstr "Тема класса - Путешественник"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Turkey"
+msgstr "Тема класса - Турция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - United Kingdom"
+msgstr "Тема класса - Великобритания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - United States"
+msgstr "Тема класса - Соединённые Штаты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Warhammer 40K Empire"
+msgstr "Тема класса - Империя Warhammer 40,000"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Welsh"
+msgstr "Тема класса - Валлийская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Classical Astronomers"
+msgstr "Астрономы-классики"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Clipper Ships"
+msgstr "Клипперы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Coast Salish Place Names and Words"
+msgstr "Топонимы и слова племён побережья Салиш"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Colorado Towns"
+msgstr "Городки Колорадо"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Constellations"
+msgstr "Созвездия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Countries"
+msgstr "Страны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Covenant Ship Names"
+msgstr "Имена кораблей Ковенанта"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Culture"
+msgstr "Культура"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Daemons"
+msgstr "Демоны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Defensive Works"
+msgstr "Оборонительные сооружения"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Demon Lords"
+msgstr "Повелители демонов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Demons and Devils"
+msgstr "Демоны и дьяволы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dido Class"
+msgstr "Тип \"Дидо\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dinosaurs"
+msgstr "Динозавры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dinosaurs - Extensive"
+msgstr "Динозавры - подробно"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dragons"
+msgstr "Драконы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Drazi Birds of Prey"
+msgstr "Дрази \"Птицы Хищные\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dune"
+msgstr "Дюна"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dutch Towns and Cities"
+msgstr "Города и посёлки Нидерландов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Eastern Orthodox Archangels"
+msgstr "Архангелы восточного православия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Empire Ships"
+msgstr "Корабли Империи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Europe"
+msgstr "Европа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "European Rivers"
+msgstr "Реки Европы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "European Volcanoes"
+msgstr "Вулканы Европы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Evocative Adjectives"
+msgstr "Выразительные прилагательные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Exoplanet Names"
+msgstr "Названия экзопланет"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Exotic Colours"
+msgstr "Экзотические цвета"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Explorers"
+msgstr "Исследователи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous Geologists"
+msgstr "Известные геологи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous Horses of US Civil War"
+msgstr "Знаменитые лошади Гражданской войны в США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous People"
+msgstr "Известные люди"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Fantasy Creatures"
+msgstr "Фантастические существа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Fast Animals"
+msgstr "Быстрые животные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Aggressive"
+msgstr "Финские агрессивные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Coastal Cities"
+msgstr "Прибрежные города Финляндии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Fish"
+msgstr "Рыбы Финляндии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Historical"
+msgstr "Финские исторические"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Mythology"
+msgstr "Финская мифология"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Presidents"
+msgstr "Президенты Финляндии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Regions"
+msgstr "Регионы Финляндии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Ships"
+msgstr "Финские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Warships - Current"
+msgstr "Финские военные корабли - современные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Warships - Old"
+msgstr "Финские военные корабли - старые"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Flowers"
+msgstr "Цветы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Football Referees"
+msgstr "Футбольные судьи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Forts"
+msgstr "Крепости"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Foundation Characters"
+msgstr "Персонажи Основания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Four-Digit Numbers"
+msgstr "Четырёхзначные числа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Battleships"
+msgstr "Французские линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Cruisers"
+msgstr "Французские крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Destroyers"
+msgstr "Французские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French First Empire Departements"
+msgstr "Департаменты Первой Французской Империи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Fleet 1790 - 1805"
+msgstr "Французский флот 1790-1805"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Military Personalities"
+msgstr "Французские военные деятели"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Provinces"
+msgstr "Французские провинции"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names"
+msgstr "Французские имена кораблей"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names - General #1"
+msgstr "Французские имена кораблей - Общие №1"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names - General #2"
+msgstr "Французские имена кораблей - Общие №2"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Victories"
+msgstr "Французские победы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT - Armoued Vehicles"
+msgstr "GPT - Бронетехника"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Missiles"
+msgstr "GPT Ракеты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Abbai"
+msgstr "GPT Корабли - Аббай"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Andorian"
+msgstr "GPT Корабли - Андорианские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Bajorian"
+msgstr "GPT Корабли - Баджорские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Brakiri"
+msgstr "GPT Корабли - Бракири"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Breen"
+msgstr "GPT Корабли - Брин"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Cardassian"
+msgstr "GPT Корабли - Кардассианские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Centauri"
+msgstr "GPT Корабли - Центавриане"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Dilgar"
+msgstr "GPT Корабли - Дилгары"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Dominion"
+msgstr "GPT Корабли - Доминион"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Drakh"
+msgstr "GPT Корабли - Дракхи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Drazi"
+msgstr "GPT Корабли - Дрази"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Ferengi"
+msgstr "GPT Корабли - Ференги"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Gaim"
+msgstr "GPT Корабли - Гаимы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Gorn"
+msgstr "GPT Корабли - Горны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Grome"
+msgstr "GPT Корабли - Гром"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Hyach"
+msgstr "GPT Корабли - Хайач"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Klingon"
+msgstr "GPT Корабли - Клингонские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Markab"
+msgstr "GPT Корабли - Маркабы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Minbari"
+msgstr "GPT Корабли - Минбари"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Narn"
+msgstr "GPT Корабли - Нарн"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Pakmara"
+msgstr "GPT Корабли - Пакмара"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Romulan"
+msgstr "GPT Корабли - Ромуланские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Shadows"
+msgstr "GPT Корабли - Тени"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Vorlon"
+msgstr "GPT Корабли - Ворлонцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Abbai"
+msgstr "GPT Системы - Аббай"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Brakiri"
+msgstr "GPT Системы - Бракири"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Centauri"
+msgstr "GPT Системы - Центавриане"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Dilgar"
+msgstr "GPT Системы - Дилгары"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Drakh"
+msgstr "GPT Системы - Дракхи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Drazi"
+msgstr "GPT Системы - Дрази"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Gaim"
+msgstr "GPT Системы - Гаимы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Grome"
+msgstr "GPT Системы - Гром"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Markab"
+msgstr "GPT Системы - Маркабы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Minbari"
+msgstr "GPT Системы - Минбари"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Narn"
+msgstr "GPT Системы - Нарн"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Shadows"
+msgstr "GPT Системы - Тени"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Vorlons"
+msgstr "GPT Системы - Ворлонцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gaulish Tribes"
+msgstr "Галльские племена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gemstones"
+msgstr "Драгоценные камни"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Battleships"
+msgstr "Немецкие линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Cities"
+msgstr "Немецкие города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Cruisers"
+msgstr "Немецкие крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Fast Attack Craft"
+msgstr "Немецкие быстроходные катера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Warships"
+msgstr "Немецкие военные корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Creator"
+msgstr "Боги - Создатели"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Death"
+msgstr "Боги - Смерти"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Fire"
+msgstr "Боги - Огня"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Moon"
+msgstr "Боги - Луны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Sky"
+msgstr "Боги - Неба"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Sun"
+msgstr "Боги - Солнца"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - War"
+msgstr "Боги - Войны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Weather and Water"
+msgstr "Боги - Погоды и Воды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Great Frenchmen"
+msgstr "Великие французы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Alphabet"
+msgstr "Греческий алфавит"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Lakes"
+msgstr "Греческие озёра"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Mythology"
+msgstr "Греческая мифология"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Guardians"
+msgstr "Стражи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Halo Ships"
+msgstr "Корабли Halo"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Halo Systems"
+msgstr "Системы Halo"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Hawaiian Regents"
+msgstr "Правители Гавайев"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Heavy Metal"
+msgstr "Хэви-метал"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Himalyan Peaks"
+msgstr "Гималайские вершины"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Hydrocarbons"
+msgstr "Углеводороды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Germany Non-Royal Ships"
+msgstr "Некоролевские корабли Кайзеровской Германии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Guard Regiments"
+msgstr "Полки Имперской Гвардии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Russia Ships"
+msgstr "Корабли Императорской России"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian 80s Cricketers"
+msgstr "Индийские крикетисты 80-х"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian Cities"
+msgstr "Города Индии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian Rivers"
+msgstr "Реки Индии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian States"
+msgstr "Штаты Индии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects"
+msgstr "Насекомые"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects #2"
+msgstr "Насекомые №2"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects Species Latin"
+msgstr "Насекомые виды (латынь)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects of Family Asilidae"
+msgstr "Насекомые семейства Asilidae"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Irish Navy Ships"
+msgstr "Корабли Ирландского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Islands"
+msgstr "Острова"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Israel"
+msgstr "Израиль"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Battleships"
+msgstr "Итальянские линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Cruisers"
+msgstr "Итальянские крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Destroyers"
+msgstr "Итальянские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Regions"
+msgstr "Итальянские области"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Battleships"
+msgstr "Японские линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Carriers"
+msgstr "Японские авианосцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Cruisers"
+msgstr "Японские крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Destroyers"
+msgstr "Японские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Ships"
+msgstr "Японские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Jordan"
+msgstr "Иордания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Klingon Names"
+msgstr "Клингонские имена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Krellan Battlecruisers"
+msgstr "Креллеанские боевые крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Kriegsmarine"
+msgstr "Кригсмарине"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Lakes and Rivers"
+msgstr "Озёра и реки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Last Stands"
+msgstr "Последние рубежи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Latin Names"
+msgstr "Латинские имена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Latin Poisonous Plants"
+msgstr "Латинские ядовитые растения"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Leaders"
+msgstr "Лидеры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Legendary Creatures"
+msgstr "Легендарные существа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Liberty Sam Ships"
+msgstr "Либерти Сам"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Liberty Ships"
+msgstr "Либерти"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Lunar"
+msgstr "Лунные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Parishes"
+msgstr "Приходы острова Мэн"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Sheadings"
+msgstr "Шединги острова Мэн"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Towns"
+msgstr "Города острова Мэн"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mayan Gods"
+msgstr "Боги майя"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Medieval Hounds"
+msgstr "Средневековые гончие"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Middle East"
+msgstr "Ближний Восток"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Minbari Ships"
+msgstr "Минбарские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Missile Names"
+msgstr "Названия ракет"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mountains"
+msgstr "Горы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mythical Swords"
+msgstr "Мифические мечи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mythological Birds"
+msgstr "Мифические птицы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "NATO Designations for Soviet Aircraft"
+msgstr "Обозначения НАТО для советских самолётов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Name Plus Number"
+msgstr "Имя плюс номер"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with A"
+msgstr "Имена на A"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with B"
+msgstr "Имена на B"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with C"
+msgstr "Имена на C"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with D"
+msgstr "Имена на D"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with E"
+msgstr "Имена на E"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with F"
+msgstr "Имена на F"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with G"
+msgstr "Имена на G"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with H"
+msgstr "Имена на H"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with I"
+msgstr "Имена на I"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with J"
+msgstr "Имена на J"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with K"
+msgstr "Имена на K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with L"
+msgstr "Имена на L"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with M"
+msgstr "Имена на M"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with N"
+msgstr "Имена на N"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with O"
+msgstr "Имена на O"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with P"
+msgstr "Имена на P"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Q"
+msgstr "Имена на Q"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with R"
+msgstr "Имена на R"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with S"
+msgstr "Имена на S"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with T"
+msgstr "Имена на T"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with U"
+msgstr "Имена на U"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with V"
+msgstr "Имена на V"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with W"
+msgstr "Имена на W"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with X"
+msgstr "Имена на X"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Y"
+msgstr "Имена на Y"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Z"
+msgstr "Имена на Z"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Narn Ships"
+msgstr "Нарнские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Nobel Physicists"
+msgstr "Физики-нобелевты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "North West Africa"
+msgstr "Северо-Западная Африка"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Corvettes"
+msgstr "Норвежские корветы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Destroyers"
+msgstr "Норвежские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Fast Attack"
+msgstr "Норвежские быстроходные катера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Frigates"
+msgstr "Норвежские фрегаты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Schooners"
+msgstr "Норвежские шхуны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Sloops"
+msgstr "Норвежские шлюпы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Submarines"
+msgstr "Норвежские подлодки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Numbers as Words"
+msgstr "Числа прописью"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Octopus Families"
+msgstr "Семейства осьминогов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Passes of the Alps"
+msgstr "Перевалы Альп"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "People Called Robert"
+msgstr "Люди по имени Роберт"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Periodic Table"
+msgstr "Периодическая таблица"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Poisonous Plants"
+msgstr "Ядовитые растения"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Portuguese Personalities"
+msgstr "Португальские деятели"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Portuguese Ships"
+msgstr "Португальские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Predatory Fish"
+msgstr "Хищные рыбы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Provinces"
+msgstr "Провинции"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Rag and Bone Men"
+msgstr "Старьёвщики"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Random Dwarf Names"
+msgstr "Случайные имена гномов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ranidae"
+msgstr "Настоящие лягушки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Reptiles"
+msgstr "Рептилии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Road Class Freighters"
+msgstr "Грузовые суда типа \"Роуд\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Romania"
+msgstr "Румыния"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Romulan Ships"
+msgstr "Ромуланские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Amphibious Ships"
+msgstr "Десантные корабли Королевского флота Австралии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Cruisers"
+msgstr "Крейсера Королевского флота Австралии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Destroyers"
+msgstr "Эсминцы Королевского флота Австралии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Escorts"
+msgstr "Эскортные корабли Королевского флота Австралии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Submarines"
+msgstr "Подлодки Королевского флота Австралии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Cruisers"
+msgstr "Крейсера Королевского флота Канады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Destroyers"
+msgstr "Эсминцы Королевского флота Канады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Minesweepers"
+msgstr "Тральщики Королевского флота Канады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Patrol Vessels"
+msgstr "Патрульные корабли Королевского флота Канады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Submarines"
+msgstr "Подлодки Королевского флота Канады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Amphibious Ships"
+msgstr "Десантные корабли Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Capital Ships"
+msgstr "Капитальные корабли Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Carriers"
+msgstr "Авианосцы Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Constellation Class"
+msgstr "Королевский флот, тип \"Констеллейшн\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Cruisers"
+msgstr "Крейсера Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Destroyers"
+msgstr "Эсминцы Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Destroyers (Classic)"
+msgstr "Эсминцы Королевского флота (классические)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Flower Class"
+msgstr "Королевский флот, тип \"Флауэр\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Frigates"
+msgstr "Фрегаты Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Ham Class"
+msgstr "Королевский флот, тип \"Хэм\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Hunt Class"
+msgstr "Королевский флот, тип \"Хант\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Minesweepers"
+msgstr "Тральщики Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Replenishment Ships"
+msgstr "Корабли пополнения Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Submarines"
+msgstr "Подлодки Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Survey Ships"
+msgstr "Гидрографические суда Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Tankers"
+msgstr "Танкеры Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Ton class"
+msgstr "Королевский флот, тип \"Тон\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Town Class"
+msgstr "Королевский флот, тип \"Таун\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Trawlers"
+msgstr "Траулеры Королевского флота"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Battleships"
+msgstr "Российские линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Cruisers"
+msgstr "Российские крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Destroyers"
+msgstr "Российские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Empire Cruisers (1873–1917)"
+msgstr "Крейсера Российской империи (1873–1917)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Lakes"
+msgstr "Озёра России"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Mountains above 2km"
+msgstr "Горы России выше 2 км"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Orthodox Saints"
+msgstr "Русские православные святые"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Rivers"
+msgstr "Реки России"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Survey Ships"
+msgstr "Российские гидрографические суда"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Gorn Ship Names"
+msgstr "SFB - Горны имена кораблей"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Klingon Ship Names"
+msgstr "SFB - Клингоны имена кораблей"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Orion Ships"
+msgstr "SFB - Орионские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Romulan Ships"
+msgstr "SFB - Ромуланские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scandinavia"
+msgstr "Скандинавия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SciFi Authors"
+msgstr "Писатели-фантасты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scotland"
+msgstr "Шотландия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scottish Lochs"
+msgstr "Шотландские озёра"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sea Creatures"
+msgstr "Морские существа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Shakespearean Idioms"
+msgstr "Шекспировские идиомы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sharks"
+msgstr "Акулы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sixteenth Century Explorers"
+msgstr "Исследователи XVI века"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Snakes"
+msgstr "Змеи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Liners"
+msgstr "Космические лайнеры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Marine Chapters"
+msgstr "Ордена космодесанта"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Shuttles"
+msgstr "Спейс шаттлы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spanish Communities"
+msgstr "Испанские сообщества"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Amateur Radio DX"
+msgstr "Фонетический алфавит - Любительское радио DX"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Czech"
+msgstr "Фонетический алфавит - Чешский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Danish"
+msgstr "Фонетический алфавит - Датский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Dutch (Belgium)"
+msgstr "Фонетический алфавит - Голландский (Бельгия)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Dutch (Netherlands)"
+msgstr "Фонетический алфавит - Голландский (Нидерланды)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Finnish"
+msgstr "Фонетический алфавит - Финский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Belgium)"
+msgstr "Фонетический алфавит - Французский (Бельгия)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (France)"
+msgstr "Фонетический алфавит - Французский (Франция)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Quebec)"
+msgstr "Фонетический алфавит - Французский (Квебек)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Switzerland)"
+msgstr "Фонетический алфавит - Французский (Швейцария)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (Austria)"
+msgstr "Фонетический алфавит - Немецкий (Австрия)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (Modern)"
+msgstr "Фонетический алфавит - Немецкий (современный)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (WW2)"
+msgstr "Фонетический алфавит - Немецкий (ВМВ)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Greek"
+msgstr "Фонетический алфавит - Греческий"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - IRC 1927"
+msgstr "Фонетический алфавит - IRC 1927"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - IRC 1938"
+msgstr "Фонетический алфавит - IRC 1938"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Italian"
+msgstr "Фонетический алфавит - Итальянский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Japanese Long"
+msgstr "Фонетический алфавит - Японский полный"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Japanese Short"
+msgstr "Фонетический алфавит - Японский краткий"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Korean"
+msgstr "Фонетический алфавит - Корейский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Norwegian"
+msgstr "Фонетический алфавит - Норвежский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Portuguese (Brazil)"
+msgstr "Фонетический алфавит - Португальский (Бразилия)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Portuguese (Portugal)"
+msgstr "Фонетический алфавит - Португальский (Португалия)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Romanian"
+msgstr "Фонетический алфавит - Румынский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Royal Navy 1917"
+msgstr "Фонетический алфавит - Королевский флот 1917"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Russian"
+msgstr "Фонетический алфавит - Русский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Serbian"
+msgstr "Фонетический алфавит - Сербский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Slovene"
+msgstr "Фонетический алфавит - Словенский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Spanish"
+msgstr "Фонетический алфавит - Испанский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Swedish"
+msgstr "Фонетический алфавит - Шведский"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Tasmania"
+msgstr "Фонетический алфавит - Тасмания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Turkish"
+msgstr "Фонетический алфавит - Турецкий"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Air Service 1919"
+msgstr "Фонетический алфавит - Авиаслужба США 1919"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Joint Army Navy 1941"
+msgstr "Фонетический алфавит - Объединённый Армии-Флота США 1941"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1908-1"
+msgstr "Фонетический алфавит - Флажные сигналы ВМС США 1908-1"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1908-2"
+msgstr "Фонетический алфавит - Флажные сигналы ВМС США 1908-2"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1920"
+msgstr "Фонетический алфавит - Флажные сигналы ВМС США 1920"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1942"
+msgstr "Фонетический алфавит - Флажные сигналы ВМС США 1942"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Western Union 1918"
+msgstr "Фонетический алфавит - Western Union 1918"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spiders"
+msgstr "Пауки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Andorian Ships"
+msgstr "Стар Трек - Андорианские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Bajoran Ships"
+msgstr "Стар Трек - Баджорские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Cardassian Ships"
+msgstr "Стар Трек - Кардассианские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Character Names"
+msgstr "Звёздный путь - Имена персонажей"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Federation Ships"
+msgstr "Звёздный путь - Корабли Федерации"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Ferengi Ships"
+msgstr "Стар Трек - Ференги корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Vulcan Ships"
+msgstr "Стар Трек - Вулканские корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stars (Proper Names)"
+msgstr "Звёзды (собственные имена)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stars and Planets"
+msgstr "Звёзды и планеты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stellar Class"
+msgstr "Тип \"Стеллар\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Ancient Regents"
+msgstr "Древние правители Швеции"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Birds"
+msgstr "Шведские птицы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Cities"
+msgstr "Шведские города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Explorers"
+msgstr "Шведские исследователи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Fantasy Creatures"
+msgstr "Шведские фантастические существа"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Fish"
+msgstr "Шведские рыбы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Landscapes and Areas"
+msgstr "Шведские ландшафты и области"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Military Airplanes"
+msgstr "Шведские военные самолёты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Minelayers and Minesweepers"
+msgstr "Шведские минные заградители и тральщики"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Mythology"
+msgstr "Шведская мифология"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Predators"
+msgstr "Шведские хищники"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Regents"
+msgstr "Правители Швеции"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Scientists"
+msgstr "Шведские учёные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Ships of the Line"
+msgstr "Шведские линейные корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Steam Warships"
+msgstr "Шведские паровые военные корабли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Submarines"
+msgstr "Шведские подлодки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swords"
+msgstr "Мечи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - ASEAN"
+msgstr "Тема системы - АСЕАН"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - African Union"
+msgstr "Тема системы - Африканский союз"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Ancient Egypt"
+msgstr "Тема системы - Древний Египет"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Ancient Greece"
+msgstr "Тема системы - Древняя Греция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Andromeda"
+msgstr "Тема системы - Андромеда"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Animal"
+msgstr "Тема системы - Животные"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Arabic"
+msgstr "Тема системы - Арабская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Argentina"
+msgstr "Тема системы - Аргентина"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Australia"
+msgstr "Тема системы - Австралия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Aztec"
+msgstr "Тема системы - Ацтеки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Barsoom"
+msgstr "Тема системы - Барсум"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Battlestar Galactica"
+msgstr "Тема системы - Звёздный крейсер \"Галактика\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Boer"
+msgstr "Тема системы - Бурская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Brazil"
+msgstr "Тема системы - Бразилия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Canada"
+msgstr "Тема системы - Канада"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - China"
+msgstr "Тема системы - Китай"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Clans of Shakar"
+msgstr "Тема системы - Кланы Шакара"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Demonic Realm"
+msgstr "Тема системы - Демоническое царство"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Denmark"
+msgstr "Тема системы - Дания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Deverry"
+msgstr "Тема системы - Деверри"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Elemental"
+msgstr "Тема системы - Элементали"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Fallen London"
+msgstr "Тема системы - Fallen London"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Fantasy"
+msgstr "Тема системы - Фэнтези"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Finland"
+msgstr "Тема системы - Финляндия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - France"
+msgstr "Тема системы - Франция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Gaelic"
+msgstr "Тема системы - Гэльская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Galactic Empire"
+msgstr "Тема системы - Галактическая Империя"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Germany"
+msgstr "Тема системы - Германия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Hippy"
+msgstr "Тема системы - Хиппи"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Davion"
+msgstr "Тема системы - Дом Дэвион"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Kurita"
+msgstr "Тема системы - Дом Курита"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Liao"
+msgstr "Тема системы - Дом Ляо"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Marik"
+msgstr "Тема системы - Дом Марик"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Steiner"
+msgstr "Тема системы - Дом Штайнер"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - India"
+msgstr "Тема системы - Индия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Indonesia"
+msgstr "Тема системы - Индонезия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Iran"
+msgstr "Тема системы - Иран"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Israel"
+msgstr "Тема системы - Израиль"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Italia"
+msgstr "Тема системы - Италия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Japan"
+msgstr "Тема системы - Япония"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Khanate of Orion"
+msgstr "Тема системы - Ханство Ориона"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Knights Templar"
+msgstr "Тема системы - Рыцари-тамплиеры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Magician"
+msgstr "Тема системы - Маг"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Manticore (RMN)"
+msgstr "Тема системы - Мантикора (КВМФ)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Mexico"
+msgstr "Тема системы - Мексика"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Mongol"
+msgstr "Тема системы - Монголы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Nations of Earth"
+msgstr "Тема системы - Нации Земли"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Native American"
+msgstr "Тема системы - Коренные американцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Netherlands"
+msgstr "Тема системы - Нидерланды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Norse"
+msgstr "Тема системы - Норвежская/Скандинавская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Odd"
+msgstr "Тема системы - Необычное"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Orc"
+msgstr "Тема системы - Орки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rebel Alliance"
+msgstr "Тема системы - Альянс повстанцев"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rigelian (Historical)"
+msgstr "Тема системы - Ригелиане (исторические)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rigellian (Steve)"
+msgstr "Тема системы - Ригеллиане (Стив)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Roman"
+msgstr "Тема системы - Рим"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Russia"
+msgstr "Тема системы - Россия"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Shotgun"
+msgstr "Тема системы - Дробовик"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South Africa"
+msgstr "Тема системы - Южная Африка"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South America"
+msgstr "Тема системы - Южная Америка"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South Korea"
+msgstr "Тема системы - Южная Корея"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Spanish"
+msgstr "Тема системы - Испанская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Sweden"
+msgstr "Тема системы - Швеция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Terran Federation"
+msgstr "Тема системы - Терранская Федерация"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Tolkien"
+msgstr "Тема системы - Толкин"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Traveller"
+msgstr "Тема системы - Путешественник"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Turkey"
+msgstr "Тема системы - Турция"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - United Kingdom"
+msgstr "Тема системы - Великобритания"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - United States"
+msgstr "Тема системы - Соединённые Штаты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Warhammer 40K Empire"
+msgstr "Тема системы - Империя Warhammer 40,000"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Welsh"
+msgstr "Тема системы - Валлийская"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "T2 Tankers"
+msgstr "Танкеры типа Т2"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tank Names"
+msgstr "Названия танков"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tau Ships and Septs (NA)"
+msgstr "Корабли Тау и Секты (СА)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Alamo Defenders"
+msgstr "Защитники Аламо в Техасе"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Animals"
+msgstr "Животные Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Birds"
+msgstr "Птицы Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Cities"
+msgstr "Города Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Counties"
+msgstr "Округа Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Historical Figures"
+msgstr "Исторические личности Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Native American Tribes"
+msgstr "Племена коренных американцев Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Rangers"
+msgstr "Техасские рейнджеры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Reptiles"
+msgstr "Рептилии Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Rivers"
+msgstr "Реки Техаса"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tigers"
+msgstr "Тигры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tolkien"
+msgstr "Толкин"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Trafalgar Order of battle"
+msgstr "Боевой порядок при Трафальгаре"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tribes"
+msgstr "Племена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Types of Storm"
+msgstr "Типы штормов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "UK Prime Ministers"
+msgstr "Премьер-министры Великобритании"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US 41 For Freedom"
+msgstr "Американские \"41 за свободу\""
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Battleships"
+msgstr "Американские линкоры"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Cities"
+msgstr "Города США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Counties"
+msgstr "Округа США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Destroyers"
+msgstr "Американские эсминцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Escort Carriers"
+msgstr "Американские эскортные авианосцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Heavy Cruisers"
+msgstr "Американские тяжёлые крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Light Carriers"
+msgstr "Американские лёгкие авианосцы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Light Cruisers"
+msgstr "Американские лёгкие крейсера"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Ammunition Ships"
+msgstr "Транспорты боеприпасов ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Amphibious Ships"
+msgstr "Десантные корабли ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Carriers"
+msgstr "Авианосцы ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Destroyer Escorts"
+msgstr "Эскортные эсминцы ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Destroyers"
+msgstr "Эсминцы ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Heroes"
+msgstr "Герои ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Mine Warfare"
+msgstr "Минно-тральные силы ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Missile Ships"
+msgstr "Ракетные корабли ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Repair Ships"
+msgstr "Ремонтные корабли ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Ships Named After Battles"
+msgstr "Корабли ВМС США, названные в честь сражений"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Supply Ships"
+msgstr "Корабли снабжения ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Surveillance Ships"
+msgstr "Корабли слежения ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Survey Ships"
+msgstr "Гидрографические суда ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Tankers"
+msgstr "Танкеры ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Tenders"
+msgstr "Плавбазы ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Transports"
+msgstr "Транспорты ВМС США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Presidents"
+msgstr "Президенты США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US States"
+msgstr "Штаты США"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Submarines"
+msgstr "Американские подлодки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "USSR"
+msgstr "СССР"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ukrainian Birds"
+msgstr "Украинские птицы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ukrainian Male Names"
+msgstr "Украинские мужские имена"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "United States"
+msgstr "Соединённые Штаты"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Victory Ships"
+msgstr "Виктори"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues"
+msgstr "Добродетели"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues - Benjamin Franklin"
+msgstr "Добродетели - Бенджамина Франклина"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues - Roman"
+msgstr "Добродетели - Римские"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K - Tyranids"
+msgstr "WH40K - Тираниды"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battle Barges"
+msgstr "Боевые баржи WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battlecruisers"
+msgstr "Боевые крейсера WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battleships"
+msgstr "Линкоры WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Chaos"
+msgstr "WH40K Хаос"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Cobra Destroyers"
+msgstr "Эсминцы типа \"Кобра\" WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Dark Eldar"
+msgstr "WH40K Тёмные Эльдары"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Dauntless CL"
+msgstr "WH40K \"Донтлесс\" (ЛКр)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Empire"
+msgstr "Империя WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Firestorm Frigates"
+msgstr "Фрегаты типа \"Файершторм\" WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Grand Cruisers"
+msgstr "Гранд-крейсера WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Imperial Armoured Regiments"
+msgstr "WH40K Имперские бронетанковые полки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Imperial Guard Regiments"
+msgstr "WH40K Полки Имперской Гвардии"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Lunar class CA"
+msgstr "WH40K тип \"Люнар\" (ТКр)"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Necron"
+msgstr "WH40K Некроны"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Other CAs"
+msgstr "WH40K Другие ТКр"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Other CLs"
+msgstr "WH40K Другие ЛКр"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Space Marine Chapters"
+msgstr "WH40K Ордена космодесанта"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Strike Cruisers"
+msgstr "Ударные крейсера WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Sword Frigates"
+msgstr "Фрегаты типа \"Меч\" WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K System Names"
+msgstr "Названия систем WH40K"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Titan Legions"
+msgstr "WH40K Легионы Титанов"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Weapons"
+msgstr "Оружие"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Weather Terms"
+msgstr "Метеорологические термины"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Castles"
+msgstr "Валлийские замки"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Islands"
+msgstr "Валлийские острова"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Mountains"
+msgstr "Валлийские горы"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Towns"
+msgstr "Валлийские города"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Waterfalls"
+msgstr "Валлийские водопады"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Wizards"
+msgstr "Волшебники"
+
+# Vityara3000
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Yugoloths"
+msgstr "Юголоты"
+
+# Vityara3000
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Fire Control Range = Sensor Strength x Size x SQRT(Resolution) x EM Sensitivity x 10,000 km"
+msgstr "Дальность УО = Мощность сенсора x Размер x КОРЕНЬ(Разрешение) x Чувствительность ЭМ x 10 000 км."
+
+# Vityara3000
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Fuel Modifier = Power Modifier ^2.5  (so 2x Power = 5.66x Fuel). Engines of 25 HS or greater with Power -50% or lower are classed as commercial"
+msgstr "Модификатор расхода = Модификатор мощности ^2.5 (например, 2x мощность = 5.66x расхода). Двигатели размером 25 РК и более с мощностью -50% или менее классифицируются как коммерческие."
+
+# Vityara3000
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Missile Drives are solid-fuelled. Because of their one-use nature, they have double the racial maximum power modification"
+msgstr "Ракетные двигатели работают на твёрдом топливе. Из-за их одноразового использования они имеют удвоенное расовое максимальное значение модификации мощности."
+
+# Vityara3000
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Sensor Range = Sensor Strength x Size x SQRT(Resolution) x EM Sensitivity x 10,000 km"
+msgstr "Дальность сенсора = Мощность сенсора x Размер x КОРЕНЬ(Разрешение) x Чувствительность ЭМ x 10 000 км."
+
+# Vityara3000
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "The fire control has a % chance to hit equal to (maximum range - target distance) / maximum range"
+msgstr "Вероятность попадания УО равна (макс. дальность - дистанция до цели) / макс. дальность, выраженная в процентах."

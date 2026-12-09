@@ -1,4 +1,4 @@
-// AuroraSkin — external dark reskin for Aurora 4X (C#).
+﻿// AuroraSkin — external dark reskin for Aurora 4X (C#).
 // AuroraSkin.exe starts Aurora.exe with this assembly loaded as its AppDomainManager,
 // which restyles the standard WinForms controls of every window the game opens.
 // Aurora.exe, its config and the DB are not modified; running Aurora.exe directly
@@ -16,6 +16,7 @@
 //        --api      local HTTP API on 127.0.0.1:47100 (see Api.cs; development builds only, build.ps1 -Dev); --api-port=N
 //        --theme=id colour theme themes\<id>.ini (Themes.cs; default graphite)
 //        --no-help  no "?" caption buttons or F1 help (HelpWindow.cs); --no-achievements: no achievements (Achievements.cs)
+//        --no-event-colours  no category colours in the event log (EventColours.cs)
 //        (no arguments: the launcher window, Launcher.cs; settings in AuroraSkin.ini)
 //
 // C# 5 only (built by the .NET Framework csc, see build.ps1).
@@ -146,6 +147,7 @@ namespace AuroraSkin
                 if (flags.Contains(" --no-tables ")) Skin.CustomTables = false;
                 if (flags.Contains(" --no-help ")) Skin.HelpOn = false;
                 if (flags.Contains(" --no-achievements ")) Skin.AchievementsOn = false;
+                if (flags.Contains(" --no-event-colours ")) EventColours.On = false;
                 if (flags.Contains(" --dump ")) Skin.Dump = true;                if (flags.Contains(" --trace "))
                     AppDomain.CurrentDomain.FirstChanceException += (s, e) =>
                         Skin.Log("first-chance " + e.Exception.GetType().Name + ": " + e.Exception.Message +
@@ -2024,6 +2026,18 @@ namespace AuroraSkin
                 else if (fore.ToArgb() == lv.ForeColor.ToArgb() && Zero.IsMatch(sub.Text.Trim())) fore = Palette.Muted;
                 else if (fore.ToArgb() != lv.ForeColor.ToArgb()) fore = AdaptFore(fore);
 
+                // Event log: the type cell gets its category colour (themes\events\default.ini) unless
+                // the player coloured that type in the game itself (EventColours checks FCT_EventColour).
+                if (lv.Name == "lstvEvents" && !title && i == EventTypeColumn(lv))
+                {
+                    Color evc = EventColours.For(sub.Text);
+                    if (!evc.IsEmpty)
+                    {
+                        using (var brush = new SolidBrush(evc)) g.FillRectangle(brush, Rectangle.Inflate(cell, -1, -1));
+                        fore = EventColours.TextOn(evc);
+                    }
+                }
+
                 // The native control always left-aligns column 0.
                 HorizontalAlignment align = i == 0 ? HorizontalAlignment.Left : col.TextAlign;
                 Collector.Record(lv, sub.Text, cell.Width - 8, font);
@@ -2033,6 +2047,18 @@ namespace AuroraSkin
             }
         }
 
+        /// <summary>
+        /// The column of the event type in an event list: the game shows its column titles as the
+        /// first row ("Race | Event Type | System | Event"); the real headers are empty. -1 if none.
+        /// </summary>
+        static int EventTypeColumn(ListView lv)
+        {
+            if (lv.Items.Count == 0) return -1;
+            ListViewItem first = lv.Items[0];
+            for (int k = 0; k < first.SubItems.Count; k++)
+                if (first.SubItems[k].Text == "Event Type") return k;
+            return -1;
+        }
         static bool IsBlank(ListViewItem item)
         {
             foreach (ListViewItem.ListViewSubItem s in item.SubItems)

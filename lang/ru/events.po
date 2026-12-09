@@ -1,4 +1,11 @@
-# ru translation of Aurora 4X (events), Aurora Translate Skin. # Template: lang\templates\events.pot. Leave a msgstr empty to keep the English text. msgid "" msgstr "" "Language: ru\n" "MIME-Version: 1.0\n" "Content-Type: text/plain; charset=UTF-8\n" "Content-Transfer-Encoding: 8bit\n"
+# ru translation of Aurora 4X (events), Aurora Translate Skin.
+# Template: lang\templates\events.pot. Leave a msgstr empty to keep the English text.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgctxt "template"
 msgid "Research into {0} completed"
@@ -108,10 +115,11 @@ msgctxt "fragment"
 msgid " immediately or they will be fired upon"
 msgstr " немедленно, иначе по ним будет открыт огонь"
 
+# Vityara3000
 #. near:  immediately or they will be fired upon <>  requesting that our forces leave
 msgctxt "fragment"
 msgid " immediately"
-msgstr ""
+msgstr " немедленно"
 
 #. near:  immediately <>  as a matter of urgency
 msgctxt "fragment"
@@ -148,10 +156,11 @@ msgctxt "fragment"
 msgid " that we remove all sensor buoys from "
 msgstr " убрать все наши сенсорные буи из "
 
+# Vityara3000
 #. near:  that we remove all sensor buoys from  <> Refit to
 msgctxt "fragment"
 msgid " built by "
-msgstr ""
+msgstr " построенный "
 
 #. near:  built by  <>  refitted to
 msgctxt "fragment"
@@ -163,10 +172,11 @@ msgctxt "fragment"
 msgid " refitted to "
 msgstr " переоборудован в "
 
+# Vityara3000
 #. near:  refitted to  <> Move To
 msgctxt "fragment"
 msgid " class"
-msgstr ""
+msgstr " класс"
 
 #. near:  class <> Move to Shipyard Colony
 msgctxt "fragment"
@@ -198,10 +208,11 @@ msgctxt "fragment"
 msgid " has changed strength from "
 msgstr " — мощность изменилась с "
 
+# Vityara3000
 #. near:  has changed strength from  <> Contact re-established with
 msgctxt "fragment"
 msgid " to "
-msgstr ""
+msgstr " к "
 
 #. near:  to  <> Active Sensor S
 msgctxt "fragment"
@@ -348,10 +359,11 @@ msgctxt "fragment"
 msgid " has a Missile Jammer rating of "
 msgstr " имеет рейтинг глушителя ракет "
 
+# Vityara3000
 #. near: ] <> unknown
 msgctxt "fragment"
 msgid " population"
-msgstr ""
+msgstr " население"
 
 #. near: unknown <>  for the first time
 msgctxt "fragment"
@@ -523,10 +535,11 @@ msgctxt "fragment"
 msgid " cannot be found"
 msgstr " не найден"
 
+# Vityara3000
 #. near:  cannot be found <> :
 msgctxt "fragment"
 msgid " class "
-msgstr ""
+msgstr " класс "
 
 #. near: Production <> Total Transport Size:
 msgctxt "fragment"
@@ -548,25 +561,28 @@ msgctxt "fragment"
 msgid " BP"
 msgstr ""
 
+# Vityara3000
 #. near: Flags <> Parasites
 msgctxt "fragment"
 msgid " Navy"
-msgstr ""
+msgstr " Флот"
 
 #. near: Techsystem Data <> Unknown Mining Company
 msgctxt "fragment"
 msgid " RP"
 msgstr ""
 
+# Vityara3000
 #. near: Enter Optional Citation <>  System Name
 msgctxt "fragment"
 msgid " Type"
-msgstr ""
+msgstr " Тип"
 
+# Vityara3000
 #. near:  Type <> Aaron Aardvark
 msgctxt "fragment"
 msgid " System Name"
-msgstr ""
+msgstr " Имя системы"
 
 #. near: S <> Alien Autopsy of the
 msgctxt "fragment"
@@ -708,20 +724,22 @@ msgctxt "fragment"
 msgid "Survey Data from "
 msgstr "Данные разведки: "
 
+# Vityara3000
 #. near: Survey Data from  <>  discovered on
 msgctxt "fragment"
 msgid " for "
-msgstr ""
+msgstr " для "
 
 #. near:  for  <>  by
 msgctxt "fragment"
 msgid " discovered on "
 msgstr " — обнаружено на "
 
+# Vityara3000
 #. near:  discovered on  <> Ancient Construct discovered on
 msgctxt "fragment"
 msgid " by "
-msgstr ""
+msgstr " от "
 
 #. near:  by  <> No Species Available for this Race
 msgctxt "fragment"
@@ -773,15 +791,17 @@ msgctxt "fragment"
 msgid " has been created"
 msgstr " — создан"
 
+# Vityara3000
 #. near:  has been created <> ) [
 msgctxt "fragment"
 msgid " completed"
-msgstr ""
+msgstr " завершено"
 
+# Vityara3000
 #. near: No Alien Ship Record <>  EM
 msgctxt "fragment"
 msgid " Thermal "
-msgstr ""
+msgstr " Тепловой "
 
 #. near:  Thermal  <> Cannot delete this fleet as there are related shipyard tasks
 msgctxt "fragment"
@@ -828,10 +848,11 @@ msgctxt "fragment"
 msgid " tons): "
 msgstr " т): "
 
+# Vityara3000
 #. near: {0:0,0} <>
 msgctxt "fragment"
 msgid "   Acc "
-msgstr ""
+msgstr "   Дост "
 
 #. near: Enter New Squadron Name <> SPL
 msgctxt "fragment"
@@ -1243,20 +1264,23 @@ msgctxt "fragment"
 msgid "Cloaking Device: Class cross-section reduced to "
 msgstr "Маскировочное устройство: сечение класса снижено до "
 
+# Vityara3000
 #. near: % of normal <> Fire Control
 msgctxt "fragment"
 msgid "Sensor "
-msgstr ""
+msgstr "Сенсоры "
 
+# Vityara3000
 #. near: Sensor  <> Missile
 msgctxt "fragment"
 msgid "Fire Control "
-msgstr ""
+msgstr "Управление огнём "
 
+# Vityara3000
 #. near: Fire Control  <> Electronic Warfare Jammers:
 msgctxt "fragment"
 msgid "Missile "
-msgstr ""
+msgstr "Ракеты "
 
 #. near: This design is classed as a Military Vessel for maintenance purposes <>  for auto-assignment purposes
 msgctxt "fragment"
@@ -1403,10 +1427,11 @@ msgctxt "fragment"
 msgid " attacked "
 msgstr " атакует "
 
+# Vityara3000
 #. near:  attacked  <> .    Range
 msgctxt "fragment"
 msgid " with "
-msgstr ""
+msgstr " с "
 
 #. near:  with  <>  km    Chance to Hit
 msgctxt "fragment"
@@ -1433,10 +1458,11 @@ msgctxt "fragment"
 msgid "   Decoys Destroyed "
 msgstr "   Ложных целей уничтожено "
 
+# Vityara3000
 #. near:    Decoys Destroyed  <>     Warheads
 msgctxt "fragment"
 msgid " of "
-msgstr ""
+msgstr " от "
 
 #. near:  of  <> .    Chance to Hit
 msgctxt "fragment"
@@ -1758,10 +1784,11 @@ msgctxt "fragment"
 msgid " Shield Capacity"
 msgstr " ёмкость щитов"
 
+# Vityara3000
 #. near:  Shield Capacity <>    Crew Casualties
 msgctxt "fragment"
 msgid " Fuel"
-msgstr ""
+msgstr " Топлива"
 
 #. near:  Fuel <>     Current Shields
 msgctxt "fragment"
@@ -1803,10 +1830,11 @@ msgctxt "fragment"
 msgid " Shipyard"
 msgstr ""
 
+# Vityara3000
 #. near:  Shipyard <>  STO Ground Forces
 msgctxt "fragment"
 msgid " Ground Forces"
-msgstr ""
+msgstr " Наземные силы"
 
 #. near:  Ground Forces <>  held fire with one or more weapons that were in range as the chance to hit was zero
 msgctxt "fragment"
@@ -1908,10 +1936,11 @@ msgctxt "fragment"
 msgid " as no decoys of the required type are available"
 msgstr " — нет ложных целей нужного типа"
 
+# Vityara3000
 #. near:  as no decoys of the required type are available <>  discovered minerals on
 msgctxt "fragment"
 msgid " Shipyards"
-msgstr ""
+msgstr " Верфи"
 
 #. near:  Shipyards <> :
 msgctxt "fragment"
@@ -1923,15 +1952,17 @@ msgctxt "fragment"
 msgid "Minerals discovered on "
 msgstr "Минералы обнаружены на "
 
+# Vityara3000
 #. near: Minerals discovered on  <>  on
 msgctxt "fragment"
 msgid " discovered "
-msgstr ""
+msgstr " обнаружен "
 
+# Vityara3000
 #. near:  discovered  <>  discovered Ancient Construct on
 msgctxt "fragment"
 msgid " on "
-msgstr ""
+msgstr " на "
 
 #. near:  on  <>  has conducted an orbital survey of
 msgctxt "fragment"
@@ -2053,10 +2084,11 @@ msgctxt "fragment"
 msgid " due to its replacement by a newer vessel"
 msgstr " в связи с заменой более новым кораблём"
 
+# Vityara3000
 #. near: Player Race # <> Non-Player Race #
 msgctxt "fragment"
 msgid " created"
-msgstr ""
+msgstr " создан"
 
 #. near: @GameID <>  Assault Group #
 msgctxt "fragment"
@@ -2068,15 +2100,17 @@ msgctxt "fragment"
 msgid " Assault Group #"
 msgstr " штурмовая группа #"
 
+# Vityara3000
 #. near: New Combat Contact:   <> Updated
 msgctxt "fragment"
 msgid "New "
-msgstr ""
+msgstr "Новый "
 
+# Vityara3000
 #. near: New  <> New jump point detected in
 msgctxt "fragment"
 msgid "Updated "
-msgstr ""
+msgstr "Обновлённый "
 
 #. near: Updated  <>  due to ship transit
 msgctxt "fragment"
@@ -2278,10 +2312,11 @@ msgctxt "fragment"
 msgid " is originating at "
 msgstr " исходит из "
 
+# Vityara3000
 #. near:  is originating at  <>  system. Diplomatic Rating:
 msgctxt "fragment"
 msgid " in the "
-msgstr ""
+msgstr " в "
 
 #. near:  in the  <>  is originating at the ship
 msgctxt "fragment"
@@ -2523,10 +2558,11 @@ msgctxt "fragment"
 msgid " died due to expiry of his lifepod"
 msgstr " погиб из-за истечения ресурса спасательной капсулы"
 
+# Vityara3000
 #. near: Died when lifepod ran out of life support <>  is in a shipyard and will not benefit from fleet training
 msgctxt "fragment"
 msgid " in "
-msgstr ""
+msgstr " в "
 
 #. near:  in  <>  has reached the maximum level of fleet training
 msgctxt "fragment"
@@ -3033,10 +3069,11 @@ msgctxt "fragment"
 msgid " tons)      Cost "
 msgstr " т)      Стоимость "
 
+# Vityara3000
 #. near:  / R <> Shield Strength
 msgctxt "fragment"
 msgid " Shields"
-msgstr ""
+msgstr " Щиты"
 
 #. near:  Shields <> Recharge Rate
 msgctxt "fragment"
@@ -3088,15 +3125,17 @@ msgctxt "fragment"
 msgid "Modified Efficiency "
 msgstr "Скорректированная эффективность "
 
+# Vityara3000
 #. near:  P <> Commercial
 msgctxt "fragment"
 msgid " Civilian Drive"
-msgstr ""
+msgstr " Коммерческий Двигатель"
 
+# Vityara3000
 #. near:  Civilian Drive <> Commercial Engine
 msgctxt "fragment"
 msgid "Commercial "
-msgstr ""
+msgstr "Коммерческий "
 
 #. near: Commercial Engine <>       Explosion Chance
 msgctxt "fragment"
@@ -3203,15 +3242,17 @@ msgctxt "fragment"
 msgid " km/s     ECCM-"
 msgstr " км/с     ECCM-"
 
+# Vityara3000
 #. near: /C <>  Bio-Electric Cannon
 msgctxt "fragment"
 msgid " High Power Microwave"
-msgstr ""
+msgstr " СВЧ-излучатель"
 
+# Vityara3000
 #. near:  High Power Microwave <>  km      Rate of Fire
 msgctxt "fragment"
 msgid " Bio-Electric Cannon"
-msgstr ""
+msgstr " Биоэлектрическая пушка"
 
 #. near:  Bio-Electric Cannon <>  seconds     Focus Modifier
 msgctxt "fragment"
@@ -3418,10 +3459,11 @@ msgctxt "fragment"
 msgid "Miscellaneous Component Size: "
 msgstr "Размер вспомогательного компонента: "
 
+# Vityara3000
 #. near: Fire Control 4x Size 4x Range <> x Range
 msgctxt "fragment"
 msgid "x Size "
-msgstr ""
+msgstr "x Размер "
 
 #. near: x Tracking Speed <> Power Plant Size:
 msgctxt "fragment"
@@ -3673,85 +3715,101 @@ msgctxt "fragment"
 msgid "  TempBand 1 (>400K):"
 msgstr ""
 
+# Vityara3000
 #. near:   TempBand 1 (>400K): <> {0,-45} {1,6}\n\n
 msgctxt "fragment"
 msgid "  TempBand 2 (150-400K):"
-msgstr ""
+msgstr "  TempBand 2 (150-400К):"
 
+# Vityara3000
 #. near: {0,-45} {1,6}\n\n <> === TEMPBAND 1 (Hot Worlds) ===\n
 msgctxt "fragment"
 msgid "  Other TempBands:"
-msgstr ""
+msgstr "  Другие TempBand:"
 
+# Vityara3000
 #. near: === PRESSURE DISTRIBUTION (both bands) ===\nToo low (<0.05 atm):\n <>   0.01 - 0.02 atm:
 msgctxt "fragment"
 msgid "  0.00 - 0.01 atm:"
-msgstr ""
+msgstr "  0,00 - 0,01 атм:"
 
+# Vityara3000
 #. near:   0.00 - 0.01 atm: <>   0.02 - 0.03 atm:
 msgctxt "fragment"
 msgid "  0.01 - 0.02 atm:"
-msgstr ""
+msgstr "  0,01 - 0,02 атм:"
 
+# Vityara3000
 #. near:   0.01 - 0.02 atm: <>   0.03 - 0.04 atm:
 msgctxt "fragment"
 msgid "  0.02 - 0.03 atm:"
-msgstr ""
+msgstr "  0,02 - 0,03 атм:"
 
+# Vityara3000
 #. near:   0.02 - 0.03 atm: <>   0.04 - 0.05 atm:
 msgctxt "fragment"
 msgid "  0.03 - 0.04 atm:"
-msgstr ""
+msgstr "  0,03 - 0,04 атм:"
 
+# Vityara3000
 #. near:   0.03 - 0.04 atm: <> Too high (>10 atm):\n
 msgctxt "fragment"
 msgid "  0.04 - 0.05 atm:"
-msgstr ""
+msgstr "  0,04 – 0,05 атм:"
 
+# Vityara3000
 #. near: Too high (>10 atm):\n <>   15 - 20 atm:
 msgctxt "fragment"
 msgid "  10 - 15 atm:"
-msgstr ""
+msgstr "  10 - 15 атм:"
 
+# Vityara3000
 #. near:   10 - 15 atm: <>   20 - 30 atm:
 msgctxt "fragment"
 msgid "  15 - 20 atm:"
-msgstr ""
+msgstr "  15 - 20 атм.:"
 
+# Vityara3000
 #. near:   15 - 20 atm: <>   30 - 50 atm:
 msgctxt "fragment"
 msgid "  20 - 30 atm:"
-msgstr ""
+msgstr "  20–30 атм.:"
 
+# Vityara3000
 #. near:   20 - 30 atm: <>   50+ atm:
 msgctxt "fragment"
 msgid "  30 - 50 atm:"
-msgstr ""
+msgstr "  30 - 50 атм:"
 
+# Vityara3000
 #. near:   30 - 50 atm: <> === TEMPERATURE FAILURE DISTRIBUTION (both bands) ===\n
 msgctxt "fragment"
 msgid "  50+ atm:"
-msgstr ""
+msgstr "  50+ атм:"
 
+# Vityara3000
 #. near: Total perihelion temp too high: <>   313K - 400K (75 to 125C):
 msgctxt "fragment"
 msgid "  297K - 350K (24C to 77C):"
-msgstr ""
+msgstr "  297К–350К (от 24°С до 77°С):"
 
+# Vityara3000
 #. near:   297K - 350K (24C to 77C): <>   333K - 500K (125C to 225C):
 msgctxt "fragment"
 msgid "  313K - 400K (75 to 125C):"
-msgstr ""
+msgstr "  313К – 400К (от 75 до 125С):"
 
+# Vityara3000
 #. near:   313K - 400K (75 to 125C): <>   363K - 600K (225C to 325C):
 msgctxt "fragment"
 msgid "  333K - 500K (125C to 225C):"
-msgstr ""
+msgstr "  333К–500К (от 125°С до 225°С):"
 
+# Vityara3000
 #. near:   333K - 500K (125C to 225C): <>   600K+ (325C+):
 msgctxt "fragment"
 msgid "  363K - 600K (225C to 325C):"
-msgstr ""
+msgstr "  363К–600К (от 225°С до 325°С):"
 
 #. near:   600K+ (325C+): <>  Battlewagons
 msgctxt "fragment"
@@ -4178,10 +4236,11 @@ msgctxt "fragment"
 msgid " has suffered a maintenance failure. Insufficient maintenance supplies were available to effect an immediate repair. The ship has "
 msgstr " — техническая неисправность. Недостаточно MSP для немедленного ремонта. Остаток на корабле: "
 
+# Vityara3000
 #. near: 0% <> The crew of
 msgctxt "fragment"
 msgid " gained by "
-msgstr ""
+msgstr " получено "
 
 #. near:  gained by  <>  has completed shore leave and is fully rested
 msgctxt "fragment"
@@ -4308,10 +4367,11 @@ msgctxt "fragment"
 msgid ") was unable to unload "
 msgstr "): не удалось выгрузить "
 
+# Vityara3000
 #. near: ) was unable to unload  <> ) was unable to transfer
 msgctxt "fragment"
 msgid " at "
-msgstr ""
+msgstr " в "
 
 #. near:  at  <> Cannot unload colonists from one species at population of a different species
 msgctxt "fragment"
@@ -4658,60 +4718,70 @@ msgctxt "fragment"
 msgid " (DNR)"
 msgstr ""
 
+# Vityara3000
 #. near: SCI <> elieved from leadership of
 msgctxt "fragment"
 msgid "elieved as Academy Commandant on "
-msgstr ""
+msgstr "свобожден от должности коменданта академии в "
 
+# Vityara3000
 #. near: elieved as Academy Commandant on  <>  research project
 msgctxt "fragment"
 msgid "elieved from leadership of "
-msgstr ""
+msgstr "свобожден от исследования проекта "
 
 #. near: elieved from leadership of  <> elieved from command of
 msgctxt "fragment"
 msgid " research project"
 msgstr ""
 
+# Vityara3000
 #. near:  research project <> elieved as executive officer of
 msgctxt "fragment"
 msgid "elieved from command of "
-msgstr ""
+msgstr "свобожден от командования "
 
+# Vityara3000
 #. near: elieved from command of  <> elieved as Chief Engineer of
 msgctxt "fragment"
 msgid "elieved as executive officer of "
-msgstr ""
+msgstr "свобожден от должности исполнительного директора "
 
+# Vityara3000
 #. near: elieved as executive officer of  <> elieved as Science Officer of
 msgctxt "fragment"
 msgid "elieved as Chief Engineer of "
-msgstr ""
+msgstr "свобожден от должности главного инженера "
 
+# Vityara3000
 #. near: elieved as Chief Engineer of  <> elieved as Tactical Officer of
 msgctxt "fragment"
 msgid "elieved as Science Officer of "
-msgstr ""
+msgstr "свобожден от должности научного сотрудника "
 
+# Vityara3000
 #. near: elieved as Science Officer of  <> elieved as Commander, Air Group on
 msgctxt "fragment"
 msgid "elieved as Tactical Officer of "
-msgstr ""
+msgstr "свобожден от должности тактического офицера "
 
+# Vityara3000
 #. near: elieved as Tactical Officer of  <> As a result of promotion,
 msgctxt "fragment"
 msgid "elieved as Commander, Air Group on "
-msgstr ""
+msgstr "свобожден от должности командира авиагруппы на "
 
+# Vityara3000
 #. near: elieved as Commander, Air Group on  <>  was r
 msgctxt "fragment"
 msgid "As a result of promotion, "
-msgstr ""
+msgstr "В результате повышения, "
 
+# Vityara3000
 #. near: As a result of promotion,  <> Life Support Failure Imminent
 msgctxt "fragment"
 msgid " was r"
-msgstr ""
+msgstr " был о"
 
 #. near: Life Support Failure Imminent <>  Life Pods:
 msgctxt "fragment"
@@ -4723,15 +4793,17 @@ msgctxt "fragment"
 msgid " Life Pods:  "
 msgstr " Спас. капсулы:  "
 
+# Vityara3000
 #. near:  Life Pods:   <>  life pods #
 msgctxt "fragment"
 msgid " crew"
-msgstr ""
+msgstr " экипажа"
 
+# Vityara3000
 #. near:  crew <> Sector Headquarters
 msgctxt "fragment"
 msgid " life pods #"
-msgstr ""
+msgstr " спасательных капсул #"
 
 #. near: Sector Governor <> Stationed at
 msgctxt "fragment"
@@ -4798,10 +4870,11 @@ msgctxt "fragment"
 msgid " is currently ineffective due to the destruction of its current headquarters. No other headquarters facilities are currently available"
 msgstr " сейчас неэффективно из-за уничтожения штаба. Других штабов в данный момент нет"
 
+# Vityara3000
 #. near: Use Anchor Fleet Destination <>  has been transferred to
 msgctxt "fragment"
 msgid " Waypoint"
-msgstr ""
+msgstr " Вейпоинт"
 
 #. near:  Waypoint <>  has been transferred to us
 msgctxt "fragment"
@@ -5253,10 +5326,11 @@ msgctxt "fragment"
 msgid "  (Time Required: "
 msgstr "  (Требуется времени: "
 
+# Vityara3000
 #. near: ELINT <> Distance
 msgctxt "fragment"
 msgid " Signature-"
-msgstr ""
+msgstr " Сигнатура-"
 
 #. near:  Signature- <>   ETA
 msgctxt "fragment"
@@ -5278,10 +5352,11 @@ msgctxt "fragment"
 msgid " is moving to join "
 msgstr " движется на соединение с "
 
+# Vityara3000
 #. near: Join Operational Group <> As per conditional orders
 msgctxt "fragment"
 msgid " Return Point"
-msgstr ""
+msgstr " Точка возврата"
 
 #. near:  Return Point <>  is moving to
 msgctxt "fragment"
@@ -5338,10 +5413,11 @@ msgctxt "fragment"
 msgid " has a standing order to return to its entry jump point. However, the entry jump point is not known"
 msgstr " имеет постоянный приказ вернуться к точке перехода входа, однако эта точка перехода неизвестна"
 
+# Vityara3000
 #. near:  has a standing order to return to its entry jump point. However, the entry jump point is not known <> Unload Trade Goods
 msgctxt "fragment"
 msgid "Unload "
-msgstr ""
+msgstr "Разгрузить "
 
 #. near: Unload Trade Goods <>  to stabliise a jump point
 msgctxt "fragment"
@@ -5618,10 +5694,11 @@ msgctxt "fragment"
 msgid "      Decontamination Rate "
 msgstr "      Скорость дезактивации "
 
+# Vityara3000
 #. near:       Decontamination Rate  <> Transport Size (tons)
 msgctxt "fragment"
 msgid " Series"
-msgstr ""
+msgstr " Серии"
 
 #. near:  Series <>      Cost
 msgctxt "fragment"
@@ -6008,10 +6085,11 @@ msgctxt "fragment"
 msgid " in replacement of ground units at "
 msgstr " при пополнении наземных подразделений на "
 
+# Vityara3000
 #. near: CR <> Mineral Packet to
 msgctxt "fragment"
 msgid "  Acc "
-msgstr ""
+msgstr "  Дост "
 
 #. near:   Acc  <> MessageEntry
 msgctxt "fragment"
@@ -6123,10 +6201,11 @@ msgctxt "fragment"
 msgid "Are you sure you want to transfer this population to the "
 msgstr "Вы уверены, что хотите передать эту колонию расе "
 
+# Vityara3000
 #. near: Please select an officer or group of enlisted prisoners <> Are you sure you want to scrap all components at
 msgctxt "fragment"
 msgid "Are you sure you want to "
-msgstr ""
+msgstr "Вы уверены, что хотите "
 
 #. near: Are you sure you want to  <> Are you sure you want to remove all items in the ground construction queue for
 msgctxt "fragment"
@@ -6148,10 +6227,11 @@ msgctxt "fragment"
 msgid " You can save an animated GIF instead."
 msgstr " Вместо этого можно сохранить анимированный GIF."
 
+# Vityara3000
 #. near: chkRoman <> pnlStartingBuildPoints
 msgctxt "fragment"
 msgid "Use Roman "
-msgstr ""
+msgstr "Римские "
 
 #. near: No Recovery from Ruins <> txtFuelWarning
 msgctxt "fragment"
@@ -6163,10 +6243,11 @@ msgctxt "fragment"
 msgid " LG"
 msgstr ""
 
+# Vityara3000
 #. near: The missile design could not be created. Please try again <> Missile has been created and automatically researched
 msgctxt "fragment"
 msgid " Engine"
-msgstr ""
+msgstr " Двигатель"
 
 #. near: chkLurker <>  hours
 msgctxt "fragment"
@@ -6453,30 +6534,33 @@ msgctxt "fragment"
 msgid "   Size "
 msgstr "   Размер "
 
+# Vityara3000
 #. near:    Size  <>  Missile x
 msgctxt "fragment"
 msgid "  SalvoID "
-msgstr ""
+msgstr "  ЗалпID "
 
 #. near:   SalvoID  <>  Missile
 msgctxt "fragment"
 msgid " Missile x"
 msgstr ""
 
+# Vityara3000
 #. near:  Missile x <> x Thermal
 msgctxt "fragment"
 msgid " Missile"
-msgstr ""
+msgstr " Ракеты"
 
 #. near:  Missile <>   Thermal
 msgctxt "fragment"
 msgid "x Thermal "
 msgstr ""
 
+# Vityara3000
 #. near: x Thermal  <>   TB
 msgctxt "fragment"
 msgid "  Thermal "
-msgstr ""
+msgstr "  Тепловой "
 
 #. near:   Thermal  <>  Decoys)
 msgctxt "fragment"
@@ -6488,20 +6572,22 @@ msgctxt "fragment"
 msgid " Decoys)"
 msgstr " ложных целей)"
 
+# Vityara3000
 #. near:  Decoys) <> Order of Battle -
 msgctxt "fragment"
 msgid "Active: "
-msgstr ""
+msgstr "Активный: "
 
 #. near: star| <>  is
 msgctxt "fragment"
 msgid "The fuel stockpile on "
 msgstr "Запас топлива на "
 
+# Vityara3000
 #. near: The fuel stockpile on  <>  litres. This is below the warning level of
 msgctxt "fragment"
 msgid " is "
-msgstr ""
+msgstr " это "
 
 #. near:  is  <>  litres
 msgctxt "fragment"
@@ -6528,10 +6614,11 @@ msgctxt "fragment"
 msgid "Unrest is rising on "
 msgstr "Беспорядки растут на "
 
+# Vityara3000
 #. near: Unrest is rising on  <> . Political stability now
 msgctxt "fragment"
 msgid " due to "
-msgstr ""
+msgstr " из-за "
 
 #. near:  due to  <>  has moved to a political status of
 msgctxt "fragment"
@@ -6918,20 +7005,22 @@ msgctxt "fragment"
 msgid " litres of fuel and "
 msgstr " л топлива и "
 
+# Vityara3000
 #. near: Total Population Forces <>    EM
 msgctxt "fragment"
 msgid " Sector"
-msgstr ""
+msgstr " Сектор"
 
 #. near:  Sector <> m   INST
 msgctxt "fragment"
 msgid "   EM "
 msgstr ""
 
+# Vityara3000
 #. near:    EM  <>    IP
 msgctxt "fragment"
 msgid "m   INST "
-msgstr ""
+msgstr "млн   INST "
 
 #. near: m   INST  <> Research Project
 msgctxt "fragment"
@@ -7048,20 +7137,23 @@ msgctxt "fragment"
 msgid "CC Upgrade: "
 msgstr "Расширение CC: "
 
+# Vityara3000
 #. near: Pause/Queue <> Unused
 msgctxt "fragment"
 msgid "Queue "
-msgstr ""
+msgstr "Очередь "
 
+# Vityara3000
 #. near: Queue  <> This modification would result in a total percentage for this factory type greater than 100%
 msgctxt "fragment"
 msgid "Unused "
-msgstr ""
+msgstr "Неиспользовано "
 
+# Vityara3000
 #. near: This class cannot be built as it contains alien components that are not available in the population stockpile in sufficient numbers <> A space station cannot be
 msgctxt "fragment"
 msgid " Project"
-msgstr ""
+msgstr " Проект"
 
 #. near: Research Field <> Fuel Refinery Capacity
 msgctxt "fragment"
@@ -7128,10 +7220,11 @@ msgctxt "fragment"
 msgid "Supported Population "
 msgstr "Поддерживаемое население "
 
+# Vityara3000
 #. near: Sector Command HQ <>   Radius
 msgctxt "fragment"
 msgid "Level "
-msgstr ""
+msgstr "Уровень "
 
 #. near: Level  <> Maintenance Facilities Capacity
 msgctxt "fragment"
@@ -7153,35 +7246,40 @@ msgctxt "fragment"
 msgid "   Engineer Contribution "
 msgstr "   Вклад инженеров "
 
+# Vityara3000
 #. near: Name and Rank <> EM
 msgctxt "fragment"
 msgid "Thermal "
-msgstr ""
+msgstr "Тепловой "
 
 #. near: Thermal  <> Population Details
 msgctxt "fragment"
 msgid "EM "
 msgstr ""
 
+# Vityara3000
 #. near: No Image found for Race <>  Pressure (atm)
 msgctxt "fragment"
 msgid "Ideal "
-msgstr ""
+msgstr "Идеал "
 
+# Vityara3000
 #. near: Ideal  <> Maximum
 msgctxt "fragment"
 msgid " Pressure (atm)"
-msgstr ""
+msgstr " Давление (атм)"
 
+# Vityara3000
 #. near:  Pressure (atm) <>  Deviation (atm)
 msgctxt "fragment"
 msgid "Maximum "
-msgstr ""
+msgstr "Макс "
 
+# Vityara3000
 #. near: Maximum  <> Population Density
 msgctxt "fragment"
 msgid " Deviation (atm)"
-msgstr ""
+msgstr " Отклонение (атм)"
 
 #. near: Enter Theme Weight <>  Are you really sure?
 msgctxt "fragment"
@@ -7198,15 +7296,17 @@ msgctxt "fragment"
 msgid " Planetary Headquarters"
 msgstr ""
 
+# Vityara3000
 #. near:  Planetary Headquarters <>  abandoned
 msgctxt "fragment"
 msgid "an abandoned "
-msgstr ""
+msgstr "заброшенный "
 
+# Vityara3000
 #. near: an abandoned  <>  litres of fuel
 msgctxt "fragment"
 msgid " abandoned "
-msgstr ""
+msgstr " заброшен "
 
 #. near:  abandoned  <>  maintenance supplies
 msgctxt "fragment"
@@ -7243,45 +7343,51 @@ msgctxt "fragment"
 msgid " has launched a new "
 msgstr " — спущен на воду новый корабль: "
 
+# Vityara3000
 #. near:  has launched a new  <> Refit
 msgctxt "fragment"
 msgid "Build "
-msgstr ""
+msgstr "Построить "
 
+# Vityara3000
 #. near: Build  <> Auto Refit
 msgctxt "fragment"
 msgid "Refit "
-msgstr ""
+msgstr "Переоборудовать "
 
+# Vityara3000
 #. near: Refit  <> No Task Found
 msgctxt "fragment"
 msgid "Auto Refit "
-msgstr ""
+msgstr "Авто переоборудование "
 
 #. near: Please select a target naval administration command <> A ship cannot be refitted if the refit requires alien components that are not available in the population
 msgctxt "fragment"
 msgid "That name is already in use for a unit of the "
 msgstr "Это имя уже используется подразделением "
 
+# Vityara3000
 #. near: Cannot create refit tasks that have zero cost <> Star Name
 msgctxt "fragment"
 msgid "  to  "
-msgstr ""
+msgstr "  до  "
 
 #. near: Aphelion <>  not found
 msgctxt "fragment"
 msgid "Error: Star Type Age Range ID "
 msgstr ""
 
+# Vityara3000
 #. near: Error: Star Type Age Range ID  <> Error: Luminosity Key Count is
 msgctxt "fragment"
 msgid " not found"
-msgstr ""
+msgstr " не найдено"
 
+# Vityara3000
 #. near:  not found <> System Not Found
 msgctxt "fragment"
 msgid "Error: Luminosity Key Count is "
-msgstr ""
+msgstr "Ошибка: количество ключей яркости "
 
 #. near: Star Setup <>  at bearing
 msgctxt "fragment"
@@ -7478,15 +7584,17 @@ msgctxt "fragment"
 msgid " - CO2"
 msgstr ""
 
+# Vityara3000
 #. near:  - CO2 <> Yes - M
 msgctxt "fragment"
 msgid " - Water"
-msgstr ""
+msgstr " - Вода"
 
+# Vityara3000
 #. near: Temperature (C) <> GH / AGH Factor
 msgctxt "fragment"
 msgid "Pressure "
-msgstr ""
+msgstr "Атмосферное давление "
 
 #. near: No Survey <> | Mineral | Quantity | Access |
 msgctxt "fragment"
@@ -7568,10 +7676,11 @@ msgctxt "fragment"
 msgid " JP "
 msgstr ""
 
+# Vityara3000
 #. near: lstvSB <>  Colony Cost
 msgctxt "fragment"
 msgid " Name"
-msgstr ""
+msgstr " Название тела"
 
 #. near:  Name <>  Population (m)
 msgctxt "fragment"
@@ -7583,25 +7692,28 @@ msgctxt "fragment"
 msgid " Population (m)"
 msgstr " Население (млн)"
 
+# Vityara3000
 #. near:  Population (m) <>  Hydro
 msgctxt "fragment"
 msgid " Terrain"
-msgstr ""
+msgstr " Ландшафт"
 
 #. near:  Terrain <>  Atmosphere
 msgctxt "fragment"
 msgid " Hydro"
 msgstr " Гидросфера"
 
+# Vityara3000
 #. near:  Hydro <>  Pressure
 msgctxt "fragment"
 msgid " Atmosphere"
-msgstr ""
+msgstr " Атмосфера"
 
+# Vityara3000
 #. near:  Atmosphere <>  Temp (C)
 msgctxt "fragment"
 msgid " Pressure"
-msgstr ""
+msgstr " Давление"
 
 #. near:  Pressure <>  Gravity (G)
 msgctxt "fragment"
@@ -7613,15 +7725,17 @@ msgctxt "fragment"
 msgid " Gravity (G)"
 msgstr " Гравитация (G)"
 
+# Vityara3000
 #. near:  Gravity (G) <>  Diameter
 msgctxt "fragment"
 msgid " Distance"
-msgstr ""
+msgstr " Дистанция"
 
+# Vityara3000
 #. near:  Distance <>  Tidal Lock
 msgctxt "fragment"
 msgid " Diameter"
-msgstr ""
+msgstr " Диаметр"
 
 #. near:  Diameter <>  Max Pop
 msgctxt "fragment"
@@ -7653,20 +7767,23 @@ msgctxt "fragment"
 msgid " Albedo"
 msgstr " Альбедо"
 
+# Vityara3000
 #. near:  Albedo <>  Mass
 msgctxt "fragment"
 msgid " Day"
-msgstr ""
+msgstr " Дней"
 
+# Vityara3000
 #. near:  Day <>  Density
 msgctxt "fragment"
 msgid " Mass"
-msgstr ""
+msgstr " Масса"
 
+# Vityara3000
 #. near:  Mass <>  Esc Velocity
 msgctxt "fragment"
 msgid " Density"
-msgstr ""
+msgstr " Плотность"
 
 #. near:  Density <>  Axial Tilt
 msgctxt "fragment"
@@ -7683,10 +7800,11 @@ msgctxt "fragment"
 msgid " Base Temp"
 msgstr " Базовая темп."
 
+# Vityara3000
 #. near:  Base Temp <>  Dust Level
 msgctxt "fragment"
 msgid " Radiation"
-msgstr ""
+msgstr " Радиация"
 
 #. near:  Radiation <> LG Time (y)
 msgctxt "fragment"
@@ -7748,10 +7866,11 @@ msgctxt "fragment"
 msgid " (DLT)"
 msgstr ""
 
+# Vityara3000
 #. near: Aurora Error <> , Item #
 msgctxt "fragment"
 msgid " Function #"
-msgstr ""
+msgstr " Не репортить разработчику. Нашёл ошибку - пиши в группу ВК. Функция #"
 
 #. near: en-GB <>  (RP)
 msgctxt "fragment"
@@ -8023,10 +8142,11 @@ msgctxt "fragment"
 msgid "    HR "
 msgstr ""
 
+# Vityara3000
 #. near:     HR  <> h
 msgctxt "fragment"
 msgid "m    MFR "
-msgstr ""
+msgstr "м    MFR "
 
 #. near: Component Type Not Found <> EH-
 msgctxt "fragment"
@@ -8073,10 +8193,11 @@ msgctxt "fragment"
 msgid "    Explosion Chance "
 msgstr "    Шанс взрыва "
 
+# Vityara3000
 #. near:     Explosion Chance  <> Electronic Hardening
 msgctxt "fragment"
 msgid "Sensitivity "
-msgstr ""
+msgstr "Чувствительность "
 
 #. near: Sensitivity  <>     Recharge Time
 msgctxt "fragment"
@@ -8149,6 +8270,11 @@ msgid "Wreck of "
 msgstr "Обломки "
 
 #. added by the translator (not in the template)
+msgctxt "template"
+msgid "The {0} bonus of {1} has increased to {2}"
+msgstr "{1}: бонус «{0}» вырос до {2}"
+
+#. added by the translator (not in the template)
 msgctxt "fragment"
 msgid "inactive research facilities on "
 msgstr "простаивающих исследовательских центров: "
@@ -8157,8 +8283,3 @@ msgstr "простаивающих исследовательских центр
 msgctxt "fragment"
 msgid "Unassigned"
 msgstr "без назначения"
-
-#. added by the translator (not in the template)
-msgctxt "template"
-msgid "The {0} bonus of {1} has increased to {2}"
-msgstr "{1}: бонус «{0}» вырос до {2}"

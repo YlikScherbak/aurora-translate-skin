@@ -300,13 +300,10 @@ namespace AuroraSkin
         readonly Banner _banner = new Banner();
         readonly Picker _lang = new Picker();
         readonly Picker _theme = new Picker();
-        readonly Toggle _help = new Toggle { Text = "\"?\" buttons and help (F1)" };
-        readonly Toggle _ach = new Toggle { Text = "Achievements for newcomers (Shift+F1)" };
-        readonly Toggle _db = new Toggle { Text = "Translate the game database (technologies, orders…)" };
-        readonly Toggle _hide = new Toggle { Text = "Start the game directly next time (hold Shift to see this window)" };
         readonly Label _note = new Label { AutoSize = false, BackColor = Color.Transparent };
         readonly FlatButton _play = new FlatButton { Text = "PLAY", Primary = true };
         readonly FlatButton _quit = new FlatButton { Text = "Quit" };
+        readonly FlatButton _settings = new FlatButton { Text = "\u2699" };
         readonly LinkLabel _github = new LinkLabel { Text = "GitHub", AutoSize = true };
         readonly LinkLabel _forum = new LinkLabel { Text = "Aurora forum", AutoSize = true };
         readonly LinkLabel _import = new LinkLabel { Text = "Import…", AutoSize = true };
@@ -327,7 +324,7 @@ namespace AuroraSkin
             Font = new Font("Segoe UI", 10f);
             BackColor = Brand.Bg;
             ForeColor = Brand.Text;
-            ClientSize = new Size(560, 560);
+            ClientSize = new Size(560, 436);
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
 
@@ -335,18 +332,15 @@ namespace AuroraSkin
             Label lang = Caption("LANGUAGE", 32, 180), theme = Caption("THEME", 32, 246);
             _lang.SetBounds(32, 202, 496, 34);
             _theme.SetBounds(32, 268, 496, 34);
-            _help.SetBounds(32, 322, 496, 30);
-            _ach.SetBounds(32, 354, 496, 30);
-            _db.SetBounds(32, 386, 496, 30);
-            _note.SetBounds(32, 422, 496, 38);
-            _hide.SetBounds(32, 462, 496, 26);
-            _hide.Font = new Font("Segoe UI", 8.5f);
-            _play.SetBounds(368, 504, 160, 40);
+            _note.SetBounds(32, 314, 496, 42);
+            _play.SetBounds(368, 376, 160, 40);
             _play.Font = new Font("Segoe UI", 11f, FontStyle.Bold);
-            _quit.SetBounds(268, 504, 90, 40);
-            _github.Location = new Point(32, 514);
-            _forum.Location = new Point(100, 514);
-            _version.Location = new Point(32, 534);
+            _quit.SetBounds(268, 376, 90, 40);
+            _settings.SetBounds(218, 376, 40, 40);
+            _settings.Font = new Font("Segoe UI Symbol", 15f);
+            _github.Location = new Point(32, 386);
+            _forum.Location = new Point(100, 386);
+            _version.Location = new Point(32, 406);
             _version.ForeColor = Brand.Muted;
             _version.Font = new Font("Segoe UI", 8f);
             foreach (LinkLabel l in new[] { _github, _forum, _import, _export })
@@ -360,19 +354,17 @@ namespace AuroraSkin
             _import.Location = new Point(_export.Left - 12 - _import.PreferredWidth, 244);
             _import.LinkClicked += delegate { ImportTheme(); };
             _export.LinkClicked += delegate { ExportTheme(); };
+
             _github.LinkClicked += delegate { Open("https://github.com/YlikScherbak/aurora-translate-skin"); };
             _forum.LinkClicked += delegate { Open("https://aurora4x.com"); };
-            Controls.AddRange(new Control[] { _banner, lang, theme, _import, _export, _lang, _theme, _help, _ach, _db, _note, _hide, _play, _quit, _github, _forum, _version });
+            Controls.AddRange(new Control[] { _banner, lang, theme, _import, _export, _lang, _theme, _note, _settings, _play, _quit, _github, _forum, _version });
 
             _langs = Languages.Discover();
             string cur = Settings.Get(ini, "Language", "en");
             int li = Math.Max(0, _langs.FindIndex(l => l.Code == cur));
             _lang.SetItems(_langs.Cast<object>(), li);
             FillThemes(Launcher.ThemeId(ini));
-            _help.Checked = Settings.Get(ini, "Help", "1") != "0";
-            _ach.Checked = Settings.Get(ini, "Achievements", "1") != "0";
-            _db.Checked = Settings.Get(ini, "TranslateDatabase", "1") != "0";
-            _hide.Checked = Settings.Get(ini, "ShowLauncher", "1") == "0";
+
             _version.Text = VersionText();
             Skin.Log("launcher: languages " + string.Join(", ", _langs.Select(l => l.Code + " " + l.Percent + "%" + (l.Draft ? " draft" : ""))));
 
@@ -380,6 +372,8 @@ namespace AuroraSkin
             _theme.Changed += delegate { UpdateState(); };
             _play.Pressed += delegate { Play(); };
             _quit.Pressed += delegate { DialogResult = DialogResult.Cancel; };
+            _settings.Pressed += delegate { ShowSettings(); };
+            var tip = new ToolTip(); tip.SetToolTip(_settings, "Settings");
             KeyPreview = true;
             KeyDown += delegate(object s, KeyEventArgs e)
             {
@@ -395,6 +389,7 @@ namespace AuroraSkin
             // after scaling: the auto-sized links end exactly at the list's right edge
             _export.Left = _theme.Right - _export.Width;
             _import.Left = _export.Left - _export.Height - _import.Width;
+
             ActiveControl = _play;
         }
 
@@ -472,8 +467,7 @@ namespace AuroraSkin
         void UpdateState()
         {
             bool skin = Theme != null;
-            _lang.Enabled = _help.Enabled = _ach.Enabled = _export.Enabled = skin;
-            _db.Enabled = skin && Lang.HasDatabase;
+            _lang.Enabled = _export.Enabled = skin;
             _note.ForeColor = Brand.Muted;
             if (!skin) _note.Text = "The original game: no theme, translation, help or achievements.";
             else if (Lang.Draft) { _note.Text = "This translation is a draft (machine translated). Corrections are welcome: see lang\\README.md."; _note.ForeColor = Brand.Orange; }
@@ -481,14 +475,21 @@ namespace AuroraSkin
             else _note.Text = Theme.Description;
         }
 
+        void ShowSettings()
+        {
+            using (var w = new SettingsWindow(_ini, Theme != null, Lang.HasDatabase))
+                if (w.ShowDialog(this) == DialogResult.OK)
+                {
+                    try { Settings.Save(_ini); }
+                    catch (Exception ex) { MessageBox.Show(this, "Cannot save the settings: " + ex.Message, Text); }
+                }
+        }
+
         void Play()
         {
             _ini["Language"] = Lang.Code;
             _ini["Theme"] = Theme != null ? Theme.Id : "original";
-            _ini["Help"] = _help.Checked ? "1" : "0";
-            _ini["Achievements"] = _ach.Checked ? "1" : "0";
-            _ini["TranslateDatabase"] = _db.Checked ? "1" : "0";
-            _ini["ShowLauncher"] = _hide.Checked ? "0" : "1";
+
             try { Settings.Save(_ini); }
             catch (Exception ex) { MessageBox.Show(this, "Cannot save the settings: " + ex.Message, Text); return; }
 
@@ -513,6 +514,126 @@ namespace AuroraSkin
                 });
             }) { IsBackground = true };
             t.Start();
+        }
+    }
+
+    /// <summary>The launcher's settings (the gear button): everything except language and theme.</summary>
+    sealed class SettingsWindow : Form
+    {
+        readonly Dictionary<string, string> _ini;
+        readonly Toggle _help = new Toggle { Text = "\"?\" buttons and help (F1)" };
+        readonly Toggle _ach = new Toggle { Text = "Achievements for newcomers (Shift+F1)" };
+        readonly Toggle _db = new Toggle { Text = "Translate the game database (technologies, orders…)" };
+        readonly Toggle _events = new Toggle { Text = "Event log colours by category" };
+        readonly LinkLabel _eventsEdit = new LinkLabel { Text = "Edit…", AutoSize = true };
+        readonly LinkLabel _eventsCsv = new LinkLabel { Text = "Game CSV…", AutoSize = true };
+        readonly Toggle _hide = new Toggle { Text = "Start the game directly (hold Shift when starting to see the launcher)" };
+        readonly Label _note = new Label { AutoSize = false, BackColor = Color.Transparent, ForeColor = Brand.Muted };
+        readonly FlatButton _done = new FlatButton { Text = "Done", Primary = true };
+        readonly FlatButton _cancel = new FlatButton { Text = "Cancel" };
+
+        public SettingsWindow(Dictionary<string, string> ini, bool skin, bool langHasDatabase)
+        {
+            _ini = ini;
+            Text = "Settings";
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = MinimizeBox = false;
+            ShowInTaskbar = false;
+            StartPosition = FormStartPosition.CenterParent;
+            AutoScaleMode = AutoScaleMode.None;
+            Font = new Font("Segoe UI", 10f);
+            BackColor = Brand.Bg;
+            ForeColor = Brand.Text;
+            ClientSize = new Size(560, 344);
+            HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
+
+            Label game = Caption("IN THE GAME", 32, 20), launcher = Caption("LAUNCHER", 32, 200);
+            _help.SetBounds(32, 44, 496, 30);
+            _ach.SetBounds(32, 76, 496, 30);
+            _db.SetBounds(32, 108, 496, 30);
+            _events.SetBounds(32, 140, 330, 30);
+            _hide.SetBounds(32, 224, 496, 30);
+            _note.SetBounds(32, 172, 496, 22);
+            _note.Font = new Font("Segoe UI", 8.5f);
+            _done.SetBounds(408, 284, 120, 40);
+            _cancel.SetBounds(298, 284, 100, 40);
+            foreach (LinkLabel l in new[] { _eventsEdit, _eventsCsv })
+            {
+                l.LinkColor = l.ActiveLinkColor = l.VisitedLinkColor = Brand.Accent; l.LinkBehavior = LinkBehavior.HoverUnderline;
+                l.DisabledLinkColor = Brand.Muted; l.BackColor = Color.Transparent; l.Font = new Font("Segoe UI", 9f);
+                l.Top = 146;
+            }
+            _eventsEdit.LinkClicked += delegate { EditEventColours(); };
+            _eventsCsv.LinkClicked += delegate { ExportEventCsv(); };
+            Controls.AddRange(new Control[] { game, launcher, _help, _ach, _db, _events, _eventsEdit, _eventsCsv, _note, _hide, _done, _cancel });
+
+            _help.Checked = Settings.Get(ini, "Help", "1") != "0";
+            _ach.Checked = Settings.Get(ini, "Achievements", "1") != "0";
+            _db.Checked = Settings.Get(ini, "TranslateDatabase", "1") != "0";
+            _events.Checked = Settings.Get(ini, "EventColours", "1") != "0";
+            _hide.Checked = Settings.Get(ini, "ShowLauncher", "1") == "0";
+            // the in-game options mean nothing for the original game
+            _help.Enabled = _ach.Enabled = _events.Enabled = _eventsEdit.Enabled = skin;
+            _db.Enabled = skin && langHasDatabase;
+            if (!skin) _note.Text = "\"Original game\" is chosen: the in-game options are off.";
+            else if (!langHasDatabase) _note.Text = "The chosen language has no database texts.";
+
+            _done.Pressed += delegate { Apply(); DialogResult = DialogResult.OK; };
+            _cancel.Pressed += delegate { DialogResult = DialogResult.Cancel; };
+            KeyPreview = true;
+            KeyDown += delegate(object s, KeyEventArgs e)
+            {
+                if (e.KeyCode == Keys.Escape) DialogResult = DialogResult.Cancel;
+                else if (e.KeyCode == Keys.Enter) _done.Press();
+            };
+            using (Graphics g = CreateGraphics())
+            {
+                float f = g.DpiX / 96f;
+                if (f > 1.01f) Scale(new SizeF(f, f));
+            }
+            // after scaling: the links end at the toggles' right edge
+            _eventsCsv.Left = _help.Right - _eventsCsv.Width;
+            _eventsEdit.Left = _eventsCsv.Left - _eventsCsv.Height - _eventsEdit.Width;
+            ActiveControl = _done;
+        }
+
+        static Label Caption(string text, int x, int y)
+        {
+            return new Label { Text = text, AutoSize = true, Location = new Point(x - 2, y), ForeColor = Brand.Muted, Font = new Font("Segoe UI", 8.5f, FontStyle.Bold), BackColor = Color.Transparent };
+        }
+
+        void Apply()
+        {
+            _ini["Help"] = _help.Checked ? "1" : "0";
+            _ini["Achievements"] = _ach.Checked ? "1" : "0";
+            _ini["TranslateDatabase"] = _db.Checked ? "1" : "0";
+            _ini["EventColours"] = _events.Checked ? "1" : "0";
+            _ini["ShowLauncher"] = _hide.Checked ? "0" : "1";
+        }
+        void EditEventColours()
+        {
+            try
+            {
+                if (!File.Exists(EventColours.File)) { MessageBox.Show(this, "Not found: " + EventColours.File, Text); return; }
+                Process.Start(new ProcessStartInfo("notepad.exe", "\"" + EventColours.File + "\"") { UseShellExecute = true });
+                _note.ForeColor = Brand.Muted;
+                _note.Text = "Change a colour or move a type to another category, save the file, then press PLAY.";
+            }
+            catch (Exception ex) { MessageBox.Show(this, ex.Message, Text); }
+        }
+
+        void ExportEventCsv()
+        {
+            using (var dlg = new SaveFileDialog { Title = "Save event colours for the game's Import Colours button", Filter = "CSV (*.csv)|*.csv", FileName = "Event colours by category.csv", OverwritePrompt = true })
+            {
+                if (dlg.ShowDialog(this) != DialogResult.OK) return;
+                string err;
+                try { err = EventColours.ExportCsv(dlg.FileName); }
+                catch (Exception ex) { err = ex.Message; }
+                if (err != null) { MessageBox.Show(this, "Cannot save: " + err, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); return; }
+                _note.ForeColor = Brand.Muted;
+                _note.Text = "Saved. In the game: Events > Import Colours (works without the skin too; the game's own colours then win).";
+            }
         }
     }
 }

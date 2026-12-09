@@ -1,4 +1,11 @@
-# ru translation of Aurora 4X (interface), Aurora Translate Skin. # Template: lang\templates\interface.pot. Leave a msgstr empty to keep the English text. msgid "" msgstr "" "Language: ru\n" "MIME-Version: 1.0\n" "Content-Type: text/plain; charset=UTF-8\n" "Content-Transfer-Encoding: 8bit\n"
+# ru translation of Aurora 4X (interface), Aurora Translate Skin.
+# Template: lang\templates\interface.pot. Leave a msgstr empty to keep the English text.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: AuroraSkinHelpButton
 msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
@@ -169,30 +176,35 @@ msgstr "Военный корабль"
 msgid "Worker"
 msgstr "Рабочий корабль"
 
+# Vityara3000
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Battle Fleet"
-msgstr ""
+msgstr "Флот: Боевой"
 
+# Vityara3000
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Cargo Fleet"
-msgstr ""
+msgstr "Флот: Грузовой"
 
+# Vityara3000
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Colony Fleet"
-msgstr ""
+msgstr "Флот: Колониальный"
 
+# Vityara3000
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Shipyard Fleet"
-msgstr ""
+msgstr "Флот: Верфь"
 
+# Vityara3000
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Survey Fleet"
-msgstr ""
+msgstr "Флот: Разведка"
 
 #. max-width: 142px (~23 chars)
 #: ClassDesign/cboRaces CreateProject/cboRaces Economics/cboRaces Events/lstvEvents FleetWindow/cboRaces TacticalMap/cboRaces
@@ -10256,57 +10268,56 @@ msgid "Sector Management"
 msgstr "Управление секторами"
 
 #. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Hostile"
+msgstr "Враги"
+
+#. added by the translator (not in the template)
+msgctxt "GalacticMap"
+msgid "Civilians"
+msgstr "Гражд."
+
+#. added by the translator (not in the template)
+msgctxt "GalacticMap"
+msgid "Hostile"
+msgstr "Враги"
+
+#. added by the translator (not in the template)
+msgctxt "GalacticMap"
+msgid "Neutral"
+msgstr "Нейтралы"
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Friendly"
+msgstr "Друзья"
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Civilians"
+msgstr "Гражд."
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Neutral"
+msgstr "Нейтралы"
+
+#. added by the translator (not in the template)
 msgctxt "Events"
 msgid "Commander"
 msgstr "Командиры"
 
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "TacticalMap"
-msgid "Hostile"
-msgstr "Враги"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "TacticalMap"
-msgid "Neutral"
-msgstr "Нейтралы"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "TacticalMap"
-msgid "Friendly"
-msgstr "Друзья"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "TacticalMap"
-msgid "Allied"
-msgstr "Союзники"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "TacticalMap"
-msgid "Civilians"
-msgstr "Гражд."
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "GalacticMap"
-msgid "Hostile"
-msgstr "Враги"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "GalacticMap"
-msgid "Neutral"
-msgstr "Нейтралы"
-
-#. contacts filter: short so the three check-box columns fit
-msgctxt "GalacticMap"
-msgid "Friendly"
-msgstr "Друзья"
-
-#. contacts filter: short so the three check-box columns fit
+#. added by the translator (not in the template)
 msgctxt "GalacticMap"
 msgid "Allied"
 msgstr "Союзники"
 
-#. contacts filter: short so the three check-box columns fit
+#. added by the translator (not in the template)
 msgctxt "GalacticMap"
-msgid "Civilians"
-msgstr "Гражд."
+msgid "Friendly"
+msgstr "Друзья"
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Allied"
+msgstr "Союзники"

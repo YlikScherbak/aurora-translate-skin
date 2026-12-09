@@ -13,8 +13,17 @@ $columns = @(
   'DIM_SystemAbundance.Description', 'DIM_TechType.Description', 'DIM_TradeGoods.Description',
   'DIM_TraitsList.Name', 'DIM_TraitGroup.Description', 'DIM_WealthUse.Description',
   'DIM_AssignmentTypeFilter.Description', 'DIM_MedalCondition.Description',
-  'FCT_TechSystem.Name', 'FCT_TechSystem.TechDescription', 'FCT_ShipDesignComponents.Name', 'FCT_HullDescription.Description'
+  'FCT_TechSystem.Name', 'FCT_TechSystem.TechDescription', 'FCT_ShipDesignComponents.Name', 'FCT_HullDescription.Description',
+  'DIM_RankThemes.RankName', 'DIM_RankThemes.GFRankName', 'DIM_RankThemeTypes.ThemeName', 'DIM_CommanderNameTheme.Description',
+  'DIM_NamingThemeTypes.Description', 'DIM_ResearchCategories.NoteField'
 )
+# Values the game's code also holds as string literals: left in English in case the code compares them.
+$skip = @{}
+foreach ($v in 'DIM_RankThemes.RankName|Commander', 'DIM_RankThemes.RankName|Count', 'DIM_RankThemes.RankName|Governor',
+  'DIM_RankThemes.RankName|Fleet Commander', 'DIM_RankThemes.GFRankName|Commander', 'DIM_RankThemes.GFRankName|Count',
+  'DIM_RankThemes.GFRankName|Governor', 'DIM_RankThemes.GFRankName|Fleet Commander', 'DIM_NamingThemeTypes.Description|Moons',
+  'DIM_NamingThemeTypes.Description|Minerals', 'DIM_NamingThemeTypes.Description|Stars') { $skip[$v] = 1 }
+
 [void][Reflection.Assembly]::UnsafeLoadFrom("C:\Games\Aurora\System.Data.SQLite.dll")
 $cn = New-Object System.Data.SQLite.SQLiteConnection("Data Source=$Db;Read Only=True;"); $cn.Open()
 function Q([string]$s) { '"' + $s.Replace('\', '\\').Replace('"', '\"').Replace("`r", '').Replace("`n", '\n') + '"' }
@@ -32,7 +41,7 @@ foreach ($c in $columns) {
   while ($r.Read()) {
     if ($r.IsDBNull(0)) { continue }
     $s = [string]$r[0]
-    if ($s.Trim() -eq '' -or $s -notmatch '[A-Za-z]') { continue }
+    if ($s.Trim() -eq '' -or $s -notmatch '[A-Za-z]' -or $skip.ContainsKey($c + '|' + $s)) { continue }
     $buf.Add(''); $buf.Add('msgctxt ' + (Q $c)); $buf.Add('msgid ' + (Q $s)); $buf.Add('msgstr ""'); $n++
   }
   $r.Close()

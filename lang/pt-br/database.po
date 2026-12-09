@@ -14054,3 +14054,6271 @@ msgstr "Cruzador de guerra"
 msgctxt "FCT_HullDescription.Description"
 msgid "War Cruiser Leader"
 msgstr "Cruzador de guerra líder"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Adept"
+msgstr "Adepto"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiraal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral"
+msgstr "Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral "
+msgstr "Almirante "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral flota"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Admiral of the Fleet"
+msgstr "Almirante da Frota"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Albay"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante general"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Almirante-de-Esquadra"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aluf mishne"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amid"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amiraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Amiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Armata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Divisione"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ammiraglio di Squadra"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Antinavarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Antiploiarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Aqid"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Arbanchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archdemon"
+msgstr "Arquidemônio"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archdevil"
+msgstr "Arquidiabo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archiploiarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Archon"
+msgstr "Arconte"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Axbearer"
+msgstr "Portador do Machado"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Baron"
+msgstr "Barão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Berserkir"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Binbasi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Brave"
+msgstr "Bravo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Brigadier"
+msgstr "Brigadeiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Byddin Gofod Marsial"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cadlywydd Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Caliph"
+msgstr "Califa"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de corvette"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de frégate"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitaine de vaisseau"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Corbeta"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Fragata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitan de Navio"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Corvetta"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Fregata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitano di Vascello"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Corbeta"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Fragata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán de Navío"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitán general"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Corveta"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Fragata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-de-Mar-e-Guerra"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capitão-tenente"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captaen"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain"
+msgstr "Capitão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain "
+msgstr "Capitão "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain (JG)"
+msgstr "Capitão (JG)"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain of the List"
+msgstr "Capitão da Lista"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Captain-General"
+msgstr "Capitão-General"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Capten Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ceannasaí"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ceannasóir"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Centurion"
+msgstr "Centurião"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chancellor"
+msgstr "Chanceler"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cheetah"
+msgstr "Guepardo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chief of Chiefs"
+msgstr "Chefe dos Chefes"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cho'Noth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cho'Rath"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chu-i"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Chu-sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Civil Chief"
+msgstr "Chefe Civil"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Cleric"
+msgstr "Clérigo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Colonel"
+msgstr "Coronel"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Colonel "
+msgstr "Coronel "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commander "
+msgstr "Comandante "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commandeur "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commodore"
+msgstr "Comodoro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Commodore "
+msgstr "Comodoro "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Comodor Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Comodoro de Marina"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contra-Almirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contraalmirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contralmirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contrammiraglio"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Contre-amiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Da Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Da'Jareth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daejang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daeryeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dahar Master"
+msgstr "Mestre Dahar"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daimon"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daimon-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dalin"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dar'Garoth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dar'Sol"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryaban"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryadar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryadar Dovom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Daryasalar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon"
+msgstr "Demônio"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon Lord"
+msgstr "Senhor Demônio"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Demon Prince"
+msgstr "Príncipe Demônio"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Devil"
+msgstr "Diabo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dictator"
+msgstr "Ditador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dirprwy Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Drengr"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Duke"
+msgstr "Duque"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Dwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Earl"
+msgstr "Conde"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Earth Lord"
+msgstr "Senhor da Terra"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental Lord"
+msgstr "Senhor Elemental"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Elemental Overlord"
+msgstr "Soberano Elemental"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Emperor"
+msgstr "Imperador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fariq"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fariq’awal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Field Marshal"
+msgstr "Marechal de Campo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fiend"
+msgstr "Diabrete"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fire Lord"
+msgstr "Senhor do Fogo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "First Fang"
+msgstr "Primeira Presa"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "First Space Lord"
+msgstr "Primeiro Lorde Espacial"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral"
+msgstr "Almirante de Frota"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral of the Green"
+msgstr "Almirante de Frota do Verde"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fleet Admiral of the Red"
+msgstr "Almirante de Frota do Vermelho"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flotilleadmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flottiljamiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Flottillenadmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Force Commander"
+msgstr "Comandante de Força"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Fregattenkapitän"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gangboss"
+msgstr "Chefe de Gangue"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gangleader"
+msgstr "Líder de Gangue"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "General "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gensui-Kaigun-Taishō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Glinn"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Admiral"
+msgstr "Grande Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Ammiraglio"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Master"
+msgstr "Grão-Mestre"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Moff"
+msgstr "Grão-Moff"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Sheikh"
+msgstr "Grande Xeque"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Grand Vizier"
+msgstr "Grão-Vizir"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Axbearer"
+msgstr "Grande Portador do Machado"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Claw"
+msgstr "Grande Garra"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Fang"
+msgstr "Grande Presa"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Hunter"
+msgstr "Grande Caçador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Khan"
+msgstr "Grande Khan"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Great Stalker"
+msgstr "Grande Perseguidor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Greater Swordsman"
+msgstr "Espadachim Maior"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Groupboss"
+msgstr "Chefe de Grupo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Gul"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Guru"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hauptmann-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Admiral"
+msgstr "Alto Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Hunter"
+msgstr "Alto Caçador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Stalker"
+msgstr "Alto Perseguidor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "High Swordsman"
+msgstr "Alto Espadachim"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hueyteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hueytlatoani"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Hunter"
+msgstr "Caçador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Huscarl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Imperator"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ja'Gul"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jaghunchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jaguar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jarl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jed"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jeddak"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jomsviking"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jungjang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Jungnyeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junior Captain"
+msgstr "Capitão Júnior"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junior Kadar"
+msgstr "Kadar Júnior"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Junjang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kadar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun Chujo"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun Taisho"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Chōsa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Chūsa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Daisa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaigun-Shōshō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan pervogo ranga"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan tret'yego ranga"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitan vtorogo ranga"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitein ter Zee "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitein-luitenant ter Zee "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kapitän zur See"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaptajnlojnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kaptein"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kar'Veth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Khan"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight"
+msgstr "Cavaleiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Captain"
+msgstr "Cavaleiro-Capitão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Commander"
+msgstr "Cavaleiro-Comandante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight Grand Commander"
+msgstr "Cavaleiro Grão-Comandante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-General"
+msgstr "Cavaleiro-General"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Lieutenant"
+msgstr "Cavaleiro-Tenente"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Marshal"
+msgstr "Cavaleiro-Marechal"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Knight-Sergeant"
+msgstr "Cavaleiro-Sargento"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kolonel Laut"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Komentaja"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Komentajakapteen"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandant-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandeur"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommandorkaptajn"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommendör"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommendörkapten"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kommodori"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Konteradmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Konteramiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontr-admiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontra-amiraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Kontreadmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Koramiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Korvettenkapitän"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Madya"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Muda"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Laksamana Pertama"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lay Magician"
+msgstr "Mago Leigo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lay Priest"
+msgstr "Sacerdote Leigo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leas-Aimiréal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Least Claw"
+msgstr "Garra Mínima"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Least Fang"
+msgstr "Presa Mínima"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leftenant Colonel"
+msgstr "Tenente-Coronel"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leftenant General"
+msgstr "Tenente-General"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Legate"
+msgstr "Legado"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Legatus"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leifteanant-Cheannasaí"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leopard"
+msgstr "Leopardo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Letek-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Letnan Kolonel Laut"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leutnant-Colonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Leutnant-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant"
+msgstr "Tenente"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant Colonel"
+msgstr "Tenente-Coronel"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant Commander"
+msgstr "Capitão-Tenente"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lieutenant General"
+msgstr "Tenente-General"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Line Captain"
+msgstr "Capitão de Linha"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lion"
+msgstr "Leão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lippueamiraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Liwa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord"
+msgstr "Lorde"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord Admiral"
+msgstr "Lorde Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord Militant Commander"
+msgstr "Lorde Comandante Militante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Lord-Captain"
+msgstr "Lorde-Capitão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Luitenant-Admiraal "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Luitenant-Kommandeur"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Magician"
+msgstr "Mago"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Major General"
+msgstr "Major-General"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Marshal"
+msgstr "Marechal"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Master"
+msgstr "Mestre"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mayor Laut"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Medicine Man"
+msgstr "Curandeiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mekboy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mercenary"
+msgstr "Mercenário"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Merkismaor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Minghunchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Minister"
+msgstr "Ministro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Moff"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mufti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Muqaddam"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Mushir"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Dovvom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Sevom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nakhoda Yekom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Navarch"
+msgstr "Navarca"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Navarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Nob"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "OddBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Odwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ometeccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Oracle"
+msgstr "Oráculo"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Oramiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Orlok"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Orlovskaptajn"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Outlaw"
+msgstr "Fora da Lei"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Overseer"
+msgstr "Supervisor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Padwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Panther"
+msgstr "Pantera"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Pen Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Pirate"
+msgstr "Pirata"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ploiarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Plotarchis"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Praefectus"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Praetor"
+msgstr "Pretor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "President"
+msgstr "Presidente"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Priest"
+msgstr "Sacerdote"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Prime Minister"
+msgstr "Primeiro-Ministro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Prince"
+msgstr "Príncipe"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Raidboss"
+msgstr "Chefe de Incursão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Raidleader"
+msgstr "Líder de Incursão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rav aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rav seren"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ra’id"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral"
+msgstr "Contra-Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (JG)"
+msgstr "Contra-Almirante (JG)"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (Lower Half)"
+msgstr "Contra-Almirante (Metade Inferior)"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral (Upper Half)"
+msgstr "Contra-Almirante (Metade Superior)"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral of the Green"
+msgstr "Contra-Almirante do Verde"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear Admiral of the Red"
+msgstr "Contra-Almirante do Vermelho"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear-Admiral"
+msgstr "Contra-Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rear-Admiral "
+msgstr "Contra-Almirante "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Rig"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Samurai"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Schout bij Nacht "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seachaimiréal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sectorboss"
+msgstr "Chefe de Setor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seeker"
+msgstr "Buscador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Senior Captain"
+msgstr "Capitão Sênior"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Seren"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sergeant "
+msgstr "Sargento "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sgan aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shaman"
+msgstr "Xamã"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shang Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shang Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shao Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Shao Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sheikh"
+msgstr "Xeque"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sho-Sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sho-sho"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Skout-Admiraal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Skout-Admiraal (JR)"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sky Marshal"
+msgstr "Marechal Celeste"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Small Claw"
+msgstr "Garra Pequena"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Small Fang"
+msgstr "Presa Pequena"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sojang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Soldier"
+msgstr "Soldado"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Son of the Khan"
+msgstr "Filho do Khan"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sorcerer"
+msgstr "Feiticeiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Soryeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Squire"
+msgstr "Escudeiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Stalker"
+msgstr "Perseguidor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "StormBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Admiral"
+msgstr "Subalmirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Commander"
+msgstr "Subcomandante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sub-Taar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Subcommander"
+msgstr "Subcomandante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Sultan"
+msgstr "Sultão"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swami"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman"
+msgstr "Espadachim"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Many Stars"
+msgstr "Espadachim de Muitas Estrelas"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Many Worlds"
+msgstr "Espadachim de Muitos Mundos"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Stars"
+msgstr "Espadachim das Estrelas"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Swordsman of Worlds"
+msgstr "Espadachim dos Mundos"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Taar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Taar-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-i"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tai-sho"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tat aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teacher"
+msgstr "Professor"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tecotequiua"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tenente di Vascello"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Teniente de Navio"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tiger"
+msgstr "Tigre"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tlacteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tlamacatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tonteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Toteoteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Trailer"
+msgstr "Rastreador"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tribal Leader"
+msgstr "Líder Tribal"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Trierarch"
+msgstr "Trierarca"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tugamiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tumenchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Tümamiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Ulfhendar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vara-amiraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral"
+msgstr "Vice-Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral of the Green"
+msgstr "Vice-Almirante do Verde"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Admiral of the Red"
+msgstr "Vice-Almirante do Vermelho"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice Chancellor"
+msgstr "Vice-Chanceler"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice President"
+msgstr "Vice-Presidente"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiraal "
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiral"
+msgstr "Vice-Almirante"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Admiral "
+msgstr "Vice-Almirante "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Almirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-Amiral d'escadre"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vice-amiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Viceadmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vicealmirante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Viceamiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vise-Admiraal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vitse-admiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vizeadmiral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Vizier"
+msgstr "Vizir"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "War Chief"
+msgstr "Chefe de Guerra"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "WarBoss"
+msgstr "Chefe Guerreiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warboss"
+msgstr "Chefe Guerreiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warleader"
+msgstr "Líder Guerreiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warlord"
+msgstr "Senhor da Guerra"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warrior"
+msgstr "Guerreiro"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Warrior "
+msgstr "Guerreiro "
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Water Lord"
+msgstr "Senhor da Água"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "WildBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Wildcat"
+msgstr "Gato-Selvagem"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Wind Lord"
+msgstr "Senhor do Vento"
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Yarbay"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Yponavarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zhong Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zhong Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Zok-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.RankName"
+msgid "Örlogskapten"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Adept"
+msgstr "Adepto"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Admiral"
+msgstr "Almirante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Albay"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aluf mishne"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Amid"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Antistratigos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Antisyntagmatarchis"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Aqid"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Arbanchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archdemon"
+msgstr "Arquidemônio"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archdevil"
+msgstr "Arquidiabo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Archon"
+msgstr "Arconte"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Axbearer"
+msgstr "Portador do Machado"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Baron"
+msgstr "Barão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Berserkir"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Binbasi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brave"
+msgstr "Bravo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigade-generaal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadegeneraal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadegeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadgeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadier"
+msgstr "Brigadeiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadier General"
+msgstr "General de Brigada"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Brigadir Jenderal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Briogáidire-Ghinearál"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Byddin Gofod Marsial"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cadlywydd Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Caliph"
+msgstr "Califa"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capitán General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capitão"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain"
+msgstr "Capitão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain "
+msgstr "Capitão "
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Captain-General"
+msgstr "Capitão-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Capten Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ceannfort"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Centurion"
+msgstr "Centurião"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cheetah"
+msgstr "Guepardo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chief of Chiefs"
+msgstr "Chefe dos Chefes"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cho'Noth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cho'Rath"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chu-i"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Chu-sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Civil Chief"
+msgstr "Chefe Civil"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Cleric"
+msgstr "Clérigo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coirnéal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonel"
+msgstr "Coronel"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonel "
+msgstr "Coronel "
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Colonnello"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Comandante"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Commandant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Commodore"
+msgstr "Comodoro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Comodor Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel Mayor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Coronel Mayor\t"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Da Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Da'Jareth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daejang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daeryeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dahar Master"
+msgstr "Mestre Dahar"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daimon"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daimon-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dalin"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dar'Garoth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dar'Sol"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryaban"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryadar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryadar Dovom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Daryasalar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon"
+msgstr "Demônio"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon Lord"
+msgstr "Senhor Demônio"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Demon Prince"
+msgstr "Príncipe Demônio"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Devil"
+msgstr "Diabo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dirprwy Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Djenderal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Drengr"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Duke"
+msgstr "Duque"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Dwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Earl"
+msgstr "Conde"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Earth Lord"
+msgstr "Senhor da Terra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental Lord"
+msgstr "Senhor Elemental"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Elemental Overlord"
+msgstr "Soberano Elemental"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Emperor"
+msgstr "Imperador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Eversti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Everstiluutnantti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fariq"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fariq’awal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Field Marshal"
+msgstr "Marechal de Campo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fiend"
+msgstr "Diabrete"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fire Lord"
+msgstr "Senhor do Fogo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "First Fang"
+msgstr "Primeira Presa"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Fleet Admiral"
+msgstr "Almirante de Frota"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Force Commander"
+msgstr "Comandante de Força"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gangboss"
+msgstr "Chefe de Gangue"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gangleader"
+msgstr "Líder de Gangue"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal-Majoor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generaal-majoor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General "
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General Brigadier"
+msgstr "General-Brigadeiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de Brigada"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de División"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General de Ejército"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General of the Army"
+msgstr "General de Exército"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General of the Lancers"
+msgstr "General dos Lanceiros"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Brigada"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Divisão"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "General-de-Exército"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Brigata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Corpo d'Armata"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generale di Divisione"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalleutnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generallöjtnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalløjtnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generalmajor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál ármii"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-leytenánt"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-mayór"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Generál-polkóvnik"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gensui-Rikugun-Taishō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Glinn"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Admiral"
+msgstr "Grande Almirante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand General"
+msgstr "Grande General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Master"
+msgstr "Grão-Mestre"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Moff"
+msgstr "Grão-Moff"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Sheikh"
+msgstr "Grão-Xeque"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Grand Vizier"
+msgstr "Grão-Vizir"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Axbearer"
+msgstr "Grande Portador do Machado"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Claw"
+msgstr "Grande Garra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Fang"
+msgstr "Grande Presa"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Hunter"
+msgstr "Grande Caçador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Khan"
+msgstr "Grande Khan"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Great Stalker"
+msgstr "Grande Espreitador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Greater Swordsman"
+msgstr "Espadachim Maior"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Groupboss"
+msgstr "Chefe de Grupo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Gul"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Guru"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général d'armée"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de brigade"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de corps d´armée"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Général de division"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hauptmann-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Colonel"
+msgstr "Alto Coronel"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High General"
+msgstr "Alto General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Hunter"
+msgstr "Alto Caçador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Stalker"
+msgstr "Alto Espreitador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "High Swordsman"
+msgstr "Alto Espadachim"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hueyteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hueytlatoani"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Hunter"
+msgstr "Caçador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Huscarl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ja'Gul"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jaghunchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jaguar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jarl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jed"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jeddak"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jomsviking"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jungjang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Jungnyeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junior Captain"
+msgstr "Capitão Júnior"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junior Kadar"
+msgstr "Kadar Júnior"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Junjang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kadar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kar'Veth"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraaliluutnantti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kenraalimajuri"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Khan"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight"
+msgstr "Cavaleiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Captain"
+msgstr "Cavaleiro-Capitão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Commander"
+msgstr "Cavaleiro-Comandante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight Grand Commander"
+msgstr "Cavaleiro Grão-Comandante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-General"
+msgstr "Cavaleiro-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Lieutenant"
+msgstr "Cavaleiro-Tenente"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Marshal"
+msgstr "Cavaleiro-Marechal"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Knight-Sergeant"
+msgstr "Cavaleiro-Sargento"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kolonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Kommandant-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Korgeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lay Magician"
+msgstr "Mago Leigo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lay Priest"
+msgstr "Sacerdote Leigo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Least Claw"
+msgstr "Garra Mínima"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Least Fang"
+msgstr "Presa Mínima"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leftenant Colonel"
+msgstr "Tenente-Coronel"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leftenant General"
+msgstr "Tenente-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legate"
+msgstr "Legado"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legatus Augusti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Legatus Legionis"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leifteanant-Choirnéal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leifteanant-Ghinearál"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leopard"
+msgstr "Leopardo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letek-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letnan Jenderal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Letnan Kolonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leutnant-Colonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Leutnant-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant"
+msgstr "Tenente"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant Colonel"
+msgstr "Tenente-Coronel"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant General"
+msgstr "Tenente-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant-General"
+msgstr "Tenente-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lieutenant-colonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lion"
+msgstr "Leão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Liwa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord"
+msgstr "Lorde"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord Commander"
+msgstr "Lorde-Comandante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord Commander Militant"
+msgstr "Lorde-Comandante Militante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord General"
+msgstr "Lorde-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Lord General Militant"
+msgstr "Lorde-General Militante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-Generaal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-generaal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Luitenant-kolonel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Maggiore"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Magician"
+msgstr "Mago"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Majoor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major "
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major General"
+msgstr "Major-General"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Major-General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Majuri"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Maor-Ghinearál"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marechal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marshal"
+msgstr "Marechal"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marshal of the Corps"
+msgstr "Marechal do Corpo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Master"
+msgstr "Mestre"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayor Jenderal"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mayór"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Medicine Man"
+msgstr "Curandeiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mekboy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mercenary"
+msgstr "Mercenário"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Merkismaor"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Minghunchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Moff"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mufti"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Muqaddam"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Mushir"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Dovvom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Sevom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nakhoda Yekom"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Nob"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberst"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberstleutnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oberstløjtnant"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "OddBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Odwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ometeccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Oracle"
+msgstr "Oráculo"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Orgeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Orlok"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Outlaw"
+msgstr "Fora da Lei"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Overseer"
+msgstr "Supervisor"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Padwar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Panther"
+msgstr "Pantera"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Pen Marsial Gofod"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Pirate"
+msgstr "Pirata"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Podpolkóvnik"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Polkóvnik"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Praefectus Castrorum"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Praetor"
+msgstr "Pretor"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Priest"
+msgstr "Sacerdote"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Prikaatikenraali"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Primo Capitano"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Primus"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Prince"
+msgstr "Príncipe"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Raidboss"
+msgstr "Chefe de Incursão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Raidleader"
+msgstr "Líder de Incursão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rav seren"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rav-aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ra’id"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rig"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Chūjō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Chūsa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Shōsa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Shōshō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Taisa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Rikugun-Taishō"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Samurai"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sectorboss"
+msgstr "Chefe de Setor"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Seeker"
+msgstr "Buscador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Senior Captain"
+msgstr "Capitão Sênior"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Seren"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sergeant "
+msgstr "Sargento "
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sgan aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shaman"
+msgstr "Xamã"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shang Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shang Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shao Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Shao Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sheikh"
+msgstr "Xeque"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sho-Sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sho-sho"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sky Marshal"
+msgstr "Marechal Celeste"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Small Claw"
+msgstr "Garra Pequena"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Small Fang"
+msgstr "Presa Pequena"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sojang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Soldier"
+msgstr "Soldado"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Son of the Khan"
+msgstr "Filho do Khan"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sorcerer"
+msgstr "Feiticeiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Soryeong"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Squire"
+msgstr "Escudeiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Stalker"
+msgstr "Espreitador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "StormBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Stratigos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Admiral"
+msgstr "Subalmirante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Commander"
+msgstr "Subcomandante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sub-Taar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Subcommander"
+msgstr "Subcomandante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Sultan"
+msgstr "Sultão"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Surface Marshal"
+msgstr "Marechal de Superfície"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swami"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman"
+msgstr "Espadachim"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Many Stars"
+msgstr "Espadachim de Muitas Estrelas"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Many Worlds"
+msgstr "Espadachim de Muitos Mundos"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Stars"
+msgstr "Espadachim das Estrelas"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Swordsman of Worlds"
+msgstr "Espadachim dos Mundos"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Syntagmatarchis"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taar-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tagmatarchis"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-i"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-sa"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tai-sho"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tat aluf"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Taxiarchos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teacher"
+msgstr "Professor"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tecotequiua"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tenente Colonnello"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tenente-coronel\t"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente Coronel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente Coronel\t"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente General"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Teniente coronel"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tiger"
+msgstr "Tigre"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tlacteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tlamacatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tonteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Toteoteccatl"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Trailer"
+msgstr "Rastreador"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribal Leader"
+msgstr "Líder Tribal"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribuni Angusticlavii"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tribunus Laticlavius"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tumenchi"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tuğgeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Tümgeneral"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ulfhendar"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Vice Admiral"
+msgstr "Vice-Almirante"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Vizier"
+msgstr "Vizir"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "War Chief"
+msgstr "Chefe de Guerra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "WarBoss"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warboss"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warleader"
+msgstr "Líder de Guerra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warlord"
+msgstr "Senhor da Guerra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warmaster"
+msgstr "Mestre da Guerra"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warrior"
+msgstr "Guerreiro"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Warrior "
+msgstr "Guerreiro "
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Water Lord"
+msgstr "Senhor da Água"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "WildBoy"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Wildcat"
+msgstr "Gato-Selvagem"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Wind Lord"
+msgstr "Senhor do Vento"
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Yarbay"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Ypostratigos"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zhong Jiang"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zhong Xiao"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Zok-Ress"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Överste"
+msgstr ""
+
+msgctxt "DIM_RankThemes.GFRankName"
+msgid "Överstelöjtnant"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "ASEAN"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "African Union"
+msgstr "União Africana"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ancient Egypt"
+msgstr "Egito Antigo"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ancient Greece"
+msgstr "Grécia Antiga"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Andorian"
+msgstr "Andoriano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Andromeda"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Animal"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Arabic"
+msgstr "Árabe"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Argentina"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Australia"
+msgstr "Austrália"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Aztec"
+msgstr "Asteca"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Bajoran"
+msgstr "Bajoriano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Barsoom"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Boer"
+msgstr "Bôer"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Canada"
+msgstr "Canadá"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Cardassian"
+msgstr "Cardassiano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "China"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Clans of Shakar"
+msgstr "Clãs de Shakar"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Danmark"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Demonic Realm"
+msgstr "Reino Demoníaco"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Deutschland"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Deverry"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Egyptian"
+msgstr "Egípcio"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Elemental"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Fantasy"
+msgstr "Fantasia"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ferengi"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "France"
+msgstr "França"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Galactic Empire"
+msgstr "Império Galáctico"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Gorn"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Hippy"
+msgstr "Hippie"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Davion"
+msgstr "Casa Davion"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Kurita"
+msgstr "Casa Kurita"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Liao"
+msgstr "Casa Liao"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Marik"
+msgstr "Casa Marik"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "House Steiner"
+msgstr "Casa Steiner"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "India"
+msgstr "Índia"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Indonesia"
+msgstr "Indonésia"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Iran"
+msgstr "Irã"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Ireland (Gaelic)"
+msgstr "Irlanda (gaélico)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Israel"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Italia"
+msgstr "Itália"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Khanate of Orion"
+msgstr "Canato de Órion"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Klingon"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Knights Templar"
+msgstr "Cavaleiros Templários"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Magician (R. Feist)"
+msgstr "Mago (R. Feist)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Manticore (RMN)"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Mexico"
+msgstr "México"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Mongol"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Narn"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Nations of Earth"
+msgstr "Nações da Terra"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Native American"
+msgstr "Nativos americanos"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Netherlands"
+msgstr "Países Baixos"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Nihon (Japan)"
+msgstr "Nihon (Japão)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Norse"
+msgstr "Nórdico"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Odd"
+msgstr "Estranho"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Orc"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rebel Alliance"
+msgstr "Aliança Rebelde"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rigelian (Historical)"
+msgstr "Rigeliano (histórico)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Rigellian (Steve)"
+msgstr "Rigelliano (Steve)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Roman"
+msgstr "Romano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Romulan"
+msgstr "Romulano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Russia"
+msgstr "Rússia"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Shotgun"
+msgstr "Escopeta"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South Africa"
+msgstr "África do Sul"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South America"
+msgstr "América do Sul"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "South Korea"
+msgstr "Coreia do Sul"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Spanish"
+msgstr "Espanhol"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Suomi (Finland)"
+msgstr "Suomi (Finlândia)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Sverige (Sweden)"
+msgstr "Sverige (Suécia)"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Terran Federation"
+msgstr "Federação Terrana"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Tolkien"
+msgstr ""
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Turkey"
+msgstr "Turquia"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "United Kingdom"
+msgstr "Reino Unido"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "United States"
+msgstr "Estados Unidos"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Vulcan"
+msgstr "Vulcano"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Warhammer 40K Empire"
+msgstr "Império de Warhammer 40K"
+
+msgctxt "DIM_RankThemeTypes.ThemeName"
+msgid "Welsh"
+msgstr "Galês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Abbai"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Afrikaans"
+msgstr "Africâner"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Albanian"
+msgstr "Albanês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Alien Race #1"
+msgstr "Raça alienígena #1"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Alien Race #2"
+msgstr "Raça alienígena #2"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ancient Egyptian"
+msgstr "Egípcio antigo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Andorian"
+msgstr "Andoriano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Arabic"
+msgstr "Árabe"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Armenian"
+msgstr "Armênio"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Arthurian"
+msgstr "Arturiano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Aurora Forum Members"
+msgstr "Membros do fórum Aurora"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Aztec"
+msgstr "Asteca"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bajoran"
+msgstr "Bajoriano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Battlestar Greek"
+msgstr "Battlestar - Grego"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Belgian"
+msgstr "Belga"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bengali"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Bosnian"
+msgstr "Bósnio"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Brakiri"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Burmese"
+msgstr "Birmanês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Cardassian"
+msgstr "Cardassiano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Centauri"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Chinese"
+msgstr "Chinês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Congolese"
+msgstr "Congolês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Danish"
+msgstr "Dinamarquês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Dilgar"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Drakh"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Dutch"
+msgstr "Holandês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "English"
+msgstr "Inglês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Estonian"
+msgstr "Estoniano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ethiopian"
+msgstr "Etíope"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ferengi - New"
+msgstr "Ferengi - Novo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Ferengi - Old"
+msgstr "Ferengi - Antigo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Filipino"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Finnish"
+msgstr "Finlandês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "French"
+msgstr "Francês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Gaim"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "German"
+msgstr "Alemão"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Gorn"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Greek - Ancient"
+msgstr "Grego - Antigo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Greek - Modern"
+msgstr "Grego - Moderno"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Hobbit"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Hungarian"
+msgstr "Húngaro"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Indian"
+msgstr "Indiano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Indonesian"
+msgstr "Indonésio"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Italian"
+msgstr "Italiano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Japanese"
+msgstr "Japonês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Jewish"
+msgstr "Judaico"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Kenyan"
+msgstr "Queniano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Klingon"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Korean"
+msgstr "Coreano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Markab"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Medieval English Names"
+msgstr "Nomes ingleses medievais"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Medieval France"
+msgstr "França medieval"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Minbari"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Mongolian"
+msgstr "Mongol"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Narn"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Nausicaan"
+msgstr "Nausicaano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Norse"
+msgstr "Nórdico"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Persian/Iranian"
+msgstr "Persa/Iraniano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Polish - New"
+msgstr "Polonês - Novo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Polish - Old"
+msgstr "Polonês - Antigo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Portuguese"
+msgstr "Português"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Roman"
+msgstr "Romano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Romanian"
+msgstr "Romeno"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Russian - New"
+msgstr "Russo - Novo"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Shadows"
+msgstr "Sombras"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Spanish"
+msgstr "Espanhol"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Swedish"
+msgstr "Sueco"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Tellarite"
+msgstr "Tellarita"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Thai"
+msgstr "Tailandês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Turkish"
+msgstr "Turco"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "United States"
+msgstr "Estados Unidos"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vorlon"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Vulcan"
+msgstr "Vulcano"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Warhammer 40k"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Welsh"
+msgstr "Galês"
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Zhodani"
+msgstr ""
+
+msgctxt "DIM_CommanderNameTheme.Description"
+msgid "Zulu"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "19th Century Italian Warships"
+msgstr "Navios de guerra italianos do século XIX"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Abbai Ships"
+msgstr "Naves abbai"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives"
+msgstr "Adjetivos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives and Animals"
+msgstr "Adjetivos e animais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adjectives and Concepts"
+msgstr "Adjetivos e conceitos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Adverbs"
+msgstr "Advérbios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "African Cities"
+msgstr "Cidades africanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aggressive Names"
+msgstr "Nomes agressivos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aircraft Nicknames"
+msgstr "Apelidos de aeronaves"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alabama"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alaska"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alberta"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Alliance - Union Merchanters & Transports"
+msgstr "Aliança - Mercadores e transportes da União"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ancient Cities"
+msgstr "Cidades antigas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Angels and Demons"
+msgstr "Anjos e demônios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Animals"
+msgstr "Animais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Antarctic Volcanoes"
+msgstr "Vulcões antárticos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Argentina"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Arleigh Burke Class"
+msgstr "Classe Arleigh Burke"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Asia"
+msgstr "Ásia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Astronomers"
+msgstr "Astrônomos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aurora Forum Members"
+msgstr "Membros do fórum Aurora"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Australian Aboriginal Place Name"
+msgstr "Topônimos aborígenes australianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Aztec Gods"
+msgstr "Deuses astecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battles"
+msgstr "Batalhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Civilian Ships"
+msgstr "Battlestar - Naves civis"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Episode Names"
+msgstr "Battlestar - Nomes de episódios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Battlestar Names"
+msgstr "Nomes de Battlestars"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Biblical Idioms"
+msgstr "Expressões bíblicas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Big Cats"
+msgstr "Grandes felinos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Big Cities"
+msgstr "Grandes cidades"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Birds"
+msgstr "Aves"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Birds of Prey (exc Eagles)"
+msgstr "Aves de rapina (exceto águias)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Books of the Bible"
+msgstr "Livros da Bíblia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Brazilian States"
+msgstr "Estados brasileiros"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Breeds of Dog"
+msgstr "Raças de cães"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Bright Stars"
+msgstr "Estrelas brilhantes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Columbia Volcanoes"
+msgstr "Vulcões da Colúmbia Britânica"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Counties"
+msgstr "Condados britânicos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British East India Company Ships"
+msgstr "Navios da Companhia Britânica das Índias Orientais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "British Rivers"
+msgstr "Rios britânicos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Cats"
+msgstr "Gatos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Centauri Ships"
+msgstr "Naves centauri"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Chinese Cities"
+msgstr "Cidades chinesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Chinese Provinces"
+msgstr "Províncias chinesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Cities"
+msgstr "Cidades"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Name Only"
+msgstr "Apenas nome da classe"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - ASEAN"
+msgstr "Tema de classe - ASEAN"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - African Union"
+msgstr "Tema de classe - União Africana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Ancient Egypt"
+msgstr "Tema de classe - Egito Antigo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Ancient Greece"
+msgstr "Tema de classe - Grécia Antiga"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Andromeda"
+msgstr "Tema de classe - Andromeda"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Animal"
+msgstr "Tema de classe - Animal"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Arabic"
+msgstr "Tema de classe - Árabe"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Argentina"
+msgstr "Tema de classe - Argentina"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Australia"
+msgstr "Tema de classe - Austrália"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Aztec"
+msgstr "Tema de classe - Asteca"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Barsoom"
+msgstr "Tema de classe - Barsoom"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Boer"
+msgstr "Tema de classe - Bôer"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Brazil"
+msgstr "Tema de classe - Brasil"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Canada"
+msgstr "Tema de classe - Canadá"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Celtic"
+msgstr "Tema de classe - Celta"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - China"
+msgstr "Tema de classe - China"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Clans of Shakar"
+msgstr "Tema de classe - Clãs de Shakar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Demonic Realm"
+msgstr "Tema de classe - Reino Demoníaco"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Denmark"
+msgstr "Tema de classe - Dinamarca"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Deverry"
+msgstr "Tema de classe - Deverry"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Elemental"
+msgstr "Tema de classe - Elemental"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Fallen London"
+msgstr "Tema de classe - Fallen London"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Fantasy"
+msgstr "Tema de classe - Fantasia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Finland"
+msgstr "Tema de classe - Finlândia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - France"
+msgstr "Tema de classe - França"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Gaelic"
+msgstr "Tema de classe - Gaélico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Galactic Empire"
+msgstr "Tema de classe - Império Galáctico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Germany"
+msgstr "Tema de classe - Alemanha"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Hippy"
+msgstr "Tema de classe - Hippie"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Davion"
+msgstr "Tema de classe - Casa Davion"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Kurita"
+msgstr "Tema de classe - Casa Kurita"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Liao"
+msgstr "Tema de classe - Casa Liao"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Marik"
+msgstr "Tema de classe - Casa Marik"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - House Steiner"
+msgstr "Tema de classe - Casa Steiner"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - India"
+msgstr "Tema de classe - Índia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Indonesia"
+msgstr "Tema de classe - Indonésia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Iran"
+msgstr "Tema de classe - Irã"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Israel"
+msgstr "Tema de classe - Israel"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Italia"
+msgstr "Tema de classe - Itália"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Japan"
+msgstr "Tema de classe - Japão"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Khanate of Orion"
+msgstr "Tema de classe - Canato de Órion"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Knights Templar"
+msgstr "Tema de classe - Cavaleiros Templários"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Magician"
+msgstr "Tema de classe - Mago"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Manticore (RMN)"
+msgstr "Tema de classe - Manticore (RMN)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Mexico"
+msgstr "Tema de classe - México"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Mongol"
+msgstr "Tema de classe - Mongol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Nations of Earth"
+msgstr "Tema de classe - Nações da Terra"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Native American"
+msgstr "Tema de classe - Nativos americanos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Netherlands"
+msgstr "Tema de classe - Países Baixos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Norse"
+msgstr "Tema de classe - Nórdico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Odd"
+msgstr "Tema de classe - Estranho"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Orc"
+msgstr "Tema de classe - Orc"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rebel Alliance"
+msgstr "Tema de classe - Aliança Rebelde"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rigelian (Historical)"
+msgstr "Tema de classe - Rigeliano (histórico)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Rigellian (Steve)"
+msgstr "Tema de classe - Rigelliano (Steve)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Roman"
+msgstr "Tema de classe - Romano"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Russia"
+msgstr "Tema de classe - Rússia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Shotgun"
+msgstr "Tema de classe - Escopeta"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South Africa"
+msgstr "Tema de classe - África do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South America"
+msgstr "Tema de classe - América do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - South Korea"
+msgstr "Tema de classe - Coreia do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Spanish"
+msgstr "Tema de classe - Espanhol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Sweden"
+msgstr "Tema de classe - Suécia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Terran Federation"
+msgstr "Tema de classe - Federação Terrana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Tolkien"
+msgstr "Tema de classe - Tolkien"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Traveller"
+msgstr "Tema de classe - Traveller"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Turkey"
+msgstr "Tema de classe - Turquia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - United Kingdom"
+msgstr "Tema de classe - Reino Unido"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - United States"
+msgstr "Tema de classe - Estados Unidos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Warhammer 40K Empire"
+msgstr "Tema de classe - Império de Warhammer 40K"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Class Theme - Welsh"
+msgstr "Tema de classe - Galês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Classical Astronomers"
+msgstr "Astrônomos clássicos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Clipper Ships"
+msgstr "Navios clíper"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Coast Salish Place Names and Words"
+msgstr "Topônimos e palavras dos Salish costeiros"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Colorado Towns"
+msgstr "Cidades do Colorado"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Constellations"
+msgstr "Constelações"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Countries"
+msgstr "Países"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Covenant Ship Names"
+msgstr "Nomes de naves do Covenant"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Culture"
+msgstr "Cultura"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Daemons"
+msgstr "Demônios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Defensive Works"
+msgstr "Fortificações"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Demon Lords"
+msgstr "Lordes demoníacos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Demons and Devils"
+msgstr "Demônios e diabos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dido Class"
+msgstr "Classe Dido"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dinosaurs"
+msgstr "Dinossauros"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dinosaurs - Extensive"
+msgstr "Dinossauros - Extenso"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dragons"
+msgstr "Dragões"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Drazi Birds of Prey"
+msgstr "Aves de rapina drazi"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dune"
+msgstr "Duna"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Dutch Towns and Cities"
+msgstr "Cidades holandesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Eastern Orthodox Archangels"
+msgstr "Arcanjos ortodoxos orientais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Empire Ships"
+msgstr "Naves do Império"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Europe"
+msgstr "Europa"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "European Rivers"
+msgstr "Rios europeus"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "European Volcanoes"
+msgstr "Vulcões europeus"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Evocative Adjectives"
+msgstr "Adjetivos evocativos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Exoplanet Names"
+msgstr "Nomes de exoplanetas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Exotic Colours"
+msgstr "Cores exóticas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Explorers"
+msgstr "Exploradores"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous Geologists"
+msgstr "Geólogos famosos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous Horses of US Civil War"
+msgstr "Cavalos famosos da Guerra Civil Americana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Famous People"
+msgstr "Pessoas famosas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Fantasy Creatures"
+msgstr "Criaturas fantásticas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Fast Animals"
+msgstr "Animais velozes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Aggressive"
+msgstr "Finlandeses agressivos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Coastal Cities"
+msgstr "Cidades costeiras finlandesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Fish"
+msgstr "Peixes finlandeses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Historical"
+msgstr "Finlandeses históricos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Mythology"
+msgstr "Mitologia finlandesa"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Presidents"
+msgstr "Presidentes finlandeses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Regions"
+msgstr "Regiões finlandesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Ships"
+msgstr "Naves finlandesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Warships - Current"
+msgstr "Naves de guerra finlandesas - Atuais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Finnish Warships - Old"
+msgstr "Naves de guerra finlandesas - Antigas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Flowers"
+msgstr "Flores"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Football Referees"
+msgstr "Árbitros de futebol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Forts"
+msgstr "Fortes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Foundation Characters"
+msgstr "Personagens de Fundação"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Four-Digit Numbers"
+msgstr "Números de quatro dígitos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Battleships"
+msgstr "Encouraçados franceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Cruisers"
+msgstr "Cruzadores franceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Destroyers"
+msgstr "Contratorpedeiros franceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French First Empire Departements"
+msgstr "Departamentos do Primeiro Império Francês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Fleet 1790 - 1805"
+msgstr "Frota francesa 1790 - 1805"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Military Personalities"
+msgstr "Personalidades militares francesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Provinces"
+msgstr "Províncias francesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names"
+msgstr "Nomes de naves franceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names - General #1"
+msgstr "Nomes de naves franceses - Geral #1"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Ship Names - General #2"
+msgstr "Nomes de naves franceses - Geral #2"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "French Victories"
+msgstr "Vitórias francesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT - Armoued Vehicles"
+msgstr "GPT - Veículos blindados"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Missiles"
+msgstr "GPT Mísseis"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Abbai"
+msgstr "GPT Naves - Abbai"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Andorian"
+msgstr "GPT Naves - Andorianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Bajorian"
+msgstr "GPT Naves - Bajoranas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Brakiri"
+msgstr "GPT Naves - Brakiri"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Breen"
+msgstr "GPT Naves - Breen"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Cardassian"
+msgstr "GPT Naves - Cardassianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Centauri"
+msgstr "GPT Naves - Centauri"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Dilgar"
+msgstr "GPT Naves - Dilgar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Dominion"
+msgstr "GPT Naves - Domínio"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Drakh"
+msgstr "GPT Naves - Drakh"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Drazi"
+msgstr "GPT Naves - Drazi"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Ferengi"
+msgstr "GPT Naves - Ferengi"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Gaim"
+msgstr "GPT Naves - Gaim"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Gorn"
+msgstr "GPT Naves - Gorn"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Grome"
+msgstr "GPT Naves - Grome"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Hyach"
+msgstr "GPT Naves - Hyach"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Klingon"
+msgstr "GPT Naves - Klingons"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Markab"
+msgstr "GPT Naves - Markab"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Minbari"
+msgstr "GPT Naves - Minbari"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Narn"
+msgstr "GPT Naves - Narn"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Pakmara"
+msgstr "GPT Naves - Pakmara"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Romulan"
+msgstr "GPT Naves - Romulanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Shadows"
+msgstr "GPT Naves - Sombras"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Ships - Vorlon"
+msgstr "GPT Naves - Vorlon"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Abbai"
+msgstr "Sistemas GPT - Abbai"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Brakiri"
+msgstr "Sistemas GPT - Brakiri"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Centauri"
+msgstr "Sistemas GPT - Centauri"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Dilgar"
+msgstr "Sistemas GPT - Dilgar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Drakh"
+msgstr "Sistemas GPT - Drakh"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Drazi"
+msgstr "Sistemas GPT - Drazi"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Gaim"
+msgstr "Sistemas GPT - Gaim"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Grome"
+msgstr "Sistemas GPT - Grome"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Markab"
+msgstr "Sistemas GPT - Markab"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Minbari"
+msgstr "Sistemas GPT - Minbari"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Narn"
+msgstr "Sistemas GPT - Narn"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Shadows"
+msgstr "Sistemas GPT - Sombras"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "GPT Systems - Vorlons"
+msgstr "Sistemas GPT - Vorlons"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gaulish Tribes"
+msgstr "Tribos gaulesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gemstones"
+msgstr "Pedras preciosas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Battleships"
+msgstr "Encouraçados alemães"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Cities"
+msgstr "Cidades alemãs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Cruisers"
+msgstr "Cruzadores alemães"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Fast Attack Craft"
+msgstr "Lanchas de ataque rápido alemãs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "German Warships"
+msgstr "Naves de guerra alemãs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Creator"
+msgstr "Deuses - Criadores"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Death"
+msgstr "Deuses - Morte"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Fire"
+msgstr "Deuses - Fogo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Moon"
+msgstr "Deuses - Lua"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Sky"
+msgstr "Deuses - Céu"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Sun"
+msgstr "Deuses - Sol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - War"
+msgstr "Deuses - Guerra"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Gods - Weather and Water"
+msgstr "Deuses - Clima e Água"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Great Frenchmen"
+msgstr "Grandes franceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Alphabet"
+msgstr "Alfabeto grego"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Lakes"
+msgstr "Lagos gregos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Greek Mythology"
+msgstr "Mitologia grega"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Guardians"
+msgstr "Guardiões"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Halo Ships"
+msgstr "Naves de Halo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Halo Systems"
+msgstr "Sistemas de Halo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Hawaiian Regents"
+msgstr "Regentes havaianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Heavy Metal"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Himalyan Peaks"
+msgstr "Picos do Himalaia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Hydrocarbons"
+msgstr "Hidrocarbonetos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Germany Non-Royal Ships"
+msgstr "Naves não reais da Alemanha Imperial"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Guard Regiments"
+msgstr "Regimentos da Guarda Imperial"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Imperial Russia Ships"
+msgstr "Naves da Rússia Imperial"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian 80s Cricketers"
+msgstr "Jogadores de críquete indianos dos anos 80"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian Cities"
+msgstr "Cidades indianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian Rivers"
+msgstr "Rios indianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Indian States"
+msgstr "Estados indianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects"
+msgstr "Insetos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects #2"
+msgstr "Insetos #2"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects Species Latin"
+msgstr "Espécies de insetos (latim)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Insects of Family Asilidae"
+msgstr "Insetos da família Asilidae"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Irish Navy Ships"
+msgstr "Naves da Marinha irlandesa"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Islands"
+msgstr "Ilhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Israel"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Battleships"
+msgstr "Encouraçados italianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Cruisers"
+msgstr "Cruzadores italianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Destroyers"
+msgstr "Contratorpedeiros italianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Italian Regions"
+msgstr "Regiões italianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Battleships"
+msgstr "Encouraçados japoneses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Carriers"
+msgstr "Porta-aviões japoneses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Cruisers"
+msgstr "Cruzadores japoneses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Destroyers"
+msgstr "Contratorpedeiros japoneses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Japanese Ships"
+msgstr "Naves japonesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Jordan"
+msgstr "Jordânia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Klingon Names"
+msgstr "Nomes klingons"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Krellan Battlecruisers"
+msgstr "Cruzadores de batalha krellanos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Kriegsmarine"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Lakes and Rivers"
+msgstr "Lagos e rios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Last Stands"
+msgstr "Últimas resistências"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Latin Names"
+msgstr "Nomes latinos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Latin Poisonous Plants"
+msgstr "Plantas venenosas (latim)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Leaders"
+msgstr "Líderes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Legendary Creatures"
+msgstr "Criaturas lendárias"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Liberty Sam Ships"
+msgstr "Naves Liberty Sam"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Liberty Ships"
+msgstr "Naves Liberty"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Lunar"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Parishes"
+msgstr "Paróquias da Ilha de Man"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Sheadings"
+msgstr "Sheadings da Ilha de Man"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Manx Towns"
+msgstr "Cidades da Ilha de Man"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mayan Gods"
+msgstr "Deuses maias"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Medieval Hounds"
+msgstr "Cães de caça medievais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Middle East"
+msgstr "Oriente Médio"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Minbari Ships"
+msgstr "Naves minbari"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Missile Names"
+msgstr "Nomes de mísseis"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mountains"
+msgstr "Montanhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mythical Swords"
+msgstr "Espadas míticas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Mythological Birds"
+msgstr "Aves mitológicas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "NATO Designations for Soviet Aircraft"
+msgstr "Designações da OTAN para aeronaves soviéticas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Name Plus Number"
+msgstr "Nome mais número"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with A"
+msgstr "Nomes começando com A"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with B"
+msgstr "Nomes começando com B"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with C"
+msgstr "Nomes começando com C"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with D"
+msgstr "Nomes começando com D"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with E"
+msgstr "Nomes começando com E"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with F"
+msgstr "Nomes começando com F"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with G"
+msgstr "Nomes começando com G"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with H"
+msgstr "Nomes começando com H"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with I"
+msgstr "Nomes começando com I"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with J"
+msgstr "Nomes começando com J"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with K"
+msgstr "Nomes começando com K"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with L"
+msgstr "Nomes começando com L"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with M"
+msgstr "Nomes começando com M"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with N"
+msgstr "Nomes começando com N"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with O"
+msgstr "Nomes começando com O"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with P"
+msgstr "Nomes começando com P"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Q"
+msgstr "Nomes começando com Q"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with R"
+msgstr "Nomes começando com R"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with S"
+msgstr "Nomes começando com S"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with T"
+msgstr "Nomes começando com T"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with U"
+msgstr "Nomes começando com U"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with V"
+msgstr "Nomes começando com V"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with W"
+msgstr "Nomes começando com W"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with X"
+msgstr "Nomes começando com X"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Y"
+msgstr "Nomes começando com Y"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Names Beginning with Z"
+msgstr "Nomes começando com Z"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Narn Ships"
+msgstr "Naves narn"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Nobel Physicists"
+msgstr "Físicos ganhadores do Nobel"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "North West Africa"
+msgstr "Noroeste da África"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Corvettes"
+msgstr "Corvetas norueguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Destroyers"
+msgstr "Contratorpedeiros noruegueses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Fast Attack"
+msgstr "Lanchas de ataque rápido norueguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Frigates"
+msgstr "Fragatas norueguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Schooners"
+msgstr "Escunas norueguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Sloops"
+msgstr "Chalupas norueguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Norwegian Submarines"
+msgstr "Submarinos noruegueses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Numbers as Words"
+msgstr "Números por extenso"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Octopus Families"
+msgstr "Famílias de polvos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Passes of the Alps"
+msgstr "Passos dos Alpes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "People Called Robert"
+msgstr "Pessoas chamadas Robert"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Periodic Table"
+msgstr "Tabela periódica"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Poisonous Plants"
+msgstr "Plantas venenosas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Portuguese Personalities"
+msgstr "Personalidades portuguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Portuguese Ships"
+msgstr "Naves portuguesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Predatory Fish"
+msgstr "Peixes predadores"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Provinces"
+msgstr "Províncias"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Rag and Bone Men"
+msgstr "Sucateiros"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Random Dwarf Names"
+msgstr "Nomes aleatórios de anões"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ranidae"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Reptiles"
+msgstr "Répteis"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Road Class Freighters"
+msgstr "Cargueiros classe Road"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Romania"
+msgstr "Romênia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Romulan Ships"
+msgstr "Naves romulanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Amphibious Ships"
+msgstr "Naves anfíbias da Marinha Real Australiana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Cruisers"
+msgstr "Cruzadores da Marinha Real Australiana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Destroyers"
+msgstr "Contratorpedeiros da Marinha Real Australiana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Escorts"
+msgstr "Escoltas da Marinha Real Australiana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Australian Navy Submarines"
+msgstr "Submarinos da Marinha Real Australiana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Cruisers"
+msgstr "Cruzadores da Marinha Real Canadense"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Destroyers"
+msgstr "Contratorpedeiros da Marinha Real Canadense"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Minesweepers"
+msgstr "Caça-minas da Marinha Real Canadense"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Patrol Vessels"
+msgstr "Naves-patrulha da Marinha Real Canadense"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Canadian Navy Submarines"
+msgstr "Submarinos da Marinha Real Canadense"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Amphibious Ships"
+msgstr "Naves anfíbias da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Capital Ships"
+msgstr "Naves capitais da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Carriers"
+msgstr "Porta-aviões da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Constellation Class"
+msgstr "Marinha Real - Classe Constellation"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Cruisers"
+msgstr "Cruzadores da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Destroyers"
+msgstr "Contratorpedeiros da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Destroyers (Classic)"
+msgstr "Contratorpedeiros da Marinha Real (clássicos)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Flower Class"
+msgstr "Marinha Real - Classe Flower"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Frigates"
+msgstr "Fragatas da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Ham Class"
+msgstr "Marinha Real - Classe Ham"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Hunt Class"
+msgstr "Marinha Real - Classe Hunt"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Minesweepers"
+msgstr "Caça-minas da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Replenishment Ships"
+msgstr "Naves de reabastecimento da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Submarines"
+msgstr "Submarinos da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Survey Ships"
+msgstr "Naves hidrográficas da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Tankers"
+msgstr "Petroleiros da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Ton class"
+msgstr "Marinha Real - Classe Ton"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Town Class"
+msgstr "Marinha Real - Classe Town"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Royal Navy Trawlers"
+msgstr "Traineiras da Marinha Real"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Battleships"
+msgstr "Encouraçados russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Cruisers"
+msgstr "Cruzadores russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Destroyers"
+msgstr "Contratorpedeiros russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Empire Cruisers (1873–1917)"
+msgstr "Cruzadores do Império Russo (1873–1917)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Lakes"
+msgstr "Lagos russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Mountains above 2km"
+msgstr "Montanhas da Rússia acima de 2km"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Orthodox Saints"
+msgstr "Santos ortodoxos russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Rivers"
+msgstr "Rios russos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Russian Survey Ships"
+msgstr "Naves hidrográficas russas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Gorn Ship Names"
+msgstr "SFB - Nomes de naves gorn"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Klingon Ship Names"
+msgstr "SFB - Nomes de naves klingons"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Orion Ships"
+msgstr "SFB - Naves orionianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SFB - Romulan Ships"
+msgstr "SFB - Naves romulanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scandinavia"
+msgstr "Escandinávia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "SciFi Authors"
+msgstr "Autores de ficção científica"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scotland"
+msgstr "Escócia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Scottish Lochs"
+msgstr "Lagos escoceses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sea Creatures"
+msgstr "Criaturas marinhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Shakespearean Idioms"
+msgstr "Expressões shakespearianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sharks"
+msgstr "Tubarões"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Sixteenth Century Explorers"
+msgstr "Exploradores do século XVI"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Snakes"
+msgstr "Cobras"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Liners"
+msgstr "Cruzeiros espaciais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Marine Chapters"
+msgstr "Capítulos dos Fuzileiros Espaciais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Space Shuttles"
+msgstr "Ônibus espaciais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spanish Communities"
+msgstr "Comunidades espanholas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Amateur Radio DX"
+msgstr "Alfabeto fonético - Radioamador DX"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Czech"
+msgstr "Alfabeto fonético - Tcheco"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Danish"
+msgstr "Alfabeto fonético - Dinamarquês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Dutch (Belgium)"
+msgstr "Alfabeto fonético - Holandês (Bélgica)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Dutch (Netherlands)"
+msgstr "Alfabeto fonético - Holandês (Países Baixos)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Finnish"
+msgstr "Alfabeto fonético - Finlandês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Belgium)"
+msgstr "Alfabeto fonético - Francês (Bélgica)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (France)"
+msgstr "Alfabeto fonético - Francês (França)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Quebec)"
+msgstr "Alfabeto fonético - Francês (Quebec)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - French (Switzerland)"
+msgstr "Alfabeto fonético - Francês (Suíça)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (Austria)"
+msgstr "Alfabeto fonético - Alemão (Áustria)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (Modern)"
+msgstr "Alfabeto fonético - Alemão (moderno)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - German (WW2)"
+msgstr "Alfabeto fonético - Alemão (2ª GM)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Greek"
+msgstr "Alfabeto fonético - Grego"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - IRC 1927"
+msgstr "Alfabeto fonético - IRC 1927"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - IRC 1938"
+msgstr "Alfabeto fonético - IRC 1938"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Italian"
+msgstr "Alfabeto fonético - Italiano"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Japanese Long"
+msgstr "Alfabeto fonético - Japonês longo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Japanese Short"
+msgstr "Alfabeto fonético - Japonês curto"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Korean"
+msgstr "Alfabeto fonético - Coreano"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Norwegian"
+msgstr "Alfabeto fonético - Norueguês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Portuguese (Brazil)"
+msgstr "Alfabeto fonético - Português (Brasil)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Portuguese (Portugal)"
+msgstr "Alfabeto fonético - Português (Portugal)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Romanian"
+msgstr "Alfabeto fonético - Romeno"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Royal Navy 1917"
+msgstr "Alfabeto fonético - Marinha Real 1917"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Russian"
+msgstr "Alfabeto fonético - Russo"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Serbian"
+msgstr "Alfabeto fonético - Sérvio"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Slovene"
+msgstr "Alfabeto fonético - Esloveno"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Spanish"
+msgstr "Alfabeto fonético - Espanhol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Swedish"
+msgstr "Alfabeto fonético - Sueco"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Tasmania"
+msgstr "Alfabeto fonético - Tasmânia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Turkish"
+msgstr "Alfabeto fonético - Turco"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Air Service 1919"
+msgstr "Alfabeto fonético - Serviço Aéreo dos EUA 1919"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Joint Army Navy 1941"
+msgstr "Alfabeto fonético - Conjunto Exército-Marinha dos EUA 1941"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1908-1"
+msgstr "Alfabeto fonético - Bandeiras de sinais da Marinha dos EUA 1908-1"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1908-2"
+msgstr "Alfabeto fonético - Bandeiras de sinais da Marinha dos EUA 1908-2"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1920"
+msgstr "Alfabeto fonético - Bandeiras de sinais da Marinha dos EUA 1920"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - US Navy Flaghoist 1942"
+msgstr "Alfabeto fonético - Bandeiras de sinais da Marinha dos EUA 1942"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spelling Alphabet - Western Union 1918"
+msgstr "Alfabeto fonético - Western Union 1918"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Spiders"
+msgstr "Aranhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Andorian Ships"
+msgstr "Star Trek - Naves andorianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Bajoran Ships"
+msgstr "Star Trek - Naves bajoranas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Cardassian Ships"
+msgstr "Star Trek - Naves cardassianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Character Names"
+msgstr "Star Trek - Nomes de personagens"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Federation Ships"
+msgstr "Star Trek - Naves da Federação"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Ferengi Ships"
+msgstr "Star Trek - Naves ferengi"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Star Trek - Vulcan Ships"
+msgstr "Star Trek - Naves vulcanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stars (Proper Names)"
+msgstr "Estrelas (nomes próprios)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stars and Planets"
+msgstr "Estrelas e planetas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Stellar Class"
+msgstr "Classe Stellar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Ancient Regents"
+msgstr "Regentes antigos da Suécia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Birds"
+msgstr "Aves suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Cities"
+msgstr "Cidades suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Explorers"
+msgstr "Exploradores suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Fantasy Creatures"
+msgstr "Criaturas fantásticas suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Fish"
+msgstr "Peixes suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Landscapes and Areas"
+msgstr "Paisagens e regiões suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Military Airplanes"
+msgstr "Aviões militares suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Minelayers and Minesweepers"
+msgstr "Lança-minas e caça-minas suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Mythology"
+msgstr "Mitologia sueca"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Predators"
+msgstr "Predadores suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Regents"
+msgstr "Regentes suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Scientists"
+msgstr "Cientistas suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Ships of the Line"
+msgstr "Naves de linha suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Steam Warships"
+msgstr "Naves de guerra a vapor suecas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swedish Submarines"
+msgstr "Submarinos suecos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Swords"
+msgstr "Espadas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - ASEAN"
+msgstr "Tema de sistema - ASEAN"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - African Union"
+msgstr "Tema de sistema - União Africana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Ancient Egypt"
+msgstr "Tema de sistema - Antigo Egito"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Ancient Greece"
+msgstr "Tema de sistema - Grécia Antiga"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Andromeda"
+msgstr "Tema de sistema - Andrômeda"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Animal"
+msgstr "Tema de sistema - Animais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Arabic"
+msgstr "Tema de sistema - Árabe"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Argentina"
+msgstr "Tema de sistema - Argentina"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Australia"
+msgstr "Tema de sistema - Austrália"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Aztec"
+msgstr "Tema de sistema - Asteca"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Barsoom"
+msgstr "Tema de sistema - Barsoom"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Battlestar Galactica"
+msgstr "Tema de sistema - Battlestar Galactica"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Boer"
+msgstr "Tema de sistema - Bôer"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Brazil"
+msgstr "Tema de sistema - Brasil"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Canada"
+msgstr "Tema de sistema - Canadá"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - China"
+msgstr "Tema de sistema - China"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Clans of Shakar"
+msgstr "Tema de sistema - Clãs de Shakar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Demonic Realm"
+msgstr "Tema de sistema - Reino demoníaco"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Denmark"
+msgstr "Tema de sistema - Dinamarca"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Deverry"
+msgstr "Tema de sistema - Deverry"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Elemental"
+msgstr "Tema de sistema - Elemental"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Fallen London"
+msgstr "Tema de sistema - Fallen London"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Fantasy"
+msgstr "Tema de sistema - Fantasia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Finland"
+msgstr "Tema de sistema - Finlândia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - France"
+msgstr "Tema de sistema - França"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Gaelic"
+msgstr "Tema de sistema - Gaélico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Galactic Empire"
+msgstr "Tema de sistema - Império Galáctico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Germany"
+msgstr "Tema de sistema - Alemanha"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Hippy"
+msgstr "Tema de sistema - Hippie"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Davion"
+msgstr "Tema de sistema - Casa Davion"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Kurita"
+msgstr "Tema de sistema - Casa Kurita"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Liao"
+msgstr "Tema de sistema - Casa Liao"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Marik"
+msgstr "Tema de sistema - Casa Marik"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - House Steiner"
+msgstr "Tema de sistema - Casa Steiner"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - India"
+msgstr "Tema de sistema - Índia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Indonesia"
+msgstr "Tema de sistema - Indonésia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Iran"
+msgstr "Tema de sistema - Irã"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Israel"
+msgstr "Tema de sistema - Israel"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Italia"
+msgstr "Tema de sistema - Itália"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Japan"
+msgstr "Tema de sistema - Japão"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Khanate of Orion"
+msgstr "Tema de sistema - Canato de Órion"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Knights Templar"
+msgstr "Tema de sistema - Cavaleiros Templários"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Magician"
+msgstr "Tema de sistema - Mago"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Manticore (RMN)"
+msgstr "Tema de sistema - Manticore (RMN)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Mexico"
+msgstr "Tema de sistema - México"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Mongol"
+msgstr "Tema de sistema - Mongol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Nations of Earth"
+msgstr "Tema de sistema - Nações da Terra"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Native American"
+msgstr "Tema de sistema - Indígenas norte-americanos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Netherlands"
+msgstr "Tema de sistema - Países Baixos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Norse"
+msgstr "Tema de sistema - Nórdico"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Odd"
+msgstr "Tema de sistema - Estranho"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Orc"
+msgstr "Tema de sistema - Orc"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rebel Alliance"
+msgstr "Tema de sistema - Aliança Rebelde"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rigelian (Historical)"
+msgstr "Tema de sistema - Rigeliano (histórico)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Rigellian (Steve)"
+msgstr "Tema de sistema - Rigelliano (Steve)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Roman"
+msgstr "Tema de sistema - Romano"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Russia"
+msgstr "Tema de sistema - Rússia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Shotgun"
+msgstr "Tema de sistema - Espingarda"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South Africa"
+msgstr "Tema de sistema - África do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South America"
+msgstr "Tema de sistema - América do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - South Korea"
+msgstr "Tema de sistema - Coreia do Sul"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Spanish"
+msgstr "Tema de sistema - Espanhol"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Sweden"
+msgstr "Tema de sistema - Suécia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Terran Federation"
+msgstr "Tema de sistema - Federação Terrana"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Tolkien"
+msgstr "Tema de sistema - Tolkien"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Traveller"
+msgstr "Tema de sistema - Traveller"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Turkey"
+msgstr "Tema de sistema - Turquia"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - United Kingdom"
+msgstr "Tema de sistema - Reino Unido"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - United States"
+msgstr "Tema de sistema - Estados Unidos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Warhammer 40K Empire"
+msgstr "Tema de sistema - Império de Warhammer 40K"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "System Theme - Welsh"
+msgstr "Tema de sistema - Galês"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "T2 Tankers"
+msgstr "Petroleiros T2"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tank Names"
+msgstr "Nomes de tanques"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tau Ships and Septs (NA)"
+msgstr "Naves e Septs Tau (NA)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Alamo Defenders"
+msgstr "Defensores do Álamo (Texas)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Animals"
+msgstr "Animais do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Birds"
+msgstr "Aves do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Cities"
+msgstr "Cidades do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Counties"
+msgstr "Condados do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Historical Figures"
+msgstr "Figuras históricas do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Native American Tribes"
+msgstr "Tribos indígenas do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Rangers"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Reptiles"
+msgstr "Répteis do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Texas Rivers"
+msgstr "Rios do Texas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tigers"
+msgstr "Tigres"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tolkien"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Trafalgar Order of battle"
+msgstr "Ordem de batalha de Trafalgar"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Tribes"
+msgstr "Tribos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Types of Storm"
+msgstr "Tipos de tempestade"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "UK Prime Ministers"
+msgstr "Primeiros-ministros do Reino Unido"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US 41 For Freedom"
+msgstr "41 pela Liberdade (EUA)"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Battleships"
+msgstr "Encouraçados dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Cities"
+msgstr "Cidades dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Counties"
+msgstr "Condados dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Destroyers"
+msgstr "Contratorpedeiros dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Escort Carriers"
+msgstr "Porta-aviões de escolta dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Heavy Cruisers"
+msgstr "Cruzadores pesados dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Light Carriers"
+msgstr "Porta-aviões leves dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Light Cruisers"
+msgstr "Cruzadores leves dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Ammunition Ships"
+msgstr "Naves de munição da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Amphibious Ships"
+msgstr "Naves anfíbias da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Carriers"
+msgstr "Porta-aviões da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Destroyer Escorts"
+msgstr "Contratorpedeiros de escolta da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Destroyers"
+msgstr "Contratorpedeiros da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Heroes"
+msgstr "Heróis da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Mine Warfare"
+msgstr "Guerra de minas da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Missile Ships"
+msgstr "Naves lança-mísseis da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Repair Ships"
+msgstr "Naves de reparo da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Ships Named After Battles"
+msgstr "Naves da Marinha dos EUA com nomes de batalhas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Supply Ships"
+msgstr "Naves de suprimento da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Surveillance Ships"
+msgstr "Naves de vigilância da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Survey Ships"
+msgstr "Naves hidrográficas da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Tankers"
+msgstr "Petroleiros da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Tenders"
+msgstr "Naves-tênder da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Navy Transports"
+msgstr "Transportes da Marinha dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Presidents"
+msgstr "Presidentes dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US States"
+msgstr "Estados dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "US Submarines"
+msgstr "Submarinos dos EUA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "USSR"
+msgstr "URSS"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ukrainian Birds"
+msgstr "Aves ucranianas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Ukrainian Male Names"
+msgstr "Nomes masculinos ucranianos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "United States"
+msgstr "Estados Unidos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Victory Ships"
+msgstr "Naves Victory"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues"
+msgstr "Virtudes"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues - Benjamin Franklin"
+msgstr "Virtudes - Benjamin Franklin"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Virtues - Roman"
+msgstr "Virtudes - Romanas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K - Tyranids"
+msgstr "WH40K - Tiranídeos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battle Barges"
+msgstr "WH40K Barcaças de batalha"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battlecruisers"
+msgstr "WH40K Cruzadores de batalha"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Battleships"
+msgstr "WH40K Encouraçados"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Chaos"
+msgstr "WH40K Caos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Cobra Destroyers"
+msgstr "WH40K Contratorpedeiros Cobra"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Dark Eldar"
+msgstr "WH40K Eldar Sombrios"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Dauntless CL"
+msgstr ""
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Empire"
+msgstr "WH40K Império"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Firestorm Frigates"
+msgstr "WH40K Fragatas Firestorm"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Grand Cruisers"
+msgstr "WH40K Grandes cruzadores"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Imperial Armoured Regiments"
+msgstr "WH40K Regimentos blindados imperiais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Imperial Guard Regiments"
+msgstr "WH40K Regimentos da Guarda Imperial"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Lunar class CA"
+msgstr "WH40K Classe Lunar CA"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Necron"
+msgstr "WH40K Necrons"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Other CAs"
+msgstr "WH40K Outros CAs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Other CLs"
+msgstr "WH40K Outros CLs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Space Marine Chapters"
+msgstr "WH40K Capítulos dos Fuzileiros Espaciais"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Strike Cruisers"
+msgstr "WH40K Cruzadores de ataque"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Sword Frigates"
+msgstr "WH40K Fragatas Sword"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K System Names"
+msgstr "WH40K Nomes de sistemas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "WH40K Titan Legions"
+msgstr "WH40K Legiões de Titãs"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Weapons"
+msgstr "Armas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Weather Terms"
+msgstr "Termos meteorológicos"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Castles"
+msgstr "Castelos galeses"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Islands"
+msgstr "Ilhas galesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Mountains"
+msgstr "Montanhas galesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Towns"
+msgstr "Cidades galesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Welsh Waterfalls"
+msgstr "Cachoeiras galesas"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Wizards"
+msgstr "Feiticeiros"
+
+msgctxt "DIM_NamingThemeTypes.Description"
+msgid "Yugoloths"
+msgstr ""
+
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Fire Control Range = Sensor Strength x Size x SQRT(Resolution) x EM Sensitivity x 10,000 km"
+msgstr "Alcance do controle de tiro = Força do sensor x Tamanho x RAIZ(Resolução) x Sensibilidade EM x 10,000 km"
+
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Fuel Modifier = Power Modifier ^2.5  (so 2x Power = 5.66x Fuel). Engines of 25 HS or greater with Power -50% or lower are classed as commercial"
+msgstr "Modificador de combustível = Modificador de potência ^2.5  (então 2x Potência = 5.66x Combustível). Motores de 25 HS ou mais com Potência -50% ou menor são classificados como comerciais"
+
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Missile Drives are solid-fuelled. Because of their one-use nature, they have double the racial maximum power modification"
+msgstr "Os propulsores de mísseis usam combustível sólido. Por serem de uso único, têm o dobro da modificação máxima de potência racial"
+
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "Sensor Range = Sensor Strength x Size x SQRT(Resolution) x EM Sensitivity x 10,000 km"
+msgstr "Alcance do sensor = Força do sensor x Tamanho x RAIZ(Resolução) x Sensibilidade EM x 10,000 km"
+
+msgctxt "DIM_ResearchCategories.NoteField"
+msgid "The fire control has a % chance to hit equal to (maximum range - target distance) / maximum range"
+msgstr "O controle de tiro tem uma chance % de acerto igual a (alcance máximo - distância do alvo) / alcance máximo"

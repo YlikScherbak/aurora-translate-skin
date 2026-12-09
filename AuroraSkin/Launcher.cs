@@ -1,4 +1,4 @@
-// Launcher window (AuroraSkin.exe started without arguments): language, theme, help and
+﻿// Launcher window (AuroraSkin.exe started without arguments): language, theme, help and
 // achievements, database translation. Settings are kept in AuroraSkin.ini next to the game.
 // Runs in the launcher process, before the game starts; the game's database is changed only
 // here (never while the game runs), with a backup.
@@ -255,6 +255,7 @@ namespace AuroraSkin
             flags.Add("--lang=" + Settings.Get(ini, "Language", "en"));
             if (Settings.Get(ini, "Help", "1") == "0") flags.Add("--no-help");
             if (Settings.Get(ini, "Achievements", "1") == "0") flags.Add("--no-achievements");
+            if (Settings.Get(ini, "EventColours", "1") == "0") flags.Add("--no-event-colours");
             return flags;
         }
 

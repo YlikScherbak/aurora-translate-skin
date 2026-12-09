@@ -227,3 +227,13 @@ Themes on the Aurora forum are shared as `AuroraConfig.xml` files. The launcher 
   the file back gives exactly the same theme.
 
 Imported themes are ordinary theme files: edit them like any other.
+
+## Event log colours (themes\events\default.ini)
+
+Not a theme: one file for all themes. `[Categories]` gives each category a colour
+(`id = #RRGGBB ; description`), `[Types]` puts each of the game's event types into a category
+(`event type id = category id ; the game's name`; empty = no colour). The skin colours only the
+event type cell of the event lists; the text turns black or white, whichever reads better.
+Event types the player coloured in the game itself (Events window: Back Colour / Import Colours)
+keep the game's colours. "Game CSV…" in the launcher writes the same colours in the game's
+`EventTypeID,AlertColour,TextColour` format (background and text as ARGB ints).

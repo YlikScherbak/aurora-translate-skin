@@ -25,7 +25,7 @@ function Unq([string]$s) {
 }
 function Q([string]$s) { '"' + $s.Replace('\', '\\').Replace('"', '\"').Replace("`r", '\r').Replace("`n", '\n').Replace("`t", '\t') + '"' }
 
-# Parses a .po/.pot into entries: Comments (#. and #:), Ctx, Id, Str, Fuzzy. Multi-line strings are joined.
+# Parses a .po/.pot into entries: Comments (#. and #:), Notes (translator comments "# ..."), Ctx, Id, Str, Fuzzy. Multi-line strings are joined.
 function Read-Po([string]$path) {
   $entries = New-Object Collections.Generic.List[object]
   $cur = $null; $field = $null
@@ -36,13 +36,13 @@ function Read-Po([string]$path) {
     if ($l.StartsWith('#~')) { continue }
     if ($l.StartsWith('#')) {
       if ($cur -and $cur.Str -ne $null) { & $flush; $cur = $null }
-      if (-not $cur) { $cur = @{ Comments = New-Object Collections.Generic.List[string]; Ctx = $null; Id = $null; Str = $null; Fuzzy = $false } }
-      if ($l.StartsWith('#,')) { if ($l -match 'fuzzy') { $cur.Fuzzy = $true } } elseif ($l -match '^#[.:]') { $cur.Comments.Add($l) }
+      if (-not $cur) { $cur = @{ Comments = New-Object Collections.Generic.List[string]; Notes = New-Object Collections.Generic.List[string]; Ctx = $null; Id = $null; Str = $null; Fuzzy = $false } }
+      if ($l.StartsWith('#,')) { if ($l -match 'fuzzy') { $cur.Fuzzy = $true } } elseif ($l -match '^#[.:]') { $cur.Comments.Add($l) } elseif ($l -match '^#(\s|$)') { $cur.Notes.Add($l) }
       continue
     }
     if ($l -match '^(msgctxt|msgid|msgstr)\s+"(.*)"$') {
       if (($Matches[1] -eq 'msgctxt' -or $Matches[1] -eq 'msgid') -and $cur -and $cur.Str -ne $null) { & $flush; $cur = $null }
-      if (-not $cur) { $cur = @{ Comments = New-Object Collections.Generic.List[string]; Ctx = $null; Id = $null; Str = $null; Fuzzy = $false } }
+      if (-not $cur) { $cur = @{ Comments = New-Object Collections.Generic.List[string]; Notes = New-Object Collections.Generic.List[string]; Ctx = $null; Id = $null; Str = $null; Fuzzy = $false } }
       $field = @{ msgctxt = 'Ctx'; msgid = 'Id'; msgstr = 'Str' }[$Matches[1]]
       $cur[$field] = Unq $Matches[2]; continue
     }
@@ -53,8 +53,11 @@ function Read-Po([string]$path) {
 }
 
 function Header([string]$code, [string]$kind) {
-  @('# ' + $(if ($Name) { $Name } else { $code }) + ' translation of Aurora 4X (' + $kind + '), Aurora Translate Skin.',
-    '# Template: lang\templates\' + $kind + '.pot. Leave a msgstr empty to keep the English text.',
+  # (each line in parentheses: ',' binds tighter than '+')
+  $top = $script:head
+  if (-not $top) { $top = @(('# ' + $(if ($Name) { $Name } else { $code }) + ' translation of Aurora 4X (' + $kind + '), Aurora Translate Skin.'),
+    ('# Template: lang\templates\' + $kind + '.pot. Leave a msgstr empty to keep the English text.')) }
+  @($top) + @(
     'msgid ""', 'msgstr ""', ('"Language: ' + $code + '\n"'), '"MIME-Version: 1.0\n"', '"Content-Type: text/plain; charset=UTF-8\n"', '"Content-Transfer-Encoding: 8bit\n"')
 }
 
@@ -69,6 +72,7 @@ function Write-Lang([string]$code, [string]$kind, [hashtable]$keep, [string]$out
     $s = ''
     if ($keep -and $keep.ContainsKey($key)) { $s = $keep[$key]; $used[$key] = 1; if ($s) { $kept++ } } else { $added++ }
     $buf.Add('')
+    if ($script:notes.ContainsKey($key)) { foreach ($c in $script:notes[$key]) { $buf.Add($c) } }   # translator comments are kept
     foreach ($c in $e.Comments) { $buf.Add($c) }
     if ($e.Ctx -ne $null) { $buf.Add('msgctxt ' + (Q $e.Ctx)) }
     $buf.Add('msgid ' + (Q $e.Id)); $buf.Add('msgstr ' + (Q $s))
@@ -99,6 +103,7 @@ function Write-Lang([string]$code, [string]$kind, [hashtable]$keep, [string]$out
   "{0,-10} {1,-10} translated {2,5}, new {3,5}, obsolete {4,4}" -f $code, $kind, $kept, $added, $obsolete
 }
 
+$script:notes = @{}; $script:head = $null
 if ($New) {
   $dir = Join-Path $Lang $New
   foreach ($k in $kinds) {
@@ -112,8 +117,15 @@ if ($Update) {
   foreach ($code in $codes) {
     foreach ($k in $kinds) {
       $out = Join-Path $Lang "$code\$k.po"
-      $keep = @{}
-      if (Test-Path $out) { foreach ($e in (Read-Po $out)) { if ($e.Id -ne '' -and -not $e.Fuzzy) { $keep[($e.Ctx + $sep + $e.Id)] = $e.Str } } }
+      $keep = @{}; $script:notes = @{}; $script:head = $null
+      # the translator's own header comments are kept (the launcher reads "DRAFT" there); a header
+      # collapsed into one line by older versions of this tool is rebuilt
+      if (Test-Path $out) {
+        $top = @([IO.File]::ReadAllLines($out, $enc) | % { $_ } | Select-Object -First 50)
+        $n = 0; while ($n -lt $top.Count -and $top[$n].StartsWith('#')) { $n++ }
+        if ($n -gt 0 -and -not ($top[0..($n - 1)] -match 'msgid')) { $script:head = [string[]]$top[0..($n - 1)] }
+      }
+      if (Test-Path $out) { foreach ($e in (Read-Po $out)) { if ($e.Id -ne '' -and -not $e.Fuzzy) { $keep[($e.Ctx + $sep + $e.Id)] = $e.Str; if ($e.Notes.Count) { $script:notes[($e.Ctx + $sep + $e.Id)] = $e.Notes } } } }
       Write-Lang $code $k $keep $out
     }
   }

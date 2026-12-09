@@ -410,6 +410,7 @@ namespace AuroraSkin
                 string v = l.Substring(eq + 1).Trim();
                 int comment = v.IndexOf(" ;", StringComparison.Ordinal);
                 if (comment >= 0) v = v.Substring(0, comment).Trim();
+                if (v.StartsWith(";", StringComparison.Ordinal)) v = "";   // "key = ; comment": empty value
                 cur[l.Substring(0, eq).Trim()] = v;
             }
             return d;

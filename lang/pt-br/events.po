@@ -173,7 +173,7 @@ msgstr " modernizado para "
 #. near:  refitted to  <> Move To
 msgctxt "fragment"
 msgid " class"
-msgstr ""
+msgstr " (classe)"
 
 #. near:  class <> Move to Shipyard Colony
 msgctxt "fragment"
@@ -208,7 +208,7 @@ msgstr " mudou de intensidade de "
 #. near:  has changed strength from  <> Contact re-established with
 msgctxt "fragment"
 msgid " to "
-msgstr ""
+msgstr " para "
 
 #. near:  to  <> Active Sensor S
 msgctxt "fragment"
@@ -533,7 +533,7 @@ msgstr " não pode ser encontrado"
 #. near:  cannot be found <> :
 msgctxt "fragment"
 msgid " class "
-msgstr ""
+msgstr " (classe) "
 
 #. near: Production <> Total Transport Size:
 msgctxt "fragment"
@@ -718,7 +718,7 @@ msgstr "Dados de levantamento de "
 #. near: Survey Data from  <>  discovered on
 msgctxt "fragment"
 msgid " for "
-msgstr ""
+msgstr " para "
 
 #. near:  for  <>  by
 msgctxt "fragment"
@@ -728,7 +728,7 @@ msgstr " descoberto em "
 #. near:  discovered on  <> Ancient Construct discovered on
 msgctxt "fragment"
 msgid " by "
-msgstr ""
+msgstr " por "
 
 #. near:  by  <> No Species Available for this Race
 msgctxt "fragment"
@@ -1413,7 +1413,7 @@ msgstr " atacou "
 #. near:  attacked  <> .    Range
 msgctxt "fragment"
 msgid " with "
-msgstr ""
+msgstr " com "
 
 #. near:  with  <>  km    Chance to Hit
 msgctxt "fragment"
@@ -1443,7 +1443,7 @@ msgstr "   Chamarizes destruídos "
 #. near:    Decoys Destroyed  <>     Warheads
 msgctxt "fragment"
 msgid " of "
-msgstr ""
+msgstr " de "
 
 #. near:  of  <> .    Chance to Hit
 msgctxt "fragment"
@@ -1938,7 +1938,7 @@ msgstr " descobriu "
 #. near:  discovered  <>  discovered Ancient Construct on
 msgctxt "fragment"
 msgid " on "
-msgstr ""
+msgstr " em "
 
 #. near:  on  <>  has conducted an orbital survey of
 msgctxt "fragment"
@@ -2288,7 +2288,7 @@ msgstr " origina-se em "
 #. near:  is originating at  <>  system. Diplomatic Rating:
 msgctxt "fragment"
 msgid " in the "
-msgstr ""
+msgstr " em "
 
 #. near:  in the  <>  is originating at the ship
 msgctxt "fragment"
@@ -2533,7 +2533,7 @@ msgstr " morreu quando sua cápsula de salvamento se esgotou"
 #. near: Died when lifepod ran out of life support <>  is in a shipyard and will not benefit from fleet training
 msgctxt "fragment"
 msgid " in "
-msgstr ""
+msgstr " em "
 
 #. near:  in  <>  has reached the maximum level of fleet training
 msgctxt "fragment"
@@ -3683,12 +3683,12 @@ msgstr ""
 #. near:   TempBand 1 (>400K): <> {0,-45} {1,6}\n\n
 msgctxt "fragment"
 msgid "  TempBand 2 (150-400K):"
-msgstr ""
+msgstr "  Faixa térmica 2 (150-400K):"
 
 #. near: {0,-45} {1,6}\n\n <> === TEMPBAND 1 (Hot Worlds) ===\n
 msgctxt "fragment"
 msgid "  Other TempBands:"
-msgstr ""
+msgstr "  Outras faixas térmicas:"
 
 #. near: === PRESSURE DISTRIBUTION (both bands) ===\nToo low (<0.05 atm):\n <>   0.01 - 0.02 atm:
 msgctxt "fragment"
@@ -3743,22 +3743,22 @@ msgstr ""
 #. near: Total perihelion temp too high: <>   313K - 400K (75 to 125C):
 msgctxt "fragment"
 msgid "  297K - 350K (24C to 77C):"
-msgstr ""
+msgstr "  297K - 350K (24C a 77C):"
 
 #. near:   297K - 350K (24C to 77C): <>   333K - 500K (125C to 225C):
 msgctxt "fragment"
 msgid "  313K - 400K (75 to 125C):"
-msgstr ""
+msgstr "  313K - 400K (75 a 125C):"
 
 #. near:   313K - 400K (75 to 125C): <>   363K - 600K (225C to 325C):
 msgctxt "fragment"
 msgid "  333K - 500K (125C to 225C):"
-msgstr ""
+msgstr "  333K - 500K (125C a 225C):"
 
 #. near:   333K - 500K (125C to 225C): <>   600K+ (325C+):
 msgctxt "fragment"
 msgid "  363K - 600K (225C to 325C):"
-msgstr ""
+msgstr "  363K - 600K (225C a 325C):"
 
 #. near:   600K+ (325C+): <>  Battlewagons
 msgctxt "fragment"
@@ -4078,7 +4078,7 @@ msgstr ""
 #. near: ]   <> Ground Forces:
 msgctxt "fragment"
 msgid "Pop: "
-msgstr ""
+msgstr "Pop.: "
 
 #. near: Pop:  <> STO Ground Forces:
 msgctxt "fragment"
@@ -4318,7 +4318,7 @@ msgstr ") não conseguiu descarregar "
 #. near: ) was unable to unload  <> ) was unable to transfer
 msgctxt "fragment"
 msgid " at "
-msgstr ""
+msgstr " em "
 
 #. near:  at  <> Cannot unload colonists from one species at population of a different species
 msgctxt "fragment"
@@ -6158,7 +6158,7 @@ msgstr " Você pode salvar um GIF animado em vez disso."
 #. near: chkRoman <> pnlStartingBuildPoints
 msgctxt "fragment"
 msgid "Use Roman "
-msgstr ""
+msgstr "Usar romanos "
 
 #. near: No Recovery from Ruins <> txtFuelWarning
 msgctxt "fragment"
@@ -6508,7 +6508,7 @@ msgstr "O estoque de combustível em "
 #. near: The fuel stockpile on  <>  litres. This is below the warning level of
 msgctxt "fragment"
 msgid " is "
-msgstr ""
+msgstr " é "
 
 #. near:  is  <>  litres
 msgctxt "fragment"
@@ -7288,7 +7288,7 @@ msgstr " não encontrado"
 #. near:  not found <> System Not Found
 msgctxt "fragment"
 msgid "Error: Luminosity Key Count is "
-msgstr ""
+msgstr "Erro: a contagem de chaves de luminosidade é "
 
 #. near: Star Setup <>  at bearing
 msgctxt "fragment"
@@ -7758,7 +7758,7 @@ msgstr ""
 #. near: Aurora Error <> , Item #
 msgctxt "fragment"
 msgid " Function #"
-msgstr ""
+msgstr " Função #"
 
 #. near: en-GB <>  (RP)
 msgctxt "fragment"

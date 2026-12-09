@@ -242,6 +242,19 @@ static class LocTest
         var pi = Themes.Import(plain);
         Eq("file named AuroraConfig.xml -> Imported", "imported", pi.Id);
         Eq("original colours -> empty [Game]", false, Themes.Read(Path.Combine(dir, "themes", "imported.ini")).ContainsKey("Game") && Themes.Read(Path.Combine(dir, "themes", "imported.ini"))["Game"].Count > 0);
+        // ---------- event colours ----------
+        var evc = EventColours.Parse(EventColours.File);
+        Eq("event colours: types coloured", 224, evc.Count);
+        Eq("event colours: Research Completed is science blue", "#2F6FD6", Themes.Hex(evc[60]));
+        Eq("event colours: Ship Destroyed is war red", "#C8372D", Themes.Hex(evc[27]));
+        Eq("event colours: empty category = no colour", false, evc.ContainsKey(45));
+        Eq("ini: 'key = ; comment' is an empty value", "", Themes.Parse(new[] { "[S]", "a = ; note" })["S"]["a"]);
+        string csv = Path.Combine(dir, "events.csv");
+        Eq("event colours csv: written", null, EventColours.ExportCsv(csv));
+        string[] csvLines = File.ReadAllLines(csv);
+        Eq("event colours: text picks the better contrast (white on blue, black on green)", "White Black", EventColours.TextOn(evc[60]).Name + " " + EventColours.TextOn(evc[1]).Name);
+        Eq("event colours csv: one line per type", 224, csvLines.Length);
+        Eq("event colours csv: id,background,text (ARGB)", "1," + System.Drawing.ColorTranslator.FromHtml("#2E9E4F").ToArgb() + "," + System.Drawing.Color.Black.ToArgb(), csvLines[0]);
         Console.WriteLine(_pass + " passed, " + _fail + " failed");
         return _fail == 0 ? 0 : 1;
     }

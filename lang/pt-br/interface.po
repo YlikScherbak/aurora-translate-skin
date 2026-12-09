@@ -179,27 +179,27 @@ msgstr "Trabalhador"
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Battle Fleet"
-msgstr ""
+msgstr "Frota de batalha"
 
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Cargo Fleet"
-msgstr ""
+msgstr "Frota de carga"
 
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Colony Fleet"
-msgstr ""
+msgstr "Frota colonial"
 
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Shipyard Fleet"
-msgstr ""
+msgstr "Frota do estaleiro"
 
 #. max-width: 146px (~26 chars)
 #: ClassDesign/cboFleets Economics/cboFighters Economics/cboFleet Economics/cboParasites Economics/cboSpaceStations
 msgid "Survey Fleet"
-msgstr ""
+msgstr "Frota de levantamento"
 
 #. max-width: 142px (~23 chars)
 #: ClassDesign/cboRaces CreateProject/cboRaces Economics/cboRaces Events/lstvEvents FleetWindow/cboRaces TacticalMap/cboRaces
