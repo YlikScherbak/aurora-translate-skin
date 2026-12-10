@@ -46,3 +46,31 @@ msgstr[1] "Форма1"
 
 #~ msgid "Obsolete"
 #~ msgstr "Устаревшее"
+
+msgid "Scientists"
+msgstr "Учёные"
+
+msgid "Admin Rating {0}"
+msgstr "Рейтинг администратора {0}"
+
+msgctxt "FleetWindow"
+msgid "Battle Fleet"
+msgstr "Боевой флот"
+
+msgid "Retired / Died"
+msgstr "В отставке / погибшие"
+
+msgid "Orbiting {0}"
+msgstr "На орбите {0}"
+
+msgid "{0} System"
+msgstr "Система {0}"
+
+msgid "No Orders"
+msgstr "Нет приказов"
+
+msgid "Speed {0} km/s"
+msgstr "Скорость {0} км/с"
+
+msgid "Fuel {0}m / {1}m litres"
+msgstr "Топливо {0}m / {1}m л"

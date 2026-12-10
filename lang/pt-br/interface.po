@@ -231,7 +231,7 @@ msgstr "Mostrar resumo"
 msgid "Conscript"
 msgstr "Recruta"
 
-#. max-width: 164px (~27 chars)
+#. max-width: 154px (~25 chars)
 #: ClassDesign/chkEnterNames
 msgid "Enter Ship Names                "
 msgstr "Inserir nomes das naves"
@@ -246,7 +246,7 @@ msgstr "Cor do fórum"
 msgid "Hide Obsolete Missiles"
 msgstr "Ocultar mísseis obsoletos|Ocultar míss. obsol."
 
-#. max-width: 74px (~13 chars)
+#. max-width: 71px (~13 chars)
 #: ClassDesign/chkHullCategory
 msgid "Hull Category"
 msgstr "Categoria de casco|Categ. casco"
@@ -261,7 +261,7 @@ msgstr "Números de casco|Núm. casco"
 msgid "Include Assigned Templates"
 msgstr "Incluir modelos atribuídos"
 
-#. max-width: 162px (~26 chars)
+#. max-width: 147px (~24 chars)
 #: ClassDesign/chkIncludeParasites
 msgid "Include Assigned Parasites"
 msgstr "Incluir parasitas atribuídos|Incluir parasitas atrib."
@@ -326,7 +326,7 @@ msgstr "Protótipos"
 msgid "Random Class from Race Theme"
 msgstr "Classe aleatória do tema da raça|Classe aleat. do tema"
 
-#. max-width: 231px (~38 chars)
+#. max-width: 195px (~32 chars)
 #: ClassDesign/chkRandomName
 msgid "Select Random Name from Class Theme"
 msgstr "Escolher nome aleatório do tema da classe|Nome aleatório do tema da classe"
@@ -1090,7 +1090,7 @@ msgstr "Escolher frota|Sel. frota"
 msgid "Admin Command"
 msgstr "Comando adm."
 
-#. max-width: 95px (~17 chars)
+#. max-width: 84px (~15 chars)
 #: ClassDesign/rdoRace
 msgid "Race Components"
 msgstr "Componentes da raça|Comp. da raça"
@@ -1199,7 +1199,7 @@ msgstr "Oficial naval"
 msgid "Scientist"
 msgstr "Cientista"
 
-#. max-width: 131px (~23 chars)
+#. max-width: 109px (~19 chars)
 #: CommandersWindow/chkAutoAssign
 msgid "Automated Assignments"
 msgstr "Atribuições automáticas|Atribuições autom."
@@ -1209,17 +1209,17 @@ msgstr "Atribuições automáticas|Atribuições autom."
 msgid "Available Only"
 msgstr "Só disponíveis|Só disp."
 
-#. max-width: 109px (~18 chars)
+#. max-width: 97px (~16 chars)
 #: CommandersWindow/chkDoNotPromote
 msgid "Do Not Promote"
 msgstr "Não promover"
 
-#. max-width: 68px (~12 chars)
+#. max-width: 66px (~12 chars)
 #: CommandersWindow/chkEligible
 msgid "Eligible Only"
 msgstr "Só elegíveis"
 
-#. max-width: 85px (~15 chars)
+#. max-width: 80px (~14 chars)
 #: CommandersWindow/chkStory
 msgid "Story Character"
 msgstr "Personagem da história|Personagem"
@@ -1328,6 +1328,30 @@ msgstr "Posto mínimo"
 #: CommandersWindow/label2
 msgid "Maximum Rank"
 msgstr "Posto máximo"
+
+#: CommandersWindow/tvCommanderList
+msgid "Admin Rating {0}"
+msgstr "Nível administrativo {0}"
+
+#: CommandersWindow/tvCommanderList
+msgid "Administrators"
+msgstr "Administradores"
+
+#: CommandersWindow/tvCommanderList
+msgid "Ground Force Commanders"
+msgstr "Comandantes de forças terrestres"
+
+#: CommandersWindow/tvCommanderList
+msgid "Naval Commanders"
+msgstr "Comandantes navais"
+
+#: CommandersWindow/tvCommanderList
+msgid "Retired / Died"
+msgstr "Aposentados / Mortos"
+
+#: CommandersWindow/tvCommanderList
+msgid "Scientists"
+msgstr "Cientistas"
 
 #: CreateProject
 msgid "Create Component Project"
@@ -2138,12 +2162,12 @@ msgstr "Adicionar gás à atmosfera|Adicionar gás à atm."
 msgid "Use Admin"
 msgstr "Usar adm."
 
-#. max-width: 183px (~33 chars)
+#. max-width: 135px (~24 chars)
 #: Economics/chkAutoRefuel
 msgid "Destination for Automated Refuel"
 msgstr "Destino para reabastecimento automático|Destino de reabastecimento auto."
 
-#. max-width: 113px (~18 chars)
+#. max-width: 110px (~18 chars)
 #: Economics/chkBuildReplacements
 msgid "Build Replacements"
 msgstr "Construir substitutos|Constr. substitutos|Constr. substit."
@@ -2153,12 +2177,12 @@ msgstr "Construir substitutos|Constr. substitutos|Constr. substit."
 msgid "By Function"
 msgstr "Por função"
 
-#. max-width: 186px (~34 chars)
+#. max-width: 153px (~28 chars)
 #: Economics/chkConstructFirst
 msgid "Construct is Xenoarchaeology Priority"
 msgstr "Construir é prioridade da xenoarqueologia|Construir é prior. xenoarqueologia"
 
-#. max-width: 99px (~18 chars)
+#. max-width: 94px (~17 chars)
 #: Economics/chkCreationDate
 msgid "Sort Creation Date"
 msgstr "Ordenar por data de criação|Ordenar data criação|Por data criação"
@@ -2183,7 +2207,7 @@ msgstr "Logística|Logíst."
 msgid "Matching Scientists Only"
 msgstr "Só cientistas compatíveis|Só cientistas compat."
 
-#. max-width: 153px (~25 chars)
+#. max-width: 145px (~24 chars)
 #: Economics/chkNoRuinRecovery
 msgid "No Recovery from Ruins"
 msgstr "Sem recuperação de ruínas|Sem recup. de ruínas"
@@ -2193,7 +2217,7 @@ msgstr "Sem recuperação de ruínas|Sem recup. de ruínas"
 msgid "Show Clouds and Atmospheric Haze"
 msgstr "Mostrar nuvens e névoa atmosférica|Nuvens e névoa atmosférica"
 
-#. max-width: 200px (~33 chars)
+#. max-width: 196px (~32 chars)
 #: Economics/chkReserve
 msgid "Double-click Sets Reserve Amount"
 msgstr "Clique duplo define a reserva|Clique duplo def. reserva"
@@ -2872,7 +2896,7 @@ msgstr "Espécie-alvo"
 msgid "Fuel Warning "
 msgstr "Alerta de comb.|Alerta comb."
 
-#. max-width: 86px (~14 chars)
+#. max-width: 85px (~14 chars)
 #: Economics/label48
 msgid "MSP Warning"
 msgstr "Alerta de MSP|Alerta MSP"
@@ -3642,7 +3666,7 @@ msgstr "Estoque"
 msgid "Enlisted Prisoners"
 msgstr "Prisioneiros (praças)"
 
-#. max-width: 70px (~11 chars)
+#. max-width: 59px (~9 chars)
 #: Economics/lstvPOWOfficers FleetWindow/lblLocation FleetWindow/lstvSalvos GalacticMap/lstvMissiles GroundUnitDesign/chkLocation GroundUnitDesign/lstvSTOTargeting
 msgid "Location"
 msgstr "Local"
@@ -4207,12 +4231,12 @@ msgstr "Por data"
 msgid "Destination of Colonists"
 msgstr "Destino de colonos"
 
-#. max-width: 129px (~21 chars)
+#. max-width: 87px (~15 chars)
 #: Economics/rdoFMLT
 msgid "F-MLT Fuel Stockpile (m)"
 msgstr "F-MLT estoque comb. (mi)|F-MLT comb. (mi)"
 
-#. max-width: 129px (~23 chars)
+#. max-width: 86px (~15 chars)
 #: Economics/rdoFPRDM
 msgid "F-PRDM Fuel Production (m)"
 msgstr "F-PRDM produção comb. (mi)|F-PRDM prod. comb. (mi)"
@@ -4237,7 +4261,7 @@ msgstr "M-CIO cap. manutenção incl. orbital|M-CIO cap. manut. c/ orbital"
 msgid "M-MSP Maintenance Stockpile"
 msgstr "M-MSP estoque de manutenção|M-MSP estoque manut."
 
-#. max-width: 186px (~30 chars)
+#. max-width: 170px (~28 chars)
 #: Economics/rdoMPROD
 msgid "M-PROD MSP Production per Year"
 msgstr "M-PROD produção de MSP por ano|M-PROD MSP produzidos/ano"
@@ -4247,7 +4271,7 @@ msgstr "M-PROD produção de MSP por ano|M-PROD MSP produzidos/ano"
 msgid "M-TONS Maintained Tonnage"
 msgstr "M-TONS tonelagem mantida"
 
-#. max-width: 180px (~28 chars)
+#. max-width: 158px (~26 chars)
 #: Economics/rdoMYEAR
 msgid "M-YEAR MSP Required per Year"
 msgstr "M-YEAR MSP exigidos por ano|M-YEAR MSP exigidos/ano"
@@ -4781,7 +4805,7 @@ msgstr "Supor capaz de saltar|Supor capaz de salto"
 msgid "Asteroids"
 msgstr "Asteroides|Aster."
 
-#. max-width: 255px (~42 chars)
+#. max-width: 232px (~38 chars)
 #: FleetWindow/chkAutoAssign
 msgid "Automated Assignment for Admin Command"
 msgstr "Atribuição automática para comando administrativo|Atribuição auto. p/ comando adm."
@@ -4811,7 +4835,7 @@ msgstr "Contatos"
 msgid "Current Contact Threats"
 msgstr "Ameaças de contatos atuais|Ameaças de contatos"
 
-#. max-width: 108px (~17 chars)
+#. max-width: 104px (~17 chars)
 #: FleetWindow/chkCurrentSystem
 msgid "Current System"
 msgstr "Sistema atual"
@@ -4821,7 +4845,7 @@ msgstr "Sistema atual"
 msgid "Cycle Moves"
 msgstr "Ciclar movimentos|Ciclar movim."
 
-#. max-width: 78px (~13 chars)
+#. max-width: 1px (~0 chars)
 #: FleetWindow/chkDanger
 msgid "Avoid Danger"
 msgstr "Evitar perigo"
@@ -4861,7 +4885,7 @@ msgstr "Atrib. #"
 msgid "Dwarf Planets"
 msgstr "Planetas anões|Plan. anões"
 
-#. max-width: 104px (~17 chars)
+#. max-width: 2px (~0 chars)
 #: FleetWindow/chkExcSurveyed
 msgid "Exclude Surveyed"
 msgstr "Excluir levantados|Excl. levantados"
@@ -4895,7 +4919,7 @@ msgstr "Excluir TP|Excl. TP"
 msgid "Exclude any ship contacts which are only visible via their transponder"
 msgstr "Exclui contatos de naves visíveis apenas pelo transponder"
 
-#. max-width: 104px (~17 chars)
+#. max-width: 2px (~0 chars)
 #: FleetWindow/chkFilterOrders
 msgid "Order Filtering"
 msgstr "Filtrar ordens"
@@ -4910,7 +4934,7 @@ msgstr "Corpos celestes|Corpos"
 msgid "Fleets"
 msgstr "Frotas"
 
-#. max-width: 72px (~11 chars)
+#. max-width: 58px (~9 chars)
 #: FleetWindow/chkHostileOnly
 msgid "Hostile Only"
 msgstr "Só hostis"
@@ -4925,7 +4949,7 @@ msgstr "Ignorar ordens condicionais|Ignorar ordens condic."
 msgid "Ignore Standing Orders"
 msgstr "Ignorar ordens permanentes|Ignorar ordens perm."
 
-#. max-width: 103px (~17 chars)
+#. max-width: 88px (~14 chars)
 #: FleetWindow/chkIncFAC
 msgid "Show FAC Names"
 msgstr "Mostrar nomes FAC|Nomes FAC"
@@ -4955,12 +4979,12 @@ msgstr "Incluir esquadrilhas"
 msgid "Lifepods"
 msgstr "Cápsulas de fuga|Cápsulas"
 
-#. max-width: 126px (~20 chars)
+#. max-width: 103px (~17 chars)
 #: FleetWindow/chkLoadSubUnits
 msgid "Load All Sub-Units"
 msgstr "Carregar todas subunidades|Carregar subunidades"
 
-#. max-width: 89px (~16 chars)
+#. max-width: 2px (~0 chars)
 #: FleetWindow/chkLocation TacticalMap/chkSL
 msgid "Survey Locations"
 msgstr "Pontos de levantamento|Pontos levant."
@@ -4970,12 +4994,12 @@ msgstr "Pontos de levantamento|Pontos levant."
 msgid "Exclude Non-Armed"
 msgstr "Excluir não armadas|Excl. não armadas"
 
-#. max-width: 116px (~19 chars)
+#. max-width: 115px (~19 chars)
 #: FleetWindow/chkLogSupplyShip FleetWindow/chkSupplyShip
 msgid "Exclude Supply Ships"
 msgstr "Excluir navios de suprim.|Excl. nav. suprim."
 
-#. max-width: 76px (~12 chars)
+#. max-width: 1px (~0 chars)
 #: FleetWindow/chkMaxSpeed
 msgid "Max Speed"
 msgstr "Veloc. máx."
@@ -4985,7 +5009,7 @@ msgstr "Veloc. máx."
 msgid "Moons"
 msgstr "Luas"
 
-#. max-width: 153px (~25 chars)
+#. max-width: 135px (~22 chars)
 #: FleetWindow/chkObsoleteMissiles
 msgid "Show Obsolete Missiles"
 msgstr "Mostrar mísseis obsoletos|Mísseis obsoletos"
@@ -4995,7 +5019,7 @@ msgstr "Mostrar mísseis obsoletos|Mísseis obsoletos"
 msgid "Orders"
 msgstr "Ordens"
 
-#. max-width: 83px (~13 chars)
+#. max-width: 72px (~11 chars)
 #: FleetWindow/chkOverhauls
 msgid "Overhauls"
 msgstr "Revisões gerais|Revisões"
@@ -5054,7 +5078,7 @@ msgstr "Mostrar alcance das armas no mapa tático|Alcance das armas no mapa tát
 msgid "Wrecks"
 msgstr "Destroços|Destroç."
 
-#. max-width: 131px (~21 chars)
+#. max-width: 125px (~20 chars)
 #: FleetWindow/ckhTarget
 msgid "Designate as Target"
 msgstr "Designar como alvo"
@@ -5855,7 +5879,7 @@ msgstr "Míssil"
 msgid "Target"
 msgstr "Alvo"
 
-#. max-width: 117px (~19 chars)
+#. max-width: 93px (~15 chars)
 #: FleetWindow/rdoARSystem
 msgid "Autoroute by System"
 msgstr "Rota auto. por sistema|Rota por sistema"
@@ -5905,7 +5929,7 @@ msgstr "Modelos de ordens|Modelos ordens"
 msgid "Plotted LP"
 msgstr "LP traçado"
 
-#. max-width: 112px (~18 chars)
+#. max-width: 104px (~17 chars)
 #: FleetWindow/rdoSL
 msgid "System Locations"
 msgstr "Locais do sistema|Locais sistema"
@@ -6042,7 +6066,7 @@ msgstr "Sem setor"
 msgid "Automatically set protection status for any alien race that is detected in this system for the first time"
 msgstr "Define automaticamente o status de proteção para qualquer raça alienígena detectada neste sistema pela primeira vez"
 
-#. max-width: 83px (~13 chars)
+#. max-width: 78px (~12 chars)
 #: GalacticMap/chkActiveOnly TacticalMap/chkActiveOnly
 msgid "Active Only"
 msgstr "Só ativos"
@@ -6338,7 +6362,7 @@ msgstr "Corpos celestes levantados|Corpos levantados"
 msgid "System Icon Only"
 msgstr "Só ícone do sistema|Só ícone sistema"
 
-#. max-width: 104px (~17 chars)
+#. max-width: 92px (~15 chars)
 #: GalacticMap/chkTracking TacticalMap/chkTracking
 msgid "Tracking Bonus"
 msgstr "Bônus de rastreamento|Bônus rastreio"
@@ -7624,7 +7648,7 @@ msgstr "Superfície-órbita"
 msgid "Xenoarchaeology"
 msgstr "Xenoarqueologia"
 
-#. max-width: 80px (~13 chars)
+#. max-width: 67px (~11 chars)
 #: GroundUnitDesign/chkCreationDate
 msgid "Sort Creation"
 msgstr "Ordenar por criação|Por criação"
@@ -7659,7 +7683,7 @@ msgstr "Pedir quantidade|Pedir qtd."
 msgid "Point Defence Weapon"
 msgstr "Arma de defesa de ponto|Arma PD"
 
-#. max-width: 72px (~13 chars)
+#. max-width: 70px (~12 chars)
 #: GroundUnitDesign/chkPosition GroundUnitDesign/cmdFieldPosition GroundUnitDesign/cmdNodeFieldPosition
 msgid "Field Position"
 msgstr "Posição de campo|Posição"
@@ -7689,7 +7713,7 @@ msgstr "Mostrar modelos obsoletos|Modelos obsoletos"
 msgid "Support"
 msgstr "Apoio"
 
-#. max-width: 126px (~20 chars)
+#. max-width: 116px (~19 chars)
 #: GroundUnitDesign/chkUseForReplacements
 msgid "Use For Replacements"
 msgstr "Usar para reposições|Para reposições"
@@ -7888,7 +7912,7 @@ msgstr "Modelo de reposição|Modelo reposição"
 msgid "Racial Tracking Speed"
 msgstr "Velocidade de rastreamento racial|Rastreio racial"
 
-#. max-width: 565px (~93 chars)
+#. max-width: 548px (~90 chars)
 #: GroundUnitDesign/label6
 msgid "Dragging a node. No parent = copy, Parent = move ."
 msgstr "Arrastando um nó. Sem pai = copiar, com pai = mover."
@@ -9424,22 +9448,22 @@ msgstr "Criar população no espaço profundo|Criar pop. espaço profundo"
 msgid "Active Sensors"
 msgstr "Sensores ativos"
 
-#. max-width: 156px (~25 chars)
+#. max-width: 149px (~27 chars)
 #: TacticalMap/chkAllRace
 msgid "All Windows Linked to Race"
 msgstr "Todas as janelas ligadas à raça|Janelas por raça"
 
-#. max-width: 156px (~27 chars)
+#. max-width: 149px (~27 chars)
 #: TacticalMap/chkAstColOnly
 msgid "Asteroid with Colonies Only"
 msgstr "Só asteroides com colônias|Asteroides c/ colônias"
 
-#. max-width: 156px (~25 chars)
+#. max-width: 140px (~25 chars)
 #: TacticalMap/chkAstMinOnly
 msgid "Asteroid with Minerals Only"
 msgstr "Só asteroides com minerais|Ast. com minerais"
 
-#. max-width: 89px (~16 chars)
+#. max-width: 72px (~13 chars)
 #: TacticalMap/chkAstNames
 msgid "Asteroid Names"
 msgstr "Nomes de asteroides|Nomes ast."
@@ -9449,22 +9473,22 @@ msgstr "Nomes de asteroides|Nomes ast."
 msgid "Asteroid Orbits"
 msgstr "Órbitas de asteroides|Órbitas ast."
 
-#. max-width: 279px (~51 chars)
+#. max-width: 269px (~49 chars)
 #: TacticalMap/chkAutoShortOnly
 msgid "Run Automated Turns for Shortened Increments Only"
 msgstr "Turnos automáticos só para incrementos encurtados|Turnos auto. só p/ incrementos curtos"
 
-#. max-width: 103px (~17 chars)
+#. max-width: 90px (~14 chars)
 #: TacticalMap/chkBearing
 msgid "Fleet Heading"
 msgstr "Rumo da frota"
 
-#. max-width: 150px (~24 chars)
+#. max-width: 149px (~24 chars)
 #: TacticalMap/chkCCIncludeLowG
 msgid "Body CC Include Low G"
 msgstr "CC do corpo inclui baixa G|CC inclui baixa G"
 
-#. max-width: 116px (~19 chars)
+#. max-width: 108px (~17 chars)
 #: TacticalMap/chkCentre
 msgid "Centre on Selected"
 msgstr "Centralizar na seleção|Centralizar"
@@ -9474,7 +9498,7 @@ msgstr "Centralizar na seleção|Centralizar"
 msgid "Colonies"
 msgstr "Colônias"
 
-#. max-width: 89px (~14 chars)
+#. max-width: 71px (~13 chars)
 #: TacticalMap/chkCometNames
 msgid "Comet Names"
 msgstr "Nomes de cometas|Nomes com."
@@ -9484,12 +9508,12 @@ msgstr "Nomes de cometas|Nomes com."
 msgid "Comet Orbits"
 msgstr "Órbitas de cometas|Órbitas com."
 
-#. max-width: 152px (~25 chars)
+#. max-width: 149px (~24 chars)
 #: TacticalMap/chkCoordinates
 msgid "Body/Fleet Coordinates"
 msgstr "Coordenadas de corpos/frotas|Coord. corpos/frotas"
 
-#. max-width: 156px (~25 chars)
+#. max-width: 149px (~27 chars)
 #: TacticalMap/chkDisplayAllForms
 msgid "Keep Tactical in Background"
 msgstr "Manter mapa tático ao fundo|Tático ao fundo"
@@ -9514,7 +9538,7 @@ msgstr "Ocultar escoltas|Ocultar esc."
 msgid "Events - All Races"
 msgstr "Eventos - todas as raças|Eventos - todas"
 
-#. max-width: 115px (~19 chars)
+#. max-width: 103px (~17 chars)
 #: TacticalMap/chkFireControlRange
 msgid "Fire Control Range"
 msgstr "Alcance de controle de tiro|Alcance de FC"
@@ -9524,7 +9548,7 @@ msgstr "Alcance de controle de tiro|Alcance de FC"
 msgid "Weapon Range"
 msgstr "Alcance das armas|Alcance armas"
 
-#. max-width: 151px (~25 chars)
+#. max-width: 149px (~24 chars)
 #: TacticalMap/chkGasGiantColour
 msgid "Show Gas Giant Colour"
 msgstr "Mostrar cor de gigantes gasosos|Cor gig. gasosos"
@@ -9539,27 +9563,27 @@ msgstr "Pontos de levantamento geo|Pontos lev. geo"
 msgid "Hide Fleets in Orbit"
 msgstr "Ocultar frotas em órbita|Ocult. frotas órb."
 
-#. max-width: 152px (~25 chars)
+#. max-width: 147px (~24 chars)
 #: TacticalMap/chkHideSL
 msgid "Hide Surveyed Locations"
 msgstr "Ocultar locais levantados|Ocultar pontos lev."
 
-#. max-width: 148px (~24 chars)
+#. max-width: 143px (~23 chars)
 #: TacticalMap/chkHideWreckIDs
 msgid "Group Wrecks by Class"
 msgstr "Agrupar destroços por classe|Destroços por classe"
 
-#. max-width: 133px (~24 chars)
+#. max-width: 124px (~22 chars)
 #: TacticalMap/chkLostContacts
 msgid "Lost Contacts 1 Month"
 msgstr "Contatos perdidos 1 mês|Cont. perdidos 1 mês"
 
-#. max-width: 126px (~20 chars)
+#. max-width: 96px (~17 chars)
 #: TacticalMap/chkLostContactsOneDay
 msgid "Lost Contacts 1 Day"
 msgstr "Contatos perdidos 1 dia|Perdidos 1 dia"
 
-#. max-width: 127px (~21 chars)
+#. max-width: 118px (~21 chars)
 #: TacticalMap/chkLostContactsOneYear
 msgid "Lost Contacts 1 Year"
 msgstr "Contatos perdidos 1 ano|Perdidos 1 ano"
@@ -9569,12 +9593,12 @@ msgstr "Contatos perdidos 1 ano|Perdidos 1 ano"
 msgid "Packet Content"
 msgstr "Conteúdo de pacotes|Conteúdo pacote"
 
-#. max-width: 152px (~25 chars)
+#. max-width: 149px (~24 chars)
 #: TacticalMap/chkMinerals
 msgid "Mineral Concentrations"
 msgstr "Concentrações minerais"
 
-#. max-width: 89px (~14 chars)
+#. max-width: 72px (~13 chars)
 #: TacticalMap/chkMoonNames
 msgid "Moon Names"
 msgstr "Nomes de luas|Nomes luas"
@@ -9589,7 +9613,7 @@ msgstr "Órbitas de luas|Órb. luas"
 msgid "Movement Tail"
 msgstr "Rastro de movimento|Rastro"
 
-#. max-width: 156px (~25 chars)
+#. max-width: 112px (~18 chars)
 #: TacticalMap/chkNoOverlap
 msgid "No Child/Parent Overlaps"
 msgstr "Sem sobreposição pai/filho|Sem sobreposição"
@@ -9599,7 +9623,7 @@ msgstr "Sem sobreposição pai/filho|Sem sobreposição"
 msgid "Fleet Next Order"
 msgstr "Próxima ordem da frota|Próxima ordem"
 
-#. max-width: 89px (~16 chars)
+#. max-width: 70px (~12 chars)
 #: TacticalMap/chkPackets
 msgid "Mineral Packets"
 msgstr "Pacotes minerais|Pacotes min."
@@ -9613,7 +9637,7 @@ msgstr "Passivo vs assinatura 10|Passivo vs assin. 10"
 msgid "The range of passive sensors vs a signature of 10"
 msgstr "O alcance dos sensores passivos contra uma assinatura de 10"
 
-#. max-width: 154px (~25 chars)
+#. max-width: 135px (~22 chars)
 #: TacticalMap/chkPassive100
 msgid "Passive vs Signature 100"
 msgstr "Passivo vs assinatura 100|Passivo vs assin. 100"
@@ -9622,12 +9646,12 @@ msgstr "Passivo vs assinatura 100|Passivo vs assin. 100"
 msgid "The range of passive sensors vs a signature of 100"
 msgstr "O alcance dos sensores passivos contra uma assinatura de 100"
 
-#. max-width: 160px (~26 chars)
+#. max-width: 141px (~23 chars)
 #: TacticalMap/chkPassive1000
 msgid "Passive vs Signature 1000"
 msgstr "Passivo vs assinatura 1000|Passivo vs assin. 1000"
 
-#. max-width: 169px (~27 chars)
+#. max-width: 151px (~27 chars)
 #: TacticalMap/chkPassive10000
 msgid "Passive vs Signature 10,000"
 msgstr "Passivo vs assinatura 10.000|Passivo vs assin. 10.000"
@@ -9657,17 +9681,17 @@ msgstr "Corpos com levantamento|Corpos c/ lev."
 msgid "Launch Platform"
 msgstr "Plataforma de lançamento|Plataf. de lanç.|Origem salva"
 
-#. max-width: 92px (~15 chars)
+#. max-width: 90px (~14 chars)
 #: TacticalMap/chkSalvoTarget
 msgid "Salvo Target"
 msgstr "Alvo da salva"
 
-#. max-width: 81px (~14 chars)
+#. max-width: 80px (~14 chars)
 #: TacticalMap/chkSelectedOrbit
 msgid "Selected Orbit"
 msgstr "Órbita selecionada|Órb. selec."
 
-#. max-width: 156px (~25 chars)
+#. max-width: 110px (~18 chars)
 #: TacticalMap/chkShowBodyColours
 msgid "Body Colony Cost Colour"
 msgstr "Cor do custo de colonização|Cor do CC do corpo"
@@ -9682,7 +9706,7 @@ msgstr "Visual"
 msgid "Star Names"
 msgstr "Nomes de estrelas|Nomes estr."
 
-#. max-width: 79px (~13 chars)
+#. max-width: 76px (~12 chars)
 #: TacticalMap/chkStarOrbits
 msgid "Star Orbits"
 msgstr "Órbitas de estrelas|Órb. estr."
@@ -10261,3 +10285,189 @@ msgstr "Condições de medalha|Condições"
 #: frmSectors
 msgid "Sector Management"
 msgstr "Gerenciamento de setores"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Orbiting {0}"
+msgstr "Orbitando {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Stationed at {0}"
+msgstr "Estacionada em {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Surveying Survey Location #{0}"
+msgstr "Levantando o local de levantamento nº {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Stationed at Survey Location #{0}"
+msgstr "No local de levantamento nº {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Surveying {0}"
+msgstr "Levantando {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "{0} System"
+msgstr ""
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "No Orders"
+msgstr "Sem ordens"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "In Overhaul"
+msgstr "Em revisão"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Maint {0}"
+msgstr "Manut. {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "All Ships in Overhaul"
+msgstr "Todas as naves em revisão"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "{0}/{1} Ships in Overhaul"
+msgstr "{0}/{1} naves em revisão"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "{0}x Shipyard Task"
+msgstr "{0}x tarefa de estaleiro"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Orders: {0}"
+msgstr "Ordens: {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "All Orders Distance: {0}km"
+msgstr "Distância de todas as ordens: {0} km"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Travel Time Required: {0} days"
+msgstr "Tempo de viagem: {0} dias"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Travel Time Required: {0} hours"
+msgstr "Tempo de viagem: {0} horas"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "No Fleet Commander"
+msgstr "Sem comandante de frota"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Speed {0} km/s"
+msgstr "Velocidade {0} km/s"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Max Speed {0} km/s"
+msgstr "Velocidade máx. {0} km/s"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Annual MSP {0}"
+msgstr "MSP anual {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Missile Range {0}m  km"
+msgstr "Alcance de mísseis {0}m km"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Beam Range {0}k  km"
+msgstr "Alcance de feixes {0}k km"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Sensor Range {0}m  km"
+msgstr "Alcance de sensores {0}m km"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Geo Survey {0}"
+msgstr "Levant. geológico {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Grav Survey {0}"
+msgstr "Levant. gravitacional {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Annual Fuel Production {0} m litres"
+msgstr "Combustível anual {0} m litros"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Annual Terraforming {0}  atm"
+msgstr "Terraformação anual {0} atm"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Annual Mining {0}  tons"
+msgstr "Mineração anual {0} t"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Fuel {0}m / {1}m litres"
+msgstr "Combustível {0}m / {1}m litros"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Troop Capacity {0} ({1})"
+msgstr "Tropas {0} ({1})"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Cargo Capacity {0} ({1})"
+msgstr "Capacidade de carga {0} ({1})"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Colonist Capacity {0}"
+msgstr "Colonos {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Maintenance Support {0} tons"
+msgstr "Suporte de manutenção {0} t"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Military Hulls {0} tons"
+msgstr "Cascos militares {0} t"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Total Crew {0}"
+msgstr "Tripulação {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Fleet Cost {0}"
+msgstr "Custo da frota {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "Cargo: {0}"
+msgstr "Carga: {0}"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "No Ships Present"
+msgstr "Nenhuma nave presente"
+
+#: FleetWindow/lblLocation FleetWindow/lblFleetData
+msgid "No Standing Orders"
+msgstr "Sem ordens permanentes"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Battle Fleet"
+msgstr "Frota de batalha"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Survey Fleet"
+msgstr "Frota de levantamento"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "{0} System"
+msgstr "Sistema {0}"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Colony Fleet"
+msgstr "Frota colonial"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Cargo Fleet"
+msgstr "Frota de carga"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Shipyard Fleet"
+msgstr "Frota do estaleiro"

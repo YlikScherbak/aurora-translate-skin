@@ -240,7 +240,89 @@ namespace AuroraSkin
                 map[Key(e.Context, e.Id)] = e.Str;
             }
             _map = map;
+            _labelTemplates = LabelTemplates(PoFile.Parse(poFile));
             return map.Count;
+        }
+
+        // ---------- labels built in code ----------
+        // The game builds some labels from pieces, groups separated by runs of spaces:
+        // "Sol System     Orbiting Earth     No Orders". A label without a whole translation is
+        // translated group by group: a group as a whole, with its numbers as {0}… (as tree nodes),
+        // or by a template whose {0}, {1}… stand for any text ("Orbiting {0}", "{0} System").
+
+        sealed class LabelTemplate
+        {
+            public string Context;
+            public System.Text.RegularExpressions.Regex Pattern;
+            public string Str;
+            public int Literal;   // characters outside the placeholders: more specific templates first
+        }
+
+        static List<LabelTemplate> _labelTemplates = new List<LabelTemplate>();
+        static readonly System.Text.RegularExpressions.Regex Placeholder = new System.Text.RegularExpressions.Regex(@"\{(\d)\}");
+        static readonly System.Text.RegularExpressions.Regex GroupSeparator = new System.Text.RegularExpressions.Regex(@"( {3,})");
+
+        static List<LabelTemplate> LabelTemplates(IEnumerable<PoEntry> entries)
+        {
+            var list = new List<LabelTemplate>();
+            foreach (PoEntry e in entries)
+            {
+                if (e.Id.Length == 0 || e.Fuzzy || string.IsNullOrEmpty(e.Str) || !Placeholder.IsMatch(e.Id)) continue;
+                string literal = Placeholder.Replace(e.Id, "");
+                if (literal.Trim().Length == 0) continue;   // "{0}" alone would match everything
+                string pattern = "^" + Placeholder.Replace(System.Text.RegularExpressions.Regex.Escape(e.Id).Replace(@"\{", "{"),
+                    m => "(?<p" + m.Groups[1].Value + ">.+?)") + "$";
+                list.Add(new LabelTemplate
+                {
+                    Context = string.IsNullOrEmpty(e.Context) ? null : e.Context,
+                    Pattern = new System.Text.RegularExpressions.Regex(pattern, System.Text.RegularExpressions.RegexOptions.Singleline),
+                    Str = Variants(e.Str).FirstOrDefault() ?? e.Str,
+                    Literal = literal.Length
+                });
+            }
+            // window-specific first, then the longest literal text
+            list.Sort((a, b) => a.Context == null && b.Context != null ? 1 : a.Context != null && b.Context == null ? -1 : b.Literal.CompareTo(a.Literal));
+            return list;
+        }
+
+        /// <summary>
+        /// Text to show for a label the game built in code; the original text if no group of it
+        /// has a translation. Call only when the whole text has no translation.
+        /// </summary>
+        public static string TranslateLabel(string context, string text)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0) return text;
+            string[] parts = GroupSeparator.Split(text);   // groups and, between them, the separators
+            bool changed = false;
+            for (int i = 0; i < parts.Length; i += 2)
+            {
+                string part = parts[i];
+                if (part.Trim().Length == 0) continue;
+                string lead = part.Substring(0, part.Length - part.TrimStart().Length);
+                string trail = part.Substring(part.TrimEnd().Length);
+                string core = part.Trim();
+                string s = TranslatePart(context, core) ?? MatchLabelTemplate(context, core);
+                if (s == null || s == core) continue;
+                parts[i] = lead + s + trail;
+                changed = true;
+            }
+            return changed ? string.Concat(parts) : text;
+        }
+
+        static string MatchLabelTemplate(string context, string text)
+        {
+            foreach (LabelTemplate t in _labelTemplates)
+            {
+                if (t.Context != null && t.Context != context) continue;
+                var m = t.Pattern.Match(text);
+                if (!m.Success) continue;
+                return Placeholder.Replace(t.Str, p =>
+                {
+                    var g = m.Groups["p" + p.Groups[1].Value];
+                    return g.Success ? g.Value : p.Value;
+                });
+            }
+            return null;
         }
 
         static string Key(string context, string id)
@@ -321,6 +403,52 @@ namespace AuroraSkin
         public static string Translate(string context, string text)
         {
             return Translate(context, text, null);
+        }
+
+        // ---------- tree nodes ----------
+        // Tree nodes are built in code: "Scientists (12)", "Admin Rating 6  (1)". A node is translated
+        // as a whole; else without a trailing count "(12)", which is put back; and both ways numbers
+        // may be written as {0}, {1}… in the msgid ("Admin Rating {0}").
+        static readonly System.Text.RegularExpressions.Regex NodeCount =
+            new System.Text.RegularExpressions.Regex(@"^(?<head>.*?\S)(?<tail>\s*\(\d[\d,.]*\)\s*)$");
+        static readonly System.Text.RegularExpressions.Regex Number =
+            new System.Text.RegularExpressions.Regex(@"\d[\d,.]*");
+
+        /// <summary>Text to show for a tree node; the original text if there is no translation.</summary>
+        public static string TranslateNode(string context, string text)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0) return text;
+            string s = TranslatePart(context, text);
+            if (s != null) return s;
+            var m = NodeCount.Match(text);
+            if (m.Success)
+            {
+                s = TranslatePart(context, m.Groups["head"].Value);
+                if (s != null) return s + m.Groups["tail"].Value;
+            }
+            return text;
+        }
+
+        /// <summary>The node text with its numbers as {0}, {1}… (the msgid of a node template).</summary>
+        public static string NodeTemplate(string text)
+        {
+            int n = 0;
+            return Number.Replace(text, delegate { return "{" + (n++) + "}"; });
+        }
+
+        static string TranslatePart(string context, string text)
+        {
+            if (Lookup(context, text) != null) return Translate(context, text);
+            if (!Number.IsMatch(text)) return null;
+            string template = NodeTemplate(text);
+            string msgstr = Lookup(context, template);
+            if (msgstr == null) return null;
+            List<string> variants = Variants(msgstr);
+            if (variants.Count == 0) return null;
+            var numbers = Number.Matches(text);
+            string r = variants[0];
+            for (int i = 0; i < numbers.Count; i++) r = r.Replace("{" + i + "}", numbers[i].Value);
+            return r;
         }
 
         // ---------- event messages (lang/events.<lang>.po) ----------

@@ -628,6 +628,40 @@ namespace AuroraSkin
             FixLight(tv);
             tv.LineColor = Palette.Muted;
             Theme(tv, "DarkMode_Explorer");
+            // Node texts are translated when drawn (the nodes keep the game's English text, which the
+            // game's own code reads). Not our own trees (already translated) nor trees the game draws.
+            if (tv.Name == "tvAchievements" || tv.DrawMode != TreeViewDrawMode.Normal) return;
+            tv.DrawMode = TreeViewDrawMode.OwnerDrawText;
+            tv.DrawNode += DrawTreeNode;
+            // A translation may be wider than the node's own bounds, which the control repaints on
+            // selection changes: repaint the whole tree so no old highlight stays beside a node.
+            tv.AfterSelect += delegate { tv.Invalidate(); };
+            tv.GotFocus += delegate { tv.Invalidate(); };
+            tv.LostFocus += delegate { tv.Invalidate(); };
+        }
+
+        static void DrawTreeNode(object sender, DrawTreeNodeEventArgs e)
+        {
+            var tv = (TreeView)sender;
+            TreeNode node = e.Node;
+            if (node == null || e.Bounds.Width <= 0 || e.Bounds.Height <= 0) { e.DrawDefault = true; return; }
+            try
+            {
+                Font font = node.NodeFont ?? tv.Font;
+                if (Collector.Enabled && (node.Level == 0 || node.Nodes.Count > 0))
+                    Collector.RecordNode(tv, node.Text, font);   // group nodes; leaves are mostly names
+                string shown = Localization.TranslateNode(Context(tv), node.Text);
+                bool selected = (e.State & TreeNodeStates.Selected) != 0 && (tv.Focused || !tv.HideSelection);
+                int width = Math.Max(e.Bounds.Width,
+                    TextRenderer.MeasureText(e.Graphics, shown, font, Size.Empty, TextFormatFlags.NoPadding | TextFormatFlags.NoPrefix).Width + 4);
+                var r = new Rectangle(e.Bounds.X, e.Bounds.Y, width, e.Bounds.Height);
+                Color back = selected ? Palette.RowSel : (node.BackColor.IsEmpty ? tv.BackColor : node.BackColor);
+                Color fore = selected ? Palette.Text : (node.ForeColor.IsEmpty ? tv.ForeColor : node.ForeColor);
+                using (var brush = new SolidBrush(back)) e.Graphics.FillRectangle(brush, r);
+                TextRenderer.DrawText(e.Graphics, shown, font, new Rectangle(r.X + 2, r.Y, r.Width - 2, r.Height), fore,
+                    TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix | TextFormatFlags.NoPadding);
+            }
+            catch (Exception ex) { e.DrawDefault = true; Log("tree node: " + ex.Message); }
         }
 
         // Light (system default) backgrounds become dark; colours the game chose stay.
@@ -772,6 +806,12 @@ namespace AuroraSkin
                     ? TextRenderer.MeasureText(v, c.Font, new Size(width, int.MaxValue),
                           TextFormatFlags.WordBreak | TextFormatFlags.NoPadding).Height <= c.Height
                     : FitsLine(v, c.Font, width));
+                // labels built in code ("Sol System     Orbiting Earth"): group by group
+                if (shown == original && c is Label)
+                {
+                    Collector.RecordLabelGroups(c, original);
+                    shown = Localization.TranslateLabel(Context(c), original);
+                }
             }
             ShownText.Remove(c);
             if (shown == original) return;

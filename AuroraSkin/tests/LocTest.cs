@@ -36,7 +36,7 @@ static class LocTest
 
         // Parser
         var entries = PoFile.Parse(po);
-        Eq("entry count (header + 10 entries; obsolete ignored)", 11, entries.Count);
+        Eq("entry count (header + 19 entries; obsolete ignored)", 20, entries.Count);
         Eq("header msgid empty", "", entries[0].Id);
         Eq("reference parsed", "Economics / tabSummary", entries[1].References[0]);
         Eq("extracted comment parsed", "max-width: 96px (~14 chars)", entries[1].ExtractedComments[0]);
@@ -44,7 +44,7 @@ static class LocTest
 
         // Lookup
         int n = Localization.Load(po);
-        Eq("loaded (header, fuzzy, empty skipped)", 8, n);
+        Eq("loaded (header, fuzzy, empty skipped)", 17, n);
         Eq("plain", "Сводка", Localization.Translate(null, "Summary"));
         Eq("context wins", "Шахта", Localization.Translate("Economics", "Mine"));
         Eq("other context falls back", "Мина", Localization.Translate("Research", "Mine"));
@@ -55,6 +55,25 @@ static class LocTest
         Eq("null text", null, Localization.Translate(null, null));
         Eq("multi-line + escapes", "Многострочный \"текст\"\nконец", Localization.Translate(null, "Multi line"));
         Eq("entries without blank line", "Без пустой строки", Localization.Translate(null, "No Blank Line Before"));
+        // tree nodes (translated when drawn)
+        Eq("node: whole text", "Учёные", Localization.TranslateNode("CommandersWindow", "Scientists"));
+        Eq("node: count kept", "Учёные (12)", Localization.TranslateNode("CommandersWindow", "Scientists (12)"));
+        Eq("node: number template + count", "Рейтинг администратора 6  (1)", Localization.TranslateNode("CommandersWindow", "Admin Rating 6  (1)"));
+        Eq("node: number template alone", "Рейтинг администратора 3", Localization.TranslateNode(null, "Admin Rating 3"));
+        Eq("node: window-specific", "Боевой флот", Localization.TranslateNode("FleetWindow", "Battle Fleet"));
+        Eq("node: count with separators", "В отставке / погибшие (1,204)", Localization.TranslateNode(null, "Retired / Died (1,204)"));
+        Eq("node: player's name unchanged", "Battle Fleet Alpha", Localization.TranslateNode("FleetWindow", "Battle Fleet Alpha"));
+        Eq("node: unknown with count unchanged", "HMS Hood (2)", Localization.TranslateNode(null, "HMS Hood (2)"));
+        Eq("node: null", null, Localization.TranslateNode(null, null));
+        Eq("node template", "Admin Rating {0}  ({1})", Localization.NodeTemplate("Admin Rating 6  (1)"));
+        // labels built in code: group by group
+        Eq("label: groups, name templates, whole group", "Система Sol     На орбите Earth     Нет приказов", Localization.TranslateLabel("FleetWindow", "Sol System     Orbiting Earth     No Orders"));
+        Eq("label: number template, trailing spaces kept", "Скорость 1 км/с    ", Localization.TranslateLabel(null, "Speed 1 km/s    "));
+        Eq("label: two numbers", "Топливо 12m / 30m л", Localization.TranslateLabel(null, "Fuel 12m / 30m litres"));
+        Eq("label: partly translated", "Топливо 0m / 0m л    MSP 0 / 0    Fleet Cost 0    ", Localization.TranslateLabel(null, "Fuel 0m / 0m litres    MSP 0 / 0    Fleet Cost 0    "));
+        Eq("label: nothing matches", "Stationed at Mars", Localization.TranslateLabel(null, "Stationed at Mars"));
+        Eq("label: template needs its text", "Orbiting", Localization.TranslateLabel(null, "Orbiting"));
+        Eq("label: null", null, Localization.TranslateLabel(null, null));
         Eq("plural: msgstr[0]", "Форма0", Localization.Translate(null, "Plural"));
         Eq("obsolete ignored", "Obsolete", Localization.Translate(null, "Obsolete"));
         Eq("padded text uses trimmed entry", "Сводка", Localization.Translate(null, "Summary      "));

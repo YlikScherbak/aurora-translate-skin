@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5
+
+- **Trees are translated** (commanders, fleets, colonies, class design and the other tree lists of the game): node texts are translated when drawn, so the game itself still sees its own English text. A trailing count `(12)` is kept, and numbers in a node may be written as `{0}` in the msgid (`Admin Rating {0}`). Names given by the player, systems and rank names of existing games stay as they are. `--collect` records tree group nodes into `interface.pot`.
+- **Labels the game builds in code are translated group by group** (groups separated by runs of spaces): the fleet panel ("Sol System     Orbiting Earth     No Orders", speed, fuel, ranges, cargo, crew, cost…) is translated now. A group is translated as a whole, with its numbers as `{0}`, or by a template whose `{0}` stands for any text (`Orbiting {0}`); a template may be limited to one window with `msgctxt`. `--collect` records such groups that have numbers.
+- Russian: the tree texts and the fleet panel are translated; "Commander" is "Командир" (as in Vityara3000's translation), so the ship list column and the event category read right.
+- Portuguese (Brazil) draft: the same new strings translated.
+
 ## 1.0.4
 
 - **Event log colours by category**: the event type cell of the event log is coloured by what the event is about: science blue, war red, construction green, exploration teal, colonies amber, personnel purple, aliens orange, problems yellow. Edit colours and categories in `themes\events\default.ini` ("Edit…" in the launcher); colours you set in the game itself still win. "Game CSV…" saves the same colours for the game's own Import Colours button. Switch off in the launcher.

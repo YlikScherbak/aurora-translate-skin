@@ -81,6 +81,34 @@ namespace AuroraSkin
         }
 
         /// <summary>
+        /// Records a tree node: without a trailing count "(12)" and with its other numbers as {0}, {1}…
+        /// ("Admin Rating 6  (1)" is recorded as "Admin Rating {0}"), the forms Localization.TranslateNode looks up.
+        /// </summary>
+        public static void RecordNode(Control tree, string text, Font font)
+        {
+            if (!Enabled || string.IsNullOrEmpty(text)) return;
+            var m = System.Text.RegularExpressions.Regex.Match(text, @"^(?<head>.*?\S)\s*\(\d[\d,.]*\)\s*$");
+            string head = m.Success ? m.Groups["head"].Value : text.Trim();
+            Record(tree, Localization.NodeTemplate(head), NoLimit, font, true);
+        }
+
+        /// <summary>
+        /// Records the groups of a label built in code ("Fuel 0m / 0m litres    MSP 0 / 0") that have
+        /// numbers, with the numbers as {0}, {1}… ("Fuel {0}m / {1}m litres"). Groups with names
+        /// instead of numbers ("Orbiting Earth") need templates written by hand.
+        /// </summary>
+        public static void RecordLabelGroups(Control label, string text)
+        {
+            if (!Enabled || string.IsNullOrEmpty(text)) return;
+            foreach (string part in System.Text.RegularExpressions.Regex.Split(text, " {3,}"))
+            {
+                string g = part.Trim();
+                if (g.Length == 0 || !g.Any(char.IsDigit) || !g.Any(char.IsLetter)) continue;
+                Record(label, Localization.NodeTemplate(g), NoLimit, label.Font, true);
+            }
+        }
+
+        /// <summary>
         /// Records the captions of every control of a window, also hidden ones and those on tabs
         /// nobody opened (buttons that appear only after a selection, nested tabs): painting alone
         /// misses them. The width is the control's own; a later paint may narrow it.
