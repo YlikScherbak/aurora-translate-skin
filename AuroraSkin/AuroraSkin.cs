@@ -17,6 +17,8 @@
 //        --theme=id colour theme themes\<id>.ini (Themes.cs; default graphite)
 //        --no-help  no "?" caption buttons or F1 help (HelpWindow.cs); --no-achievements: no achievements (Achievements.cs)
 //        --no-event-colours  no category colours in the event log (EventColours.cs)
+//        --no-descriptions   class, component and ship descriptions stay English (for copying to the forum)
+//        --no-map-events     the game draws the events on the tactical map itself (MapEvents.cs)
 //        (no arguments: the launcher window, Launcher.cs; settings in AuroraSkin.ini)
 //
 // C# 5 only (built by the .NET Framework csc, see build.ps1).
@@ -148,6 +150,8 @@ namespace AuroraSkin
                 if (flags.Contains(" --no-help ")) Skin.HelpOn = false;
                 if (flags.Contains(" --no-achievements ")) Skin.AchievementsOn = false;
                 if (flags.Contains(" --no-event-colours ")) EventColours.On = false;
+                if (flags.Contains(" --no-descriptions ")) Skin.DescriptionsOn = false;
+                if (flags.Contains(" --no-map-events ")) MapEvents.On = false;
                 if (flags.Contains(" --dump ")) Skin.Dump = true;                if (flags.Contains(" --trace "))
                     AppDomain.CurrentDomain.FirstChanceException += (s, e) =>
                         Skin.Log("first-chance " + e.Exception.GetType().Name + ": " + e.Exception.Message +
@@ -239,6 +243,7 @@ namespace AuroraSkin
                         StyleForm(form);
                         if (Newcomer && form.IsHandleCreated) form.BeginInvoke((MethodInvoker)Help.Restack);
                     }
+                    else MessageBoxes.OnActivate(wParam);   // the game's message boxes: native dialogs
                 }
                 catch (Exception ex) { Log(ex.ToString()); }
             }
@@ -267,6 +272,7 @@ namespace AuroraSkin
             }
             DarkTitleBar(form);
             FitToScreen(form);
+            MapEvents.Attach(form);
             // Every game window shows "(Aurora Translate Skin)" in its title (asked by the game's
             // author, so screenshots and bug reports show the skin was running); the game's own
             // title text stays unchanged underneath (ShownText).
@@ -388,12 +394,17 @@ namespace AuroraSkin
             }
 
             var ro = c as TextBoxBase;
-            if (ro != null && ro.ReadOnly && (Collector.Enabled || Localization.Active))
+            if (ro != null && ro.ReadOnly && !(ro.Multiline && DescriptionBoxes.Contains(ro.Name)) && (Collector.Enabled || Localization.Active))
             {
                 // read-only boxes the game fills with fixed texts (e.g. the description of a game
                 // option shown on hover): translated only when the whole text has a translation
                 ReadOnlyText(ro);
                 ro.TextChanged += delegate { ReadOnlyText(ro); };
+            }
+            else if (ro != null && ro.Multiline && DescriptionBoxes.Contains(ro.Name) && (Collector.Enabled || Localization.Active))
+            {
+                DescriptionText(ro);
+                ro.TextChanged += delegate { DescriptionText(ro); };
             }
 
             if (c is Button) StyleButton((Button)c);
@@ -483,7 +494,7 @@ namespace AuroraSkin
                 if (e.Index < 0 || e.Index >= cb.Items.Count) return;
                 string item = cb.GetItemText(cb.Items[e.Index]);
                 Collector.Record(cb, item, e.Bounds.Width - 4, cb.Font);
-                string shown = Localization.Translate(Context(cb), item);
+                string shown = Localization.TranslateBuilt(Context(cb), item);
                 TextRenderer.DrawText(e.Graphics, shown, cb.Font, Rectangle.Inflate(e.Bounds, -2, 0), cb.Enabled ? cb.ForeColor : Palette.Muted,
                     TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);
             };
@@ -499,7 +510,7 @@ namespace AuroraSkin
                     int need = cb.Width;
                     int n = Math.Min(cb.Items.Count, 300);
                     for (int i = 0; i < n; i++)
-                        need = Math.Max(need, TextRenderer.MeasureText(Localization.Translate(Context(cb), cb.GetItemText(cb.Items[i])), cb.Font).Width
+                        need = Math.Max(need, TextRenderer.MeasureText(Localization.TranslateBuilt(Context(cb), cb.GetItemText(cb.Items[i])), cb.Font).Width
                                               + SystemInformation.VerticalScrollBarWidth + 8);
                     int max = Screen.FromControl(cb).WorkingArea.Width / 2;
                     cb.DropDownWidth = Math.Min(need, Math.Max(cb.Width, max));
@@ -616,7 +627,7 @@ namespace AuroraSkin
             if (e.Index < 0 || e.Index >= lb.Items.Count) return;
             string item = lb.GetItemText(lb.Items[e.Index]);
             Collector.Record(lb, item, e.Bounds.Width - 4, lb.Font);
-            string shown = Localization.Translate(Context(lb), item, v => FitsLine(v, lb.Font, e.Bounds.Width - 4));
+            string shown = Localization.TranslateBuilt(Context(lb), item, v => FitsLine(v, lb.Font, e.Bounds.Width - 4));
             TextRenderer.DrawText(e.Graphics, shown, lb.Font,
                 Rectangle.Inflate(e.Bounds, -2, 0), lb.ForeColor,
                 TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix |
@@ -772,6 +783,33 @@ namespace AuroraSkin
             tb.Text = shown;
         }
 
+        // Descriptions the game builds line by line: the class summary and component details in the
+        // class design window, the details in Create Research Project, the ship and class summaries
+        // in the fleet window. Players copy them to the forum, so they can stay English
+        // (--no-descriptions, "Translate descriptions" in the launcher settings).
+        public static bool DescriptionsOn = true;
+        static readonly HashSet<string> DescriptionBoxes = new HashSet<string>
+            { "txtSummary", "txtComponentDetail", "txtDetails", "txtShipSummary", "txtClassDisplay", "txtDesignErrors" };
+
+        static void DescriptionText(TextBoxBase tb)
+        {
+            string[] st;
+            if (ShownText.TryGetValue(tb, out st) && tb.Text == st[1]) return; // our own change
+            string original = tb.Text;
+            ShownText.Remove(tb);
+            if (Collector.Enabled)
+                foreach (string line in original.Split('\n'))
+                    if (line.Trim().Length > 0) Collector.RecordLabelGroups(tb, line.TrimEnd('\r'));
+            // the design errors are always translated: hints for the player, not text for the forum
+            if (!Localization.Active || (!DescriptionsOn && tb.Name != "txtDesignErrors") || original.Length == 0) return;
+            string shown = Localization.TranslateLines(Context(tb), original);
+            if (shown == original) return;
+            ShownText.Add(tb, new[] { original, shown });
+            int start = tb.SelectionStart;
+            tb.Text = shown;
+            tb.SelectionStart = Math.Min(start, shown.Length);
+        }
+
         public const string TitleMark = "   (Aurora Translate Skin)";
 
         static void OnText(Control c)
@@ -796,7 +834,7 @@ namespace AuroraSkin
 
             string original = c.Text;
             string shown;
-            if (c is Form) shown = (Localization.Active ? Localization.Translate(Context(c), original) : original) + TitleMark;
+            if (c is Form) shown = (Localization.Active ? Localization.TranslateBuilt(Context(c), original) : original) + TitleMark;
             else
             {
                 int width = TextWidth(c);
@@ -812,6 +850,7 @@ namespace AuroraSkin
                     Collector.RecordLabelGroups(c, original);
                     shown = Localization.TranslateLabel(Context(c), original);
                 }
+                if (c is Label) shown = Localization.Dates(shown);
             }
             ShownText.Remove(c);
             if (shown == original) return;
@@ -1389,7 +1428,7 @@ namespace AuroraSkin
                 var text = new Rectangle(3, 1, button.Left - 4, r.Height - 2);
                 bool focus = _c.Focused && !_c.DroppedDown;
                 if (focus) using (var b = new SolidBrush(Palette.RowSel)) g.FillRectangle(b, text);
-                string shown = _c.SelectedIndex >= 0 ? Localization.Translate(Skin.Context(_c), _c.GetItemText(_c.SelectedItem), v => Skin.FitsLine(v, _c.Font, text.Width)) : _c.Text;
+                string shown = _c.SelectedIndex >= 0 ? Localization.TranslateBuilt(Skin.Context(_c), _c.GetItemText(_c.SelectedItem), v => Skin.FitsLine(v, _c.Font, text.Width)) : _c.Text;
                 TextRenderer.DrawText(g, shown, _c.Font, text, _c.Enabled ? _c.ForeColor : Palette.Muted,
                     TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix |
                     TextFormatFlags.EndEllipsis);
@@ -1926,6 +1965,26 @@ namespace AuroraSkin
         }
 
         [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr hwnd, int msg, IntPtr wParam, IntPtr lParam);
+        [DllImport("gdi32.dll")] static extern IntPtr CreateSolidBrush(int color);
+        [DllImport("gdi32.dll")] static extern bool DeleteObject(IntPtr o);
+        [DllImport("user32.dll")] static extern int FillRect(IntPtr hdc, ref FillRc r, IntPtr brush);
+        [StructLayout(LayoutKind.Sequential)] struct FillRc { public int Left, Top, Right, Bottom; }
+
+        // Row backgrounds are filled with GDI, like the text (TextRenderer). The list view paints a
+        // row under a moving mouse into its own animation buffer; GDI+ fills were lost there while
+        // the GDI text stayed, leaving the plain background with its column lines (player report).
+        static void Fill(Graphics g, Color c, Rectangle r)
+        {
+            if (r.Width <= 0 || r.Height <= 0) return;
+            IntPtr hdc = g.GetHdc();
+            IntPtr brush = CreateSolidBrush(ColorTranslator.ToWin32(c));
+            try
+            {
+                var rc = new FillRc { Left = r.Left, Top = r.Top, Right = r.Right, Bottom = r.Bottom };
+                FillRect(hdc, ref rc, brush);
+            }
+            finally { DeleteObject(brush); g.ReleaseHdc(hdc); }
+        }
 
         // The dark theme highlights the row under the mouse, so every move to another row repaints
         // two rows; painted straight to the screen (background, then text) they flicker. The list
@@ -1993,8 +2052,7 @@ namespace AuroraSkin
                                 int h = _lv.ClientSize.Height - top;
                                 if (h > 0)
                                     using (Graphics g = Graphics.FromHdc(cd.hdc))
-                                    using (var brush = new SolidBrush(_lv.BackColor))
-                                        g.FillRectangle(brush, 0, top, _lv.ClientSize.Width, h);
+                                        Fill(g, _lv.BackColor, new Rectangle(0, top, _lv.ClientSize.Width, h));
                             }
                             catch (Exception ex) { Skin.Log("table postpaint: " + ex.Message); }
                             m.Result = (IntPtr)CDRF_DODEFAULT;
@@ -2040,9 +2098,8 @@ namespace AuroraSkin
             else if (highlighted) bg = DarkTint(gameBack, item.ForeColor);
             else if (title || IsBlank(item)) bg = lv.BackColor;
             else bg = StripeIndex(lv, index) % 2 == 1 ? Palette.RowAlt : lv.BackColor;
-            using (var brush = new SolidBrush(bg)) g.FillRectangle(brush, row);
-            if (title)
-                using (var p = new Pen(Palette.Border)) g.DrawLine(p, row.Left, row.Bottom - 1, row.Right, row.Bottom - 1);
+            Fill(g, bg, row);
+            if (title) Fill(g, Palette.Border, new Rectangle(row.Left, row.Bottom - 1, row.Width, 1));
 
             // Columns in display order.
             var order = new ColumnHeader[lv.Columns.Count];
@@ -2073,7 +2130,7 @@ namespace AuroraSkin
                     Color evc = EventColours.For(sub.Text);
                     if (!evc.IsEmpty)
                     {
-                        using (var brush = new SolidBrush(evc)) g.FillRectangle(brush, Rectangle.Inflate(cell, -1, -1));
+                        Fill(g, evc, Rectangle.Inflate(cell, -1, -1));
                         fore = EventColours.TextOn(evc);
                     }
                 }
@@ -2081,8 +2138,9 @@ namespace AuroraSkin
                 // The native control always left-aligns column 0.
                 HorizontalAlignment align = i == 0 ? HorizontalAlignment.Left : col.TextAlign;
                 Collector.Record(lv, sub.Text, cell.Width - 8, font);
-                string shown = lv.Name == "lstvEvents" ? Localization.TranslateEvent(sub.Text)   // the game log: built from pieces in code
-                             : Localization.Translate(Skin.Context(lv), sub.Text, v => Skin.FitsLine(v, font, cell.Width - 8));
+                // the game log's message column is built from pieces in code; race and system are names
+                string shown = lv.Name == "lstvEvents" && i == lv.Columns.Count - 1 ? Localization.TranslateEvent(sub.Text)
+                             : Localization.TranslateBuilt(Skin.Context(lv), sub.Text, v => Skin.FitsLine(v, font, cell.Width - 8));
                 TextRenderer.DrawText(g, shown, font, Rectangle.Inflate(cell, -4, 0), fore, Align(align));
             }
         }

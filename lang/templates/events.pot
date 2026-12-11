@@ -8151,3 +8151,28 @@ msgstr ""
 msgctxt "fragment"
 msgid "Wreck of "
 msgstr ""
+
+#. added by hand
+msgctxt "fragment"
+msgid ". Current Assignment: Unassigned"
+msgstr ""
+
+#. added by hand
+msgctxt "fragment"
+msgid "   Current Assignment:  Unassigned"
+msgstr ""
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr ""
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a significant medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr ""
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a serious medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr ""

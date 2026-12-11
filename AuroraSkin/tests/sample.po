@@ -74,3 +74,22 @@ msgstr "Скорость {0} км/с"
 
 msgid "Fuel {0}m / {1}m litres"
 msgstr "Топливо {0}m / {1}m л"
+
+msgctxt "date"
+msgid "January"
+msgstr "января"
+
+msgid "{0} / Good"
+msgstr "{0} / хорошее"
+
+msgid "Engine Power: {0}%"
+msgstr "Мощность двигателя: {0}%"
+
+msgid "Fuel Consumption: {0}"
+msgstr "Расход топлива: {0}"
+
+msgid "Minimum fuel capacity set to {0}. This can be adjusted on the Miscellaneous tab"
+msgstr "Минимальный запас топлива: {0}. Его можно изменить на вкладке «Прочее»"
+
+msgid "Reactors are generating insufficient power for the weapons ({0}/{1})"
+msgstr "Реакторы дают недостаточно энергии для оружия ({0}/{1})"

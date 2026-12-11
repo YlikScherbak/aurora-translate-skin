@@ -2709,7 +2709,7 @@ msgstr "Исследования"
 
 msgctxt "DIM_CommanderBonusType.Description"
 msgid "Research Admin"
-msgstr "Администрирование исследований"
+msgstr "Админ. исследований"
 
 msgctxt "DIM_CommanderBonusType.Description"
 msgid "Shipbuilding"
@@ -17147,7 +17147,7 @@ msgstr "Лорд-командующий"
 # Vityara3000
 msgctxt "DIM_RankThemes.GFRankName"
 msgid "Lord Commander Militant"
-msgstr "Лорд-командующий"
+msgstr "Верховный лорд-командующий"
 
 # Vityara3000
 msgctxt "DIM_RankThemes.GFRankName"
@@ -17157,7 +17157,7 @@ msgstr "Лорд-генерал"
 # Vityara3000
 msgctxt "DIM_RankThemes.GFRankName"
 msgid "Lord General Militant"
-msgstr "Лорд-генерал"
+msgstr "Верховный лорд-генерал"
 
 # Vityara3000
 msgctxt "DIM_RankThemes.GFRankName"

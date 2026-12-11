@@ -30,23 +30,38 @@ A step marked [UNVERIFIED] comes from a guide for an older version and was not c
 
 ## Which windows matter, and when
 
-| Priority | Window | What you do there | First needed |
-|---|---|---|---|
-| 1 | [[TacticalMap]] | See the current star system, advance time, find bodies and fleets | Day 0 |
-| 1 | [[Economics]] | Run colonies: research, construction, mining, shipyards, governors | Day 0 |
-| 1 | [[Events]] | Read what happened | Day 0 |
-| 1 | [[ClassDesign]] | Design ship classes | Day 0 |
-| 1 | [[CreateProject]] | Design components such as engines and sensors | Day 0 |
-| 1 | [[FleetWindow]] | Give orders to fleets, organise ships | Day 0 |
-| 2 | [[SystemView]] | Read a table of all bodies in a system, create colonies | Year 1 |
-| 2 | [[CommandersWindow]] | See and assign commanders | Year 1 |
-| 2 | [[GalacticMap]] | See how star systems connect | Year 5 |
-| 2 | [[TechnologyView]] | Look up what you have researched and designed | Year 5 |
-| 3 | [[GroundUnitDesign]] | Design and organise ground forces | Year 10 |
-| 3 | [[MissileDesign]] | Design missiles | Year 10 |
-| 3 | [[TurretDesign]] | Design turrets for point defence | Year 15 |
-| 3 | [[Diplomacy]] | Read what you know about other races, set relations | When you meet someone |
-| 4 | [[RaceWindow]], [[frmSectors]], [[frmMedals]], [[GameDetails]], [[RaceComparison]] | Empire details, sectors, medals, game settings | Later, or never |
+Open the windows in this order. The first group is needed on day zero; the last group can wait.
+
+**Priority 1: needed on day 0.**
+
+- [[TacticalMap]]: see the current star system, advance time, find bodies and fleets.
+- [[Economics]]: run colonies: research, construction, mining, shipyards, governors.
+- [[Events]]: read what happened.
+- [[ClassDesign]]: design ship classes.
+- [[CreateProject]]: design components such as engines and sensors.
+- [[FleetWindow]]: give orders to fleets, organise ships.
+
+**Priority 2: needed in the first years.**
+
+- [[SystemView]] (year 1): read a table of all bodies in a system, create colonies.
+- [[CommandersWindow]] (year 1): see and assign commanders.
+- [[GalacticMap]] (year 5): see how star systems connect.
+- [[TechnologyView]] (year 5): look up what you have researched and designed.
+
+**Priority 3: needed later.**
+
+- [[GroundUnitDesign]] (year 10): design and organise ground forces.
+- [[MissileDesign]] (year 10): design missiles.
+- [[TurretDesign]] (year 15): design turrets for point defence.
+- [[Diplomacy]] (when you meet someone): read what you know about other races, set relations.
+
+**Priority 4: later, or never.**
+
+- [[RaceWindow]]: empire details.
+- [[frmSectors]]: sectors.
+- [[frmMedals]]: medals.
+- [[GameDetails]]: game settings.
+- [[RaceComparison]]: compare your empire with others.
 
 ## Phase 0. Day zero: before time moves
 
@@ -84,24 +99,22 @@ Open [[Economics/tabResearch]]. The list [[Economics/lstvTechnology]] shows tech
 
 Select a technology and press [[Economics/cmdInstant]]. You get it immediately and the counter [[Economics/lblInstant]] goes down.
 
-Buy the technologies that let you leave Earth and grow. A safe first list, with costs in research points, is below.
+Buy the technologies that let you leave Earth and grow. Here is a safe first list: the goal, the technology, and its cost in research points.
 
-| Goal | Technology | Cost |
-|---|---|---|
-| Find minerals | Geological Survey Sensors | 1,000 |
-| Find jump points | Gravitational Survey Sensors | 2,000 |
-| Leave Sol later | Jump Point Theory | 5,000 |
-| Faster ships | Nuclear Thermal Engine, then Nuclear Pulse Engine | 2,000 + 4,000 |
-| Less fuel use | Fuel Consumption 0.9 and 0.8 | 1,000 + 2,000 |
-| Good freighter engines | Maximum Engine Size 40, Minimum Engine Power Modifier x0.4 | 2,000 + 1,000 |
-| Faster research | Research Rate 240 RP | 5,000 |
-| Faster building | Construction Rate 12 BP | 3,000 |
-| More minerals | Mining Production 12 tons | 3,000 |
-| More fuel | Fuel Production 48,000 Litres | 3,000 |
-| Faster shipyards | Shipbuilding Rate 560 BP | 5,000 |
-| More money | Wealth Generation 120 | 3,000 |
-| Faster cargo loading | Trans-Newtonian Cargo Shuttles | 5,000 |
-| Fuel from gas giants | Sorium Harvester | 5,000 |
+- Find minerals: Geological Survey Sensors, 1,000.
+- Find jump points: Gravitational Survey Sensors, 2,000.
+- Leave Sol later: Jump Point Theory, 5,000.
+- Faster ships: Nuclear Thermal Engine, then Nuclear Pulse Engine, 2,000 + 4,000.
+- Less fuel use: Fuel Consumption 0.9 and 0.8, 1,000 + 2,000.
+- Good freighter engines: Maximum Engine Size 40 and Minimum Engine Power Modifier x0.4, 2,000 + 1,000.
+- Faster research: Research Rate 240 RP, 5,000.
+- Faster building: Construction Rate 12 BP, 3,000.
+- More minerals: Mining Production 12 tons, 3,000.
+- More fuel: Fuel Production 48,000 Litres, 3,000.
+- Faster shipyards: Shipbuilding Rate 560 BP, 5,000.
+- More money: Wealth Generation 120, 3,000.
+- Faster cargo loading: Trans-Newtonian Cargo Shuttles, 5,000.
+- Fuel from gas giants: Sorium Harvester, 5,000.
 
 This list costs about 50,000 points. Keep at least 30,000 points for the component designs in step 0.5, because designs also cost research points.
 

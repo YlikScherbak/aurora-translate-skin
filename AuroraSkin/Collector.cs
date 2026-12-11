@@ -1,4 +1,4 @@
-// Collect mode (--collect): records the English strings the game actually shows, with the
+﻿// Collect mode (--collect): records the English strings the game actually shows, with the
 // window/control they appear in and the narrowest space available for them, into the gettext
 // template lang/aurora.pot (merged with what the file already holds, so runs accumulate).
 //
@@ -80,6 +80,17 @@ namespace AuroraSkin
             catch (Exception ex) { Skin.Log("collect: " + ex.Message); }
         }
 
+        /// <summary>Records a text that has no control of its own (a message box line), under a made-up reference.</summary>
+        public static void RecordText(string reference, string text)
+        {
+            if (!Enabled || !Wanted(text, true)) return;
+            lock (_lock)
+            {
+                Item item;
+                if (!_items.TryGetValue(text, out item)) { item = new Item(); _items[text] = item; _dirty = true; }
+                if (item.Refs.Count < MaxRefs && item.Refs.Add(reference)) _dirty = true;
+            }
+        }
         /// <summary>
         /// Records a tree node: without a trailing count "(12)" and with its other numbers as {0}, {1}…
         /// ("Admin Rating 6  (1)" is recorded as "Admin Rating {0}"), the forms Localization.TranslateNode looks up.

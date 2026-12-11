@@ -3383,6 +3383,1478 @@ msgstr "Быстрая турель с медленной системой уп�
 msgid "A turret with a large, slow-firing weapon for point defence. Against missiles, many small shots are better."
 msgstr "Турель с крупным медленно стреляющим орудием для противоракетной обороны. Против ракет лучше много мелких выстрелов."
 
+#: newcomer-path.md:1
+msgid "Your first fifty years: a path for new players"
+msgstr "Ваши первые пятьдесят лет: путь для новичков"
+
+#: newcomer-path.md:3
+msgid "Game version: Aurora C# 3.3.1. This path assumes the default {{Trans-Newtonian}} start on Earth in the year 2050, as in the \"Example Game\" that comes with the game."
+msgstr "Версия игры: Aurora C# 3.3.1. Этот путь рассчитан на стандартный {{Trans-Newtonian|трансньютоновский}} старт на Земле в 2050 году, как в «Примере игры» (Example Game), который идёт вместе с игрой."
+
+#: newcomer-path.md:5
+msgid "It is not the only way to play. It is one safe order of steps that shows you every important part of the game without leaving your empire stuck."
+msgstr "Это не единственный способ играть. Это один безопасный порядок шагов, который покажет вам все важные части игры и не заведёт вашу империю в тупик."
+
+#: newcomer-path.md:7
+msgid "How to use this path"
+msgstr "Как пользоваться этим путём"
+
+#: newcomer-path.md:9
+msgid "Read one phase, do it in the game, then come back. Each phase ends with a short list called \"You are ready for the next phase when\"."
+msgstr "Прочитайте один этап, выполните его в игре и возвращайтесь. Каждый этап заканчивается коротким списком «Вы готовы к следующему этапу, когда»."
+
+#: newcomer-path.md:11
+msgid "The years are a guide, not a deadline. If you are five years late, nothing bad happens. Aurora rewards careful players, not fast ones."
+msgstr "Годы — это ориентир, а не крайний срок. Если вы отстанете на пять лет, ничего плохого не случится. Aurora вознаграждает внимательных игроков, а не быстрых."
+
+#: newcomer-path.md:13
+msgid "Names in double square brackets are windows, tabs and buttons, for example [[Economics/tabResearch]]. Names in double curly brackets are terms from the glossary, for example {{Colony Cost}}."
+msgstr "Названия в двойных квадратных скобках — это окна, вкладки и кнопки, например [[Economics/tabResearch]]. Названия в двойных фигурных скобках — термины из глоссария, например {{Colony Cost|стоимость колонизации}}."
+
+#: newcomer-path.md:15
+msgid "A step marked [UNVERIFIED] comes from a guide for an older version and was not confirmed for 3.3.1. A control marked [NOT IN INVENTORY] exists in the game but has no known identifier yet."
+msgstr "Шаг с пометкой [UNVERIFIED] взят из руководства для более старой версии и не проверен для 3.3.1. Элемент управления с пометкой [NOT IN INVENTORY] в игре есть, но его идентификатор пока неизвестен."
+
+#: newcomer-path.md:17
+msgid "Six ideas to understand before you click"
+msgstr "Шесть идей, которые стоит понять до первого клика"
+
+#: newcomer-path.md:19
+msgid "**The game is paused until you advance time.** Nothing happens while you look at windows and think. You can spend an hour on the first day and no time passes."
+msgstr "**Игра стоит на паузе, пока вы не продвинете время.** Пока вы разглядываете окна и думаете, ничего не происходит. Можно провести час в первом дне — и время не сдвинется."
+
+#: newcomer-path.md:21
+msgid "**You advance time with the time buttons at the top of the main window.** The row that starts with \"Select Increment\" has buttons from 5 Seconds to 30 Days; one click moves the game forward by that amount (for example [[TacticalMap/cmdIncrement5D]]). The power symbol at the right end of the toolbar starts automatic turns, which keep advancing time until something happens. The game stops earlier if something important happens: this is an {{Interrupt}}."
+msgstr "**Время продвигается кнопками времени вверху главного окна.** В ряду, который начинается с «Выбрать длину хода», есть кнопки от «5 секунд» до «30 дней»; один щелчок продвигает игру на этот срок (например, [[TacticalMap/cmdIncrement5D]]). Значок питания в правом конце панели инструментов запускает автоматические ходы: время идёт, пока что-нибудь не случится. Игра останавливается раньше, если происходит что-то важное: это {{Interrupt|прерывание}}."
+
+#: newcomer-path.md:23
+msgid "**Nothing works unless you give it a job.** Research facilities without a project do nothing. Factories without a queue do nothing. Shipyards without a task do nothing. Ships without orders wait in orbit."
+msgstr "**Ничто не работает, пока вы не дадите ему задание.** Исследовательские центры без проекта простаивают. Заводы без очереди простаивают. Верфи без задачи простаивают. Корабли без приказов ждут на орбите."
+
+#: newcomer-path.md:25
+msgid "**The economy updates about every five days.** This is the {{Construction Cycle}}. If you advance one hour at a time, you will not see minerals, research or construction move."
+msgstr "**Экономика обновляется примерно раз в пять дней.** Это {{Construction Cycle|цикл строительства}}. Если продвигать время по часу, вы не увидите, как меняются минералы, исследования или строительство."
+
+#: newcomer-path.md:27
+msgid "**There is no automatic save.** Save with the floppy disk icon on the toolbar of the main window ([[TacticalMap/cmdToolbarSave]]) before every risky step and at the end of every session. The game writes a \"Game Saved\" event when it is done."
+msgstr "**Автосохранения нет.** Сохраняйтесь значком дискеты на панели инструментов главного окна ([[TacticalMap/cmdToolbarSave]]) перед каждым рискованным шагом и в конце каждой сессии. Когда сохранение завершено, игра пишет событие «Игра сохранена»."
+
+#: newcomer-path.md:29
+msgid "**Read the events.** After each time step, open [[Events]] and read what happened. Most problems announce themselves there long before they hurt."
+msgstr "**Читайте события.** После каждого шага времени открывайте [[Events]] и читайте, что произошло. Большинство проблем заявляют о себе там задолго до того, как начнут вредить."
+
+#: newcomer-path.md:31
+msgid "Which windows matter, and when"
+msgstr "Какие окна важны и когда"
+
+#: newcomer-path.md:33
+msgid "Open the windows in this order. The first group is needed on day zero; the last group can wait."
+msgstr "Открывайте окна в таком порядке. Первая группа нужна в нулевой день, последняя может подождать."
+
+#: newcomer-path.md:35
+msgid "**Priority 1: needed on day 0.**"
+msgstr "**Приоритет 1: нужно в день 0.**"
+
+#: newcomer-path.md:37
+msgid "[[TacticalMap]]: see the current star system, advance time, find bodies and fleets."
+msgstr "[[TacticalMap]]: текущая звёздная система, продвижение времени, поиск тел и флотов."
+
+#: newcomer-path.md:38
+msgid "[[Economics]]: run colonies: research, construction, mining, shipyards, governors."
+msgstr "[[Economics]]: управление колониями: исследования, строительство, добыча, верфи, губернаторы."
+
+#: newcomer-path.md:39
+msgid "[[Events]]: read what happened."
+msgstr "[[Events]]: что произошло."
+
+#: newcomer-path.md:40
+msgid "[[ClassDesign]]: design ship classes."
+msgstr "[[ClassDesign]]: проектирование классов кораблей."
+
+#: newcomer-path.md:41
+msgid "[[CreateProject]]: design components such as engines and sensors."
+msgstr "[[CreateProject]]: проектирование компонентов, например двигателей и сенсоров."
+
+#: newcomer-path.md:42
+msgid "[[FleetWindow]]: give orders to fleets, organise ships."
+msgstr "[[FleetWindow]]: приказы флотам, организация кораблей."
+
+#: newcomer-path.md:44
+msgid "**Priority 2: needed in the first years.**"
+msgstr "**Приоритет 2: нужно в первые годы.**"
+
+#: newcomer-path.md:46
+msgid "[[SystemView]] (year 1): read a table of all bodies in a system, create colonies."
+msgstr "[[SystemView]] (1-й год): таблица всех тел системы, создание колоний."
+
+#: newcomer-path.md:47
+msgid "[[CommandersWindow]] (year 1): see and assign commanders."
+msgstr "[[CommandersWindow]] (1-й год): просмотр и назначение командиров."
+
+#: newcomer-path.md:48
+msgid "[[GalacticMap]] (year 5): see how star systems connect."
+msgstr "[[GalacticMap]] (5-й год): как связаны звёздные системы."
+
+#: newcomer-path.md:49
+msgid "[[TechnologyView]] (year 5): look up what you have researched and designed."
+msgstr "[[TechnologyView]] (5-й год): что вы уже исследовали и спроектировали."
+
+#: newcomer-path.md:51
+msgid "**Priority 3: needed later.**"
+msgstr "**Приоритет 3: нужно позже.**"
+
+#: newcomer-path.md:53
+msgid "[[GroundUnitDesign]] (year 10): design and organise ground forces."
+msgstr "[[GroundUnitDesign]] (10-й год): проектирование и организация наземных войск."
+
+#: newcomer-path.md:54
+msgid "[[MissileDesign]] (year 10): design missiles."
+msgstr "[[MissileDesign]] (10-й год): проектирование ракет."
+
+#: newcomer-path.md:55
+msgid "[[TurretDesign]] (year 15): design turrets for point defence."
+msgstr "[[TurretDesign]] (15-й год): проектирование турелей для противоракетной обороны."
+
+#: newcomer-path.md:56
+msgid "[[Diplomacy]] (when you meet someone): read what you know about other races, set relations."
+msgstr "[[Diplomacy]] (когда встретите кого-то): что вы знаете о других расах, настройка отношений."
+
+#: newcomer-path.md:58
+msgid "**Priority 4: later, or never.**"
+msgstr "**Приоритет 4: позже или никогда.**"
+
+#: newcomer-path.md:60
+msgid "[[RaceWindow]]: empire details."
+msgstr "[[RaceWindow]]: сведения об империи."
+
+#: newcomer-path.md:61
+msgid "[[frmSectors]]: sectors."
+msgstr "[[frmSectors]]: секторы."
+
+#: newcomer-path.md:62
+msgid "[[frmMedals]]: medals."
+msgstr "[[frmMedals]]: медали."
+
+#: newcomer-path.md:63
+msgid "[[GameDetails]]: game settings."
+msgstr "[[GameDetails]]: настройки игры."
+
+#: newcomer-path.md:64
+msgid "[[RaceComparison]]: compare your empire with others."
+msgstr "[[RaceComparison]]: сравнение вашей империи с другими."
+
+#: newcomer-path.md:66
+msgid "Phase 0. Day zero: before time moves"
+msgstr "Этап 0. Нулевой день: пока время стоит"
+
+#: newcomer-path.md:68
+msgid "Everything in this phase happens on 1 January 2050. Do not advance time until the end of the phase."
+msgstr "Всё на этом этапе происходит 1 января 2050 года. Не продвигайте время до конца этапа."
+
+#: newcomer-path.md:70
+msgid "0.1 Look around"
+msgstr "0.1 Осмотритесь"
+
+#: newcomer-path.md:72
+msgid "The main window is the [[TacticalMap]]. It shows the Sol system. Drag the map with the mouse and zoom with the mouse wheel."
+msgstr "Главное окно — это [[TacticalMap]]. Оно показывает систему Sol. Перетаскивайте карту мышью и меняйте масштаб колесом мыши."
+
+#: newcomer-path.md:74
+msgid "On the left side, the tab [[TacticalMap/tabDisplay]] controls what the map draws. Turn off asteroid names ([[TacticalMap/chkAstNames]]) if the map is too crowded."
+msgstr "Слева вкладка [[TacticalMap/tabDisplay]] управляет тем, что рисует карта. Выключите названия астероидов ([[TacticalMap/chkAstNames]]), если на карте слишком тесно."
+
+#: newcomer-path.md:76
+msgid "Open [[Economics]] from the first icon of the toolbar. The list on the left shows your colonies. You have one: Earth. The tabs on the right are the different parts of the colony."
+msgstr "Откройте [[Economics]] первым значком панели инструментов. Список слева показывает ваши колонии. Пока она одна: Земля. Вкладки справа — это разные стороны жизни колонии."
+
+#: newcomer-path.md:78
+msgid "Look at [[Economics/tabSummary]] first. It shows your people, your workers and every {{Installation}} you own. Do not try to understand every line now."
+msgstr "Сначала посмотрите [[Economics/tabSummary]]. Там видно ваше население, рабочих и каждое {{Installation|сооружение}}, которое у вас есть. Не пытайтесь сейчас понять каждую строку."
+
+#: newcomer-path.md:80
+msgid "0.2 What you start with"
+msgstr "0.2 С чем вы начинаете"
+
+#: newcomer-path.md:82
+msgid "In the Example Game, Earth has 1,000 million people, 40 research facilities, 800 construction factories, 800 mines and 160 automated mines."
+msgstr "В «Примере игры» на Земле 1,000 миллионов жителей, 40 исследовательских центров, 800 строительных заводов, 800 шахт и 160 автоматических шахт."
+
+#: newcomer-path.md:84
+msgid "You also have eight shipyards, a stockpile of every mineral, 24 million litres of fuel and about 30,000 {{Wealth}}."
+msgstr "Ещё у вас восемь верфей, запас каждого минерала, 24 миллиона литров топлива и около 30,000 в {{Wealth|казне}}."
+
+#: newcomer-path.md:86
+msgid "You have no ships, no ship designs, no research projects and no construction projects. The game gives you tools and expects you to decide everything."
+msgstr "У вас нет ни кораблей, ни проектов кораблей, ни исследовательских проектов, ни строительных проектов. Игра даёт вам инструменты и ждёт, что всё решите вы."
+
+#: newcomer-path.md:88
+msgid "You have two one-time gifts: 160,000 {{Instant Research Points}} and 86,100 {{Instant Build Points}}. They replace the years of work that an existing empire would already have done."
+msgstr "У вас есть два разовых подарка: 160,000 {{Instant Research Points|мгновенных очков исследований}} и 86,100 {{Instant Build Points|мгновенных очков строительства}}. Они заменяют годы работы, которые уже проделала бы сложившаяся империя."
+
+#: newcomer-path.md:90
+msgid "0.3 Check commanders and governors"
+msgstr "0.3 Проверьте командиров и губернаторов"
+
+#: newcomer-path.md:92
+msgid "Open [[CommandersWindow]] and make sure [[CommandersWindow/chkAutoAssign]] is ticked. With {{Automated Assignment}} the game puts officers on ships and commands for you."
+msgstr "Откройте [[CommandersWindow]] и убедитесь, что флажок [[CommandersWindow/chkAutoAssign]] отмечен. С {{Automated Assignment|автоназначением}} игра сама расставляет офицеров на корабли и командные должности."
+
+#: newcomer-path.md:94
+msgid "In [[Economics]], open [[Economics/tabGovernor]]. Choose the automated option [[Economics/rdoYes]], or pick a governor yourself with [[Economics/cmdSelectGovernor]]. A {{Governor}} with production, mining or wealth bonuses makes Earth noticeably stronger."
+msgstr "В [[Economics]] откройте [[Economics/tabGovernor]]. Выберите автоматический вариант [[Economics/rdoYes]] или назначьте губернатора сами кнопкой [[Economics/cmdSelectGovernor]]. {{Governor|Губернатор}} с бонусами к производству, добыче или казне заметно усиливает Землю."
+
+#: newcomer-path.md:96
+msgid "0.4 Spend instant research points on the basics"
+msgstr "0.4 Потратьте мгновенные очки исследований на основы"
+
+#: newcomer-path.md:98
+msgid "Open [[Economics/tabResearch]]. The list [[Economics/lstvTechnology]] shows technologies you can research now. Choose a research field in the drop-down list above it to see other technologies ([[Economics/cboResearchFields]])."
+msgstr "Откройте [[Economics/tabResearch]]. Список [[Economics/lstvTechnology]] показывает технологии, которые можно исследовать сейчас. Чтобы увидеть другие технологии, выберите область исследований в выпадающем списке над ним ([[Economics/cboResearchFields]])."
+
+#: newcomer-path.md:100
+msgid "Select a technology and press [[Economics/cmdInstant]]. You get it immediately and the counter [[Economics/lblInstant]] goes down."
+msgstr "Выберите технологию и нажмите [[Economics/cmdInstant]]. Вы получите её сразу, а счётчик [[Economics/lblInstant]] уменьшится."
+
+#: newcomer-path.md:102
+msgid "Buy the technologies that let you leave Earth and grow. Here is a safe first list: the goal, the technology, and its cost in research points."
+msgstr "Купите технологии, которые позволят покинуть Землю и расти. Вот безопасный первый список: цель, технология и её стоимость в очках исследований."
+
+#: newcomer-path.md:104
+msgid "Find minerals: Geological Survey Sensors, 1,000."
+msgstr "Поиск минералов: «Сенсоры геологической разведки», 1,000."
+
+#: newcomer-path.md:105
+msgid "Find jump points: Gravitational Survey Sensors, 2,000."
+msgstr "Поиск точек перехода: «Сенсоры гравитационной разведки», 2,000."
+
+#: newcomer-path.md:106
+msgid "Leave Sol later: Jump Point Theory, 5,000."
+msgstr "Чтобы позже покинуть Sol: «Теория точек перехода», 5,000."
+
+#: newcomer-path.md:107
+msgid "Faster ships: Nuclear Thermal Engine, then Nuclear Pulse Engine, 2,000 + 4,000."
+msgstr "Более быстрые корабли: «Ядерный тепловой двигатель», затем «Ядерный импульсный двигатель», 2,000 + 4,000."
+
+#: newcomer-path.md:108
+msgid "Less fuel use: Fuel Consumption 0.9 and 0.8, 1,000 + 2,000."
+msgstr "Меньший расход топлива: «Расход топлива» 0.9 и 0.8, 1,000 + 2,000."
+
+#: newcomer-path.md:109
+msgid "Good freighter engines: Maximum Engine Size 40 and Minimum Engine Power Modifier x0.4, 2,000 + 1,000."
+msgstr "Хорошие двигатели для грузовых кораблей: «Максимальный размер двигателя» 40 и «Мин. модификатор мощности двигателя x0.4», 2,000 + 1,000."
+
+#: newcomer-path.md:110
+msgid "Faster research: Research Rate 240 RP, 5,000."
+msgstr "Быстрее исследования: «Скорость исследований 240 RP», 5,000."
+
+#: newcomer-path.md:111
+msgid "Faster building: Construction Rate 12 BP, 3,000."
+msgstr "Быстрее строительство: «Скорость строительства 12 BP», 3,000."
+
+#: newcomer-path.md:112
+msgid "More minerals: Mining Production 12 tons, 3,000."
+msgstr "Больше минералов: «Добыча 12 т», 3,000."
+
+#: newcomer-path.md:113
+msgid "More fuel: Fuel Production 48,000 Litres, 3,000."
+msgstr "Больше топлива: «Производство топлива 48,000 л», 3,000."
+
+#: newcomer-path.md:114
+msgid "Faster shipyards: Shipbuilding Rate 560 BP, 5,000."
+msgstr "Быстрее верфи: «Скорость кораблестроения 560 BP», 5,000."
+
+#: newcomer-path.md:115
+msgid "More money: Wealth Generation 120, 3,000."
+msgstr "Больше денег: «Wealth Generation 120», 3,000."
+
+#: newcomer-path.md:116
+msgid "Faster cargo loading: Trans-Newtonian Cargo Shuttles, 5,000."
+msgstr "Быстрее погрузка: «Транс-ньютоновские грузовые челноки», 5,000."
+
+#: newcomer-path.md:117
+msgid "Fuel from gas giants: Sorium Harvester, 5,000."
+msgstr "Топливо с газовых гигантов: «Сборщик Sorium», 5,000."
+
+#: newcomer-path.md:119
+msgid "This list costs about 50,000 points. Keep at least 30,000 points for the component designs in step 0.5, because designs also cost research points."
+msgstr "Этот список стоит около 50,000 очков. Оставьте не меньше 30,000 очков на проекты компонентов в шаге 0.5: проекты тоже стоят очков исследований."
+
+#: newcomer-path.md:121
+msgid "Spend the rest on the next level of the same lines, on Terraforming Module, Orbital Mining Module and Jump Point Stabilisation Module, and on a few weapon and sensor basics. Do not look for a perfect choice. Your research facilities will research everything else."
+msgstr "Остаток потратьте на следующий уровень тех же линий, на «Модуль терраформирования», «Модуль орбитальной добычи» и «Модуль стабилизации точки перехода», а также на несколько базовых технологий оружия и сенсоров. Не ищите идеальный выбор. Всё остальное исследуют ваши исследовательские центры."
+
+#: newcomer-path.md:123
+msgid "Unspent points stay in the pool after time advances: the game keeps them as a running total, and salvaged alien wrecks can add more later. Still, research bought on day zero starts paying off at once, so spend most of them now."
+msgstr "Непотраченные очки остаются в запасе и после того, как время пойдёт: игра хранит их как общий остаток, а разобранные обломки инопланетных кораблей позже могут его пополнить. И всё же исследования, купленные в нулевой день, начинают окупаться сразу, так что потратьте большую часть сейчас."
+
+#: newcomer-path.md:125
+msgid "0.5 Design your first components"
+msgstr "0.5 Спроектируйте первые компоненты"
+
+#: newcomer-path.md:127
+msgid "Some parts of a ship exist as soon as you know the technology: fuel tanks, cargo holds, survey sensors. Others you must design yourself. The most important are engines."
+msgstr "Некоторые части корабля появляются сразу, как только вы знаете технологию: топливные баки, грузовые трюмы, сенсоры разведки. Другие нужно спроектировать самим. Важнее всего — двигатели."
+
+#: newcomer-path.md:129
+msgid "Open [[CreateProject]] from the toolbar, or press [[ClassDesign/cmdDesignTech]] in the Class Design window. Choose the type of component in the second drop-down list on the left ([[CreateProject/cboRC]]), set the options below it, and read the result on the right."
+msgstr "Откройте [[CreateProject]] с панели инструментов или нажмите [[ClassDesign/cmdDesignTech]] в окне «Проектирование кораблей». Выберите тип компонента во втором выпадающем списке слева ([[CreateProject/cboRC]]), задайте параметры под ним и посмотрите результат справа."
+
+#: newcomer-path.md:131
+msgid "Design two engines first."
+msgstr "Сначала спроектируйте два двигателя."
+
+#: newcomer-path.md:133
+msgid "A **commercial engine** for freighters and colony ships: your best engine technology, the largest size you have, and the lowest power modifier. Every commercial engine in the game is size 25 or more with a power modifier of 0.5 or less. It is slow and uses very little fuel."
+msgstr "**Коммерческий двигатель** для грузовых и колониальных кораблей: ваша лучшая технология двигателей, самый большой доступный размер и самый низкий модификатор мощности. Любой коммерческий двигатель в игре имеет размер 25 или больше и модификатор мощности 0.5 или меньше. Он медленный и расходует очень мало топлива."
+
+#: newcomer-path.md:134
+msgid "A **military engine** for survey ships: your best engine technology, a medium size such as 10 to 15, and power modifier 1.0."
+msgstr "**Военный двигатель** для разведывательных кораблей: ваша лучшая технология двигателей, средний размер, например от 10 до 15, и модификатор мощности 1.0."
+
+#: newcomer-path.md:136
+msgid "Press [[CreateProject/cmdCreate]] to turn the design into a research project. Then go to [[Economics/tabResearch]], find the project and press [[Economics/cmdInstant]] to finish it with instant points."
+msgstr "Нажмите [[CreateProject/cmdCreate]], чтобы превратить проект в исследовательский проект. Затем перейдите на [[Economics/tabResearch]], найдите проект и нажмите [[Economics/cmdInstant]], чтобы завершить его мгновенными очками."
+
+#: newcomer-path.md:138
+msgid "You can also press [[CreateProject/cmdPrototype]] to make a {{Prototype}}. A prototype lets you test a ship design before you pay for the component."
+msgstr "Можно также нажать [[CreateProject/cmdPrototype]] и сделать {{Prototype|прототип}}. Прототип позволяет опробовать проект корабля до того, как вы заплатите за компонент."
+
+#: newcomer-path.md:140
+msgid "Fuel use is fixed when you design the engine. If you research better Fuel Consumption later, you must design a new engine to use it."
+msgstr "Расход топлива задаётся при проектировании двигателя. Если позже вы исследуете лучший «Расход топлива», для него придётся спроектировать новый двигатель."
+
+#: newcomer-path.md:142
+msgid "0.6 Design your first ship classes"
+msgstr "0.6 Спроектируйте первые классы кораблей"
+
+#: newcomer-path.md:144
+msgid "Open [[ClassDesign]] and press [[ClassDesign/cmdNew]]. The left side lists the components you can add. Double-click a component to add one. The right side shows the class summary: size, speed, range and warnings."
+msgstr "Откройте [[ClassDesign]] и нажмите [[ClassDesign/cmdNew]]. Слева перечислены компоненты, которые можно добавить. Дважды щёлкните компонент, чтобы добавить один. Справа — сводка класса: размер, скорость, дальность и предупреждения."
+
+#: newcomer-path.md:146
+msgid "Design these classes. Keep them simple."
+msgstr "Спроектируйте эти классы. Делайте их простыми."
+
+#: newcomer-path.md:148
+msgid "**Geological survey ship (military).** Two Geological Survey Sensors, your military engines, fuel for a long range, and several {{Engineering Spaces}}. Set [[ClassDesign/label6]] (Deployment Time) to 36 months or more. Make sure the {{Maintenance Life}} in the summary is longer than the deployment time."
+msgstr "**Корабль геологической разведки (военный).** Два «Сенсора геологической разведки», ваши военные двигатели, топливо на большую дальность и несколько {{Engineering Spaces|инженерных отсеков}}. Установите [[ClassDesign/label6]] (время развёртывания) на 36 месяцев или больше. Убедитесь, что {{Maintenance Life|ресурс ТО}} в сводке больше времени развёртывания."
+
+#: newcomer-path.md:150
+msgid "**Gravitational survey ship (military).** The same ship with Gravitational Survey Sensors. Use [[ClassDesign/cmdCopy]] to copy the first class and swap the sensors."
+msgstr "**Корабль гравитационной разведки (военный).** Тот же корабль с «Сенсорами гравитационной разведки». Скопируйте первый класс кнопкой [[ClassDesign/cmdCopy]] и замените сенсоры."
+
+#: newcomer-path.md:152
+msgid "**Freighter (commercial).** One or more standard cargo holds, at least one {{Cargo Shuttle Bay}}, commercial engines and fuel. One standard cargo hold carries exactly one factory or one mine."
+msgstr "**Грузовой корабль (коммерческий).** Один или несколько стандартных грузовых трюмов, хотя бы один {{Cargo Shuttle Bay|отсек грузовых челноков}}, коммерческие двигатели и топливо. Один стандартный грузовой трюм вмещает ровно один завод или одну шахту."
+
+#: newcomer-path.md:154
+msgid "**Colony ship (commercial).** {{Cryogenic Transport}} modules, at least one cargo shuttle bay, commercial engines and fuel. One Cryogenic Transport module carries 10,000 colonists."
+msgstr "**Колониальный корабль (коммерческий).** Модули {{Cryogenic Transport|криогенного транспорта}}, хотя бы один отсек грузовых челноков, коммерческие двигатели и топливо. Один модуль криогенного транспорта перевозит 10,000 колонистов."
+
+#: newcomer-path.md:156
+msgid "**Fuel harvester (commercial), if you bought the technology.** Several {{Sorium Harvester}} modules, large fuel tanks, a Refuelling System, commercial engines. Tick [[ClassDesign/chkTanker]]."
+msgstr "**Газодобытчик (коммерческий), если вы купили эту технологию.** Несколько модулей {{Sorium Harvester|сборщика Sorium}}, большие топливные баки, «Система заправки», коммерческие двигатели. Отметьте [[ClassDesign/chkTanker]]."
+
+#: newcomer-path.md:158
+msgid "Survey sensors are military components. A ship that carries them needs a {{Naval Shipyard}} and maintenance. Freighters, colony ships and harvesters stay commercial if every component on them is commercial."
+msgstr "Сенсоры разведки — военные компоненты. Корабль с ними строится на {{Naval Shipyard|военной верфи}} и требует техобслуживания. Грузовые и колониальные корабли и газодобытчики остаются коммерческими, если все их компоненты коммерческие."
+
+#: newcomer-path.md:160
+msgid "Read the warnings in the class summary before you continue. The game tells you about a missing bridge, missing crew quarters, missing fuel or missing cargo shuttles."
+msgstr "Прежде чем продолжить, прочитайте предупреждения в сводке класса. Игра сообщит, если не хватает мостика, кают экипажа, топлива или грузовых челноков."
+
+#: newcomer-path.md:162
+msgid "0.7 Build your first ships with instant build points"
+msgstr "0.7 Постройте первые корабли за мгновенные очки строительства"
+
+#: newcomer-path.md:164
+msgid "In [[ClassDesign]], select a class and find [[ClassDesign/cmdInstantBuild]]. Set the number of ships in the field next to [[ClassDesign/label3]], choose the fleet that receives them, and press the button."
+msgstr "В [[ClassDesign]] выберите класс и найдите [[ClassDesign/cmdInstantBuild]]. Укажите число кораблей в поле рядом с [[ClassDesign/label3]], выберите флот, который их получит, и нажмите кнопку."
+
+#: newcomer-path.md:166
+msgid "A reasonable first set is two geological survey ships, two gravitational survey ships, four or five freighters, two colony ships and one or two fuel harvesters."
+msgstr "Разумный стартовый набор: два корабля геологической разведки, два корабля гравитационной разведки, четыре-пять грузовых кораблей, два колониальных корабля и один-два газодобытчика."
+
+#: newcomer-path.md:168
+msgid "Once a ship of a class exists, the class becomes a {{Locked Design}}. To change it later, copy the class and edit the copy."
+msgstr "Как только появляется хотя бы один корабль класса, класс становится {{Locked Design|заблокированным проектом}}. Чтобы изменить его позже, скопируйте класс и правьте копию."
+
+#: newcomer-path.md:170
+msgid "If points remain, keep them for a first warship class in a later session, or build more freighters. The remaining total stays available after time advances."
+msgstr "Если очки остались, сберегите их для первого класса военных кораблей в одной из следующих сессий или постройте ещё грузовых кораблей. Остаток сохраняется и после того, как время пойдёт."
+
+#: newcomer-path.md:172
+msgid "0.8 Put every research facility to work"
+msgstr "0.8 Загрузите работой все исследовательские центры"
+
+#: newcomer-path.md:174
+msgid "Open [[Economics/tabResearch]]. The table [[Economics/lstvScientists]] shows your scientists with their bonus, their field and the maximum number of research facilities they can lead."
+msgstr "Откройте [[Economics/tabResearch]]. Таблица [[Economics/lstvScientists]] показывает ваших учёных: их бонус, область и максимальное число исследовательских центров, которыми они могут руководить."
+
+#: newcomer-path.md:176
+msgid "Keep [[Economics/chkMatchOnly]] ticked. Then the list shows only scientists whose field matches the selected technology. A {{Scientist}} working in the right field gets a much larger bonus."
+msgstr "Оставьте флажок [[Economics/chkMatchOnly]] отмеченным. Тогда в списке будут только учёные, чья область совпадает с выбранной технологией. {{Scientist|Учёный}}, работающий в своей области, даёт гораздо больший бонус."
+
+#: newcomer-path.md:178
+msgid "Select a technology, select a scientist, type the number of research facilities, and press [[Economics/cmdCreateResearch]]. Repeat until [[Economics/label15]] shows no free facilities."
+msgstr "Выберите технологию, выберите учёного, введите число исследовательских центров и нажмите [[Economics/cmdCreateResearch]]. Повторяйте, пока [[Economics/label15]] не покажет, что свободных центров не осталось."
+
+#: newcomer-path.md:180
+msgid "Use [[Economics/cmdAddToQueue]] to queue the next technology behind a running project. Then the facilities never stand idle."
+msgstr "Кнопкой [[Economics/cmdAddToQueue]] ставьте следующую технологию в очередь за текущим проектом. Тогда центры никогда не простаивают."
+
+#: newcomer-path.md:182
+msgid "Good first projects: the next levels of Research Rate, Construction Rate and Mining Production, then engines and Fuel Consumption. Economy first, weapons later."
+msgstr "Хорошие первые проекты: следующие уровни «Скорости исследований», «Скорости строительства» и «Производительности добычи», затем двигатели и «Расход топлива». Сначала экономика, оружие потом."
+
+#: newcomer-path.md:184
+msgid "0.9 Start construction"
+msgstr "0.9 Начните строительство"
+
+#: newcomer-path.md:186
+msgid "Open [[Economics/tabIndustry]]. Select an installation in [[Economics/lstPI]], type an amount and a percentage of your factory capacity, and press [[Economics/cmdCreate]]."
+msgstr "Откройте [[Economics/tabIndustry]]. Выберите сооружение в [[Economics/lstPI]], введите количество и процент мощности ваших заводов и нажмите [[Economics/cmdCreate]]."
+
+#: newcomer-path.md:188
+msgid "A safe first queue: Mines, Construction Factories, a few Research Facilities, some Infrastructure for your first colony, and two Mass Drivers. The percentages of all active projects should add up to 100."
+msgstr "Надёжная первая очередь: шахты, строительные заводы, несколько исследовательских центров, немного инфраструктуры для первой колонии и два масс-драйвера. Сумма процентов всех активных проектов должна равняться 100."
+
+#: newcomer-path.md:190
+msgid "Before you queue many of one thing, check its minerals in [[Economics/lstvMinerals]] on the same tab. Mines and automated mines use {{Corundium}}. Research facilities use {{Duranium}} and {{Mercassium}}. Factories use {{Duranium}} and {{Neutronium}}."
+msgstr "Прежде чем ставить в очередь много одинаковых объектов, проверьте их минералы в [[Economics/lstvMinerals]] на той же вкладке. Шахты и автоматические шахты расходуют {{Corundium}}. Исследовательские центры — {{Duranium}} и {{Mercassium}}. Заводы — {{Duranium}} и {{Neutronium}}."
+
+#: newcomer-path.md:192
+msgid "0.10 Give the shipyards a job"
+msgstr "0.10 Дайте верфям работу"
+
+#: newcomer-path.md:194
+msgid "Open [[Economics/tabShipyards]]. Each row of [[Economics/lstvShipyards]] is one {{Shipyard}}. None has a class yet."
+msgstr "Откройте [[Economics/tabShipyards]]. Каждая строка [[Economics/lstvShipyards]] — это одна {{Shipyard|верфь}}. Ни одна из них пока не оснащена под класс."
+
+#: newcomer-path.md:196
+msgid "Select a commercial shipyard, choose the retool activity and your freighter class, and press [[Economics/cmdSetActivity]]. Do the same for a naval shipyard and your geological survey class. A {{Retool}} takes time, but the first one for an empty shipyard is cheap."
+msgstr "Выберите коммерческую верфь, выберите действие переоснастки и класс грузового корабля и нажмите [[Economics/cmdSetActivity]]. То же сделайте для военной верфи и класса геологической разведки. {{Retool|Переоснастка}} занимает время, но первая переоснастка пустой верфи стоит дёшево."
+
+#: newcomer-path.md:198
+msgid "A shipyard must be large enough for the class. The {{Shipyard Capacity}} column must be at least the size of the ship in tons."
+msgstr "Верфь должна быть достаточно большой для класса. Значение в столбце {{Shipyard Capacity|мощности верфи}} должно быть не меньше размера корабля в тоннах."
+
+#: newcomer-path.md:200
+msgid "0.11 Send the survey ships"
+msgstr "0.11 Отправьте корабли разведки"
+
+#: newcomer-path.md:202
+msgid "Open [[FleetWindow]]. The tree on the left shows your fleets under the admin command. Select the fleet with your geological survey ships."
+msgstr "Откройте [[FleetWindow]]. Дерево слева показывает ваши флоты под административным командованием. Выберите флот с кораблями геологической разведки."
+
+#: newcomer-path.md:204
+msgid "Open [[FleetWindow/tabStandingOrders]] and add a geological survey order such as \"SV: Five System Bodies\". Do the same for the gravitational survey fleet with \"SV: Survey Location\" or \"MV: Gravsurvey System\". A ship with both kinds of sensors can take \"SV: Five System Bodies\" first and \"SV: Survey Location\" second, as in a 3.3 video tutorial."
+msgstr "Откройте [[FleetWindow/tabStandingOrders]] и добавьте приказ геологической разведки, например «SV: Five System Bodies». То же сделайте для флота гравитационной разведки с приказом «SV: Точка разведки» или «MV: Система для гравитационной разведки». Корабль с сенсорами обоих типов может получить первым приказ «SV: Five System Bodies», а вторым — «SV: Точка разведки», как в одном видеоуроке по версии 3.3."
+
+#: newcomer-path.md:206
+msgid "Add a conditional order to refuel at a colony when fuel is below 30 to 40 percent. Then a survey ship comes home by itself before its tanks are empty."
+msgstr "Добавьте условный приказ заправиться на колонии, когда топлива остаётся меньше 30–40 процентов. Тогда корабль разведки сам вернётся домой до того, как баки опустеют."
+
+#: newcomer-path.md:208
+msgid "{{Standing Orders}} make survey ships work for years without your attention. Put each survey ship in its own fleet so that they spread out."
+msgstr "{{Standing Orders|Постоянные приказы}} позволяют кораблям разведки работать годами без вашего внимания. Поместите каждый корабль разведки в отдельный флот, чтобы они расходились в разные стороны."
+
+#: newcomer-path.md:210
+msgid "0.12 Save, then advance time"
+msgstr "0.12 Сохраните игру, затем запустите время"
+
+#: newcomer-path.md:212
+msgid "Save the game. Then press the 5 Days time button once and read [[Events]]."
+msgstr "Сохраните игру. Затем один раз нажмите кнопку времени «5 дней» и прочитайте [[Events]]."
+
+#: newcomer-path.md:214
+msgid "Advance in steps of 5 days until you are confident. Use 30 days when nothing needs your attention."
+msgstr "Продвигайтесь шагами по 5 дней, пока не почувствуете уверенность. Когда ничего не требует внимания, используйте 30 дней."
+
+#: newcomer-path.md:216 newcomer-path.md:266 newcomer-path.md:341 newcomer-path.md:413 newcomer-path.md:514 newcomer-path.md:576
+msgid "You are ready for the next phase when"
+msgstr "Вы готовы к следующему этапу, когда"
+
+#: newcomer-path.md:218
+msgid "No research facility is idle and at least one project is queued behind each running project."
+msgstr "Ни один исследовательский центр не простаивает, и за каждым идущим проектом в очереди стоит хотя бы ещё один."
+
+#: newcomer-path.md:219
+msgid "The construction queue uses 100 percent of your factories."
+msgstr "Очередь строительства использует 100 процентов мощности ваших заводов."
+
+#: newcomer-path.md:220
+msgid "At least two survey ships are flying with standing orders."
+msgstr "Как минимум два корабля разведки летают с постоянными приказами."
+
+#: newcomer-path.md:221
+msgid "Your shipyards are retooling or building."
+msgstr "Ваши верфи переоснащаются или строят корабли."
+
+#: newcomer-path.md:222
+msgid "You saved the game."
+msgstr "Вы сохранили игру."
+
+#: newcomer-path.md:224
+msgid "Phase 1. The first year (2050)"
+msgstr "Этап 1. Первый год (2050)"
+
+#: newcomer-path.md:226
+msgid "**Goal: learn the rhythm of the game and fix what the events tell you.**"
+msgstr "**Цель: освоить ритм игры и исправлять то, о чём сообщают события.**"
+
+#: newcomer-path.md:228
+msgid "The rhythm"
+msgstr "Ритм"
+
+#: newcomer-path.md:230
+msgid "Advance time. Read [[Events]]. Fix what stopped. Repeat. This loop is most of the game."
+msgstr "Запустите время. Прочитайте [[Events]]. Исправьте то, что остановилось. Повторите. Этот цикл и есть бо́льшая часть игры."
+
+#: newcomer-path.md:232
+msgid "Typical events in the first year: a research project finished, a construction project finished, a shipyard finished retooling, a survey ship has no more targets. Each one means something is now idle."
+msgstr "Типичные события первого года: исследовательский проект завершён, строительный проект завершён, верфь закончила переоснастку, у корабля разведки больше нет целей. Каждое из них означает, что что-то теперь простаивает."
+
+#: newcomer-path.md:234
+msgid "If an event type stops time too often and you do not need it, select it in [[Events]] and press [[Events/cmdInterrupt]]. You can restore the defaults with [[Events/cmdResetDefault]]."
+msgstr "Если какой-то тип событий слишком часто останавливает время, а он вам не нужен, выберите его в [[Events]] и нажмите [[Events/cmdInterrupt]]. Вернуть настройки по умолчанию можно кнопкой [[Events/cmdResetDefault]]."
+
+#: newcomer-path.md:236
+msgid "Build ships the normal way"
+msgstr "Стройте корабли обычным способом"
+
+#: newcomer-path.md:238
+msgid "When a shipyard finishes retooling, open [[Economics/tabShipyards]], select the shipyard, choose the class and the fleet for the new ship, and press [[Economics/cmdAddShipyardTask]]. Running tasks are listed on [[Economics/tabSYTasks]]."
+msgstr "Когда верфь закончит переоснастку, откройте [[Economics/tabShipyards]], выберите верфь, класс и флот для нового корабля и нажмите [[Economics/cmdAddShipyardTask]]. Текущие задачи перечислены на [[Economics/tabSYTasks]]."
+
+#: newcomer-path.md:240
+msgid "A shipyard with two {{Slipway}}s builds two ships at once. Since version 3.0 you can enter a number next to the Create Task button to repeat the task."
+msgstr "Верфь с двумя {{Slipway|стапелями}} строит два корабля одновременно. Начиная с версии 3.0 можно ввести число рядом с кнопкой «Создать задачу», чтобы повторить задачу."
+
+#: newcomer-path.md:242
+msgid "Use spare shipyard time to grow. In [[Economics/tabShipyards]] choose an activity that adds capacity or a slipway and press [[Economics/cmdSetActivity]]. A shipyard cannot build ships while it is being changed."
+msgstr "Используйте свободное время верфи для роста. В [[Economics/tabShipyards]] выберите действие, которое добавляет мощность или стапель, и нажмите [[Economics/cmdSetActivity]]. Пока верфь перестраивается, строить корабли она не может."
+
+#: newcomer-path.md:244
+msgid "Read the Mining tab"
+msgstr "Читайте вкладку «Добыча»"
+
+#: newcomer-path.md:246
+msgid "Open [[Economics/tabMining]]. The table [[Economics/lstvMining]] shows, for each mineral, the deposit on this body, its {{Accessibility}}, the yearly production, the {{Stockpile}} and how many years the deposit will last."
+msgstr "Откройте [[Economics/tabMining]]. Таблица [[Economics/lstvMining]] показывает для каждого минерала месторождение на этом теле, его {{Accessibility|доступность}}, годовую добычу, {{Stockpile|запас}} и на сколько лет хватит месторождения."
+
+#: newcomer-path.md:248
+msgid "In the Example Game, Earth's deposits of {{Corundium}}, {{Tritanium}} and {{Vendarite}} are small. At the starting mining rate they last roughly ten years. This is normal: Earth alone cannot carry your empire."
+msgstr "В «Примере игры» месторождения {{Corundium}}, {{Tritanium}} и {{Vendarite}} на Земле невелики. При начальной скорости добычи их хватит примерно на десять лет. Это нормально: одна Земля не прокормит вашу империю."
+
+#: newcomer-path.md:250
+msgid "This is why you survey. You need other bodies in Sol with large deposits and high accessibility, long before Earth runs dry."
+msgstr "Вот зачем нужна разведка. Задолго до того, как Земля истощится, вам понадобятся другие тела в Sol с крупными месторождениями и высокой доступностью."
+
+#: newcomer-path.md:252
+msgid "Watch the survey results"
+msgstr "Следите за результатами разведки"
+
+#: newcomer-path.md:254
+msgid "When a body is surveyed, its minerals appear on [[TacticalMap/tabMinerals]] and in [[SystemView]]. Open [[SystemView]] and tick [[SystemView/chkMinDep]] to see deposits in the table of bodies."
+msgstr "Когда тело разведано, его минералы появляются на [[TacticalMap/tabMinerals]] и в [[SystemView]]. Откройте [[SystemView]] и отметьте [[SystemView/chkMinDep]], чтобы видеть месторождения в таблице тел."
+
+#: newcomer-path.md:256
+msgid "Look for bodies where several minerals have accessibility 0.7 or more. Write down the best three or four. They are your future mining colonies."
+msgstr "Ищите тела, где у нескольких минералов доступность 0.7 или выше. Запишите лучшие три-четыре. Это ваши будущие горнодобывающие колонии."
+
+#: newcomer-path.md:258
+msgid "When the gravitational survey finishes, the system's jump points appear on the map ([[TacticalMap/chkWP]]). Sol in the Example Game has four."
+msgstr "Когда гравитационная разведка завершится, точки перехода системы появятся на карте ([[TacticalMap/chkWP]]). В «Примере игры» у Sol их четыре."
+
+#: newcomer-path.md:260
+msgid "Check your money and fuel"
+msgstr "Проверяйте деньги и топливо"
+
+#: newcomer-path.md:262
+msgid "Open [[Economics/tabWealth]] once a year. If the balance is falling, build Financial Centres or slow down expensive projects."
+msgstr "Раз в год открывайте [[Economics/tabWealth]]. Если баланс падает, стройте финансовые центры или притормозите дорогие проекты."
+
+#: newcomer-path.md:264
+msgid "Fuel production and the fuel reserve are shown at the bottom of [[Economics/tabIndustry]]. Your refineries turn {{Sorium}} into fuel all the time unless you stop them with [[Economics/cmdRefinery]]. In the Example Game they use about 4,000 tons of Sorium per year, which you see on [[Economics/tabMining]]."
+msgstr "Производство топлива и его запас показаны внизу [[Economics/tabIndustry]]. Ваши топливные заводы постоянно превращают {{Sorium}} в топливо, если не остановить их кнопкой [[Economics/cmdRefinery]]. В «Примере игры» они расходуют около 4,000 т Sorium в год — это видно на [[Economics/tabMining]]."
+
+#: newcomer-path.md:268
+msgid "You have built at least one ship in a shipyard, not with instant points."
+msgstr "Вы построили хотя бы один корабль на верфи, а не за мгновенные очки."
+
+#: newcomer-path.md:269
+msgid "You know which minerals Earth will run out of first."
+msgstr "Вы знаете, какие минералы на Земле закончатся первыми."
+
+#: newcomer-path.md:270
+msgid "The geological survey of the inner planets and their moons is finished."
+msgstr "Геологическая разведка внутренних планет и их спутников завершена."
+
+#: newcomer-path.md:271
+msgid "You have three or more freighters and at least one colony ship."
+msgstr "У вас три или больше грузовых кораблей и хотя бы один колониальный корабль."
+
+#: newcomer-path.md:273
+msgid "Phase 2. Years 1–5: Sol becomes your workshop"
+msgstr "Этап 2. Годы 1–5: Sol становится вашей мастерской"
+
+#: newcomer-path.md:275
+msgid "**Goal: first colonies, first off-world mines, Sol fully surveyed.**"
+msgstr "**Цель: первые колонии, первые шахты за пределами Земли, полная разведка Sol.**"
+
+#: newcomer-path.md:277
+msgid "Create your first colony"
+msgstr "Создайте первую колонию"
+
+#: newcomer-path.md:279
+msgid "Open [[SystemView]], select a body and press [[SystemView/cmdAddColony]]. You can also right-click a body on the [[TacticalMap]] and create the colony there. The new colony appears in the list in [[Economics]]."
+msgstr "Откройте [[SystemView]], выберите тело и нажмите [[SystemView/cmdAddColony]]. Можно также щёлкнуть правой кнопкой мыши по телу на [[TacticalMap]] и создать колонию там. Новая колония появится в списке в [[Economics]]."
+
+#: newcomer-path.md:281
+msgid "A colony is at first only a name on a body. It gets people when colony ships bring them, and installations when freighters bring them."
+msgstr "Поначалу колония — лишь название на теле. Люди появляются, когда их привозят колониальные корабли, а сооружения — когда их привозят грузовые корабли."
+
+#: newcomer-path.md:283
+msgid "Luna and Mars are the usual first colonies. Both have gravity that humans accept. Both have a {{Colony Cost}} above zero, so people there need {{Infrastructure}}."
+msgstr "Обычно первые колонии — Луна и Марс. На обоих гравитация приемлема для людей. У обоих {{Colony Cost|стоимость колонизации}} выше нуля, поэтому людям там нужна {{Infrastructure|инфраструктура}}."
+
+#: newcomer-path.md:285
+msgid "Move infrastructure, then people"
+msgstr "Сначала инфраструктура, потом люди"
+
+#: newcomer-path.md:287
+msgid "Check the colony cost on [[Economics/tabEnvironment]] of the new colony. The infrastructure needed per million people is the colony cost multiplied by 100. A {{Low Gravity}} body, below 0.1 g for humans, needs twice as much."
+msgstr "Проверьте стоимость колонизации на [[Economics/tabEnvironment]] новой колонии. Нужное количество инфраструктуры на миллион человек равно стоимости колонизации, умноженной на 100. Телу с {{Low Gravity|низкой гравитацией}} (ниже 0.1 g для людей) нужно вдвое больше."
+
+#: newcomer-path.md:289
+msgid "Send freighters first. In [[FleetWindow]], select the cargo fleet and open [[FleetWindow/tabOrders]]. Add an order to load Infrastructure at Earth, then an order to unload it at the colony. For each order select the destination, the action and the item, and press [[FleetWindow/cmdAddMove]]."
+msgstr "Сначала отправьте грузовые корабли. В [[FleetWindow]] выберите грузовой флот и откройте [[FleetWindow/tabOrders]]. Добавьте приказ загрузить инфраструктуру на Земле, затем приказ выгрузить её на колонии. Для каждого приказа выберите пункт назначения, действие и груз и нажмите [[FleetWindow/cmdAddMove]]."
+
+#: newcomer-path.md:291
+msgid "Before you send people, check the supported population of the colony on [[Economics/tabSummary]]: it must be larger than the number of colonists you bring. Then send the colony ship the same way: load colonists at Earth, unload colonists at the colony."
+msgstr "Прежде чем отправлять людей, проверьте поддерживаемое население колонии на [[Economics/tabSummary]]: оно должно быть больше числа привозимых колонистов. Затем так же отправьте колониальный корабль: загрузить колонистов на Земле, выгрузить колонистов на колонии."
+
+#: newcomer-path.md:293
+msgid "Bring people in several small trips rather than one large wave, and check after each trip that the infrastructure still keeps up. Installations such as financial centres need workers, so move them only when the colony has the people to staff them."
+msgstr "Возите людей несколькими небольшими рейсами, а не одной большой волной, и после каждого рейса проверяйте, что инфраструктуры всё ещё хватает. Сооружениям вроде финансовых центров нужны рабочие, поэтому перевозите их, только когда в колонии есть люди для их обслуживания."
+
+#: newcomer-path.md:295
+msgid "Tick [[FleetWindow/chkCycle]] to make the fleet repeat the orders. A cycling freighter fleet is your first transport line."
+msgstr "Отметьте [[FleetWindow/chkCycle]], чтобы флот повторял приказы. Грузовой флот, работающий по циклу, — ваша первая транспортная линия."
+
+#: newcomer-path.md:297
+msgid "Let civilians help"
+msgstr "Пусть помогут гражданские"
+
+#: newcomer-path.md:299
+msgid "After you have two colonies with people, civilian {{Shipping Line}}s start to build their own ships. They move colonists and trade goods without orders and pay you tax."
+msgstr "Когда у вас будет две колонии с населением, гражданские {{Shipping Line|транспортные компании}} начнут строить собственные корабли. Они перевозят колонистов и торговые товары без приказов и платят вам налоги."
+
+#: newcomer-path.md:301
+msgid "On [[Economics/tabCivilian]] you can mark a colony as [[Economics/rdoDestination]] or [[Economics/rdoSource]] of colonists. Earth is the natural source. From about ten million people a colony can also be [[Economics/rdoStable]]: it neither receives nor sends colonists, but civilian freight still comes."
+msgstr "На [[Economics/tabCivilian]] колонию можно отметить как [[Economics/rdoDestination]] или [[Economics/rdoSource]] колонистов. Земля — естественный источник. Примерно с десяти миллионов человек колония может быть и [[Economics/rdoStable]]: она не принимает и не отправляет колонистов, но гражданские грузы всё равно приходят."
+
+#: newcomer-path.md:303
+msgid "You can also ask civilians to move installations. On [[Economics/tabCivilian]], press [[Economics/cmdSupply]] at Earth and [[Economics/cmdDemand]] at the colony for the same installation type. This {{Civilian Contract}} costs wealth but frees your freighters."
+msgstr "Гражданских можно попросить перевозить и сооружения. На [[Economics/tabCivilian]] нажмите [[Economics/cmdSupply]] у Земли и [[Economics/cmdDemand]] у колонии для одного и того же типа сооружения. Такой {{Civilian Contract|гражданский контракт}} стоит денег из казны, но освобождает ваши грузовые корабли."
+
+#: newcomer-path.md:305
+msgid "Do not ask for too much at once. Civilian ships fill up with your contract and other transport slows down."
+msgstr "Не просите слишком много сразу. Гражданские корабли заполнятся вашим контрактом, и остальные перевозки замедлятся."
+
+#: newcomer-path.md:307
+msgid "Start mining outside Earth"
+msgstr "Начните добычу за пределами Земли"
+
+#: newcomer-path.md:309
+msgid "Pick the best body from your survey notes. Create a colony on it. If nobody can live there, use {{Automated Mine}}s, which need no workers."
+msgstr "Выберите лучшее тело из своих записей о разведке. Создайте на нём колонию. Если жить там никто не может, используйте {{Automated Mine|автоматические шахты}}: им не нужны рабочие."
+
+#: newcomer-path.md:311
+msgid "Build automated mines on Earth, then carry them to the mining colony with freighters. Also carry one {{Mass Driver}} to the mining colony. A mass driver needs a whole standard cargo hold and sends about 5,000 tons of minerals per year; if the colony mines more, send a second one."
+msgstr "Стройте автоматические шахты на Земле, затем доставляйте их на горнодобывающую колонию грузовыми кораблями. Отвезите туда и один {{Mass Driver|масс-драйвер}}. Масс-драйвер занимает целый стандартный грузовой отсек и отправляет около 5,000 т минералов в год; если колония добывает больше, отправьте второй."
+
+#: newcomer-path.md:313
+msgid "On the mining colony, open [[Economics/tabMining]] and set the mass driver destination ([[Economics/label17]]) to Earth. The mass driver throws the minerals home. Earth already has a mass driver to catch them."
+msgstr "На горнодобывающей колонии откройте [[Economics/tabMining]] и укажите Землю как пункт назначения масс-драйвера ([[Economics/label17]]). Масс-драйвер забрасывает минералы домой. На Земле уже есть масс-драйвер, который их принимает."
+
+#: newcomer-path.md:315
+msgid "Never remove the mass driver from the receiving colony while packets are flying. A {{Mineral Packet}} with no mass driver to catch it hits the surface."
+msgstr "Никогда не убирайте масс-драйвер с принимающей колонии, пока пакеты в полёте. {{Mineral Packet|Минеральный пакет}}, который некому принять, врезается в поверхность."
+
+#: newcomer-path.md:317
+msgid "Check [[Economics/tabEmpireCMC]] and [[Economics/tabEmpireMining]] from time to time. Civilians may open a {{Civilian Mining Colony}} in Sol: once you have a second colony with people or infrastructure, they look for bodies with at least 10,000 tons of Duranium at accessibility 0.7 or more in systems with a colony of ten million people. On [[Economics/tabCivilian]] you choose between buying its minerals ([[Economics/rdoPurchase]]) and taxing it ([[Economics/rdoTaxMinerals]])."
+msgstr "Время от времени проверяйте [[Economics/tabEmpireCMC]] и [[Economics/tabEmpireMining]]. Гражданские могут открыть в Sol {{Civilian Mining Colony|гражданскую горнодобывающую колонию}}: когда у вас появится вторая колония с людьми или инфраструктурой, они ищут тела, где не меньше 10,000 т Duranium с доступностью 0.7 или выше, в системах с колонией в десять миллионов человек. На [[Economics/tabCivilian]] вы выбираете, покупать её минералы ([[Economics/rdoPurchase]]) или облагать её налогом ([[Economics/rdoTaxMinerals]])."
+
+#: newcomer-path.md:319
+msgid "Send fuel harvesters to a gas giant"
+msgstr "Отправьте газодобытчики к газовому гиганту"
+
+#: newcomer-path.md:321
+msgid "If the survey finds {{Sorium}} on a gas giant, send your fuel harvesters there. Give them the standing order \"MV: Sorium Gas Giant\" or a direct move order."
+msgstr "Если разведка найдёт {{Sorium}} на газовом гиганте, отправьте туда газодобытчики. Дайте им постоянный приказ «MV: Газовый гигант с Sorium» или прямой приказ на перемещение."
+
+#: newcomer-path.md:323
+msgid "The harvesters fill their tanks slowly. Bring the fuel home with the conditional order \"LG: Transfer Fuel and Return\" or with a tanker."
+msgstr "Газодобытчики наполняют баки медленно. Доставляйте топливо домой условным приказом «LG: Передать топливо и вернуться» или танкером."
+
+#: newcomer-path.md:325
+msgid "A common alternative is a harvester station: a class with no engines, many Sorium Harvester modules, large fuel tanks and a refuelling system, marked as a tanker. Construction factories build it and a tug with a tractor beam tows it to the gas giant. A tanker then cycles between the station and Earth: \"Refuel from Stationary Tankers\" with an order delay, then \"Transfer Fuel to Colony\"."
+msgstr "Распространённая альтернатива — станция-газодобытчик: класс без двигателей, с множеством модулей «Сборщик Sorium», большими топливными баками и системой дозаправки, помеченный как танкер. Её строят строительные заводы, а буксир с тяговым лучом тащит её к газовому гиганту. Затем танкер курсирует между станцией и Землёй: «Заправиться от стационарных танкеров» с задержкой приказа, затем «Передать топливо колонии»."
+
+#: newcomer-path.md:327
+msgid "Finish the survey of Sol"
+msgstr "Завершите разведку Sol"
+
+#: newcomer-path.md:329
+msgid "Sol has hundreds of asteroids and they take years to survey. Let the standing orders run."
+msgstr "В Sol сотни астероидов, и на их разведку уходят годы. Пусть постоянные приказы работают."
+
+#: newcomer-path.md:331
+msgid "When a survey fleet reports that it has no more targets, the system is done for that type of survey. Remove the standing order or the fleet will interrupt you every turn."
+msgstr "Когда флот разведки сообщает, что целей больше нет, разведка этого типа в системе закончена. Уберите постоянный приказ, иначе флот будет прерывать вас каждый ход."
+
+#: newcomer-path.md:333
+msgid "Keep growing Earth"
+msgstr "Продолжайте развивать Землю"
+
+#: newcomer-path.md:335
+msgid "Every time a research project ends, start the next one. Every time the construction queue empties, fill it."
+msgstr "Каждый раз, когда исследовательский проект завершается, запускайте следующий. Каждый раз, когда очередь строительства пустеет, заполняйте её."
+
+#: newcomer-path.md:337
+msgid "A simple rule for these years: about half of your factory capacity on mines and factories, the rest on research facilities, infrastructure and automated mines for your colonies."
+msgstr "Простое правило на эти годы: примерно половина мощности заводов — на шахты и заводы, остальное — на исследовательские центры, инфраструктуру и автоматические шахты для колоний."
+
+#: newcomer-path.md:339
+msgid "Research the stabilisation and jump technologies now, so that they are ready for the next phase: Jump Point Stabilisation Module, and jump drive efficiency after Jump Point Theory."
+msgstr "Изучите технологии стабилизации и прыжков уже сейчас, чтобы они были готовы к следующему этапу: «Модуль стабилизации точки перехода», а после «Теории точек перехода» — «Эффективность прыжкового двигателя»."
+
+#: newcomer-path.md:343
+msgid "You have at least two colonies with people and one mining colony sending minerals to Earth."
+msgstr "У вас есть как минимум две населённые колонии и одна горнодобывающая колония, отправляющая минералы на Землю."
+
+#: newcomer-path.md:344
+msgid "The gravitational survey of Sol is complete and you see its jump points."
+msgstr "Гравитационная разведка Sol завершена, и вы видите её точки перехода."
+
+#: newcomer-path.md:345
+msgid "Your fuel stockpile is stable or growing."
+msgstr "Запас топлива стабилен или растёт."
+
+#: newcomer-path.md:346
+msgid "No mineral on Earth is close to zero in the stockpile."
+msgstr "Ни один минерал на складе Земли не близок к нулю."
+
+#: newcomer-path.md:348
+msgid "Phase 3. Years 5–10: leaving Sol"
+msgstr "Этап 3. Годы 5–10: выход за пределы Sol"
+
+#: newcomer-path.md:350
+msgid "**Goal: explore the neighbouring systems and build a safe road to them.**"
+msgstr "**Цель: разведать соседние системы и проложить к ним безопасный путь.**"
+
+#: newcomer-path.md:352
+msgid "How jump travel works"
+msgstr "Как устроены прыжки"
+
+#: newcomer-path.md:354
+msgid "Star systems connect only through {{Jump Point}}s. A ship can pass a jump point in two ways."
+msgstr "Звёздные системы связаны только через {{Jump Point|точки перехода}}. Корабль может пройти точку перехода двумя способами."
+
+#: newcomer-path.md:356
+msgid "The ship, or another ship in the same fleet, has a {{Jump Drive}} large enough for it."
+msgstr "У корабля или у другого корабля в том же флоте есть {{Jump Drive|прыжковый двигатель}} достаточной мощности."
+
+#: newcomer-path.md:357
+msgid "The jump point is stabilised. Then any ship can pass, including civilian ships. See {{Jump Point Stabilisation}}."
+msgstr "Точка перехода стабилизирована. Тогда её может пройти любой корабль, в том числе гражданский. См. {{Jump Point Stabilisation|стабилизацию точки перехода}}."
+
+#: newcomer-path.md:359
+msgid "A jump drive is designed for a ship size in tons. It can take ships up to that size through. A military jump drive can take both military and commercial ships. A commercial jump drive takes only ships with commercial engines."
+msgstr "Прыжковый двигатель проектируется под размер корабля в тоннах. Он проводит корабли до этого размера. Военный прыжковый двигатель проводит и военные, и коммерческие корабли. Коммерческий — только корабли с коммерческими двигателями."
+
+#: newcomer-path.md:361
+msgid "Build a jump-capable survey ship"
+msgstr "Постройте разведчик, способный к прыжкам"
+
+#: newcomer-path.md:363
+msgid "Design a jump drive in [[CreateProject]] for the size of your survey ship. Research it."
+msgstr "Спроектируйте прыжковый двигатель в [[CreateProject]] под размер вашего разведчика. Исследуйте его."
+
+#: newcomer-path.md:365
+msgid "Copy your gravitational survey class with [[ClassDesign/cmdCopy]], add the jump drive and more fuel, and check the size again. If the ship became larger than the drive allows, design a larger drive."
+msgstr "Скопируйте класс гравитационного разведчика кнопкой [[ClassDesign/cmdCopy]], добавьте прыжковый двигатель и больше топлива, а затем снова проверьте размер. Если корабль стал больше, чем допускает двигатель, спроектируйте двигатель побольше."
+
+#: newcomer-path.md:367
+msgid "Many players put both geological and gravitational sensors on one jump-capable explorer. It is larger, but one ship can open a new system alone."
+msgstr "Многие игроки ставят геологические и гравитационные сенсоры на один разведчик с прыжковым двигателем. Он крупнее, зато один корабль может открыть новую систему в одиночку."
+
+#: newcomer-path.md:369
+msgid "The first jump"
+msgstr "Первый прыжок"
+
+#: newcomer-path.md:371
+msgid "Save the game first."
+msgstr "Сначала сохраните игру."
+
+#: newcomer-path.md:373
+msgid "In [[FleetWindow/tabOrders]], give the explorer an order to move to a jump point and transit it. The order \"Standard Transit\" takes the fleet through."
+msgstr "На вкладке [[FleetWindow/tabOrders]] дайте разведчику приказ двигаться к точке перехода и пройти её. Приказ «Обычный переход» проводит флот через точку."
+
+#: newcomer-path.md:375
+msgid "A new system appears. Open [[GalacticMap]] to see how it connects to Sol. The explorer suffers {{Jump Shock}} for a few minutes after the jump: its sensors do not work."
+msgstr "Появится новая система. Откройте [[GalacticMap]], чтобы увидеть, как она связана с Sol. После прыжка разведчик несколько минут испытывает {{Jump Shock|прыжковый шок}}: его сенсоры не работают."
+
+#: newcomer-path.md:377
+msgid "Look at the new system before you go further. Then give the explorer its survey standing orders again."
+msgstr "Осмотрите новую систему, прежде чем идти дальше. Затем снова дайте разведчику постоянные приказы на разведку."
+
+#: newcomer-path.md:379
+msgid "**Be careful.** You are not alone in the galaxy, and not everything you meet is friendly. If your explorer reports an unknown contact, stop, save, and think before you send more ships. An unarmed survey ship that disappears is a warning, not bad luck."
+msgstr "**Будьте осторожны.** Вы не одни в галактике, и не всё, что вы встретите, дружелюбно. Если разведчик сообщает о неизвестном контакте, остановитесь, сохранитесь и подумайте, прежде чем посылать новые корабли. Пропавший безоружный разведчик — это предупреждение, а не невезение."
+
+#: newcomer-path.md:381
+msgid "Never send your only survey ship through an unexplored jump point. Keep a second one at home."
+msgstr "Никогда не отправляйте единственный разведчик в неразведанную точку перехода. Держите второй дома."
+
+#: newcomer-path.md:383
+msgid "Read new systems"
+msgstr "Изучайте новые системы"
+
+#: newcomer-path.md:385
+msgid "Use [[SystemView]] for a new system. Tick [[SystemView/chkBelowMaxCC]] and related filters to find bodies your species could live on."
+msgstr "Откройте новую систему в [[SystemView]]. Отметьте [[SystemView/chkBelowMaxCC]] и связанные фильтры, чтобы найти тела, пригодные для жизни вашего вида."
+
+#: newcomer-path.md:387
+msgid "A body with colony cost 0 is a treasure. A body with colony cost below 2 and good minerals is a strong candidate for a real colony."
+msgstr "Тело со стоимостью колонизации 0 — настоящее сокровище. Тело со стоимостью колонизации ниже 2 и хорошими минералами — сильный кандидат на полноценную колонию."
+
+#: newcomer-path.md:389
+msgid "On the [[GalacticMap]] you can place notes and see which systems are surveyed. This becomes your strategic map."
+msgstr "На [[GalacticMap]] можно оставлять заметки и видеть, какие системы разведаны. Это станет вашей стратегической картой."
+
+#: newcomer-path.md:391
+msgid "Stabilise the jump points you will use"
+msgstr "Стабилизируйте нужные точки перехода"
+
+#: newcomer-path.md:393
+msgid "The Jump Point Stabilisation Module is very large, about 50,000 tons. There are two common ways to use it: a large commercial ship with engines, or a station without engines that construction factories build and a tug tows. The small module is half the size and takes twice as long."
+msgstr "Модуль стабилизации точки перехода очень велик — около 50 000 тонн. Обычно его используют двумя способами: на большом коммерческом корабле с двигателями или на станции без двигателей, которую строят строительные заводы и буксирует буксир. Малый модуль вдвое меньше и работает вдвое дольше."
+
+#: newcomer-path.md:395
+msgid "Move the ship (or the tug with the station in tow) to the jump point and give the order \"Stabilise Jump Point\". The standard module needs about 180 days; a commander with good bonuses makes it faster. Then stabilise the other side too: civilian ships use a route only when both ends are stabilised."
+msgstr "Приведите корабль (или буксир со станцией) к точке перехода и дайте приказ «Стабилизировать точку перехода». Стандартному модулю нужно около 180 дней; командир с хорошими бонусами ускоряет работу. Затем стабилизируйте и другую сторону: гражданские корабли пользуются маршрутом, только когда стабилизированы оба конца."
+
+#: newcomer-path.md:397
+msgid "A stabilised jump point is marked \"(S)\". From then on freighters, colony ships and civilian ships can use the route without jump drives."
+msgstr "Стабилизированная точка перехода помечается «(S)». С этого момента грузовые и колонизационные суда и гражданские корабли могут ходить по маршруту без прыжковых двигателей."
+
+#: newcomer-path.md:399
+msgid "Stabilise only the routes you want to use. A stabilised jump point is also open for visitors."
+msgstr "Стабилизируйте только те маршруты, которыми хотите пользоваться. Стабилизированная точка перехода открыта и для гостей."
+
+#: newcomer-path.md:401
+msgid "Organise the navy"
+msgstr "Организуйте флот"
+
+#: newcomer-path.md:403
+msgid "Open [[FleetWindow/tabAdminCommand]] and create a {{Naval Admin Command}} for survey ships with [[FleetWindow/cmdCreateAdmin]]. Choose the Survey type. Drag the survey fleets under it."
+msgstr "Откройте [[FleetWindow/tabAdminCommand]] и создайте {{Naval Admin Command|административное командование}} для разведчиков кнопкой [[FleetWindow/cmdCreateAdmin]]. Выберите тип «Разведывательное». Перетащите в него флоты разведчиков."
+
+#: newcomer-path.md:405
+msgid "Fleets under a command of the right type get a bonus while they are inside its range. Create a Logistics or Industrial command for freighters and harvesters in the same way."
+msgstr "Флоты под командованием подходящего типа получают бонус, пока находятся в его радиусе. Так же создайте командование «Логистическое» или «Промышленное» для грузовых судов и добытчиков."
+
+#: newcomer-path.md:407
+msgid "Start to think about defence"
+msgstr "Начните думать об обороне"
+
+#: newcomer-path.md:409
+msgid "So far you have no warships. This is acceptable while you are alone in Sol, and dangerous once you explore."
+msgstr "Пока у вас нет военных кораблей. Это допустимо, пока вы одни в Sol, и опасно, когда вы начинаете разведку."
+
+#: newcomer-path.md:411
+msgid "Start now with the cheap parts. Research one weapon line, fire control and armour. Read the phase below before you design the first warship."
+msgstr "Начните с дешёвого: исследуйте одну линейку оружия, системы управления огнём и броню. Прочитайте следующий этап, прежде чем проектировать первый военный корабль."
+
+#: newcomer-path.md:415
+msgid "You have surveyed at least two systems next to Sol."
+msgstr "Вы разведали как минимум две системы рядом с Sol."
+
+#: newcomer-path.md:416
+msgid "At least one jump point out of Sol is stabilised on both sides."
+msgstr "Хотя бы одна точка перехода из Sol стабилизирована с обеих сторон."
+
+#: newcomer-path.md:417
+msgid "You have a list of bodies outside Sol that are worth a colony or a mine."
+msgstr "У вас есть список тел за пределами Sol, пригодных для колонии или шахты."
+
+#: newcomer-path.md:418
+msgid "Your survey fleets are under a Survey admin command."
+msgstr "Ваши флоты разведчиков подчинены административному командованию типа «Разведывательное»."
+
+#: newcomer-path.md:420
+msgid "Phase 4. Years 10–20: a real empire"
+msgstr "Этап 4. Годы 10–20: настоящая империя"
+
+#: newcomer-path.md:422
+msgid "**Goal: secure fuel and minerals for decades, build a first defence force, settle a second system.**"
+msgstr "**Цель: обеспечить топливо и минералы на десятилетия, создать первые силы обороны, заселить вторую систему.**"
+
+#: newcomer-path.md:424
+msgid "Solve minerals for the long term"
+msgstr "Решите вопрос минералов надолго"
+
+#: newcomer-path.md:426
+msgid "Open [[Economics/tabEmpireMining]] and [[Economics/tabEmpireMineralData]]. They show production and stockpiles for the whole empire and how they change."
+msgstr "Откройте [[Economics/tabEmpireMining]] и [[Economics/tabEmpireMineralData]]. Там видны добыча и запасы всей империи и их изменение."
+
+#: newcomer-path.md:428
+msgid "Earth's weak minerals are now running low. Your target: for every mineral, at least one source outside Earth with accessibility 0.7 or more."
+msgstr "Скудные минералы Земли теперь заканчиваются. Ваша цель: для каждого минерала — хотя бы один источник вне Земли с доступностью 0.7 или выше."
+
+#: newcomer-path.md:430
+msgid "{{Gallicite}} is the usual crisis in these years, because every engine needs it. {{Duranium}} is the second, because everything needs it."
+msgstr "{{Gallicite}} — обычный кризис этих лет, потому что он нужен каждому двигателю. {{Duranium}} — второй, потому что он нужен всему."
+
+#: newcomer-path.md:432
+msgid "Use [[SystemView]] with the mineral filters, or the mineral search of the [[GalacticMap]], to find deposits in the systems you have surveyed."
+msgstr "Используйте [[SystemView]] с фильтрами минералов или поиск минералов на [[GalacticMap]], чтобы найти месторождения в разведанных системах."
+
+#: newcomer-path.md:434
+msgid "For small bodies, consider ships with an {{Orbital Mining Module}}. They mine asteroids and comets from orbit and need no installations on the ground."
+msgstr "Для небольших тел подумайте о кораблях с {{Orbital Mining Module|орбитальным добывающим модулем}}. Они добывают на астероидах и кометах с орбиты, и им не нужны сооружения на поверхности."
+
+#: newcomer-path.md:436
+msgid "Solve fuel for the long term"
+msgstr "Решите вопрос топлива надолго"
+
+#: newcomer-path.md:438
+msgid "A growing fleet drinks fuel. Refineries on Earth use up Earth's {{Sorium}}."
+msgstr "Растущий флот поглощает топливо. Топливные заводы на Земле расходуют её {{Sorium}}."
+
+#: newcomer-path.md:440
+msgid "Build more fuel harvesters and keep them at a gas giant with Sorium. Build one or two tankers to carry the fuel to where your ships are."
+msgstr "Постройте больше газодобытчиков и держите их у газового гиганта с Sorium. Постройте один-два танкера, чтобы доставлять топливо туда, где находятся ваши корабли."
+
+#: newcomer-path.md:442
+msgid "Put a Refuelling Station and a fuel reserve at your main colonies outside Sol. A new refuelling station arrives empty, so a tanker must also bring fuel. A fleet that cannot refuel is stranded."
+msgstr "Разместите «Заправочную станцию» и запас топлива в главных колониях за пределами Sol. Новая заправочная станция прибывает пустой, поэтому танкер должен привезти и топливо. Флот, который не может заправиться, застревает."
+
+#: newcomer-path.md:444
+msgid "Check [[Economics/tabEmpireLogistics]] for fuel and maintenance at each colony. You can set warning levels for fuel and supplies on [[Economics/tabGovernor]]."
+msgstr "Проверяйте топливо и техобслуживание каждой колонии на [[Economics/tabEmpireLogistics]]. Пороги предупреждений по топливу и припасам можно задать на [[Economics/tabGovernor]]."
+
+#: newcomer-path.md:446
+msgid "Understand maintenance before you build warships"
+msgstr "Разберитесь с техобслуживанием до постройки военных кораблей"
+
+#: newcomer-path.md:448
+msgid "A {{Military Ship}} is different from a commercial ship in three ways."
+msgstr "{{Military Ship|Военный корабль}} отличается от коммерческого тремя вещами."
+
+#: newcomer-path.md:450
+msgid "It needs {{Maintenance Facility}} capacity at the colony where it waits. If the tonnage in orbit is more than the facilities support, ships start to fail."
+msgstr "Ему нужна мощность {{Maintenance Facility|баз техобслуживания}} в колонии, где он стоит. Если тоннаж на орбите больше, чем поддерживают базы, на кораблях начинаются поломки."
+
+#: newcomer-path.md:451
+msgid "It has a {{Maintenance Clock}}. Away from maintenance facilities the clock grows, failures become frequent, and each failure uses {{Maintenance Supply Points}}. An {{Overhaul}} winds the clock back."
+msgstr "У него есть {{Maintenance Clock|таймер ТО}}. Вдали от баз техобслуживания таймер растёт, поломки учащаются, и каждая поломка расходует {{Maintenance Supply Points|очки техобслуживания}}. {{Overhaul|Капремонт}} сбрасывает таймер назад."
+
+#: newcomer-path.md:452
+msgid "Its crew has a {{Deployment Time}}. If the ship stays out longer, morale and performance fall. Crews rest when the ship is in orbit of a colony of at least 50,000 people, or at a station with a {{Recreational Module}}. Every day of rest recovers ten days of deployment, so a short stop is enough. A ship that lost crew must first take replacement crew at a colony of at least one million people, or the rest barely helps."
+msgstr "У его экипажа есть {{Deployment Time|время развёртывания}}. Если корабль остаётся в походе дольше, мораль и эффективность падают. Экипаж отдыхает, когда корабль на орбите колонии с населением не менее 50 000 человек или у станции с {{Recreational Module|модулем отдыха}}. Каждый день отдыха восстанавливает десять дней развёртывания, так что хватает короткой остановки. Корабль, потерявший часть экипажа, сначала должен принять пополнение в колонии с населением не менее миллиона человек, иначе отдых почти не помогает."
+
+#: newcomer-path.md:454
+msgid "A colony maintains ships only if it has enough facilities for all the tonnage in orbit and a stock of maintenance supplies. If the ships weigh more than the facilities support, every ship is only partly maintained. A maintained ship uses supplies worth a quarter of its class cost per year; a ship in overhaul uses its full class cost. Supplies do not travel with fuel: a forward base needs its own supply ship route."
+msgstr "Колония обслуживает корабли, только если у неё достаточно баз для всего тоннажа на орбите и есть запас припасов для техобслуживания. Если корабли весят больше, чем поддерживают базы, каждый корабль обслуживается лишь частично. Обслуживаемый корабль расходует в год припасы на четверть стоимости своего класса; корабль на капремонте — на полную стоимость класса. Припасы не перевозятся вместе с топливом: передовой базе нужен собственный маршрут судна снабжения."
+
+#: newcomer-path.md:456
+msgid "Earth starts with 300 maintenance facilities. Each supports 1,000 tons, so Earth can keep 300,000 tons of warships healthy."
+msgstr "Земля начинает с 300 базами техобслуживания. Каждая поддерживает 1 000 тонн, так что Земля может держать в исправности 300 000 тонн военных кораблей."
+
+#: newcomer-path.md:458
+msgid "Design a first warship"
+msgstr "Спроектируйте первый военный корабль"
+
+#: newcomer-path.md:460
+msgid "Read the walkthrough \"Babby's First Warship\" on the official forum before you start. It is written for this version."
+msgstr "Перед началом прочитайте руководство «Babby's First Warship» на официальном форуме. Оно написано для этой версии."
+
+#: newcomer-path.md:462
+msgid "A reasonable first warship is 5,000 to 6,000 tons with {{Direct Fire Weapon}}s. Direct fire weapons need no ammunition, so the logistics stay simple."
+msgstr "Разумный первый военный корабль — от 5 000 до 6 000 тонн с {{Direct Fire Weapon|оружием прямой наводки}}. Оружию прямой наводки не нужны боеприпасы, так что логистика остаётся простой."
+
+#: newcomer-path.md:464
+msgid "Rules of thumb from that walkthrough: about 30 percent of the ship for engines; fuel about one third of the engine tonnage; a small active sensor; a fire control with range longer than the weapon; several layers of armour. A 3.3 video tutorial gives similar numbers: about one third for engines, three months of deployment for a ship that stays near home, and maintenance supplies of about twice the most expensive repair."
+msgstr "Практические правила из этого руководства: около 30 процентов корабля — двигатели; топливо — примерно треть тоннажа двигателей; небольшой активный сенсор; система управления огнём с дальностью больше, чем у оружия; несколько слоёв брони. Видеоурок по 3.3 даёт похожие цифры: около трети на двигатели, три месяца развёртывания для корабля, который держится у дома, и припасы для техобслуживания примерно вдвое больше самого дорогого ремонта."
+
+#: newcomer-path.md:466
+msgid "Every weapon needs a {{Fire Control}}, and a direct fire weapon also needs a reactor for power. After the ship is built, assign weapons to the fire control on [[FleetWindow/tabCombat]], or press [[FleetWindow/cmdAutoAssign]]."
+msgstr "Каждому оружию нужна {{Fire Control|система управления огнём}}, а оружию прямой наводки — ещё и реактор для питания. После постройки корабля назначьте оружие на системы управления огнём на вкладке [[FleetWindow/tabCombat]] или нажмите [[FleetWindow/cmdAutoAssign]]."
+
+#: newcomer-path.md:468
+msgid "Never give a warship only one engine or only one fire control. One lucky hit should not disable the ship."
+msgstr "Никогда не давайте военному кораблю только один двигатель или только одну систему управления огнём. Одно удачное попадание не должно выводить корабль из строя."
+
+#: newcomer-path.md:470
+msgid "Build a small squadron of the same class instead of one large ship. Keep them at Earth, where the maintenance facilities are."
+msgstr "Вместо одного большого корабля постройте небольшую эскадру из кораблей одного класса. Держите их у Земли, где есть базы техобслуживания."
+
+#: newcomer-path.md:472
+msgid "Learn sensors"
+msgstr "Разберитесь с сенсорами"
+
+#: newcomer-path.md:474
+msgid "{{Passive Sensor}}s detect heat and electromagnetic signals and do not reveal you. An {{Active Sensor}} gives the exact {{Contact}} that weapons need, and everyone sees it from far away."
+msgstr "{{Passive Sensor|Пассивные сенсоры}} улавливают тепловые и электромагнитные сигналы и не выдают вас. {{Active Sensor|Активный сенсор}} даёт точный {{Contact|контакт}}, нужный оружию, и его видят все издалека."
+
+#: newcomer-path.md:476
+msgid "Your colonies have {{Deep Space Tracking Station}}s. They are large passive sensors and your early warning. Earth starts with seven."
+msgstr "В ваших колониях есть {{Deep Space Tracking Station|станции дальнего слежения}}. Это большие пассивные сенсоры и ваше раннее оповещение. На Земле их изначально семь."
+
+#: newcomer-path.md:478
+msgid "On [[TacticalMap/tabContacts]] you see what your sensors detect now. If the list is empty, it does not mean nobody is there."
+msgstr "На [[TacticalMap/tabContacts]] видно то, что ваши сенсоры обнаруживают сейчас. Пустой список не значит, что там никого нет."
+
+#: newcomer-path.md:480
+msgid "Build a first ground force"
+msgstr "Создайте первые наземные силы"
+
+#: newcomer-path.md:482
+msgid "Open [[GroundUnitDesign/tabUnitClassDesign]]. Design an infantry unit with personal weapons, and a headquarters unit. Each unit class is a small research project, or a Ground Unit Project on [[Economics/tabIndustry]]."
+msgstr "Откройте [[GroundUnitDesign/tabUnitClassDesign]]. Спроектируйте пехотное подразделение с личным оружием и подразделение штаба. Каждый класс подразделения — небольшой исследовательский проект или проект наземного подразделения (Ground Unit Project) на [[Economics/tabIndustry]]."
+
+#: newcomer-path.md:484
+msgid "On [[GroundUnitDesign/tabTemplates]], create a {{Formation Template}}: for example several hundred infantry and one headquarters large enough for the formation."
+msgstr "На вкладке [[GroundUnitDesign/tabTemplates]] создайте {{Formation Template|шаблон соединения}}: например, несколько сотен пехотинцев и один штаб, достаточно крупный для соединения."
+
+#: newcomer-path.md:486
+msgid "Train the formation on [[Economics/tabGUTraining]] with [[Economics/cmdAddGUTask]]. Your eight ground force construction complexes share the work."
+msgstr "Обучите соединение на [[Economics/tabGUTraining]] кнопкой [[Economics/cmdAddGUTask]]. Ваши восемь комплексов подготовки наземных войск делят работу между собой."
+
+#: newcomer-path.md:488
+msgid "A garrison keeps a large colony calm and makes it harder to invade. A {{Surface-to-Orbit Weapon}} unit lets a colony shoot at ships near it."
+msgstr "Гарнизон поддерживает спокойствие в крупной колонии и затрудняет вторжение. Подразделение с {{Surface-to-Orbit Weapon|оружием «поверхность — орбита»}} позволяет колонии стрелять по кораблям рядом с ней."
+
+#: newcomer-path.md:490
+msgid "Start early: a colony near ten million people begins to demand protection, and training and transport take years. Give garrisons a defensive {{Field Position}} so they dig in; construction units on the same world let them dig in deeper. See {{Fortification}}."
+msgstr "Начинайте заранее: колония, приближающаяся к десяти миллионам человек, начинает требовать защиты, а обучение и перевозка занимают годы. Дайте гарнизонам оборонительную {{Field Position|позицию}}, чтобы они окапывались; строительные подразделения на той же планете позволяют окопаться глубже. См. {{Fortification|укрепление}}."
+
+#: newcomer-path.md:492
+msgid "Settle a second system"
+msgstr "Заселите вторую систему"
+
+#: newcomer-path.md:494
+msgid "Choose the best body outside Sol: low colony cost, good minerals, on a stabilised route."
+msgstr "Выберите лучшее тело за пределами Sol: низкая стоимость колонизации, хорошие минералы, на стабилизированном маршруте."
+
+#: newcomer-path.md:496
+msgid "Send infrastructure first, then colonists, then installations. With a stabilised route, mark the colony as a destination on [[Economics/tabCivilian]] and civilians will help."
+msgstr "Сначала отправьте инфраструктуру, затем колонистов, затем сооружения. Если маршрут стабилизирован, отметьте колонию как пункт назначения на [[Economics/tabCivilian]], и гражданские помогут."
+
+#: newcomer-path.md:498
+msgid "For a colony that will also serve your fleet, send a support package before the first settlers: in the video campaign, the first colony outside Sol received 240 infrastructure, 10 tracking stations and 10 maintenance facilities before any colonists. Use [[FleetWindow/lblMaxItems]] to limit each installation type in a mixed load."
+msgstr "Если колония будет обслуживать и ваш флот, отправьте пакет поддержки до первых поселенцев: в видеокампании первая колония за пределами Sol получила 240 единиц инфраструктуры, 10 станций слежения и 10 баз техобслуживания ещё до колонистов. Используйте [[FleetWindow/lblMaxItems]], чтобы ограничить каждый тип сооружений в смешанном грузе."
+
+#: newcomer-path.md:500
+msgid "Give the colony a governor. Add a tracking station, a mass driver if it mines for a neighbour body, and later maintenance facilities and fuel."
+msgstr "Назначьте колонии губернатора. Добавьте станцию слежения, масс-драйвер, если колония добывает для соседнего тела, а позже базы техобслуживания и топливо."
+
+#: newcomer-path.md:502
+msgid "Start terraforming"
+msgstr "Начните терраформирование"
+
+#: newcomer-path.md:504
+msgid "Terraforming lowers the {{Colony Cost}} of a body over many years. Mars is the classic first project."
+msgstr "Терраформирование за много лет снижает {{Colony Cost|стоимость колонизации}} тела. Марс — классический первый проект."
+
+#: newcomer-path.md:506
+msgid "Build Terraforming Installations on Earth and ship them, or build ships with Terraforming Modules. On [[Economics/tabEnvironment]] of the colony, choose a gas, tick [[Economics/chkAddGas]] to add it, and set the maximum amount."
+msgstr "Постройте терраформеры на Земле и перевезите их или постройте корабли с модулями терраформирования. На вкладке [[Economics/tabEnvironment]] колонии выберите газ, отметьте [[Economics/chkAddGas]], чтобы добавлять его, и задайте максимальное количество."
+
+#: newcomer-path.md:508
+msgid "For a cold body, add the safe {{Greenhouse Gas}} first to raise the temperature. Then add oxygen and a neutral gas such as nitrogen until the air is breathable: for humans 0.1 to 0.3 atm of oxygen, and at most 30 percent of the atmosphere. If the body is dry, add water vapour for {{Hydrosphere}}; humans need about 20 percent."
+msgstr "Для холодного тела сначала добавьте безопасный {{Greenhouse Gas|парниковый газ}}, чтобы поднять температуру. Затем добавляйте кислород и нейтральный газ, например азот, пока воздух не станет пригодным для дыхания: для людей 0.1–0.3 атм кислорода и не более 30 процентов атмосферы. Если тело сухое, добавьте водяной пар для {{Hydrosphere|гидросферы}}; людям нужно около 20 процентов."
+
+#: newcomer-path.md:510
+msgid "Terraforming installations need workers. A colony with few people terraforms better with a station or ship with terraforming modules in orbit. Small bodies change much faster than large ones, but a body below 0.1 g cannot be terraformed at all."
+msgstr "Терраформерам нужны рабочие. Малонаселённую колонию лучше терраформировать станцией или кораблём с модулями терраформирования на орбите. Малые тела меняются гораздо быстрее крупных, но тело с гравитацией ниже 0.1 g терраформировать нельзя вовсе."
+
+#: newcomer-path.md:512
+msgid "Read the table [[Economics/lstvAtmosphere]] on the same tab. It tells you which factor is the worst for your species right now. Fix the worst factor first, because the colony cost is set by the worst one."
+msgstr "Изучите таблицу [[Economics/lstvAtmosphere]] на той же вкладке. Она показывает, какой фактор сейчас хуже всего для вашего вида. Исправляйте худший фактор первым, потому что стоимость колонизации определяется именно им."
+
+#: newcomer-path.md:516
+msgid "Every mineral has a healthy source outside Earth."
+msgstr "У каждого минерала есть надёжный источник вне Земли."
+
+#: newcomer-path.md:517
+msgid "Fuel production is larger than fuel use."
+msgstr "Производство топлива превышает его расход."
+
+#: newcomer-path.md:518
+msgid "You have a squadron of warships and enough maintenance facilities for them."
+msgstr "У вас есть эскадра военных кораблей и достаточно баз техобслуживания для неё."
+
+#: newcomer-path.md:519
+msgid "You have a colony with people in a second system."
+msgstr "У вас есть колония с населением во второй системе."
+
+#: newcomer-path.md:520
+msgid "At least one terraforming project is running."
+msgstr "Запущен хотя бы один проект терраформирования."
+
+#: newcomer-path.md:522
+msgid "Phase 5. Years 20–35: depth"
+msgstr "Этап 5. Годы 20–35: углубление"
+
+#: newcomer-path.md:524
+msgid "**Goal: make the empire run with less attention, and be able to fight.**"
+msgstr "**Цель: сделать так, чтобы империя требовала меньше внимания и могла воевать.**"
+
+#: newcomer-path.md:526
+msgid "Sectors and administration"
+msgstr "Секторы и администрирование"
+
+#: newcomer-path.md:528
+msgid "Research Improved Command and Control and build a Sector Command. In [[frmSectors]] you assign systems to the sector. A sector governor gives bonuses to all colonies in its range."
+msgstr "Изучите «Улучшенное командование и управление» (Improved Command and Control) и постройте «Командование сектора» (Sector Command). В [[frmSectors]] вы назначаете системы сектору. Губернатор сектора даёт бонусы всем колониям в пределах своего радиуса."
+
+#: newcomer-path.md:530
+msgid "Headquarters ranges grow by doubling: one Naval Headquarters gives a range of one jump, two give two, four give three, eight give four. Spread headquarters over your territory rather than stacking many in one place."
+msgstr "Радиус штабов растёт удвоением: один штаб флота даёт радиус в один прыжок, два — в два, четыре — в три, восемь — в четыре. Распределяйте штабы по своей территории, а не собирайте много в одном месте."
+
+#: newcomer-path.md:532
+msgid "Build a second {{Naval Headquarters}} where your fleet is based. Create admin commands under the main one: one for the battle fleet, one for survey, one for logistics."
+msgstr "Постройте второй {{Naval Headquarters|штаб флота}} там, где базируется ваш флот. Создайте под главным административные командования: одно для боевого флота, одно для разведки, одно для логистики."
+
+#: newcomer-path.md:534
+msgid "Missiles and point defence"
+msgstr "Ракеты и противоракетная оборона"
+
+#: newcomer-path.md:536
+msgid "Missiles hit from very long range. If someone uses them against you, direct fire warships alone will not survive."
+msgstr "Ракеты бьют с очень большой дистанции. Если их применят против вас, одни лишь корабли с оружием прямой наводки не выживут."
+
+#: newcomer-path.md:538
+msgid "Open [[MissileDesign]] and design one anti-ship missile and one small {{Anti-Missile Missile}}. Build them with Ordnance Factories on [[Economics/tabIndustry]]. Earth starts with 200."
+msgstr "Откройте [[MissileDesign]] и спроектируйте одну противокорабельную ракету и одну небольшую {{Anti-Missile Missile|противоракету}}. Производите их на «Заводах боеприпасов» на [[Economics/tabIndustry]]. На Земле изначально их 200."
+
+#: newcomer-path.md:540
+msgid "A missile ship needs launchers, magazines, a missile fire control and an active sensor that can see the target. Load missiles with the class ordnance settings in [[ClassDesign]] and with load orders at a colony."
+msgstr "Ракетному кораблю нужны пусковые установки, погреба, система управления ракетным огнём и активный сенсор, который видит цель. Загружайте ракеты через настройки боекомплекта класса в [[ClassDesign]] и приказами загрузки в колонии."
+
+#: newcomer-path.md:542
+msgid "For {{Point Defence}}, use fast-firing direct fire weapons with a fast fire control, in turrets designed in [[TurretDesign]], or anti-missile missiles. Since version 2.2 some missiles always get through, so add shields and, on important ships, a CIWS."
+msgstr "Для {{Point Defence|противоракетной обороны}} используйте скорострельное оружие прямой наводки с быстрой системой управления огнём — в башнях, спроектированных в [[TurretDesign]], — или противоракеты. Начиная с версии 2.2 часть ракет всегда прорывается, поэтому добавьте щиты, а на важные корабли — CIWS."
+
+#: newcomer-path.md:544
+msgid "Standardise early: one anti-ship missile size and one anti-missile size. Each new size needs its own launchers, stock and colliers, and missile stocks soon become a large mineral cost, especially of {{Gallicite}}."
+msgstr "Стандартизируйте рано: один размер противокорабельной ракеты и один размер противоракеты. Каждому новому размеру нужны свои пусковые установки, запас и транспорты боеприпасов, а запасы ракет скоро становятся крупной статьёй расхода минералов, особенно {{Gallicite}}."
+
+#: newcomer-path.md:546
+msgid "Logistics for a fleet away from home"
+msgstr "Логистика для флота вдали от дома"
+
+#: newcomer-path.md:548
+msgid "A fleet in another system needs three things nearby: fuel, maintenance supplies and a place for the crew to rest."
+msgstr "Флоту в другой системе нужны рядом три вещи: топливо, припасы для техобслуживания и место для отдыха экипажа."
+
+#: newcomer-path.md:550
+msgid "Build a forward base on a colony close to where the fleet works: maintenance facilities, a refuelling station, fuel and supplies. Or build a {{Space Station}} with maintenance modules, a recreational module, fuel and supplies, and tow it there. Or build support ships: a tanker, a supply ship and a collier for missiles, all at least as fast as the fleet."
+msgstr "Постройте передовую базу в колонии рядом с районом действий флота: базы техобслуживания, заправочную станцию, топливо и припасы. Или постройте {{Space Station|космическую станцию}} с модулями техобслуживания, модулем отдыха, топливом и припасами и отбуксируйте её туда. Или постройте корабли поддержки: танкер, корабль снабжения и транспорт боеприпасов для ракет — все не медленнее флота."
+
+#: newcomer-path.md:552
+msgid "A new tanker leaves the shipyard with only its minimum fuel; fill it before you send it out."
+msgstr "Новый танкер выходит с верфи лишь с минимумом топлива; заправьте его, прежде чем отправлять."
+
+#: newcomer-path.md:554
+msgid "Use [[FleetWindow/tabLogistics]] and [[FleetWindow/tabFuel]] to check a fleet before it leaves."
+msgstr "Проверяйте флот перед выходом через [[FleetWindow/tabLogistics]] и [[FleetWindow/tabFuel]]."
+
+#: newcomer-path.md:556
+msgid "Refit instead of replace"
+msgstr "Переоборудуйте, а не заменяйте"
+
+#: newcomer-path.md:558
+msgid "When your technology improves, copy a class, replace the old components, and {{Refit}} the existing ships in a shipyard. A refit to a similar design is much cheaper than a new ship."
+msgstr "Когда ваши технологии улучшаются, скопируйте класс, замените старые компоненты и проведите {{Refit|переоборудование}} существующих кораблей на верфи. Переоборудование под похожий проект намного дешевле нового корабля."
+
+#: newcomer-path.md:560
+msgid "Mark old classes and components as obsolete in [[ClassDesign]] and [[TechnologyView]] to keep the lists short."
+msgstr "Помечайте старые классы и компоненты как устаревшие в [[ClassDesign]] и [[TechnologyView]], чтобы списки оставались короткими."
+
+#: newcomer-path.md:562
+msgid "Ruins and wrecks"
+msgstr "Руины и обломки"
+
+#: newcomer-path.md:564
+msgid "Surveys sometimes find {{Ruins}} or a {{Wreck}}. Both can give technology and materials for little cost."
+msgstr "Разведка иногда находит {{Ruins|руины}} или {{Wreck|обломки}}. И то и другое может дать технологии и материалы почти даром."
+
+#: newcomer-path.md:566
+msgid "Wrecks need a ship with a salvage module. Ruins need ground units with xenoarchaeology equipment, and then construction units to recover what is found."
+msgstr "Для обломков нужен корабль со спасательным модулем. Для руин нужны наземные подразделения с ксеноархеологическим оборудованием, а затем строительные подразделения, чтобы извлечь найденное."
+
+#: newcomer-path.md:568
+msgid "Be careful with both. Send an escort, and save the game first."
+msgstr "Будьте осторожны и там, и там. Пошлите сопровождение и сначала сохраните игру."
+
+#: newcomer-path.md:570
+msgid "Meeting other races"
+msgstr "Встреча с другими расами"
+
+#: newcomer-path.md:572
+msgid "When you meet a {{Non-Player Race}}, the [[Diplomacy]] window shows what you know about it. Communication takes time before any agreement is possible."
+msgstr "Когда вы встречаете {{Non-Player Race|неигровую расу}}, окно [[Diplomacy]] показывает, что вы о ней знаете. Связь устанавливается не сразу, и только потом возможны какие-либо соглашения."
+
+#: newcomer-path.md:574
+msgid "Keep your warships away from their home while you talk. Many races dislike armed visitors. Communication needs both sides to see each other, so a ship with its active sensor on, ideally one with a Diplomacy Module, must stay in a shared system. Never fire first: one hit turns relations hostile."
+msgstr "Пока идут переговоры, держите военные корабли подальше от их родины. Многие расы не любят вооружённых гостей. Для связи обе стороны должны видеть друг друга, поэтому корабль с включённым активным сенсором, лучше всего с дипломатическим модулем, должен оставаться в общей системе. Никогда не стреляйте первыми: одно попадание делает отношения враждебными."
+
+#: newcomer-path.md:578
+msgid "You can supply a fleet for a year in a system that is not Sol."
+msgstr "Вы можете снабжать флот в течение года в системе, отличной от Sol."
+
+#: newcomer-path.md:579
+msgid "You have both direct fire and missile ships, and some point defence."
+msgstr "У вас есть и корабли с оружием прямой наводки, и ракетные корабли, а также некоторая противоракетная оборона."
+
+#: newcomer-path.md:580
+msgid "You have refitted at least one class."
+msgstr "Вы переоборудовали хотя бы один класс."
+
+#: newcomer-path.md:581
+msgid "Sol is no longer your only source of anything important."
+msgstr "Sol больше не единственный ваш источник чего-либо важного."
+
+#: newcomer-path.md:583
+msgid "Phase 6. Years 35–50: your own game"
+msgstr "Этап 6. Годы 35–50: ваша собственная игра"
+
+#: newcomer-path.md:585
+msgid "By now you know every main system of the game. From here there is no single path. Choose goals that interest you."
+msgstr "К этому моменту вы знаете все основные системы игры. Дальше единого пути нет. Выбирайте цели, которые вам интересны."
+
+#: newcomer-path.md:587
+msgid "**Expand.** Push the stabilised network outward and settle the best worlds. Give each colony one job: mining, research, shipbuilding, fleet base."
+msgstr "**Расширяйтесь.** Продвигайте стабилизированную сеть наружу и заселяйте лучшие миры. Дайте каждой колонии одну задачу: добыча, исследования, кораблестроение, база флота."
+
+#: newcomer-path.md:588
+msgid "**Specialise.** Move research facilities and shipyards away from Earth so that one attack cannot stop your empire."
+msgstr "**Специализируйтесь.** Перенесите исследовательские центры и верфи с Земли, чтобы одна атака не могла остановить вашу империю."
+
+#: newcomer-path.md:589
+msgid "**Carriers and light craft.** Build ships of 1,000 tons or less in Light Naval Factories and carry them in hangars."
+msgstr "**Авианосцы и лёгкие аппараты.** Стройте корабли водоизмещением до 1,000 тонн на «Заводах лёгкого флота» и перевозите их в ангарах."
+
+#: newcomer-path.md:590
+msgid "**Heavy ground forces.** Vehicles, artillery, anti-air, supply units, and transport ships for an invasion or a defence."
+msgstr "**Тяжёлые наземные силы.** Техника, артиллерия, ПВО, подразделения снабжения и транспортные корабли для вторжения или обороны."
+
+#: newcomer-path.md:591
+msgid "**Genetics and species.** Change your species to live on worlds that Earth humans cannot."
+msgstr "**Генетика и виды.** Измените свой вид, чтобы он мог жить на мирах, где земные люди не могут."
+
+#: newcomer-path.md:592
+msgid "**Diplomacy or war.** Trade and treaties with neighbours, or a campaign against one of them."
+msgstr "**Дипломатия или война.** Торговля и договоры с соседями или кампания против одного из них."
+
+#: newcomer-path.md:594
+msgid "Check four numbers every few years: wealth, fuel, the weakest mineral, and maintenance capacity against fleet tonnage. Almost every late disaster starts with one of these four."
+msgstr "Проверяйте четыре числа каждые несколько лет: казну, топливо, самый дефицитный минерал и мощности техобслуживания по сравнению с тоннажем флота. Почти каждая поздняя катастрофа начинается с одного из этих четырёх."
+
+#: newcomer-path.md:596
+msgid "Other lessons that experienced players repeat:"
+msgstr "Другие уроки, которые повторяют опытные игроки:"
+
+#: newcomer-path.md:598
+msgid "**Find the bottleneck.** Sooner or later growth is limited by one thing: construction capacity, shipyards, a mineral or officers. Fix that one first."
+msgstr "**Найдите узкое место.** Рано или поздно рост упирается в одно: строительные мощности, верфи, минерал или офицеров. Сначала устраните именно его."
+
+#: newcomer-path.md:599
+msgid "**Protect large colonies.** From ten million people a colony demands protection from armed ships or planetary weapons in its system; without it, unrest cuts production. A small, cheap armed station or a few light craft are enough for a young colony."
+msgstr "**Защищайте крупные колонии.** Начиная с десяти миллионов жителей, колония требует защиты вооружёнными кораблями или планетарным оружием в своей системе; без неё недовольство снижает производство. Для молодой колонии хватит небольшой дешёвой вооружённой станции или нескольких лёгких аппаратов."
+
+#: newcomer-path.md:600
+msgid "**Send workers before jobs.** Ship installations to a colony only when it has free workers for them; a spaceport makes sense from about five to ten million people."
+msgstr "**Сначала рабочие, потом рабочие места.** Везите сооружения в колонию, только когда в ней есть свободные рабочие для них; космопорт имеет смысл примерно с пяти–десяти миллионов жителей."
+
+#: newcomer-path.md:601
+msgid "**Give lone ships passive sensors.** A small thermal and EM sensor on survey and transport ships tells you at least who attacked them."
+msgstr "**Давайте одиночным кораблям пассивные сенсоры.** Небольшой тепловой и ЭМ-сенсор на разведчиках и транспортах покажет хотя бы, кто на них напал."
+
+#: newcomer-path.md:603
+msgid "Key decisions and how to think about them"
+msgstr "Ключевые решения и как о них думать"
+
+#: newcomer-path.md:605
+msgid "**Economy or research first?** Both. In the first ten years, spend most factory time on mines and factories and add research facilities steadily. Each research facility needs one million workers, so do not build more than your people can staff."
+msgstr "**Сначала экономика или исследования?** И то и другое. В первые десять лет тратьте большую часть времени заводов на шахты и заводы и постепенно добавляйте исследовательские центры. Каждому исследовательскому центру нужен миллион рабочих, так что не стройте больше, чем ваше население способно укомплектовать."
+
+#: newcomer-path.md:607
+msgid "**Manned mines or automated mines?** A normal mine is cheaper but needs people. Use them where people live. Use automated mines everywhere else."
+msgstr "**Обычные шахты или автоматические?** Обычная шахта дешевле, но ей нужны люди. Ставьте их там, где живут люди. Везде остальное — автоматические шахты."
+
+#: newcomer-path.md:609
+msgid "**Mass drivers or freighters?** Inside one system, mass drivers move minerals for free. Between systems you need freighters or civilians."
+msgstr "**Масс-драйверы или грузовые корабли?** Внутри одной системы масс-драйверы перемещают минералы бесплатно. Между системами нужны грузовые корабли или гражданские."
+
+#: newcomer-path.md:611
+msgid "**Own freighters or civilians?** Both. Your own freighters do what you say, now. Civilians cost nothing to build but choose their own work."
+msgstr "**Свои грузовые корабли или гражданские?** И те, и другие. Ваши грузовые корабли делают, что вы скажете, и сразу. Гражданские ничего не стоят в постройке, но сами выбирают себе работу."
+
+#: newcomer-path.md:613
+msgid "**Jump drives or stabilised jump points?** Jump drives for explorers and warships. Stabilised jump points for every route that freighters use."
+msgstr "**Прыжковые двигатели или стабилизированные точки перехода?** Прыжковые двигатели — для исследователей и военных кораблей. Стабилизированные точки перехода — для каждого маршрута, которым пользуются грузовые корабли."
+
+#: newcomer-path.md:615
+msgid "**Direct fire weapons or missiles?** Start with direct fire weapons, because they need no ammunition and no factories. Add missiles when you understand sensors and fire control."
+msgstr "**Оружие прямой наводки или ракеты?** Начните с оружия прямой наводки: ему не нужны ни боеприпасы, ни заводы. Добавляйте ракеты, когда разберётесь в сенсорах и управлении огнём."
+
+#: newcomer-path.md:617
+msgid "**One big ship or several small ones?** Several. They can be in two places, a single failure does not stop them all, and small shipyards can build them."
+msgstr "**Один большой корабль или несколько маленьких?** Несколько. Они могут быть в двух местах сразу, одна поломка не выводит из строя их всех, и их могут строить небольшие верфи."
+
+#: newcomer-path.md:619
+msgid "**When to colonise?** When a body gives you something: minerals, a low colony cost for population growth, or a position on a route. A colony with no purpose only costs infrastructure."
+msgstr "**Когда колонизировать?** Когда тело что-то вам даёт: минералы, низкую стоимость колонизации для роста населения или позицию на маршруте. Колония без цели только расходует инфраструктуру."
+
+#: newcomer-path.md:623
+msgid "**Idle research facilities.** A finished project frees its facilities and they do nothing until you assign them. Queue the next project in advance with [[Economics/cmdAddToQueue]]."
+msgstr "**Простаивающие исследовательские центры.** Завершённый проект освобождает свои центры, и они ничего не делают, пока вы их не назначите. Ставьте следующий проект в очередь заранее через [[Economics/cmdAddToQueue]]."
+
+#: newcomer-path.md:624
+msgid "**Empty construction queue.** The same problem for factories. Keep a long queue."
+msgstr "**Пустая очередь строительства.** Та же проблема для заводов. Держите очередь длинной."
+
+#: newcomer-path.md:625
+msgid "**Not saving.** There is no automatic save."
+msgstr "**Нет сохранений.** Автоматического сохранения нет."
+
+#: newcomer-path.md:626
+msgid "**No cargo shuttle bay.** A freighter or colony ship without one cannot unload at a new colony that has no spaceport or cargo shuttle station."
+msgstr "**Нет отсека грузовых челноков.** Грузовой или колониальный корабль без него не может разгрузиться в новой колонии, где нет ни космопорта, ни станции грузовых челноков."
+
+#: newcomer-path.md:627
+msgid "**Survey ship designed as if it were commercial.** Survey sensors make the ship military. It needs a naval shipyard and enough engineering spaces."
+msgstr "**Разведчик, спроектированный как коммерческий корабль.** Сенсоры разведки делают корабль военным. Ему нужна военная верфь и достаточно инженерных отсеков."
+
+#: newcomer-path.md:628
+msgid "**Maintenance life shorter than deployment time.** The ship breaks down before the crew is tired. Add engineering spaces."
+msgstr "**Ресурс ТО короче времени развёртывания.** Корабль ломается раньше, чем устаёт экипаж. Добавьте инженерные отсеки."
+
+#: newcomer-path.md:629
+msgid "**Colonists before infrastructure.** On a body with colony cost above zero, people without infrastructure die."
+msgstr "**Колонисты раньше инфраструктуры.** На теле со стоимостью колонизации выше нуля люди без инфраструктуры умирают."
+
+#: newcomer-path.md:630
+msgid "**Mass driver without a receiver.** Packets damage the colony they hit."
+msgstr "**Масс-драйвер без приёмника.** Пакеты повреждают колонию, в которую попадают."
+
+#: newcomer-path.md:631
+msgid "**Standing orders left on a finished system.** The fleet reports \"no target\" every turn and stops time."
+msgstr "**Постоянные приказы, оставленные в отработанной системе.** Флот каждый ход сообщает \"no target\" и останавливает время."
+
+#: newcomer-path.md:632
+msgid "**Long time steps when something is near.** With 30-day steps, a fleet can sit without orders for a month, and an enemy gets a month too. Use short steps when anything unknown is in your systems."
+msgstr "**Длинные шаги времени, когда что-то рядом.** При шагах по 30 дней флот может месяц стоять без приказов, а у противника тоже будет месяц. Используйте короткие шаги, когда в ваших системах есть что-то неизвестное."
+
+#: newcomer-path.md:633
+msgid "**A shipyard that is too small or has the wrong class.** Check capacity and tooling before you plan a build."
+msgstr "**Слишком маленькая верфь или верфь не под тот класс.** Проверьте мощность и оснастку, прежде чем планировать постройку."
+
+#: newcomer-path.md:634
+msgid "**Tankers without the Tanker box.** Other ships will not take fuel from them."
+msgstr "**Танкеры без флажка «Танкер».** Другие корабли не будут брать у них топливо."
+
+#: newcomer-path.md:635
+msgid "**Fire control with shorter range than the weapon.** The weapon cannot shoot further than its fire control sees."
+msgstr "**Система управления огнём с дальностью меньше, чем у оружия.** Оружие не может стрелять дальше, чем видит его система управления огнём."
+
+#: newcomer-path.md:636
+msgid "**Shields or active sensors left on.** They make you visible from far away."
+msgstr "**Оставленные включёнными щиты или активные сенсоры.** Из-за них вас видно издалека."
+
+#: newcomer-path.md:637
+msgid "**Sending the only explorer through an unknown jump point.** If it is lost, you also lose the knowledge of what is there."
+msgstr "**Единственный исследователь отправлен через неизвестную точку перехода.** Если он погибнет, вы потеряете и знание о том, что там."
+
+#: newcomer-path.md:638
+msgid "**A refuelling station with no fuel.** The station only transfers fuel; the colony needs a fuel stock too."
+msgstr "**Заправочная станция без топлива.** Станция только перекачивает топливо; колонии тоже нужен запас топлива."
+
+#: newcomer-path.md:639
+msgid "**Expecting a tanker to bring maintenance supplies.** Fuel and supplies travel on different ships and routes."
+msgstr "**Ожидание, что танкер привезёт припасы для техобслуживания.** Топливо и припасы перевозят разные корабли по разным маршрутам."
+
+#: newcomer-path.md:640
+msgid "**Colonists faster than infrastructure.** Check the supported population before every colonist trip."
+msgstr "**Колонисты быстрее инфраструктуры.** Проверяйте допустимую численность населения перед каждым рейсом колонистов."
+
+#: newcomer-path.md:641
+msgid "**Following very old guides.** If a guide talks about F-key windows, task groups, teams, PDCs or jump gates as buildings, it is for the old version of the game. Its ideas may help, but its screens and rules are different."
+msgstr "**Следование очень старым руководствам.** Если руководство говорит об окнах на F-клавишах, оперативных группах (task groups), командах (teams), PDC или прыжковых вратах как постройках, оно написано для старой версии игры. Его идеи могут пригодиться, но экраны и правила там другие."
+
+#: newcomer-path.md:643
+msgid "Two checklists"
+msgstr "Два чек-листа"
+
+#: newcomer-path.md:645
+msgid "After every time step"
+msgstr "После каждого шага времени"
+
+#: newcomer-path.md:647
+msgid "Read [[Events]]."
+msgstr "Прочитайте [[Events]]."
+
+#: newcomer-path.md:648
+msgid "Any idle research facility, empty queue or idle shipyard? Fix it."
+msgstr "Есть простаивающий исследовательский центр, пустая очередь или простаивающая верфь? Исправьте."
+
+#: newcomer-path.md:649
+msgid "Any fleet without orders that should have them?"
+msgstr "Есть флот без приказов, которому они нужны?"
+
+#: newcomer-path.md:650
+msgid "Any new contact? If yes, switch to short time steps."
+msgstr "Есть новый контакт? Если да, перейдите на короткие шаги времени."
+
+#: newcomer-path.md:652
+msgid "Once a game year"
+msgstr "Раз в игровой год"
+
+#: newcomer-path.md:654
+msgid "[[Economics/tabWealth]]: is the balance positive?"
+msgstr "[[Economics/tabWealth]]: баланс положительный?"
+
+#: newcomer-path.md:655
+msgid "[[Economics/tabMining]] on Earth and [[Economics/tabEmpireMining]]: which mineral is weakest?"
+msgstr "[[Economics/tabMining]] на Земле и [[Economics/tabEmpireMining]]: какого минерала меньше всего?"
+
+#: newcomer-path.md:656
+msgid "Fuel: is the stockpile growing?"
+msgstr "Топливо: запас растёт?"
+
+#: newcomer-path.md:657
+msgid "[[Economics/tabSummary]]: are there enough workers for your installations?"
+msgstr "[[Economics/tabSummary]]: хватает ли рабочих для ваших сооружений?"
+
+#: newcomer-path.md:658
+msgid "Colonies: does each have a governor and enough infrastructure?"
+msgstr "Колонии: у каждой есть губернатор и достаточно инфраструктуры?"
+
+#: newcomer-path.md:659
+msgid "Shipyards: is each one building or growing?"
+msgstr "Верфи: каждая что-то строит или расширяется?"
+
+#: newcomer-path.md:660
+msgid "Save the game under a new name if your installation allows it, or copy the database file while the game is closed."
+msgstr "Сохраните игру под новым именем, если ваша установка это позволяет, или скопируйте файл базы данных, пока игра закрыта."
+
 #: glossary:Trans-Newtonian
 msgid "The fictional physics that the whole game is built on. Trans-Newtonian (TN) minerals and technology make fast ships, jump travel and advanced industry possible. A \"TN start\" means your empire already has this technology on day one."
 msgstr "Вымышленная физика, на которой построена вся игра. Трансньютоновские (TN) минералы и технологии делают возможными быстрые корабли, прыжки между системами и развитую промышленность. «Старт TN» (TN start) означает, что у вашей империи эта технология есть с первого дня."
@@ -6220,6 +7692,10 @@ msgid "Select a commander and press [[CommandersWindow/cmdAwardMedal]]."
 msgstr "Выберите командира и нажмите [[CommandersWindow/cmdAwardMedal]]."
 
 #: skin:Content.cs
+msgid "Newcomer path"
+msgstr "Путь новичка"
+
+#: skin:Content.cs
 msgid "show"
 msgstr "показать"
 
@@ -6238,6 +7714,10 @@ msgstr "Этот элемент появляется, только когда ч
 #: skin:HelpWindow.cs
 msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
 msgstr "Справка по этому окну (F1). Правый щелчок — достижения (Shift+F1)."
+
+#: skin:HelpWindow.cs
+msgid "Help for this window (F1)."
+msgstr "Справка по этому окну (F1)."
 
 #: skin:HelpWindow.cs
 msgid "Show it in the game window"
@@ -6286,10 +7766,6 @@ msgstr "Справка Aurora: {0}"
 #: skin:HelpWindow.cs
 msgid "Click a blue name to see it in the game. Hover a yellow word for its meaning. Esc hides this window."
 msgstr "Щёлкните синее название, чтобы увидеть его в игре. Наведите курсор на жёлтое слово, чтобы узнать его значение. Esc скрывает это окно."
-
-#: skin:HelpWindow.cs
-msgid "This is in the {0} window. Its help: choose it in the list above."
-msgstr "Это находится в окне {0}. Справка к нему — выберите его в списке выше."
 
 #: skin:HelpWindow.cs
 msgid "Could not show it: {0}"

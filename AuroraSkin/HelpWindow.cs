@@ -60,7 +60,22 @@ namespace AuroraSkin
         {
             if (f == null) return;
             HelpDoc doc = Content.Help(f.Name);
+            // no help for this window yet: the newcomer path is the better start than an empty page
+            if (doc == null && Content.HasHelp(Content.Guide)) { Show(Content.Guide, null); return; }
             Show(f.Name, doc != null ? ActiveTabAnchor(f, doc) : null);
+        }
+
+        /// <summary>
+        /// Section of a window's help for a link to one of its controls: the tab heading when the
+        /// link is to a tab, else the tab the control is on in the open window, else null (top).
+        /// </summary>
+        public static string AnchorFor(string window, string target)
+        {
+            HelpDoc doc = Content.Help(window);
+            if (doc == null) return null;
+            if (doc.Blocks.Any(b => b.Kind == BlockKind.H3 && string.Equals(b.Anchor, target, StringComparison.OrdinalIgnoreCase))) return target;
+            Form f = OpenForm(window);
+            return f != null ? ActiveTabAnchor(f, doc) : null;
         }
 
         static string ActiveTabAnchor(Form f, HelpDoc doc)
@@ -712,6 +727,7 @@ namespace AuroraSkin
             Controls.Add(_status);
             Controls.Add(bar);
 
+            if (Content.HasHelp(Content.Guide)) _pick.Items.Add(new WindowItem(Content.Guide));
             foreach (string w in Content.HelpWindows()) _pick.Items.Add(new WindowItem(w));
             _pick.SelectedIndexChanged += delegate { if (!_filling && _pick.SelectedItem != null) Open(((WindowItem)_pick.SelectedItem).Window, null, true); };
             _back.Click += delegate { GoBack(); };
@@ -756,7 +772,9 @@ namespace AuroraSkin
             }
             else
             {
-                blocks.Add(new Block { Kind = BlockKind.Title, Runs = { new Run { Kind = RunKind.Text, Text = Content.Caption(window) } } });
+                // the newcomer path has its own "# title"; window help gets the window's caption
+                if (doc.Blocks.Count == 0 || doc.Blocks[0].Kind != BlockKind.Title)
+                    blocks.Add(new Block { Kind = BlockKind.Title, Runs = { new Run { Kind = RunKind.Text, Text = Content.Caption(window) } } });
                 if (!string.IsNullOrEmpty(doc.OpenedFrom))
                     blocks.Add(new Block { Kind = BlockKind.Para, Runs = { new Run { Kind = RunKind.Mark, Text = Content.T("Opened from: {0}", doc.OpenedFrom) } } });
                 blocks.AddRange(doc.Blocks);
@@ -787,6 +805,7 @@ namespace AuroraSkin
             _filling = false;
             if (scrollTo > 0) _doc.ScrollToBlock(scrollTo);
             _back.Enabled = _history.Count > 0;
+            _open.Enabled = window != Content.Guide;
             Say(doc == null ? "" : Content.T("Click a blue name to see it in the game. Hover a yellow word for its meaning. Esc hides this window."));
         }
 
@@ -813,8 +832,12 @@ namespace AuroraSkin
                 int slash = r.Target.IndexOf('/');
                 string window = slash < 0 ? r.Target : r.Target.Substring(0, slash);
                 if (slash < 0) { Open(window, null, true); Say(Help.GoTo(window)); return; }
-                Say(Help.GoTo(r.Target));
-                if (!string.Equals(window, _window, StringComparison.OrdinalIgnoreCase)) Say(Content.T("This is in the {0} window. Its help: choose it in the list above.", Content.Caption(window)));
+                string msg = Help.GoTo(r.Target);
+                // a control of another window: show that window's help too, at the tab the control is on
+                // (GoTo has just selected it); Back returns here
+                if (!string.Equals(window, _window, StringComparison.OrdinalIgnoreCase) && Content.HasHelp(window))
+                    Open(window, Help.AnchorFor(window, r.Target), true);
+                Say(msg);
             }
             catch (Exception ex) { Skin.Log("help link " + r.Target + ": " + ex.Message); Say(Content.T("Could not show it: {0}", ex.Message)); }
         }

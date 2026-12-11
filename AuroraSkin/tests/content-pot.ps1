@@ -16,9 +16,11 @@ function Add([string]$text, [string]$ref) {
 }
 
 # help: front matter title / opened_from, then every line (Sources section skipped)
-foreach ($f in Get-ChildItem "$root\help\*.md" | Sort-Object Name) {
+# (and the newcomer path, which the help shows as its first page)
+$files = @(Get-ChildItem "$root\help\*.md" | Sort-Object Name) + @(Get-Item "$root\newcomer-path.md")
+foreach ($f in $files) {
   $lines = [IO.File]::ReadAllLines($f.FullName, $enc)
-  $ref = "help/" + $f.Name
+  $ref = $(if ($f.Name -eq "newcomer-path.md") { $f.Name } else { "help/" + $f.Name })
   $i = 0
   if ($lines[0].Trim() -eq '---') {
     for ($i = 1; $i -lt $lines.Count -and $lines[$i].Trim() -ne '---'; $i++) {

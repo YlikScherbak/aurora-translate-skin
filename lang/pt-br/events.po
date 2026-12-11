@@ -8154,3 +8154,28 @@ msgstr " s"
 msgctxt "fragment"
 msgid "Wreck of "
 msgstr "Destroços de "
+
+#. added by hand
+msgctxt "fragment"
+msgid ". Current Assignment: Unassigned"
+msgstr ". Cargo atual: nenhum"
+
+#. added by hand
+msgctxt "fragment"
+msgid "   Current Assignment:  Unassigned"
+msgstr "   Cargo atual:  nenhum"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " desenvolveu um problema médico que afetará sua saúde a longo prazo. Cargo atual: nenhum"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a significant medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " desenvolveu um problema médico significativo que afetará sua saúde a longo prazo. Cargo atual: nenhum"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a serious medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " desenvolveu um problema médico sério que afetará sua saúde a longo prazo. Cargo atual: nenhum"

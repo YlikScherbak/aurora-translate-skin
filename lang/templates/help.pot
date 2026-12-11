@@ -3382,6 +3382,1478 @@ msgstr ""
 msgid "A turret with a large, slow-firing weapon for point defence. Against missiles, many small shots are better."
 msgstr ""
 
+#: newcomer-path.md:1
+msgid "Your first fifty years: a path for new players"
+msgstr ""
+
+#: newcomer-path.md:3
+msgid "Game version: Aurora C# 3.3.1. This path assumes the default {{Trans-Newtonian}} start on Earth in the year 2050, as in the \"Example Game\" that comes with the game."
+msgstr ""
+
+#: newcomer-path.md:5
+msgid "It is not the only way to play. It is one safe order of steps that shows you every important part of the game without leaving your empire stuck."
+msgstr ""
+
+#: newcomer-path.md:7
+msgid "How to use this path"
+msgstr ""
+
+#: newcomer-path.md:9
+msgid "Read one phase, do it in the game, then come back. Each phase ends with a short list called \"You are ready for the next phase when\"."
+msgstr ""
+
+#: newcomer-path.md:11
+msgid "The years are a guide, not a deadline. If you are five years late, nothing bad happens. Aurora rewards careful players, not fast ones."
+msgstr ""
+
+#: newcomer-path.md:13
+msgid "Names in double square brackets are windows, tabs and buttons, for example [[Economics/tabResearch]]. Names in double curly brackets are terms from the glossary, for example {{Colony Cost}}."
+msgstr ""
+
+#: newcomer-path.md:15
+msgid "A step marked [UNVERIFIED] comes from a guide for an older version and was not confirmed for 3.3.1. A control marked [NOT IN INVENTORY] exists in the game but has no known identifier yet."
+msgstr ""
+
+#: newcomer-path.md:17
+msgid "Six ideas to understand before you click"
+msgstr ""
+
+#: newcomer-path.md:19
+msgid "**The game is paused until you advance time.** Nothing happens while you look at windows and think. You can spend an hour on the first day and no time passes."
+msgstr ""
+
+#: newcomer-path.md:21
+msgid "**You advance time with the time buttons at the top of the main window.** The row that starts with \"Select Increment\" has buttons from 5 Seconds to 30 Days; one click moves the game forward by that amount (for example [[TacticalMap/cmdIncrement5D]]). The power symbol at the right end of the toolbar starts automatic turns, which keep advancing time until something happens. The game stops earlier if something important happens: this is an {{Interrupt}}."
+msgstr ""
+
+#: newcomer-path.md:23
+msgid "**Nothing works unless you give it a job.** Research facilities without a project do nothing. Factories without a queue do nothing. Shipyards without a task do nothing. Ships without orders wait in orbit."
+msgstr ""
+
+#: newcomer-path.md:25
+msgid "**The economy updates about every five days.** This is the {{Construction Cycle}}. If you advance one hour at a time, you will not see minerals, research or construction move."
+msgstr ""
+
+#: newcomer-path.md:27
+msgid "**There is no automatic save.** Save with the floppy disk icon on the toolbar of the main window ([[TacticalMap/cmdToolbarSave]]) before every risky step and at the end of every session. The game writes a \"Game Saved\" event when it is done."
+msgstr ""
+
+#: newcomer-path.md:29
+msgid "**Read the events.** After each time step, open [[Events]] and read what happened. Most problems announce themselves there long before they hurt."
+msgstr ""
+
+#: newcomer-path.md:31
+msgid "Which windows matter, and when"
+msgstr ""
+
+#: newcomer-path.md:33
+msgid "Open the windows in this order. The first group is needed on day zero; the last group can wait."
+msgstr ""
+
+#: newcomer-path.md:35
+msgid "**Priority 1: needed on day 0.**"
+msgstr ""
+
+#: newcomer-path.md:37
+msgid "[[TacticalMap]]: see the current star system, advance time, find bodies and fleets."
+msgstr ""
+
+#: newcomer-path.md:38
+msgid "[[Economics]]: run colonies: research, construction, mining, shipyards, governors."
+msgstr ""
+
+#: newcomer-path.md:39
+msgid "[[Events]]: read what happened."
+msgstr ""
+
+#: newcomer-path.md:40
+msgid "[[ClassDesign]]: design ship classes."
+msgstr ""
+
+#: newcomer-path.md:41
+msgid "[[CreateProject]]: design components such as engines and sensors."
+msgstr ""
+
+#: newcomer-path.md:42
+msgid "[[FleetWindow]]: give orders to fleets, organise ships."
+msgstr ""
+
+#: newcomer-path.md:44
+msgid "**Priority 2: needed in the first years.**"
+msgstr ""
+
+#: newcomer-path.md:46
+msgid "[[SystemView]] (year 1): read a table of all bodies in a system, create colonies."
+msgstr ""
+
+#: newcomer-path.md:47
+msgid "[[CommandersWindow]] (year 1): see and assign commanders."
+msgstr ""
+
+#: newcomer-path.md:48
+msgid "[[GalacticMap]] (year 5): see how star systems connect."
+msgstr ""
+
+#: newcomer-path.md:49
+msgid "[[TechnologyView]] (year 5): look up what you have researched and designed."
+msgstr ""
+
+#: newcomer-path.md:51
+msgid "**Priority 3: needed later.**"
+msgstr ""
+
+#: newcomer-path.md:53
+msgid "[[GroundUnitDesign]] (year 10): design and organise ground forces."
+msgstr ""
+
+#: newcomer-path.md:54
+msgid "[[MissileDesign]] (year 10): design missiles."
+msgstr ""
+
+#: newcomer-path.md:55
+msgid "[[TurretDesign]] (year 15): design turrets for point defence."
+msgstr ""
+
+#: newcomer-path.md:56
+msgid "[[Diplomacy]] (when you meet someone): read what you know about other races, set relations."
+msgstr ""
+
+#: newcomer-path.md:58
+msgid "**Priority 4: later, or never.**"
+msgstr ""
+
+#: newcomer-path.md:60
+msgid "[[RaceWindow]]: empire details."
+msgstr ""
+
+#: newcomer-path.md:61
+msgid "[[frmSectors]]: sectors."
+msgstr ""
+
+#: newcomer-path.md:62
+msgid "[[frmMedals]]: medals."
+msgstr ""
+
+#: newcomer-path.md:63
+msgid "[[GameDetails]]: game settings."
+msgstr ""
+
+#: newcomer-path.md:64
+msgid "[[RaceComparison]]: compare your empire with others."
+msgstr ""
+
+#: newcomer-path.md:66
+msgid "Phase 0. Day zero: before time moves"
+msgstr ""
+
+#: newcomer-path.md:68
+msgid "Everything in this phase happens on 1 January 2050. Do not advance time until the end of the phase."
+msgstr ""
+
+#: newcomer-path.md:70
+msgid "0.1 Look around"
+msgstr ""
+
+#: newcomer-path.md:72
+msgid "The main window is the [[TacticalMap]]. It shows the Sol system. Drag the map with the mouse and zoom with the mouse wheel."
+msgstr ""
+
+#: newcomer-path.md:74
+msgid "On the left side, the tab [[TacticalMap/tabDisplay]] controls what the map draws. Turn off asteroid names ([[TacticalMap/chkAstNames]]) if the map is too crowded."
+msgstr ""
+
+#: newcomer-path.md:76
+msgid "Open [[Economics]] from the first icon of the toolbar. The list on the left shows your colonies. You have one: Earth. The tabs on the right are the different parts of the colony."
+msgstr ""
+
+#: newcomer-path.md:78
+msgid "Look at [[Economics/tabSummary]] first. It shows your people, your workers and every {{Installation}} you own. Do not try to understand every line now."
+msgstr ""
+
+#: newcomer-path.md:80
+msgid "0.2 What you start with"
+msgstr ""
+
+#: newcomer-path.md:82
+msgid "In the Example Game, Earth has 1,000 million people, 40 research facilities, 800 construction factories, 800 mines and 160 automated mines."
+msgstr ""
+
+#: newcomer-path.md:84
+msgid "You also have eight shipyards, a stockpile of every mineral, 24 million litres of fuel and about 30,000 {{Wealth}}."
+msgstr ""
+
+#: newcomer-path.md:86
+msgid "You have no ships, no ship designs, no research projects and no construction projects. The game gives you tools and expects you to decide everything."
+msgstr ""
+
+#: newcomer-path.md:88
+msgid "You have two one-time gifts: 160,000 {{Instant Research Points}} and 86,100 {{Instant Build Points}}. They replace the years of work that an existing empire would already have done."
+msgstr ""
+
+#: newcomer-path.md:90
+msgid "0.3 Check commanders and governors"
+msgstr ""
+
+#: newcomer-path.md:92
+msgid "Open [[CommandersWindow]] and make sure [[CommandersWindow/chkAutoAssign]] is ticked. With {{Automated Assignment}} the game puts officers on ships and commands for you."
+msgstr ""
+
+#: newcomer-path.md:94
+msgid "In [[Economics]], open [[Economics/tabGovernor]]. Choose the automated option [[Economics/rdoYes]], or pick a governor yourself with [[Economics/cmdSelectGovernor]]. A {{Governor}} with production, mining or wealth bonuses makes Earth noticeably stronger."
+msgstr ""
+
+#: newcomer-path.md:96
+msgid "0.4 Spend instant research points on the basics"
+msgstr ""
+
+#: newcomer-path.md:98
+msgid "Open [[Economics/tabResearch]]. The list [[Economics/lstvTechnology]] shows technologies you can research now. Choose a research field in the drop-down list above it to see other technologies ([[Economics/cboResearchFields]])."
+msgstr ""
+
+#: newcomer-path.md:100
+msgid "Select a technology and press [[Economics/cmdInstant]]. You get it immediately and the counter [[Economics/lblInstant]] goes down."
+msgstr ""
+
+#: newcomer-path.md:102
+msgid "Buy the technologies that let you leave Earth and grow. Here is a safe first list: the goal, the technology, and its cost in research points."
+msgstr ""
+
+#: newcomer-path.md:104
+msgid "Find minerals: Geological Survey Sensors, 1,000."
+msgstr ""
+
+#: newcomer-path.md:105
+msgid "Find jump points: Gravitational Survey Sensors, 2,000."
+msgstr ""
+
+#: newcomer-path.md:106
+msgid "Leave Sol later: Jump Point Theory, 5,000."
+msgstr ""
+
+#: newcomer-path.md:107
+msgid "Faster ships: Nuclear Thermal Engine, then Nuclear Pulse Engine, 2,000 + 4,000."
+msgstr ""
+
+#: newcomer-path.md:108
+msgid "Less fuel use: Fuel Consumption 0.9 and 0.8, 1,000 + 2,000."
+msgstr ""
+
+#: newcomer-path.md:109
+msgid "Good freighter engines: Maximum Engine Size 40 and Minimum Engine Power Modifier x0.4, 2,000 + 1,000."
+msgstr ""
+
+#: newcomer-path.md:110
+msgid "Faster research: Research Rate 240 RP, 5,000."
+msgstr ""
+
+#: newcomer-path.md:111
+msgid "Faster building: Construction Rate 12 BP, 3,000."
+msgstr ""
+
+#: newcomer-path.md:112
+msgid "More minerals: Mining Production 12 tons, 3,000."
+msgstr ""
+
+#: newcomer-path.md:113
+msgid "More fuel: Fuel Production 48,000 Litres, 3,000."
+msgstr ""
+
+#: newcomer-path.md:114
+msgid "Faster shipyards: Shipbuilding Rate 560 BP, 5,000."
+msgstr ""
+
+#: newcomer-path.md:115
+msgid "More money: Wealth Generation 120, 3,000."
+msgstr ""
+
+#: newcomer-path.md:116
+msgid "Faster cargo loading: Trans-Newtonian Cargo Shuttles, 5,000."
+msgstr ""
+
+#: newcomer-path.md:117
+msgid "Fuel from gas giants: Sorium Harvester, 5,000."
+msgstr ""
+
+#: newcomer-path.md:119
+msgid "This list costs about 50,000 points. Keep at least 30,000 points for the component designs in step 0.5, because designs also cost research points."
+msgstr ""
+
+#: newcomer-path.md:121
+msgid "Spend the rest on the next level of the same lines, on Terraforming Module, Orbital Mining Module and Jump Point Stabilisation Module, and on a few weapon and sensor basics. Do not look for a perfect choice. Your research facilities will research everything else."
+msgstr ""
+
+#: newcomer-path.md:123
+msgid "Unspent points stay in the pool after time advances: the game keeps them as a running total, and salvaged alien wrecks can add more later. Still, research bought on day zero starts paying off at once, so spend most of them now."
+msgstr ""
+
+#: newcomer-path.md:125
+msgid "0.5 Design your first components"
+msgstr ""
+
+#: newcomer-path.md:127
+msgid "Some parts of a ship exist as soon as you know the technology: fuel tanks, cargo holds, survey sensors. Others you must design yourself. The most important are engines."
+msgstr ""
+
+#: newcomer-path.md:129
+msgid "Open [[CreateProject]] from the toolbar, or press [[ClassDesign/cmdDesignTech]] in the Class Design window. Choose the type of component in the second drop-down list on the left ([[CreateProject/cboRC]]), set the options below it, and read the result on the right."
+msgstr ""
+
+#: newcomer-path.md:131
+msgid "Design two engines first."
+msgstr ""
+
+#: newcomer-path.md:133
+msgid "A **commercial engine** for freighters and colony ships: your best engine technology, the largest size you have, and the lowest power modifier. Every commercial engine in the game is size 25 or more with a power modifier of 0.5 or less. It is slow and uses very little fuel."
+msgstr ""
+
+#: newcomer-path.md:134
+msgid "A **military engine** for survey ships: your best engine technology, a medium size such as 10 to 15, and power modifier 1.0."
+msgstr ""
+
+#: newcomer-path.md:136
+msgid "Press [[CreateProject/cmdCreate]] to turn the design into a research project. Then go to [[Economics/tabResearch]], find the project and press [[Economics/cmdInstant]] to finish it with instant points."
+msgstr ""
+
+#: newcomer-path.md:138
+msgid "You can also press [[CreateProject/cmdPrototype]] to make a {{Prototype}}. A prototype lets you test a ship design before you pay for the component."
+msgstr ""
+
+#: newcomer-path.md:140
+msgid "Fuel use is fixed when you design the engine. If you research better Fuel Consumption later, you must design a new engine to use it."
+msgstr ""
+
+#: newcomer-path.md:142
+msgid "0.6 Design your first ship classes"
+msgstr ""
+
+#: newcomer-path.md:144
+msgid "Open [[ClassDesign]] and press [[ClassDesign/cmdNew]]. The left side lists the components you can add. Double-click a component to add one. The right side shows the class summary: size, speed, range and warnings."
+msgstr ""
+
+#: newcomer-path.md:146
+msgid "Design these classes. Keep them simple."
+msgstr ""
+
+#: newcomer-path.md:148
+msgid "**Geological survey ship (military).** Two Geological Survey Sensors, your military engines, fuel for a long range, and several {{Engineering Spaces}}. Set [[ClassDesign/label6]] (Deployment Time) to 36 months or more. Make sure the {{Maintenance Life}} in the summary is longer than the deployment time."
+msgstr ""
+
+#: newcomer-path.md:150
+msgid "**Gravitational survey ship (military).** The same ship with Gravitational Survey Sensors. Use [[ClassDesign/cmdCopy]] to copy the first class and swap the sensors."
+msgstr ""
+
+#: newcomer-path.md:152
+msgid "**Freighter (commercial).** One or more standard cargo holds, at least one {{Cargo Shuttle Bay}}, commercial engines and fuel. One standard cargo hold carries exactly one factory or one mine."
+msgstr ""
+
+#: newcomer-path.md:154
+msgid "**Colony ship (commercial).** {{Cryogenic Transport}} modules, at least one cargo shuttle bay, commercial engines and fuel. One Cryogenic Transport module carries 10,000 colonists."
+msgstr ""
+
+#: newcomer-path.md:156
+msgid "**Fuel harvester (commercial), if you bought the technology.** Several {{Sorium Harvester}} modules, large fuel tanks, a Refuelling System, commercial engines. Tick [[ClassDesign/chkTanker]]."
+msgstr ""
+
+#: newcomer-path.md:158
+msgid "Survey sensors are military components. A ship that carries them needs a {{Naval Shipyard}} and maintenance. Freighters, colony ships and harvesters stay commercial if every component on them is commercial."
+msgstr ""
+
+#: newcomer-path.md:160
+msgid "Read the warnings in the class summary before you continue. The game tells you about a missing bridge, missing crew quarters, missing fuel or missing cargo shuttles."
+msgstr ""
+
+#: newcomer-path.md:162
+msgid "0.7 Build your first ships with instant build points"
+msgstr ""
+
+#: newcomer-path.md:164
+msgid "In [[ClassDesign]], select a class and find [[ClassDesign/cmdInstantBuild]]. Set the number of ships in the field next to [[ClassDesign/label3]], choose the fleet that receives them, and press the button."
+msgstr ""
+
+#: newcomer-path.md:166
+msgid "A reasonable first set is two geological survey ships, two gravitational survey ships, four or five freighters, two colony ships and one or two fuel harvesters."
+msgstr ""
+
+#: newcomer-path.md:168
+msgid "Once a ship of a class exists, the class becomes a {{Locked Design}}. To change it later, copy the class and edit the copy."
+msgstr ""
+
+#: newcomer-path.md:170
+msgid "If points remain, keep them for a first warship class in a later session, or build more freighters. The remaining total stays available after time advances."
+msgstr ""
+
+#: newcomer-path.md:172
+msgid "0.8 Put every research facility to work"
+msgstr ""
+
+#: newcomer-path.md:174
+msgid "Open [[Economics/tabResearch]]. The table [[Economics/lstvScientists]] shows your scientists with their bonus, their field and the maximum number of research facilities they can lead."
+msgstr ""
+
+#: newcomer-path.md:176
+msgid "Keep [[Economics/chkMatchOnly]] ticked. Then the list shows only scientists whose field matches the selected technology. A {{Scientist}} working in the right field gets a much larger bonus."
+msgstr ""
+
+#: newcomer-path.md:178
+msgid "Select a technology, select a scientist, type the number of research facilities, and press [[Economics/cmdCreateResearch]]. Repeat until [[Economics/label15]] shows no free facilities."
+msgstr ""
+
+#: newcomer-path.md:180
+msgid "Use [[Economics/cmdAddToQueue]] to queue the next technology behind a running project. Then the facilities never stand idle."
+msgstr ""
+
+#: newcomer-path.md:182
+msgid "Good first projects: the next levels of Research Rate, Construction Rate and Mining Production, then engines and Fuel Consumption. Economy first, weapons later."
+msgstr ""
+
+#: newcomer-path.md:184
+msgid "0.9 Start construction"
+msgstr ""
+
+#: newcomer-path.md:186
+msgid "Open [[Economics/tabIndustry]]. Select an installation in [[Economics/lstPI]], type an amount and a percentage of your factory capacity, and press [[Economics/cmdCreate]]."
+msgstr ""
+
+#: newcomer-path.md:188
+msgid "A safe first queue: Mines, Construction Factories, a few Research Facilities, some Infrastructure for your first colony, and two Mass Drivers. The percentages of all active projects should add up to 100."
+msgstr ""
+
+#: newcomer-path.md:190
+msgid "Before you queue many of one thing, check its minerals in [[Economics/lstvMinerals]] on the same tab. Mines and automated mines use {{Corundium}}. Research facilities use {{Duranium}} and {{Mercassium}}. Factories use {{Duranium}} and {{Neutronium}}."
+msgstr ""
+
+#: newcomer-path.md:192
+msgid "0.10 Give the shipyards a job"
+msgstr ""
+
+#: newcomer-path.md:194
+msgid "Open [[Economics/tabShipyards]]. Each row of [[Economics/lstvShipyards]] is one {{Shipyard}}. None has a class yet."
+msgstr ""
+
+#: newcomer-path.md:196
+msgid "Select a commercial shipyard, choose the retool activity and your freighter class, and press [[Economics/cmdSetActivity]]. Do the same for a naval shipyard and your geological survey class. A {{Retool}} takes time, but the first one for an empty shipyard is cheap."
+msgstr ""
+
+#: newcomer-path.md:198
+msgid "A shipyard must be large enough for the class. The {{Shipyard Capacity}} column must be at least the size of the ship in tons."
+msgstr ""
+
+#: newcomer-path.md:200
+msgid "0.11 Send the survey ships"
+msgstr ""
+
+#: newcomer-path.md:202
+msgid "Open [[FleetWindow]]. The tree on the left shows your fleets under the admin command. Select the fleet with your geological survey ships."
+msgstr ""
+
+#: newcomer-path.md:204
+msgid "Open [[FleetWindow/tabStandingOrders]] and add a geological survey order such as \"SV: Five System Bodies\". Do the same for the gravitational survey fleet with \"SV: Survey Location\" or \"MV: Gravsurvey System\". A ship with both kinds of sensors can take \"SV: Five System Bodies\" first and \"SV: Survey Location\" second, as in a 3.3 video tutorial."
+msgstr ""
+
+#: newcomer-path.md:206
+msgid "Add a conditional order to refuel at a colony when fuel is below 30 to 40 percent. Then a survey ship comes home by itself before its tanks are empty."
+msgstr ""
+
+#: newcomer-path.md:208
+msgid "{{Standing Orders}} make survey ships work for years without your attention. Put each survey ship in its own fleet so that they spread out."
+msgstr ""
+
+#: newcomer-path.md:210
+msgid "0.12 Save, then advance time"
+msgstr ""
+
+#: newcomer-path.md:212
+msgid "Save the game. Then press the 5 Days time button once and read [[Events]]."
+msgstr ""
+
+#: newcomer-path.md:214
+msgid "Advance in steps of 5 days until you are confident. Use 30 days when nothing needs your attention."
+msgstr ""
+
+#: newcomer-path.md:216 newcomer-path.md:266 newcomer-path.md:341 newcomer-path.md:413 newcomer-path.md:514 newcomer-path.md:576
+msgid "You are ready for the next phase when"
+msgstr ""
+
+#: newcomer-path.md:218
+msgid "No research facility is idle and at least one project is queued behind each running project."
+msgstr ""
+
+#: newcomer-path.md:219
+msgid "The construction queue uses 100 percent of your factories."
+msgstr ""
+
+#: newcomer-path.md:220
+msgid "At least two survey ships are flying with standing orders."
+msgstr ""
+
+#: newcomer-path.md:221
+msgid "Your shipyards are retooling or building."
+msgstr ""
+
+#: newcomer-path.md:222
+msgid "You saved the game."
+msgstr ""
+
+#: newcomer-path.md:224
+msgid "Phase 1. The first year (2050)"
+msgstr ""
+
+#: newcomer-path.md:226
+msgid "**Goal: learn the rhythm of the game and fix what the events tell you.**"
+msgstr ""
+
+#: newcomer-path.md:228
+msgid "The rhythm"
+msgstr ""
+
+#: newcomer-path.md:230
+msgid "Advance time. Read [[Events]]. Fix what stopped. Repeat. This loop is most of the game."
+msgstr ""
+
+#: newcomer-path.md:232
+msgid "Typical events in the first year: a research project finished, a construction project finished, a shipyard finished retooling, a survey ship has no more targets. Each one means something is now idle."
+msgstr ""
+
+#: newcomer-path.md:234
+msgid "If an event type stops time too often and you do not need it, select it in [[Events]] and press [[Events/cmdInterrupt]]. You can restore the defaults with [[Events/cmdResetDefault]]."
+msgstr ""
+
+#: newcomer-path.md:236
+msgid "Build ships the normal way"
+msgstr ""
+
+#: newcomer-path.md:238
+msgid "When a shipyard finishes retooling, open [[Economics/tabShipyards]], select the shipyard, choose the class and the fleet for the new ship, and press [[Economics/cmdAddShipyardTask]]. Running tasks are listed on [[Economics/tabSYTasks]]."
+msgstr ""
+
+#: newcomer-path.md:240
+msgid "A shipyard with two {{Slipway}}s builds two ships at once. Since version 3.0 you can enter a number next to the Create Task button to repeat the task."
+msgstr ""
+
+#: newcomer-path.md:242
+msgid "Use spare shipyard time to grow. In [[Economics/tabShipyards]] choose an activity that adds capacity or a slipway and press [[Economics/cmdSetActivity]]. A shipyard cannot build ships while it is being changed."
+msgstr ""
+
+#: newcomer-path.md:244
+msgid "Read the Mining tab"
+msgstr ""
+
+#: newcomer-path.md:246
+msgid "Open [[Economics/tabMining]]. The table [[Economics/lstvMining]] shows, for each mineral, the deposit on this body, its {{Accessibility}}, the yearly production, the {{Stockpile}} and how many years the deposit will last."
+msgstr ""
+
+#: newcomer-path.md:248
+msgid "In the Example Game, Earth's deposits of {{Corundium}}, {{Tritanium}} and {{Vendarite}} are small. At the starting mining rate they last roughly ten years. This is normal: Earth alone cannot carry your empire."
+msgstr ""
+
+#: newcomer-path.md:250
+msgid "This is why you survey. You need other bodies in Sol with large deposits and high accessibility, long before Earth runs dry."
+msgstr ""
+
+#: newcomer-path.md:252
+msgid "Watch the survey results"
+msgstr ""
+
+#: newcomer-path.md:254
+msgid "When a body is surveyed, its minerals appear on [[TacticalMap/tabMinerals]] and in [[SystemView]]. Open [[SystemView]] and tick [[SystemView/chkMinDep]] to see deposits in the table of bodies."
+msgstr ""
+
+#: newcomer-path.md:256
+msgid "Look for bodies where several minerals have accessibility 0.7 or more. Write down the best three or four. They are your future mining colonies."
+msgstr ""
+
+#: newcomer-path.md:258
+msgid "When the gravitational survey finishes, the system's jump points appear on the map ([[TacticalMap/chkWP]]). Sol in the Example Game has four."
+msgstr ""
+
+#: newcomer-path.md:260
+msgid "Check your money and fuel"
+msgstr ""
+
+#: newcomer-path.md:262
+msgid "Open [[Economics/tabWealth]] once a year. If the balance is falling, build Financial Centres or slow down expensive projects."
+msgstr ""
+
+#: newcomer-path.md:264
+msgid "Fuel production and the fuel reserve are shown at the bottom of [[Economics/tabIndustry]]. Your refineries turn {{Sorium}} into fuel all the time unless you stop them with [[Economics/cmdRefinery]]. In the Example Game they use about 4,000 tons of Sorium per year, which you see on [[Economics/tabMining]]."
+msgstr ""
+
+#: newcomer-path.md:268
+msgid "You have built at least one ship in a shipyard, not with instant points."
+msgstr ""
+
+#: newcomer-path.md:269
+msgid "You know which minerals Earth will run out of first."
+msgstr ""
+
+#: newcomer-path.md:270
+msgid "The geological survey of the inner planets and their moons is finished."
+msgstr ""
+
+#: newcomer-path.md:271
+msgid "You have three or more freighters and at least one colony ship."
+msgstr ""
+
+#: newcomer-path.md:273
+msgid "Phase 2. Years 1–5: Sol becomes your workshop"
+msgstr ""
+
+#: newcomer-path.md:275
+msgid "**Goal: first colonies, first off-world mines, Sol fully surveyed.**"
+msgstr ""
+
+#: newcomer-path.md:277
+msgid "Create your first colony"
+msgstr ""
+
+#: newcomer-path.md:279
+msgid "Open [[SystemView]], select a body and press [[SystemView/cmdAddColony]]. You can also right-click a body on the [[TacticalMap]] and create the colony there. The new colony appears in the list in [[Economics]]."
+msgstr ""
+
+#: newcomer-path.md:281
+msgid "A colony is at first only a name on a body. It gets people when colony ships bring them, and installations when freighters bring them."
+msgstr ""
+
+#: newcomer-path.md:283
+msgid "Luna and Mars are the usual first colonies. Both have gravity that humans accept. Both have a {{Colony Cost}} above zero, so people there need {{Infrastructure}}."
+msgstr ""
+
+#: newcomer-path.md:285
+msgid "Move infrastructure, then people"
+msgstr ""
+
+#: newcomer-path.md:287
+msgid "Check the colony cost on [[Economics/tabEnvironment]] of the new colony. The infrastructure needed per million people is the colony cost multiplied by 100. A {{Low Gravity}} body, below 0.1 g for humans, needs twice as much."
+msgstr ""
+
+#: newcomer-path.md:289
+msgid "Send freighters first. In [[FleetWindow]], select the cargo fleet and open [[FleetWindow/tabOrders]]. Add an order to load Infrastructure at Earth, then an order to unload it at the colony. For each order select the destination, the action and the item, and press [[FleetWindow/cmdAddMove]]."
+msgstr ""
+
+#: newcomer-path.md:291
+msgid "Before you send people, check the supported population of the colony on [[Economics/tabSummary]]: it must be larger than the number of colonists you bring. Then send the colony ship the same way: load colonists at Earth, unload colonists at the colony."
+msgstr ""
+
+#: newcomer-path.md:293
+msgid "Bring people in several small trips rather than one large wave, and check after each trip that the infrastructure still keeps up. Installations such as financial centres need workers, so move them only when the colony has the people to staff them."
+msgstr ""
+
+#: newcomer-path.md:295
+msgid "Tick [[FleetWindow/chkCycle]] to make the fleet repeat the orders. A cycling freighter fleet is your first transport line."
+msgstr ""
+
+#: newcomer-path.md:297
+msgid "Let civilians help"
+msgstr ""
+
+#: newcomer-path.md:299
+msgid "After you have two colonies with people, civilian {{Shipping Line}}s start to build their own ships. They move colonists and trade goods without orders and pay you tax."
+msgstr ""
+
+#: newcomer-path.md:301
+msgid "On [[Economics/tabCivilian]] you can mark a colony as [[Economics/rdoDestination]] or [[Economics/rdoSource]] of colonists. Earth is the natural source. From about ten million people a colony can also be [[Economics/rdoStable]]: it neither receives nor sends colonists, but civilian freight still comes."
+msgstr ""
+
+#: newcomer-path.md:303
+msgid "You can also ask civilians to move installations. On [[Economics/tabCivilian]], press [[Economics/cmdSupply]] at Earth and [[Economics/cmdDemand]] at the colony for the same installation type. This {{Civilian Contract}} costs wealth but frees your freighters."
+msgstr ""
+
+#: newcomer-path.md:305
+msgid "Do not ask for too much at once. Civilian ships fill up with your contract and other transport slows down."
+msgstr ""
+
+#: newcomer-path.md:307
+msgid "Start mining outside Earth"
+msgstr ""
+
+#: newcomer-path.md:309
+msgid "Pick the best body from your survey notes. Create a colony on it. If nobody can live there, use {{Automated Mine}}s, which need no workers."
+msgstr ""
+
+#: newcomer-path.md:311
+msgid "Build automated mines on Earth, then carry them to the mining colony with freighters. Also carry one {{Mass Driver}} to the mining colony. A mass driver needs a whole standard cargo hold and sends about 5,000 tons of minerals per year; if the colony mines more, send a second one."
+msgstr ""
+
+#: newcomer-path.md:313
+msgid "On the mining colony, open [[Economics/tabMining]] and set the mass driver destination ([[Economics/label17]]) to Earth. The mass driver throws the minerals home. Earth already has a mass driver to catch them."
+msgstr ""
+
+#: newcomer-path.md:315
+msgid "Never remove the mass driver from the receiving colony while packets are flying. A {{Mineral Packet}} with no mass driver to catch it hits the surface."
+msgstr ""
+
+#: newcomer-path.md:317
+msgid "Check [[Economics/tabEmpireCMC]] and [[Economics/tabEmpireMining]] from time to time. Civilians may open a {{Civilian Mining Colony}} in Sol: once you have a second colony with people or infrastructure, they look for bodies with at least 10,000 tons of Duranium at accessibility 0.7 or more in systems with a colony of ten million people. On [[Economics/tabCivilian]] you choose between buying its minerals ([[Economics/rdoPurchase]]) and taxing it ([[Economics/rdoTaxMinerals]])."
+msgstr ""
+
+#: newcomer-path.md:319
+msgid "Send fuel harvesters to a gas giant"
+msgstr ""
+
+#: newcomer-path.md:321
+msgid "If the survey finds {{Sorium}} on a gas giant, send your fuel harvesters there. Give them the standing order \"MV: Sorium Gas Giant\" or a direct move order."
+msgstr ""
+
+#: newcomer-path.md:323
+msgid "The harvesters fill their tanks slowly. Bring the fuel home with the conditional order \"LG: Transfer Fuel and Return\" or with a tanker."
+msgstr ""
+
+#: newcomer-path.md:325
+msgid "A common alternative is a harvester station: a class with no engines, many Sorium Harvester modules, large fuel tanks and a refuelling system, marked as a tanker. Construction factories build it and a tug with a tractor beam tows it to the gas giant. A tanker then cycles between the station and Earth: \"Refuel from Stationary Tankers\" with an order delay, then \"Transfer Fuel to Colony\"."
+msgstr ""
+
+#: newcomer-path.md:327
+msgid "Finish the survey of Sol"
+msgstr ""
+
+#: newcomer-path.md:329
+msgid "Sol has hundreds of asteroids and they take years to survey. Let the standing orders run."
+msgstr ""
+
+#: newcomer-path.md:331
+msgid "When a survey fleet reports that it has no more targets, the system is done for that type of survey. Remove the standing order or the fleet will interrupt you every turn."
+msgstr ""
+
+#: newcomer-path.md:333
+msgid "Keep growing Earth"
+msgstr ""
+
+#: newcomer-path.md:335
+msgid "Every time a research project ends, start the next one. Every time the construction queue empties, fill it."
+msgstr ""
+
+#: newcomer-path.md:337
+msgid "A simple rule for these years: about half of your factory capacity on mines and factories, the rest on research facilities, infrastructure and automated mines for your colonies."
+msgstr ""
+
+#: newcomer-path.md:339
+msgid "Research the stabilisation and jump technologies now, so that they are ready for the next phase: Jump Point Stabilisation Module, and jump drive efficiency after Jump Point Theory."
+msgstr ""
+
+#: newcomer-path.md:343
+msgid "You have at least two colonies with people and one mining colony sending minerals to Earth."
+msgstr ""
+
+#: newcomer-path.md:344
+msgid "The gravitational survey of Sol is complete and you see its jump points."
+msgstr ""
+
+#: newcomer-path.md:345
+msgid "Your fuel stockpile is stable or growing."
+msgstr ""
+
+#: newcomer-path.md:346
+msgid "No mineral on Earth is close to zero in the stockpile."
+msgstr ""
+
+#: newcomer-path.md:348
+msgid "Phase 3. Years 5–10: leaving Sol"
+msgstr ""
+
+#: newcomer-path.md:350
+msgid "**Goal: explore the neighbouring systems and build a safe road to them.**"
+msgstr ""
+
+#: newcomer-path.md:352
+msgid "How jump travel works"
+msgstr ""
+
+#: newcomer-path.md:354
+msgid "Star systems connect only through {{Jump Point}}s. A ship can pass a jump point in two ways."
+msgstr ""
+
+#: newcomer-path.md:356
+msgid "The ship, or another ship in the same fleet, has a {{Jump Drive}} large enough for it."
+msgstr ""
+
+#: newcomer-path.md:357
+msgid "The jump point is stabilised. Then any ship can pass, including civilian ships. See {{Jump Point Stabilisation}}."
+msgstr ""
+
+#: newcomer-path.md:359
+msgid "A jump drive is designed for a ship size in tons. It can take ships up to that size through. A military jump drive can take both military and commercial ships. A commercial jump drive takes only ships with commercial engines."
+msgstr ""
+
+#: newcomer-path.md:361
+msgid "Build a jump-capable survey ship"
+msgstr ""
+
+#: newcomer-path.md:363
+msgid "Design a jump drive in [[CreateProject]] for the size of your survey ship. Research it."
+msgstr ""
+
+#: newcomer-path.md:365
+msgid "Copy your gravitational survey class with [[ClassDesign/cmdCopy]], add the jump drive and more fuel, and check the size again. If the ship became larger than the drive allows, design a larger drive."
+msgstr ""
+
+#: newcomer-path.md:367
+msgid "Many players put both geological and gravitational sensors on one jump-capable explorer. It is larger, but one ship can open a new system alone."
+msgstr ""
+
+#: newcomer-path.md:369
+msgid "The first jump"
+msgstr ""
+
+#: newcomer-path.md:371
+msgid "Save the game first."
+msgstr ""
+
+#: newcomer-path.md:373
+msgid "In [[FleetWindow/tabOrders]], give the explorer an order to move to a jump point and transit it. The order \"Standard Transit\" takes the fleet through."
+msgstr ""
+
+#: newcomer-path.md:375
+msgid "A new system appears. Open [[GalacticMap]] to see how it connects to Sol. The explorer suffers {{Jump Shock}} for a few minutes after the jump: its sensors do not work."
+msgstr ""
+
+#: newcomer-path.md:377
+msgid "Look at the new system before you go further. Then give the explorer its survey standing orders again."
+msgstr ""
+
+#: newcomer-path.md:379
+msgid "**Be careful.** You are not alone in the galaxy, and not everything you meet is friendly. If your explorer reports an unknown contact, stop, save, and think before you send more ships. An unarmed survey ship that disappears is a warning, not bad luck."
+msgstr ""
+
+#: newcomer-path.md:381
+msgid "Never send your only survey ship through an unexplored jump point. Keep a second one at home."
+msgstr ""
+
+#: newcomer-path.md:383
+msgid "Read new systems"
+msgstr ""
+
+#: newcomer-path.md:385
+msgid "Use [[SystemView]] for a new system. Tick [[SystemView/chkBelowMaxCC]] and related filters to find bodies your species could live on."
+msgstr ""
+
+#: newcomer-path.md:387
+msgid "A body with colony cost 0 is a treasure. A body with colony cost below 2 and good minerals is a strong candidate for a real colony."
+msgstr ""
+
+#: newcomer-path.md:389
+msgid "On the [[GalacticMap]] you can place notes and see which systems are surveyed. This becomes your strategic map."
+msgstr ""
+
+#: newcomer-path.md:391
+msgid "Stabilise the jump points you will use"
+msgstr ""
+
+#: newcomer-path.md:393
+msgid "The Jump Point Stabilisation Module is very large, about 50,000 tons. There are two common ways to use it: a large commercial ship with engines, or a station without engines that construction factories build and a tug tows. The small module is half the size and takes twice as long."
+msgstr ""
+
+#: newcomer-path.md:395
+msgid "Move the ship (or the tug with the station in tow) to the jump point and give the order \"Stabilise Jump Point\". The standard module needs about 180 days; a commander with good bonuses makes it faster. Then stabilise the other side too: civilian ships use a route only when both ends are stabilised."
+msgstr ""
+
+#: newcomer-path.md:397
+msgid "A stabilised jump point is marked \"(S)\". From then on freighters, colony ships and civilian ships can use the route without jump drives."
+msgstr ""
+
+#: newcomer-path.md:399
+msgid "Stabilise only the routes you want to use. A stabilised jump point is also open for visitors."
+msgstr ""
+
+#: newcomer-path.md:401
+msgid "Organise the navy"
+msgstr ""
+
+#: newcomer-path.md:403
+msgid "Open [[FleetWindow/tabAdminCommand]] and create a {{Naval Admin Command}} for survey ships with [[FleetWindow/cmdCreateAdmin]]. Choose the Survey type. Drag the survey fleets under it."
+msgstr ""
+
+#: newcomer-path.md:405
+msgid "Fleets under a command of the right type get a bonus while they are inside its range. Create a Logistics or Industrial command for freighters and harvesters in the same way."
+msgstr ""
+
+#: newcomer-path.md:407
+msgid "Start to think about defence"
+msgstr ""
+
+#: newcomer-path.md:409
+msgid "So far you have no warships. This is acceptable while you are alone in Sol, and dangerous once you explore."
+msgstr ""
+
+#: newcomer-path.md:411
+msgid "Start now with the cheap parts. Research one weapon line, fire control and armour. Read the phase below before you design the first warship."
+msgstr ""
+
+#: newcomer-path.md:415
+msgid "You have surveyed at least two systems next to Sol."
+msgstr ""
+
+#: newcomer-path.md:416
+msgid "At least one jump point out of Sol is stabilised on both sides."
+msgstr ""
+
+#: newcomer-path.md:417
+msgid "You have a list of bodies outside Sol that are worth a colony or a mine."
+msgstr ""
+
+#: newcomer-path.md:418
+msgid "Your survey fleets are under a Survey admin command."
+msgstr ""
+
+#: newcomer-path.md:420
+msgid "Phase 4. Years 10–20: a real empire"
+msgstr ""
+
+#: newcomer-path.md:422
+msgid "**Goal: secure fuel and minerals for decades, build a first defence force, settle a second system.**"
+msgstr ""
+
+#: newcomer-path.md:424
+msgid "Solve minerals for the long term"
+msgstr ""
+
+#: newcomer-path.md:426
+msgid "Open [[Economics/tabEmpireMining]] and [[Economics/tabEmpireMineralData]]. They show production and stockpiles for the whole empire and how they change."
+msgstr ""
+
+#: newcomer-path.md:428
+msgid "Earth's weak minerals are now running low. Your target: for every mineral, at least one source outside Earth with accessibility 0.7 or more."
+msgstr ""
+
+#: newcomer-path.md:430
+msgid "{{Gallicite}} is the usual crisis in these years, because every engine needs it. {{Duranium}} is the second, because everything needs it."
+msgstr ""
+
+#: newcomer-path.md:432
+msgid "Use [[SystemView]] with the mineral filters, or the mineral search of the [[GalacticMap]], to find deposits in the systems you have surveyed."
+msgstr ""
+
+#: newcomer-path.md:434
+msgid "For small bodies, consider ships with an {{Orbital Mining Module}}. They mine asteroids and comets from orbit and need no installations on the ground."
+msgstr ""
+
+#: newcomer-path.md:436
+msgid "Solve fuel for the long term"
+msgstr ""
+
+#: newcomer-path.md:438
+msgid "A growing fleet drinks fuel. Refineries on Earth use up Earth's {{Sorium}}."
+msgstr ""
+
+#: newcomer-path.md:440
+msgid "Build more fuel harvesters and keep them at a gas giant with Sorium. Build one or two tankers to carry the fuel to where your ships are."
+msgstr ""
+
+#: newcomer-path.md:442
+msgid "Put a Refuelling Station and a fuel reserve at your main colonies outside Sol. A new refuelling station arrives empty, so a tanker must also bring fuel. A fleet that cannot refuel is stranded."
+msgstr ""
+
+#: newcomer-path.md:444
+msgid "Check [[Economics/tabEmpireLogistics]] for fuel and maintenance at each colony. You can set warning levels for fuel and supplies on [[Economics/tabGovernor]]."
+msgstr ""
+
+#: newcomer-path.md:446
+msgid "Understand maintenance before you build warships"
+msgstr ""
+
+#: newcomer-path.md:448
+msgid "A {{Military Ship}} is different from a commercial ship in three ways."
+msgstr ""
+
+#: newcomer-path.md:450
+msgid "It needs {{Maintenance Facility}} capacity at the colony where it waits. If the tonnage in orbit is more than the facilities support, ships start to fail."
+msgstr ""
+
+#: newcomer-path.md:451
+msgid "It has a {{Maintenance Clock}}. Away from maintenance facilities the clock grows, failures become frequent, and each failure uses {{Maintenance Supply Points}}. An {{Overhaul}} winds the clock back."
+msgstr ""
+
+#: newcomer-path.md:452
+msgid "Its crew has a {{Deployment Time}}. If the ship stays out longer, morale and performance fall. Crews rest when the ship is in orbit of a colony of at least 50,000 people, or at a station with a {{Recreational Module}}. Every day of rest recovers ten days of deployment, so a short stop is enough. A ship that lost crew must first take replacement crew at a colony of at least one million people, or the rest barely helps."
+msgstr ""
+
+#: newcomer-path.md:454
+msgid "A colony maintains ships only if it has enough facilities for all the tonnage in orbit and a stock of maintenance supplies. If the ships weigh more than the facilities support, every ship is only partly maintained. A maintained ship uses supplies worth a quarter of its class cost per year; a ship in overhaul uses its full class cost. Supplies do not travel with fuel: a forward base needs its own supply ship route."
+msgstr ""
+
+#: newcomer-path.md:456
+msgid "Earth starts with 300 maintenance facilities. Each supports 1,000 tons, so Earth can keep 300,000 tons of warships healthy."
+msgstr ""
+
+#: newcomer-path.md:458
+msgid "Design a first warship"
+msgstr ""
+
+#: newcomer-path.md:460
+msgid "Read the walkthrough \"Babby's First Warship\" on the official forum before you start. It is written for this version."
+msgstr ""
+
+#: newcomer-path.md:462
+msgid "A reasonable first warship is 5,000 to 6,000 tons with {{Direct Fire Weapon}}s. Direct fire weapons need no ammunition, so the logistics stay simple."
+msgstr ""
+
+#: newcomer-path.md:464
+msgid "Rules of thumb from that walkthrough: about 30 percent of the ship for engines; fuel about one third of the engine tonnage; a small active sensor; a fire control with range longer than the weapon; several layers of armour. A 3.3 video tutorial gives similar numbers: about one third for engines, three months of deployment for a ship that stays near home, and maintenance supplies of about twice the most expensive repair."
+msgstr ""
+
+#: newcomer-path.md:466
+msgid "Every weapon needs a {{Fire Control}}, and a direct fire weapon also needs a reactor for power. After the ship is built, assign weapons to the fire control on [[FleetWindow/tabCombat]], or press [[FleetWindow/cmdAutoAssign]]."
+msgstr ""
+
+#: newcomer-path.md:468
+msgid "Never give a warship only one engine or only one fire control. One lucky hit should not disable the ship."
+msgstr ""
+
+#: newcomer-path.md:470
+msgid "Build a small squadron of the same class instead of one large ship. Keep them at Earth, where the maintenance facilities are."
+msgstr ""
+
+#: newcomer-path.md:472
+msgid "Learn sensors"
+msgstr ""
+
+#: newcomer-path.md:474
+msgid "{{Passive Sensor}}s detect heat and electromagnetic signals and do not reveal you. An {{Active Sensor}} gives the exact {{Contact}} that weapons need, and everyone sees it from far away."
+msgstr ""
+
+#: newcomer-path.md:476
+msgid "Your colonies have {{Deep Space Tracking Station}}s. They are large passive sensors and your early warning. Earth starts with seven."
+msgstr ""
+
+#: newcomer-path.md:478
+msgid "On [[TacticalMap/tabContacts]] you see what your sensors detect now. If the list is empty, it does not mean nobody is there."
+msgstr ""
+
+#: newcomer-path.md:480
+msgid "Build a first ground force"
+msgstr ""
+
+#: newcomer-path.md:482
+msgid "Open [[GroundUnitDesign/tabUnitClassDesign]]. Design an infantry unit with personal weapons, and a headquarters unit. Each unit class is a small research project, or a Ground Unit Project on [[Economics/tabIndustry]]."
+msgstr ""
+
+#: newcomer-path.md:484
+msgid "On [[GroundUnitDesign/tabTemplates]], create a {{Formation Template}}: for example several hundred infantry and one headquarters large enough for the formation."
+msgstr ""
+
+#: newcomer-path.md:486
+msgid "Train the formation on [[Economics/tabGUTraining]] with [[Economics/cmdAddGUTask]]. Your eight ground force construction complexes share the work."
+msgstr ""
+
+#: newcomer-path.md:488
+msgid "A garrison keeps a large colony calm and makes it harder to invade. A {{Surface-to-Orbit Weapon}} unit lets a colony shoot at ships near it."
+msgstr ""
+
+#: newcomer-path.md:490
+msgid "Start early: a colony near ten million people begins to demand protection, and training and transport take years. Give garrisons a defensive {{Field Position}} so they dig in; construction units on the same world let them dig in deeper. See {{Fortification}}."
+msgstr ""
+
+#: newcomer-path.md:492
+msgid "Settle a second system"
+msgstr ""
+
+#: newcomer-path.md:494
+msgid "Choose the best body outside Sol: low colony cost, good minerals, on a stabilised route."
+msgstr ""
+
+#: newcomer-path.md:496
+msgid "Send infrastructure first, then colonists, then installations. With a stabilised route, mark the colony as a destination on [[Economics/tabCivilian]] and civilians will help."
+msgstr ""
+
+#: newcomer-path.md:498
+msgid "For a colony that will also serve your fleet, send a support package before the first settlers: in the video campaign, the first colony outside Sol received 240 infrastructure, 10 tracking stations and 10 maintenance facilities before any colonists. Use [[FleetWindow/lblMaxItems]] to limit each installation type in a mixed load."
+msgstr ""
+
+#: newcomer-path.md:500
+msgid "Give the colony a governor. Add a tracking station, a mass driver if it mines for a neighbour body, and later maintenance facilities and fuel."
+msgstr ""
+
+#: newcomer-path.md:502
+msgid "Start terraforming"
+msgstr ""
+
+#: newcomer-path.md:504
+msgid "Terraforming lowers the {{Colony Cost}} of a body over many years. Mars is the classic first project."
+msgstr ""
+
+#: newcomer-path.md:506
+msgid "Build Terraforming Installations on Earth and ship them, or build ships with Terraforming Modules. On [[Economics/tabEnvironment]] of the colony, choose a gas, tick [[Economics/chkAddGas]] to add it, and set the maximum amount."
+msgstr ""
+
+#: newcomer-path.md:508
+msgid "For a cold body, add the safe {{Greenhouse Gas}} first to raise the temperature. Then add oxygen and a neutral gas such as nitrogen until the air is breathable: for humans 0.1 to 0.3 atm of oxygen, and at most 30 percent of the atmosphere. If the body is dry, add water vapour for {{Hydrosphere}}; humans need about 20 percent."
+msgstr ""
+
+#: newcomer-path.md:510
+msgid "Terraforming installations need workers. A colony with few people terraforms better with a station or ship with terraforming modules in orbit. Small bodies change much faster than large ones, but a body below 0.1 g cannot be terraformed at all."
+msgstr ""
+
+#: newcomer-path.md:512
+msgid "Read the table [[Economics/lstvAtmosphere]] on the same tab. It tells you which factor is the worst for your species right now. Fix the worst factor first, because the colony cost is set by the worst one."
+msgstr ""
+
+#: newcomer-path.md:516
+msgid "Every mineral has a healthy source outside Earth."
+msgstr ""
+
+#: newcomer-path.md:517
+msgid "Fuel production is larger than fuel use."
+msgstr ""
+
+#: newcomer-path.md:518
+msgid "You have a squadron of warships and enough maintenance facilities for them."
+msgstr ""
+
+#: newcomer-path.md:519
+msgid "You have a colony with people in a second system."
+msgstr ""
+
+#: newcomer-path.md:520
+msgid "At least one terraforming project is running."
+msgstr ""
+
+#: newcomer-path.md:522
+msgid "Phase 5. Years 20–35: depth"
+msgstr ""
+
+#: newcomer-path.md:524
+msgid "**Goal: make the empire run with less attention, and be able to fight.**"
+msgstr ""
+
+#: newcomer-path.md:526
+msgid "Sectors and administration"
+msgstr ""
+
+#: newcomer-path.md:528
+msgid "Research Improved Command and Control and build a Sector Command. In [[frmSectors]] you assign systems to the sector. A sector governor gives bonuses to all colonies in its range."
+msgstr ""
+
+#: newcomer-path.md:530
+msgid "Headquarters ranges grow by doubling: one Naval Headquarters gives a range of one jump, two give two, four give three, eight give four. Spread headquarters over your territory rather than stacking many in one place."
+msgstr ""
+
+#: newcomer-path.md:532
+msgid "Build a second {{Naval Headquarters}} where your fleet is based. Create admin commands under the main one: one for the battle fleet, one for survey, one for logistics."
+msgstr ""
+
+#: newcomer-path.md:534
+msgid "Missiles and point defence"
+msgstr ""
+
+#: newcomer-path.md:536
+msgid "Missiles hit from very long range. If someone uses them against you, direct fire warships alone will not survive."
+msgstr ""
+
+#: newcomer-path.md:538
+msgid "Open [[MissileDesign]] and design one anti-ship missile and one small {{Anti-Missile Missile}}. Build them with Ordnance Factories on [[Economics/tabIndustry]]. Earth starts with 200."
+msgstr ""
+
+#: newcomer-path.md:540
+msgid "A missile ship needs launchers, magazines, a missile fire control and an active sensor that can see the target. Load missiles with the class ordnance settings in [[ClassDesign]] and with load orders at a colony."
+msgstr ""
+
+#: newcomer-path.md:542
+msgid "For {{Point Defence}}, use fast-firing direct fire weapons with a fast fire control, in turrets designed in [[TurretDesign]], or anti-missile missiles. Since version 2.2 some missiles always get through, so add shields and, on important ships, a CIWS."
+msgstr ""
+
+#: newcomer-path.md:544
+msgid "Standardise early: one anti-ship missile size and one anti-missile size. Each new size needs its own launchers, stock and colliers, and missile stocks soon become a large mineral cost, especially of {{Gallicite}}."
+msgstr ""
+
+#: newcomer-path.md:546
+msgid "Logistics for a fleet away from home"
+msgstr ""
+
+#: newcomer-path.md:548
+msgid "A fleet in another system needs three things nearby: fuel, maintenance supplies and a place for the crew to rest."
+msgstr ""
+
+#: newcomer-path.md:550
+msgid "Build a forward base on a colony close to where the fleet works: maintenance facilities, a refuelling station, fuel and supplies. Or build a {{Space Station}} with maintenance modules, a recreational module, fuel and supplies, and tow it there. Or build support ships: a tanker, a supply ship and a collier for missiles, all at least as fast as the fleet."
+msgstr ""
+
+#: newcomer-path.md:552
+msgid "A new tanker leaves the shipyard with only its minimum fuel; fill it before you send it out."
+msgstr ""
+
+#: newcomer-path.md:554
+msgid "Use [[FleetWindow/tabLogistics]] and [[FleetWindow/tabFuel]] to check a fleet before it leaves."
+msgstr ""
+
+#: newcomer-path.md:556
+msgid "Refit instead of replace"
+msgstr ""
+
+#: newcomer-path.md:558
+msgid "When your technology improves, copy a class, replace the old components, and {{Refit}} the existing ships in a shipyard. A refit to a similar design is much cheaper than a new ship."
+msgstr ""
+
+#: newcomer-path.md:560
+msgid "Mark old classes and components as obsolete in [[ClassDesign]] and [[TechnologyView]] to keep the lists short."
+msgstr ""
+
+#: newcomer-path.md:562
+msgid "Ruins and wrecks"
+msgstr ""
+
+#: newcomer-path.md:564
+msgid "Surveys sometimes find {{Ruins}} or a {{Wreck}}. Both can give technology and materials for little cost."
+msgstr ""
+
+#: newcomer-path.md:566
+msgid "Wrecks need a ship with a salvage module. Ruins need ground units with xenoarchaeology equipment, and then construction units to recover what is found."
+msgstr ""
+
+#: newcomer-path.md:568
+msgid "Be careful with both. Send an escort, and save the game first."
+msgstr ""
+
+#: newcomer-path.md:570
+msgid "Meeting other races"
+msgstr ""
+
+#: newcomer-path.md:572
+msgid "When you meet a {{Non-Player Race}}, the [[Diplomacy]] window shows what you know about it. Communication takes time before any agreement is possible."
+msgstr ""
+
+#: newcomer-path.md:574
+msgid "Keep your warships away from their home while you talk. Many races dislike armed visitors. Communication needs both sides to see each other, so a ship with its active sensor on, ideally one with a Diplomacy Module, must stay in a shared system. Never fire first: one hit turns relations hostile."
+msgstr ""
+
+#: newcomer-path.md:578
+msgid "You can supply a fleet for a year in a system that is not Sol."
+msgstr ""
+
+#: newcomer-path.md:579
+msgid "You have both direct fire and missile ships, and some point defence."
+msgstr ""
+
+#: newcomer-path.md:580
+msgid "You have refitted at least one class."
+msgstr ""
+
+#: newcomer-path.md:581
+msgid "Sol is no longer your only source of anything important."
+msgstr ""
+
+#: newcomer-path.md:583
+msgid "Phase 6. Years 35–50: your own game"
+msgstr ""
+
+#: newcomer-path.md:585
+msgid "By now you know every main system of the game. From here there is no single path. Choose goals that interest you."
+msgstr ""
+
+#: newcomer-path.md:587
+msgid "**Expand.** Push the stabilised network outward and settle the best worlds. Give each colony one job: mining, research, shipbuilding, fleet base."
+msgstr ""
+
+#: newcomer-path.md:588
+msgid "**Specialise.** Move research facilities and shipyards away from Earth so that one attack cannot stop your empire."
+msgstr ""
+
+#: newcomer-path.md:589
+msgid "**Carriers and light craft.** Build ships of 1,000 tons or less in Light Naval Factories and carry them in hangars."
+msgstr ""
+
+#: newcomer-path.md:590
+msgid "**Heavy ground forces.** Vehicles, artillery, anti-air, supply units, and transport ships for an invasion or a defence."
+msgstr ""
+
+#: newcomer-path.md:591
+msgid "**Genetics and species.** Change your species to live on worlds that Earth humans cannot."
+msgstr ""
+
+#: newcomer-path.md:592
+msgid "**Diplomacy or war.** Trade and treaties with neighbours, or a campaign against one of them."
+msgstr ""
+
+#: newcomer-path.md:594
+msgid "Check four numbers every few years: wealth, fuel, the weakest mineral, and maintenance capacity against fleet tonnage. Almost every late disaster starts with one of these four."
+msgstr ""
+
+#: newcomer-path.md:596
+msgid "Other lessons that experienced players repeat:"
+msgstr ""
+
+#: newcomer-path.md:598
+msgid "**Find the bottleneck.** Sooner or later growth is limited by one thing: construction capacity, shipyards, a mineral or officers. Fix that one first."
+msgstr ""
+
+#: newcomer-path.md:599
+msgid "**Protect large colonies.** From ten million people a colony demands protection from armed ships or planetary weapons in its system; without it, unrest cuts production. A small, cheap armed station or a few light craft are enough for a young colony."
+msgstr ""
+
+#: newcomer-path.md:600
+msgid "**Send workers before jobs.** Ship installations to a colony only when it has free workers for them; a spaceport makes sense from about five to ten million people."
+msgstr ""
+
+#: newcomer-path.md:601
+msgid "**Give lone ships passive sensors.** A small thermal and EM sensor on survey and transport ships tells you at least who attacked them."
+msgstr ""
+
+#: newcomer-path.md:603
+msgid "Key decisions and how to think about them"
+msgstr ""
+
+#: newcomer-path.md:605
+msgid "**Economy or research first?** Both. In the first ten years, spend most factory time on mines and factories and add research facilities steadily. Each research facility needs one million workers, so do not build more than your people can staff."
+msgstr ""
+
+#: newcomer-path.md:607
+msgid "**Manned mines or automated mines?** A normal mine is cheaper but needs people. Use them where people live. Use automated mines everywhere else."
+msgstr ""
+
+#: newcomer-path.md:609
+msgid "**Mass drivers or freighters?** Inside one system, mass drivers move minerals for free. Between systems you need freighters or civilians."
+msgstr ""
+
+#: newcomer-path.md:611
+msgid "**Own freighters or civilians?** Both. Your own freighters do what you say, now. Civilians cost nothing to build but choose their own work."
+msgstr ""
+
+#: newcomer-path.md:613
+msgid "**Jump drives or stabilised jump points?** Jump drives for explorers and warships. Stabilised jump points for every route that freighters use."
+msgstr ""
+
+#: newcomer-path.md:615
+msgid "**Direct fire weapons or missiles?** Start with direct fire weapons, because they need no ammunition and no factories. Add missiles when you understand sensors and fire control."
+msgstr ""
+
+#: newcomer-path.md:617
+msgid "**One big ship or several small ones?** Several. They can be in two places, a single failure does not stop them all, and small shipyards can build them."
+msgstr ""
+
+#: newcomer-path.md:619
+msgid "**When to colonise?** When a body gives you something: minerals, a low colony cost for population growth, or a position on a route. A colony with no purpose only costs infrastructure."
+msgstr ""
+
+#: newcomer-path.md:623
+msgid "**Idle research facilities.** A finished project frees its facilities and they do nothing until you assign them. Queue the next project in advance with [[Economics/cmdAddToQueue]]."
+msgstr ""
+
+#: newcomer-path.md:624
+msgid "**Empty construction queue.** The same problem for factories. Keep a long queue."
+msgstr ""
+
+#: newcomer-path.md:625
+msgid "**Not saving.** There is no automatic save."
+msgstr ""
+
+#: newcomer-path.md:626
+msgid "**No cargo shuttle bay.** A freighter or colony ship without one cannot unload at a new colony that has no spaceport or cargo shuttle station."
+msgstr ""
+
+#: newcomer-path.md:627
+msgid "**Survey ship designed as if it were commercial.** Survey sensors make the ship military. It needs a naval shipyard and enough engineering spaces."
+msgstr ""
+
+#: newcomer-path.md:628
+msgid "**Maintenance life shorter than deployment time.** The ship breaks down before the crew is tired. Add engineering spaces."
+msgstr ""
+
+#: newcomer-path.md:629
+msgid "**Colonists before infrastructure.** On a body with colony cost above zero, people without infrastructure die."
+msgstr ""
+
+#: newcomer-path.md:630
+msgid "**Mass driver without a receiver.** Packets damage the colony they hit."
+msgstr ""
+
+#: newcomer-path.md:631
+msgid "**Standing orders left on a finished system.** The fleet reports \"no target\" every turn and stops time."
+msgstr ""
+
+#: newcomer-path.md:632
+msgid "**Long time steps when something is near.** With 30-day steps, a fleet can sit without orders for a month, and an enemy gets a month too. Use short steps when anything unknown is in your systems."
+msgstr ""
+
+#: newcomer-path.md:633
+msgid "**A shipyard that is too small or has the wrong class.** Check capacity and tooling before you plan a build."
+msgstr ""
+
+#: newcomer-path.md:634
+msgid "**Tankers without the Tanker box.** Other ships will not take fuel from them."
+msgstr ""
+
+#: newcomer-path.md:635
+msgid "**Fire control with shorter range than the weapon.** The weapon cannot shoot further than its fire control sees."
+msgstr ""
+
+#: newcomer-path.md:636
+msgid "**Shields or active sensors left on.** They make you visible from far away."
+msgstr ""
+
+#: newcomer-path.md:637
+msgid "**Sending the only explorer through an unknown jump point.** If it is lost, you also lose the knowledge of what is there."
+msgstr ""
+
+#: newcomer-path.md:638
+msgid "**A refuelling station with no fuel.** The station only transfers fuel; the colony needs a fuel stock too."
+msgstr ""
+
+#: newcomer-path.md:639
+msgid "**Expecting a tanker to bring maintenance supplies.** Fuel and supplies travel on different ships and routes."
+msgstr ""
+
+#: newcomer-path.md:640
+msgid "**Colonists faster than infrastructure.** Check the supported population before every colonist trip."
+msgstr ""
+
+#: newcomer-path.md:641
+msgid "**Following very old guides.** If a guide talks about F-key windows, task groups, teams, PDCs or jump gates as buildings, it is for the old version of the game. Its ideas may help, but its screens and rules are different."
+msgstr ""
+
+#: newcomer-path.md:643
+msgid "Two checklists"
+msgstr ""
+
+#: newcomer-path.md:645
+msgid "After every time step"
+msgstr ""
+
+#: newcomer-path.md:647
+msgid "Read [[Events]]."
+msgstr ""
+
+#: newcomer-path.md:648
+msgid "Any idle research facility, empty queue or idle shipyard? Fix it."
+msgstr ""
+
+#: newcomer-path.md:649
+msgid "Any fleet without orders that should have them?"
+msgstr ""
+
+#: newcomer-path.md:650
+msgid "Any new contact? If yes, switch to short time steps."
+msgstr ""
+
+#: newcomer-path.md:652
+msgid "Once a game year"
+msgstr ""
+
+#: newcomer-path.md:654
+msgid "[[Economics/tabWealth]]: is the balance positive?"
+msgstr ""
+
+#: newcomer-path.md:655
+msgid "[[Economics/tabMining]] on Earth and [[Economics/tabEmpireMining]]: which mineral is weakest?"
+msgstr ""
+
+#: newcomer-path.md:656
+msgid "Fuel: is the stockpile growing?"
+msgstr ""
+
+#: newcomer-path.md:657
+msgid "[[Economics/tabSummary]]: are there enough workers for your installations?"
+msgstr ""
+
+#: newcomer-path.md:658
+msgid "Colonies: does each have a governor and enough infrastructure?"
+msgstr ""
+
+#: newcomer-path.md:659
+msgid "Shipyards: is each one building or growing?"
+msgstr ""
+
+#: newcomer-path.md:660
+msgid "Save the game under a new name if your installation allows it, or copy the database file while the game is closed."
+msgstr ""
+
 #: glossary:Trans-Newtonian
 msgid "The fictional physics that the whole game is built on. Trans-Newtonian (TN) minerals and technology make fast ships, jump travel and advanced industry possible. A \"TN start\" means your empire already has this technology on day one."
 msgstr ""
@@ -6219,6 +7691,10 @@ msgid "Select a commander and press [[CommandersWindow/cmdAwardMedal]]."
 msgstr ""
 
 #: skin:Content.cs
+msgid "Newcomer path"
+msgstr ""
+
+#: skin:Content.cs
 msgid "show"
 msgstr ""
 
@@ -6236,6 +7712,10 @@ msgstr ""
 
 #: skin:HelpWindow.cs
 msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
+msgstr ""
+
+#: skin:HelpWindow.cs
+msgid "Help for this window (F1)."
 msgstr ""
 
 #: skin:HelpWindow.cs
@@ -6284,10 +7764,6 @@ msgstr ""
 
 #: skin:HelpWindow.cs
 msgid "Click a blue name to see it in the game. Hover a yellow word for its meaning. Esc hides this window."
-msgstr ""
-
-#: skin:HelpWindow.cs
-msgid "This is in the {0} window. Its help: choose it in the list above."
 msgstr ""
 
 #: skin:HelpWindow.cs

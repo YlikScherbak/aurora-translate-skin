@@ -237,3 +237,8 @@ event type cell of the event lists; the text turns black or white, whichever rea
 Event types the player coloured in the game itself (Events window: Back Colour / Import Colours)
 keep the game's colours. "Game CSV…" in the launcher writes the same colours in the game's
 `EventTypeID,AlertColour,TextColour` format (background and text as ARGB ints).
+
+`[Map] Opacity` (in %, default 30) is how much of the category colour fills the event type cell on the
+tactical map (MapEvents.cs): 0 = no fill, only the type name in a light tint of the colour; 100 = solid.
+The map shows through the rest. The type name switches to black or white when the tint would not read.
+Read when the game starts.

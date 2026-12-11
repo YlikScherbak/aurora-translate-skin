@@ -4586,7 +4586,7 @@ msgstr " — повышение до "
 #. near: .   Research Field:   <>    Current Bonuses:
 msgctxt "fragment"
 msgid "   Current Assignment:  "
-msgstr "   Текущее назначение:  "
+msgstr "   Текущая должность:  "
 
 #. near:    Current Assignment:   <> Excellent
 msgctxt "fragment"
@@ -8268,6 +8268,31 @@ msgstr " с"
 msgctxt "fragment"
 msgid "Wreck of "
 msgstr "Обломки "
+
+#. added by hand
+msgctxt "fragment"
+msgid ". Current Assignment: Unassigned"
+msgstr ". Текущая должность: нет"
+
+#. added by hand
+msgctxt "fragment"
+msgid "   Current Assignment:  Unassigned"
+msgstr "   Текущая должность:  нет"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " — медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: нет"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a significant medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " — значительная медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: нет"
+
+#. added by hand
+msgctxt "fragment"
+msgid " has developed a serious medical problem that will affect his long term health. Current Assignment: Unassigned"
+msgstr " — серьёзная медицинская проблема, влияющая на долгосрочное здоровье. Текущая должность: нет"
 
 #. added by the translator (not in the template)
 msgctxt "template"

@@ -17,7 +17,10 @@ Copy-Item "$game\themes\*.ini" "$work\themes"
 New-Item -ItemType Directory -Force "$work\themes\events" | Out-Null
 Copy-Item "$game\themes\events\default.ini" "$work\themes\events"
 Copy-Item "$game\_backup\AuroraConfig.xml.orig" "$work\AuroraConfig.xml" -Force
-& $csc /nologo /codepage:65001 /out:"$work\LocTest.exe" /r:System.Xml.dll /r:System.Drawing.dll /r:"$work\AuroraSkin.exe" "$tests\LocTest.cs"
+# SQLite for the ship template tests (temporary databases)
+Copy-Item "$game\System.Data.SQLite.dll" $work -Force
+foreach ($arch in "x64", "x86") { New-Item -ItemType Directory -Force "$work\$arch" | Out-Null; Copy-Item "$game\$arch\*" "$work\$arch" -Force }
+& $csc /nologo /codepage:65001 /out:"$work\LocTest.exe" /r:System.Xml.dll /r:System.Drawing.dll /r:"$work\AuroraSkin.exe" /r:"$work\System.Data.SQLite.dll" /r:System.Data.dll "$tests\LocTest.cs"
 if ($LASTEXITCODE -ne 0) { throw "test build failed" }
 & "$work\LocTest.exe"
 exit $LASTEXITCODE

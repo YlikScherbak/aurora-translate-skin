@@ -1,4 +1,4 @@
-// Local HTTP API (--api, 127.0.0.1 only): the game's open windows as text, player-like actions on
+﻿// Local HTTP API (--api, 127.0.0.1 only): the game's open windows as text, player-like actions on
 // the game's own controls, message boxes, window snapshots. Used for testing the skin without
 // screenshots, and later as the bridge for new windows (help, achievements, web screens).
 // Ideas follow AbsolutelyNoFires/aurora-assistant-api (MIT); the code is written for AuroraSkin.
@@ -452,19 +452,19 @@ namespace AuroraSkin
             if (tv != null)
             {
                 int budget = o.Max;
-                WriteNodes(sb, tv.Nodes, depth, tv.SelectedNode, ref budget);
+                WriteNodes(sb, tv.Nodes, depth, tv.SelectedNode, ref budget, o.Items); // items=1: also nodes not expanded
             }
         }
 
-        static void WriteNodes(StringBuilder sb, TreeNodeCollection nodes, int depth, TreeNode selected, ref int budget)
+        static void WriteNodes(StringBuilder sb, TreeNodeCollection nodes, int depth, TreeNode selected, ref int budget, bool all)
         {
             foreach (TreeNode n in nodes)
             {
                 if (budget-- <= 0) return;
                 sb.Append(' ', depth * 2).Append(n == selected ? "> " : "  ").Append(OneLine(n.Text));
-                if (!n.IsExpanded && n.Nodes.Count > 0) sb.Append(" [+").Append(n.Nodes.Count).Append(']');
+                if (!n.IsExpanded && !all && n.Nodes.Count > 0) sb.Append(" [+").Append(n.Nodes.Count).Append(']');
                 sb.Append('\n');
-                if (n.IsExpanded) WriteNodes(sb, n.Nodes, depth + 1, selected, ref budget);
+                if (n.IsExpanded || all) WriteNodes(sb, n.Nodes, depth + 1, selected, ref budget, all);
             }
         }
 
@@ -573,9 +573,21 @@ namespace AuroraSkin
                         decimal d;
                         if (num != null) { if (!decimal.TryParse(value, out d)) return "value is not a number"; perform = () => num.Value = Math.Max(num.Minimum, Math.Min(num.Maximum, d)); return null; }
                         var cb = c as CheckBox;
-                        if (cb != null) { bool on = IsTrue(value); perform = () => cb.Checked = on; return null; }
+                        // a click, as the player's: the game handles Click on some boxes (Class Design:
+                        // Tanker), and setting Checked alone does not raise it
+                        if (cb != null)
+                        {
+                            bool on = IsTrue(value);
+                            perform = () =>
+                            {
+                                if (cb.Checked == on) return;
+                                if (cb.AutoCheck) typeof(Control).GetMethod("OnClick", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(cb, new object[] { EventArgs.Empty });
+                                if (cb.Checked != on) cb.Checked = on;
+                            };
+                            return null;
+                        }
                         var rb = c as RadioButton;
-                        if (rb != null) { perform = () => rb.Checked = true; return null; }
+                        if (rb != null) { perform = () => rb.PerformClick(); return null; }
                         var combo = c as ComboBox;
                         if (combo != null && combo.DropDownStyle != ComboBoxStyle.DropDownList) { perform = () => combo.Text = value; return null; }
                         return "control does not take a value (use select)";

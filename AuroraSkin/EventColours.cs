@@ -41,6 +41,52 @@ namespace AuroraSkin
             return Color.Empty;
         }
 
+        /// <summary>
+        /// A quieter form of a category colour for dark backgrounds (the tactical map, the muted game
+        /// CSV): [0] a dark tint as background, [1] a light tint of the same hue as text.
+        /// </summary>
+        public static Color[] Muted(Color c)
+        {
+            Color dark = Color.FromArgb(22, 24, 30), light = Color.FromArgb(236, 238, 242);
+            return new[] { Mix(dark, c, 0.38), Mix(light, c, 0.35) };
+        }
+
+        /// <summary>Opacity of the category colour behind an event type on the tactical map, 0..255 ([Map] Opacity, %).</summary>
+        public static int MapAlpha { get { if (!_loaded) Load(); return _mapAlpha; } }
+        static int _mapAlpha = OpacityToAlpha(DefaultOpacity);
+        const int DefaultOpacity = 30;
+
+        internal static int OpacityToAlpha(int percent) { return (int)Math.Round(Math.Max(0, Math.Min(100, percent)) * 255 / 100.0); }
+
+        /// <summary>[Map] Opacity of an events ini in % (30 if missing or not a number).</summary>
+        internal static int ParseOpacity(string file)
+        {
+            Dictionary<string, string> sec;
+            string v;
+            int p;
+            if (System.IO.File.Exists(file) && Themes.Read(file).TryGetValue("Map", out sec) && sec.TryGetValue("Opacity", out v) &&
+                int.TryParse(v.Trim().TrimEnd('%'), NumberStyles.Integer, CultureInfo.InvariantCulture, out p))
+                return Math.Max(0, Math.Min(100, p));
+            return DefaultOpacity;
+        }
+
+        /// <summary>
+        /// Text colour of an event type on the map over the category colour at <paramref name="alpha"/>
+        /// on the dark map: the light tint of the hue while it reads well, else black or white.
+        /// </summary>
+        public static Color MapText(Color c, int alpha)
+        {
+            Color under = Mix(MapBack, c, alpha / 255.0), tint = Muted(c)[1];
+            return Themes.Contrast(under, tint) >= 4.5 ? tint : TextOn(under);
+        }
+
+        static readonly Color MapBack = Color.FromArgb(22, 24, 30);
+
+        static Color Mix(Color a, Color b, double t)
+        {
+            return Color.FromArgb((int)Math.Round(a.R + (b.R - a.R) * t), (int)Math.Round(a.G + (b.G - a.G) * t), (int)Math.Round(a.B + (b.B - a.B) * t));
+        }
+
         /// <summary>Black or white, whichever reads better on the colour.</summary>
         public static Color TextOn(Color back) { return Themes.Contrast(back, Color.Black) >= Themes.Contrast(back, Color.White) ? Color.Black : Color.White; }
 
@@ -50,6 +96,7 @@ namespace AuroraSkin
             try
             {
                 _byType = Parse(File);
+                _mapAlpha = OpacityToAlpha(ParseOpacity(File));
                 _idByName = new Dictionary<string, int>(StringComparer.Ordinal);
                 if (_byType.Count == 0 || !System.IO.File.Exists(DbFile)) return;
                 using (var cn = new SQLiteConnection("Data Source=" + DbFile + ";Read Only=True;FailIfMissing=True;"))
@@ -131,17 +178,24 @@ namespace AuroraSkin
         /// Writes the colours as the game's own event colours CSV ("EventTypeID,AlertColour,TextColour":
         /// background and text as .NET ARGB ints), for the game's Import Colours button.
         /// </summary>
-        public static string ExportCsv(string csvFile)
+        public static string ExportCsv(string csvFile) { return ExportCsv(csvFile, false, File); }
+
+        /// <summary>The same, with <paramref name="muted"/> the quieter colours (Muted) of <paramref name="iniFile"/>.</summary>
+        public static string ExportCsv(string csvFile, bool muted, string iniFile)
         {
-            var colours = Parse(File);
-            if (colours.Count == 0) return "No event colours in " + File;
+            var colours = Parse(iniFile);
+            if (colours.Count == 0) return "No event colours in " + iniFile;
             var sb = new StringBuilder();
             var ids = new List<int>(colours.Keys);
             ids.Sort();
             foreach (int id in ids)
+            {
+                Color back = colours[id], text = TextOn(back);
+                if (muted) { Color[] m = Muted(back); back = m[0]; text = m[1]; }
                 sb.Append(id.ToString(CultureInfo.InvariantCulture)).Append(',')
-                  .Append(colours[id].ToArgb().ToString(CultureInfo.InvariantCulture)).Append(',')
-                  .Append(TextOn(colours[id]).ToArgb().ToString(CultureInfo.InvariantCulture)).Append("\r\n");
+                  .Append(back.ToArgb().ToString(CultureInfo.InvariantCulture)).Append(',')
+                  .Append(text.ToArgb().ToString(CultureInfo.InvariantCulture)).Append("\r\n");
+            }
             System.IO.File.WriteAllText(csvFile, sb.ToString(), new UTF8Encoding(false));
             return null;
         }

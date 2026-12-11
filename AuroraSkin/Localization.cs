@@ -1,4 +1,4 @@
-// Localization core for AuroraSkin: gettext .po files, context-aware lookup and
+﻿// Localization core for AuroraSkin: gettext .po files, context-aware lookup and
 // length-aware choice between translation variants.
 //
 // Files (next to the game):  lang/<code>.po   e.g. lang/ru.po, lang/fr.po
@@ -240,7 +240,7 @@ namespace AuroraSkin
                 map[Key(e.Context, e.Id)] = e.Str;
             }
             _map = map;
-            _labelTemplates = LabelTemplates(PoFile.Parse(poFile));
+            _labelTemplates = LabelTemplates(PoFile.Parse(poFile)); lock (_builtCache) _builtCache.Clear();
             return map.Count;
         }
 
@@ -405,6 +405,69 @@ namespace AuroraSkin
             return Translate(context, text, null);
         }
 
+        static readonly Dictionary<string, string> _builtCache = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        /// <summary>
+        /// Translate for text the game builds in code (table cells, list and drop-down items, window
+        /// titles): the whole text if it has a translation, else group by group with number and
+        /// label templates (TranslateLabel), and dates ("01 January 2050") in any case.
+        /// </summary>
+        public static string TranslateBuilt(string context, string text, Func<string, bool> fits)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0) return text;
+            string shown = Translate(context, text, fits);
+            if (shown != text) return Dates(shown);
+            string key = Key(context, text), done;
+            lock (_builtCache)
+            {
+                if (_builtCache.TryGetValue(key, out done)) return done;
+                done = Dates(TranslateLabel(context, text));
+                if (_builtCache.Count > 20000) _builtCache.Clear();
+                _builtCache[key] = done;
+                return done;
+            }
+        }
+
+        public static string TranslateBuilt(string context, string text) { return TranslateBuilt(context, text, null); }
+
+        /// <summary>
+        /// A description the game builds line by line (class, component, ship): the whole text if it
+        /// has a translation, else every line with TranslateBuilt. Line breaks are kept as they are.
+        /// </summary>
+        public static string TranslateLines(string context, string text)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0) return text;
+            string whole = Translate(context, text);
+            if (whole != text) return whole;
+            string[] lines = text.Split('\n');
+            for (int i = 0; i < lines.Length; i++)
+            {
+                string line = lines[i], cr = line.EndsWith("\r") ? "\r" : "";
+                string body = cr.Length > 0 ? line.Substring(0, line.Length - 1) : line;
+                if (body.Trim().Length == 0) continue;
+                lines[i] = TranslateBuilt(context, body) + cr;
+            }
+            return string.Join("\n", lines);
+        }
+
+        static readonly System.Text.RegularExpressions.Regex DateRx = new System.Text.RegularExpressions.Regex(
+            @"\b(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})\b");
+
+        /// <summary>
+        /// "01 January 2050" -> "01 января 2050": the month as msgctxt "date" (the form a date needs,
+        /// which is not always the month's name on its own). Unchanged without such entries.
+        /// </summary>
+        public static string Dates(string text)
+        {
+            if (string.IsNullOrEmpty(text) || _map.Count == 0 || text.IndexOf(' ') < 0) return text;
+            return DateRx.Replace(text, m =>
+            {
+                string month;
+                return _map.TryGetValue(Key("date", m.Groups[2].Value), out month) && month.Length > 0
+                    ? m.Groups[1].Value + " " + Variants(month)[0] + " " + m.Groups[3].Value : m.Value;
+            });
+        }
+
         // ---------- tree nodes ----------
         // Tree nodes are built in code: "Scientists (12)", "Admin Rating 6  (1)". A node is translated
         // as a whole; else without a trailing count "(12)", which is put back; and both ways numbers
@@ -501,7 +564,7 @@ namespace AuroraSkin
                     string re = "^" + Regex.Replace(Regex.Escape(e.Id), @"\\\{(\d+)}", m => { order.Add(int.Parse(m.Groups[1].Value)); return "(.+?)"; }) + "$";
                     templates.Add(new EventTemplate { Pattern = new Regex(re, RegexOptions.Singleline), Result = e.Str, Order = order.ToArray() });
                 }
-                else if (e.Context == "fragment" && e.Id.Trim().Length > 0) fragments.Add(new KeyValuePair<string, string>(e.Id, e.Str));
+                else if (e.Context == "fragment" && e.Id.Trim().Length > 0 && !BareWordFragment(e.Id)) fragments.Add(new KeyValuePair<string, string>(e.Id, e.Str));
             }
             fragments.Sort((a, b) => b.Key.Length.CompareTo(a.Key.Length));
             var index = new Dictionary<char, List<KeyValuePair<string, string>>>();
@@ -513,6 +576,21 @@ namespace AuroraSkin
             }
             lock (_eventCache) { _templates = templates; _fragments = fragments; _fragIndex = index; _eventCache.Clear(); }
             return templates.Count + fragments.Count;
+        }
+
+        static readonly Regex OneWord = new Regex(@"^\s?[A-Za-z]+\s?$");
+        static readonly HashSet<string> Units = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            { "tons", "ton", "km", "atm", "days", "hours", "seconds", "litres", "months", "years", "kg", "mm" };
+
+        /// <summary>
+        /// A fragment that is one bare word with at most a single space around it (" of ", " Engine",
+        /// "New "). Such a word also turns up inside names the game puts into messages ("Imperium of
+        /// Man", "Conventional Engine EP20.00"), so it is not used. A word with report layout around
+        /// it ("   Shields ", "Terraformer: ") or a unit (" tons") is safe and kept.
+        /// </summary>
+        internal static bool BareWordFragment(string id)
+        {
+            return OneWord.IsMatch(id) && !Units.Contains(id.Trim());
         }
 
         /// <summary>An event message in the active language (see LoadEvents).</summary>
@@ -536,6 +614,7 @@ namespace AuroraSkin
                         break;
                     }
                 if (result == null) result = Fragments(text);
+                result = Dates(result);
                 if (_eventCache.Count > 20000) _eventCache.Clear();
                 _eventCache[text] = result;
                 return result;

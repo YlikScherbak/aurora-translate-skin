@@ -256,6 +256,8 @@ namespace AuroraSkin
             if (Settings.Get(ini, "Help", "1") == "0") flags.Add("--no-help");
             if (Settings.Get(ini, "Achievements", "1") == "0") flags.Add("--no-achievements");
             if (Settings.Get(ini, "EventColours", "1") == "0") flags.Add("--no-event-colours");
+            if (Settings.Get(ini, "TranslateDescriptions", "1") == "0") flags.Add("--no-descriptions");
+            if (Settings.Get(ini, "MapEvents", "1") == "0") flags.Add("--no-map-events");
             return flags;
         }
 

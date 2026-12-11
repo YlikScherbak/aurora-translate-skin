@@ -37,7 +37,10 @@ Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (par
    - **Theme**: one of the colour themes (see below), or the original game without any change;
    - the **gear button** (next to Quit) opens the settings:
    - **"?" buttons and help**, **Achievements**: on or off;
-   - **Event log colours by category**: on or off, with "Edit…" and "Game CSV…";
+   - **Event log colours by category**: on or off, with "Edit…", "Game CSV…" and "Muted CSV…" (the quieter colours of the map, for the game's own Import Colours);
+    - **Events on the tactical map: translated, coloured by category**: the skin draws the events of the last increment on the map itself (off: the game draws them, in English);
+    - **Translate class, component and ship descriptions**: off keeps them English, for copying a design to the forum;
+    - **Ship templates**: install or remove the starter set, import and export class templates (see below);
    - **Translate database texts**: technology names, orders, installations, hull types. The
      launcher writes them into `AuroraDB.db` before the game starts (only text columns; numbers and
      rules are not touched), keeps the last five backups in `_backup\`, and switches between
@@ -79,6 +82,15 @@ launcher writes them before the game starts; the original file is kept in
 
 Themes are small text files in `themes\`; the format is described in `themes\README.md`.
 
+## Ship templates
+
+The game can save a ship class as a template (Class Design: **Create Template**) and build it again in any game, for any race (Class Templates tab: **Create Class**, which also researches the missing tech with the starting tech points). The templates live in `AuroraDB.db`; the game has no way to share them. The launcher settings add it:
+
+- **Starter set**: 24 class templates (`templates\ships\starter.shiptemplates`) built in the game, in three tech levels: **T0** the ships a new game starts with, **T1** day-zero tech (Nuclear Pulse engines: survey ships, freighters, colony ship, tanker, Sorium harvester), **T2** about year 10 (gas-core engines: better survey ships and freighters, troop transport, terraformer, orbital miner, stabilisation ship, salvager, laser frigate, missile destroyer, point defence escort). Missiles are not part of a template: design them and load them in Class Design (Ordnance & Fighters). **Install** adds them, **Reinstall** updates them, **Remove** takes only them away; your own templates stay.
+- **Export…** saves the class templates you tick, with the components they use, to a `.shiptemplates` file to share.
+- **Import…** adds the templates of such a file. A template whose name is already there is skipped.
+
+Every row gets a new number, so nothing collides with your own templates. Before writing, the launcher checks that the file fits this version of the game (the same table columns, and every hull, ready-made component and tech it refers to exists) and copies the database to `_backup`. Close the game first: it would overwrite the templates when it saves.
 ## Options
 
 | Option | Effect |
@@ -86,6 +98,8 @@ Themes are small text files in `themes\`; the format is described in `themes\REA
 | `--lang=xx` | interface language (`lang\xx\`); `en` = original English |
 | `--theme=id` | colour theme (`themes\id.ini`) |
 | `--no-event-colours` | no category colours in the event log |
+| `--no-descriptions` | class, component and ship descriptions stay English |
+| `--no-map-events` | the game draws the events on the tactical map itself |
 | `--no-help` | no "?" buttons or help |
 | `--no-achievements` | no achievements |
 | `--no-font` | keep the game's original fonts |

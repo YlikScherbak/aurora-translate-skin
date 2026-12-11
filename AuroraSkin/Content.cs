@@ -1,4 +1,4 @@
-// Newcomer content for AuroraSkin: window help (content\help\<Window>.md), glossary
+﻿// Newcomer content for AuroraSkin: window help (content\help\<Window>.md), glossary
 // (content\glossary.json) and control captions (lang\aurora.pot references), plus a small
 // Markdown reader for the subset the help uses (see docs\content-tz\README.md §4, §6).
 //
@@ -97,15 +97,27 @@ namespace AuroraSkin
 
         public static string T(string format, params object[] args) { return string.Format(T(format), args); }
 
+        /// <summary>
+        /// The newcomer path (content\newcomer-path.md). The help shows it like a window's help, but
+        /// there is no game window behind it (the "*" keeps it apart from every form name).
+        /// </summary>
+        public const string Guide = "*NewcomerPath";
+
+        /// <summary>The file of a help page: content\help\Window.md, or the newcomer path.</summary>
+        public static string HelpFile(string window)
+        {
+            return window == Guide ? Path.Combine(Dir, "newcomer-path.md") : Path.Combine(Dir, "help", window + ".md");
+        }
+
         public static bool HasHelp(string window)
         {
-            return window != null && File.Exists(Path.Combine(Dir, "help", window + ".md"));
+            return window != null && File.Exists(HelpFile(window));
         }
 
         /// <summary>Parsed help of a window, or null. Re-read when the file changes on disk.</summary>
         public static HelpDoc Help(string window)
         {
-            string file = Path.Combine(Dir, "help", window + ".md");
+            string file = HelpFile(window);
             if (!File.Exists(file)) return null;
             EnsureTranslation();
             HelpDoc d;
@@ -142,6 +154,7 @@ namespace AuroraSkin
         public static string Caption(string target)
         {
             if (string.IsNullOrEmpty(target)) return "";
+            if (target == Guide) return Content.T("Newcomer path");
             int slash = target.IndexOf('/');
             if (slash < 0)
             {

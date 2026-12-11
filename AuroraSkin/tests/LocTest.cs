@@ -1,5 +1,6 @@
 ﻿using System;
 using System.IO;
+using System.Linq;
 using System.Xml;
 using AuroraSkin;
 
@@ -28,6 +29,98 @@ static class LocTest
         foreach (var kv in Themes.Read(file)[name]) sb.Append(kv.Key + "=" + kv.Value + ";");
         return sb.ToString();
     }
+    // ---------- ship templates (temporary databases with the game's three template tables) ----------
+    static void Sql(string db, string sql)
+    {
+        using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = sql; c.ExecuteNonQuery(); } }
+    }
+    static string One(string db, string sql)
+    {
+        using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = sql; return Convert.ToString(c.ExecuteScalar(), System.Globalization.CultureInfo.InvariantCulture); } }
+    }
+    static string NewDb(string dir, string name, bool extraColumn)
+    {
+        string db = Path.Combine(dir, name);
+        if (File.Exists(db)) File.Delete(db);
+        System.Data.SQLite.SQLiteConnection.CreateFile(db);
+        Sql(db, "CREATE TABLE FCT_ShipClassTemplate (ShipClassTemplateID Integer DEFAULT 0, ShipClassTemplateName Text, HullID Integer DEFAULT 0, ArmourThickness Integer DEFAULT 1, PlannedDeployment Double DEFAULT 3" + (extraColumn ? ", NewColumn Integer DEFAULT 0" : "") + ")");
+        Sql(db, "CREATE TABLE FCT_ClassComponentTemplate (ShipClassTemplateID Integer DEFAULT 0, NumComponent Integer DEFAULT 0, ShipComponentTemplateID Integer DEFAULT 0, StandardComponentID Integer DEFAULT 0)");
+        Sql(db, "CREATE TABLE FCT_ShipComponentTemplate (ShipComponentTemplateID Integer DEFAULT 0, ComponentTypeID Integer DEFAULT 0, ComponentName Text, ComponentSize Double DEFAULT 0, EnginePowerMod Double DEFAULT 1, BGTech1 Integer DEFAULT 0, BGTech2 Integer DEFAULT 0, BGTech3 Integer DEFAULT 0, BGTech4 Integer DEFAULT 0, BGTech5 Integer DEFAULT 0, BGTech6 Integer DEFAULT 0, BGTech7 Integer DEFAULT 0, TurretWeaponTemplateID Integer DEFAULT 0)");
+        Sql(db, "CREATE TABLE FCT_HullDescription (HullDescriptionID Integer, Description Text)");
+        Sql(db, "CREATE TABLE FCT_ShipDesignComponents (SDComponentID Integer, Name Text)");
+        Sql(db, "CREATE TABLE FCT_TechSystem (TechSystemID Integer, Name Text)");
+        Sql(db, "INSERT INTO FCT_HullDescription VALUES (57,'Geosurvey Ship'),(17,'Freighter')");
+        Sql(db, "INSERT INTO FCT_ShipDesignComponents VALUES (480,'Geo Sensors'),(18,'Bridge'),(43528,'Cargo Hold')");
+        Sql(db, "INSERT INTO FCT_TechSystem VALUES (24605,'Nuclear Pulse'),(25130,'Fuel 0.8')");
+        return db;
+    }
+
+    static void ShipTemplateTests(string dir)
+    {
+        string tdir = Path.Combine(dir, "shiptemplates"); Directory.CreateDirectory(tdir);
+        string src = NewDb(tdir, "src.db", false);
+        // two classes sharing one designed engine (id 10), a player's own standalone component (id 3)
+        Sql(src, "INSERT INTO FCT_ShipComponentTemplate (ShipComponentTemplateID, ComponentTypeID, ComponentName, ComponentSize, EnginePowerMod, BGTech1, BGTech2) VALUES (3,8,'Own Sensor',1,1,0,0),(10,1,'NP-T1 Survey Drive',25,0.6,24605,25130),(11,1,'NP-T1 Cargo Drive',40,0.4,24605,25130)");
+        Sql(src, "INSERT INTO FCT_ShipClassTemplate VALUES (1,'T1 Geo Survey',57,1,36),(2,'T1 Freighter',17,1,3),(5,'My Own Class',57,2,12)");
+        Sql(src, "INSERT INTO FCT_ClassComponentTemplate VALUES (1,2,10,0),(1,2,0,480),(1,1,0,18),(2,4,11,0),(2,1,0,43528),(5,1,10,0)");
+        var picked = ShipTemplates.List(src).Where(c => c.Name.StartsWith("T1 ")).Select(c => c.Id).ToList();
+        Eq("templates: list with hull names", "My Own Class (Geosurvey Ship); T1 Freighter (Freighter); T1 Geo Survey (Geosurvey Ship)",
+           string.Join("; ", ShipTemplates.List(src).Select(c => c.Name + " (" + c.Hull + ")")));
+        var pack = ShipTemplates.Export(picked, "Starter", src);
+        Eq("export: chosen classes only", "T1 Geo Survey,T1 Freighter", string.Join(",", pack.ClassNames()));
+        Eq("export: only the components they use (not the player's own)", 2, pack.Tables[ShipTemplates.CompTable].Rows.Count);
+        string file = Path.Combine(tdir, "starter" + ShipTemplates.Extension);
+        ShipTemplates.Write(pack, file);
+        var back = ShipTemplates.Read(file);
+        Eq("file: round trip of names, rows and a fraction", "Starter|5|0.6", back.Name + "|" + back.Tables[ShipTemplates.LinkTable].Rows.Count + "|" +
+           back.Tables[ShipTemplates.CompTable].Rows[0][back.Tables[ShipTemplates.CompTable].Col("EnginePowerMod")]);
+
+        // the player's database already has templates with the same IDs
+        string dst = NewDb(tdir, "dst.db", false);
+        Sql(dst, "INSERT INTO FCT_ShipComponentTemplate (ShipComponentTemplateID, ComponentTypeID, ComponentName, ComponentSize, EnginePowerMod, BGTech1, BGTech2) VALUES (1,1,'Player Drive',10,1,24605,0),(10,1,'Player Other',5,1,0,0)");
+        Sql(dst, "INSERT INTO FCT_ShipClassTemplate VALUES (1,'Player Scout',57,1,12)");
+        Sql(dst, "INSERT INTO FCT_ClassComponentTemplate VALUES (1,1,1,0),(1,1,10,0)");
+        Eq("check: fits", 0, ShipTemplates.Check(back, dst).Count);
+        var r = ShipTemplates.Import(back, false, dst);
+        Eq("import: 2 classes, 2 components added", "2 0 2", r.Added + " " + r.Skipped + " " + r.ComponentsAdded);
+        Eq("import: the player's templates untouched", "Player Scout|Player Drive|Player Other",
+           One(dst, "SELECT ShipClassTemplateName FROM FCT_ShipClassTemplate WHERE ShipClassTemplateID=1") + "|" +
+           One(dst, "SELECT ComponentName FROM FCT_ShipComponentTemplate WHERE ShipComponentTemplateID=1") + "|" + One(dst, "SELECT ComponentName FROM FCT_ShipComponentTemplate WHERE ShipComponentTemplateID=10"));
+        Eq("import: new class IDs after the largest", "2,3", One(dst, "SELECT group_concat(ShipClassTemplateID) FROM (SELECT ShipClassTemplateID FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName LIKE 'T1 %' ORDER BY 1)"));
+        Eq("import: links point to the new component IDs", "NP-T1 Survey Drive",
+           One(dst, "SELECT c.ComponentName FROM FCT_ClassComponentTemplate l JOIN FCT_ShipClassTemplate t ON t.ShipClassTemplateID=l.ShipClassTemplateID JOIN FCT_ShipComponentTemplate c ON c.ShipComponentTemplateID=l.ShipComponentTemplateID WHERE t.ShipClassTemplateName='T1 Geo Survey'"));
+        Eq("import: ready-made components kept", "18,480", One(dst, "SELECT group_concat(StandardComponentID) FROM (SELECT StandardComponentID FROM FCT_ClassComponentTemplate l JOIN FCT_ShipClassTemplate t ON t.ShipClassTemplateID=l.ShipClassTemplateID WHERE t.ShipClassTemplateName='T1 Geo Survey' AND StandardComponentID<>0 ORDER BY 1)"));
+        Eq("import: values and fractions", "25|0.6|36", One(dst, "SELECT ComponentSize FROM FCT_ShipComponentTemplate WHERE ComponentName='NP-T1 Survey Drive'") + "|" +
+           One(dst, "SELECT EnginePowerMod FROM FCT_ShipComponentTemplate WHERE ComponentName='NP-T1 Survey Drive'") + "|" + One(dst, "SELECT PlannedDeployment FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName='T1 Geo Survey'"));
+
+        var again = ShipTemplates.Import(back, false, dst);
+        Eq("import again: same names skipped, equal components reused", "0 2 0 0", again.Added + " " + again.Skipped + " " + again.ComponentsAdded + " " + again.ComponentsReused);
+        var upd = ShipTemplates.Import(back, true, dst);
+        Eq("install over: replaced, components reused, nothing doubled", "2 2 2", upd.Replaced + " " + upd.ComponentsReused + " " +
+           One(dst, "SELECT COUNT(*) FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName LIKE 'T1 %'"));
+        Eq("install over: no orphan links", "0", One(dst, "SELECT COUNT(*) FROM FCT_ClassComponentTemplate WHERE ShipClassTemplateID NOT IN (SELECT ShipClassTemplateID FROM FCT_ShipClassTemplate)"));
+        Eq("installed: counted by name", 2, ShipTemplates.Installed(back, dst));
+        Eq("remove: 2 class templates", 2, ShipTemplates.Remove(back, dst));
+        Eq("remove: the pack's components gone, the player's kept", "Player Drive,Player Other", One(dst, "SELECT group_concat(ComponentName) FROM (SELECT ComponentName FROM FCT_ShipComponentTemplate ORDER BY 1)"));
+        Eq("remove: the player's class and links kept", "Player Scout|2", One(dst, "SELECT group_concat(ShipClassTemplateName) FROM FCT_ShipClassTemplate") + "|" + One(dst, "SELECT COUNT(*) FROM FCT_ClassComponentTemplate"));
+
+        // another version of the game
+        string other = NewDb(tdir, "other.db", true);
+        var p1 = ShipTemplates.Check(back, other);
+        Eq("check: other columns refused", true, p1.Count == 1 && p1[0].Contains("NewColumn"));
+        string nohull = NewDb(tdir, "nohull.db", false);
+        Sql(nohull, "DELETE FROM FCT_HullDescription WHERE HullDescriptionID=17"); Sql(nohull, "DELETE FROM FCT_TechSystem WHERE TechSystemID=25130");
+        var p2 = ShipTemplates.Check(back, nohull);
+        Eq("check: missing hull and tech named", "hull type 17|tech 25130", string.Join("|", p2.Select(x => x.Substring(x.IndexOf("no ") + 3, x.IndexOf(" (") - x.IndexOf("no ") - 3))));
+        bool threw = false;
+        try { ShipTemplates.Import(back, false, nohull); } catch (InvalidOperationException) { threw = true; }
+        Eq("import: refused, nothing written", "True|0", threw + "|" + One(nohull, "SELECT COUNT(*) FROM FCT_ShipClassTemplate"));
+        File.WriteAllText(Path.Combine(tdir, "bad" + ShipTemplates.Extension), "[FCT_ShipClassTemplate]\n1\tT1\n");
+        bool bad = false;
+        try { ShipTemplates.Read(Path.Combine(tdir, "bad" + ShipTemplates.Extension)); } catch (FormatException) { bad = true; }
+        Eq("file: rows without columns refused", true, bad);
+    }
+
     static int Main(string[] args)
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
@@ -36,7 +129,7 @@ static class LocTest
 
         // Parser
         var entries = PoFile.Parse(po);
-        Eq("entry count (header + 19 entries; obsolete ignored)", 20, entries.Count);
+        Eq("entry count (header + 25 entries; obsolete ignored)", 26, entries.Count);
         Eq("header msgid empty", "", entries[0].Id);
         Eq("reference parsed", "Economics / tabSummary", entries[1].References[0]);
         Eq("extracted comment parsed", "max-width: 96px (~14 chars)", entries[1].ExtractedComments[0]);
@@ -44,7 +137,7 @@ static class LocTest
 
         // Lookup
         int n = Localization.Load(po);
-        Eq("loaded (header, fuzzy, empty skipped)", 17, n);
+        Eq("loaded (header, fuzzy, empty skipped)", 23, n);
         Eq("plain", "Сводка", Localization.Translate(null, "Summary"));
         Eq("context wins", "Шахта", Localization.Translate("Economics", "Mine"));
         Eq("other context falls back", "Мина", Localization.Translate("Research", "Mine"));
@@ -74,6 +167,20 @@ static class LocTest
         Eq("label: nothing matches", "Stationed at Mars", Localization.TranslateLabel(null, "Stationed at Mars"));
         Eq("label: template needs its text", "Orbiting", Localization.TranslateLabel(null, "Orbiting"));
         Eq("label: null", null, Localization.TranslateLabel(null, null));
+        Eq("date: month", "01 января 2050 00:00:00", Localization.Dates("01 January 2050 00:00:00"));
+        Eq("date: inside a text", "Игра сохранена в 10 января 2026", Localization.Dates("Игра сохранена в 10 January 2026"));
+        Eq("date: month without entry stays", "02 October 2052", Localization.Dates("02 October 2052"));
+        Eq("date: not a date", "January plans", Localization.Dates("January plans"));
+        Eq("built: number template in a cell", "22 / хорошее", Localization.TranslateBuilt(null, "22 / Good"));
+        Eq("built: groups of a drop-down item", "Мощность двигателя: 100%    Расход топлива: 1", Localization.TranslateBuilt(null, "Engine Power: 100%    Fuel Consumption: 1"));
+        Eq("built: a date in a cell", "01 января 2049", Localization.TranslateBuilt(null, "01 January 2049"));
+        Eq("built: a name stays", "GEV-01 I.N.S Oberon", Localization.TranslateBuilt(null, "GEV-01 I.N.S Oberon"));
+        Eq("lines: every line, breaks and blank lines kept", "22 / хорошее\r\n\r\nGEV-01 I.N.S Oberon\r\nМощность двигателя: 100%    Расход топлива: 1",
+           Localization.TranslateLines(null, "22 / Good\r\n\r\nGEV-01 I.N.S Oberon\r\nEngine Power: 100%    Fuel Consumption: 1"));
+        Eq("lines: a text without translations stays", "Acheron\nTCS 60    TH 20", Localization.TranslateLines(null, "Acheron\nTCS 60    TH 20"));
+        Eq("lines: empty", "", Localization.TranslateLines(null, ""));
+        Eq("message: a number with a full stop after it", "Минимальный запас топлива: 250,000. Его можно изменить на вкладке «Прочее»", Localization.TranslateBuilt(null, "Minimum fuel capacity set to 250,000. This can be adjusted on the Miscellaneous tab"));
+        Eq("design errors: two numbers in brackets", "Реакторы дают недостаточно энергии для оружия (10/8)", Localization.TranslateLines(null, "Reactors are generating insufficient power for the weapons (10/8)"));
         Eq("plural: msgstr[0]", "Форма0", Localization.Translate(null, "Plural"));
         Eq("obsolete ignored", "Obsolete", Localization.Translate(null, "Obsolete"));
         Eq("padded text uses trimmed entry", "Сводка", Localization.Translate(null, "Summary      "));
@@ -126,8 +233,23 @@ static class LocTest
             "msgctxt \"fragment\"\nmsgid \" Meson Cannon\"\nmsgstr \" мезонная пушка\"\n\n" +
             "msgctxt \"fragment\"\nmsgid \" has completed an orbital survey of \"\nmsgstr \" завершил орбитальную разведку: \"\n\n" +
             "msgctxt \"fragment\"\nmsgid \" has completed \"\nmsgstr \" завершил \"\n\n" +
-            "msgctxt \"fragment\"\nmsgid \"Executive Officer\"\nmsgstr \"старший помощник\"\n", new System.Text.UTF8Encoding(false));
-        Eq("events loaded", 6, Localization.LoadEvents(ev));
+            "msgctxt \"fragment\"\nmsgid \"Executive Officer\"\nmsgstr \"старший помощник\"\n\n" +
+            // one bare word: also inside names ("Imperium of Man", "Conventional Engine EP20.00"), so not used
+            "msgctxt \"fragment\"\nmsgid \" of \"\nmsgstr \" от \"\n\n" +
+            "msgctxt \"fragment\"\nmsgid \" Engine\"\nmsgstr \" Двигатель\"\n\n" +
+            // one word with layout around it (a column of a report) or a unit after a number: used
+            "msgctxt \"fragment\"\nmsgid \"   Shields \"\nmsgstr \"   Щиты \"\n\n" +
+            "msgctxt \"fragment\"\nmsgid \" tons\"\nmsgstr \" т\"\n", new System.Text.UTF8Encoding(false));
+        Eq("events loaded (bare one-word fragments skipped)", 8, Localization.LoadEvents(ev));
+        Eq("race name keeps its 'of'", "Imperium of Man", Localization.TranslateEvent("Imperium of Man"));
+        Eq("component name keeps its 'Engine'", "Prototype: Conventional Engine EP20.00", Localization.TranslateEvent("Prototype: Conventional Engine EP20.00"));
+        Eq("one word in a report column is used", "Armour 1-18   Щиты 0-0", Localization.TranslateEvent("Armour 1-18   Shields 0-0"));
+        Eq("unit after a number is used", "1,250 т", Localization.TranslateEvent("1,250 tons"));
+        Eq("one-word check: bare", true, Localization.BareWordFragment(" of "));
+        Eq("one-word check: two words", false, Localization.BareWordFragment(" Meson Cannon"));
+        Eq("one-word check: layout spaces", false, Localization.BareWordFragment("   Shields "));
+        Eq("one-word check: colon", false, Localization.BareWordFragment("Terraformer: "));
+        Eq("one-word check: unit", false, Localization.BareWordFragment(" km"));
         Eq("event template", "Исследование «Шахта» завершено", Localization.TranslateEvent("Research into Шахта completed"));
         Eq("event template part gets fragments", "Исследование «R2/C3 мезонная пушка» завершено", Localization.TranslateEvent("Research into R2/C3 Meson Cannon completed"));
         Eq("event template with three parts", "Hunter A: старший помощник, корабль CA-1 B", Localization.TranslateEvent("Hunter A assigned as Executive Officer of CA-1 B"));
@@ -174,6 +296,18 @@ static class LocTest
         Eq("h3 shows the heading text when no caption is known", "Mining", doc.Blocks[2].PlainText);
         Eq("bullet", BlockKind.Bullet, doc.Blocks[3].Kind);
         Eq("numbered keeps its number", 2, doc.Blocks[4].Number);
+
+        // ---------- newcomer path in the help ----------
+        Eq("guide file", true, Content.HelpFile(Content.Guide).EndsWith(@"content\newcomer-path.md"));
+        Eq("window help file", true, Content.HelpFile("Economics").EndsWith(@"content\help\Economics.md"));
+        Eq("guide caption", "Newcomer path", Content.Caption(Content.Guide));
+        Eq("guide is no form name", false, Content.Guide.All(char.IsLetterOrDigit));
+        var guide = Content.ParseHelp(new[] { "# Your first fifty years", "", "Intro with {{Wealth}}.", "## Phase 1", "### Survey", "Open [[Economics/tabResearch]]." });
+        Eq("guide: title block first", BlockKind.Title, guide.Blocks[0].Kind);
+        Eq("guide: title text", "Your first fifty years", guide.Blocks[0].PlainText);
+        Eq("guide: no front matter, no window", null, guide.Window);
+        Eq("guide: headings", 2, guide.Blocks.Count(b => b.Kind == BlockKind.H2 || b.Kind == BlockKind.H3));
+        Eq("guide: tab link", "Economics/tabResearch", guide.Blocks[4].Runs.First(r => r.Kind == RunKind.Link).Target);
 
         // ---------- achievements: pass_if and context queries ----------
         Eq("pass >=", true, Achievements.Passes(10L, ">= 10"));
@@ -274,6 +408,40 @@ static class LocTest
         Eq("event colours: text picks the better contrast (white on blue, black on green)", "White Black", EventColours.TextOn(evc[60]).Name + " " + EventColours.TextOn(evc[1]).Name);
         Eq("event colours csv: one line per type", 224, csvLines.Length);
         Eq("event colours csv: id,background,text (ARGB)", "1," + System.Drawing.ColorTranslator.FromHtml("#2E9E4F").ToArgb() + "," + System.Drawing.Color.Black.ToArgb(), csvLines[0]);
+        // muted colours (tactical map, muted CSV): every category stays readable and dark enough for the map
+        string weak = "";
+        foreach (var c in new System.Collections.Generic.HashSet<System.Drawing.Color>(evc.Values))
+        {
+            var m = EventColours.Muted(c);
+            if (Themes.Contrast(m[0], m[1]) < 4.5 || m[0].GetBrightness() > 0.35f) weak += Themes.Hex(c) + " ";
+        }
+        Eq("muted colours: text on background >= 4.5:1, dark background", "", weak);
+        Eq("map opacity: default.ini says 30%", 30, EventColours.ParseOpacity(EventColours.File));
+        string opDir = Path.Combine(dir, "opacity"); Directory.CreateDirectory(opDir);
+        string op = Path.Combine(opDir, "e.ini");
+        File.WriteAllText(op, "[Map]\nOpacity = 55% ; note\n"); Eq("map opacity: '55%' read", 55, EventColours.ParseOpacity(op));
+        File.WriteAllText(op, "[Map]\nOpacity = 250\n"); Eq("map opacity: clamped to 100", 100, EventColours.ParseOpacity(op));
+        File.WriteAllText(op, "[Map]\nOpacity = lots\n"); Eq("map opacity: not a number -> 30", 30, EventColours.ParseOpacity(op));
+        Eq("map opacity: no [Map] -> 30", 30, EventColours.ParseOpacity(Path.Combine(opDir, "missing.ini")));
+        Eq("map opacity: % -> alpha", "0 76 255", EventColours.OpacityToAlpha(0) + " " + EventColours.OpacityToAlpha(30) + " " + EventColours.OpacityToAlpha(100));
+        // the type text stays readable at any opacity (light tint while it reads, else black/white)
+        string weakMap = "";
+        foreach (int pct in new[] { 0, 15, 30, 50, 75, 100 })
+            foreach (var c in new System.Collections.Generic.HashSet<System.Drawing.Color>(evc.Values))
+            {
+                double a = EventColours.OpacityToAlpha(pct) / 255.0;   // cell over the dark map
+                var under = System.Drawing.Color.FromArgb((int)Math.Round(22 + (c.R - 22) * a), (int)Math.Round(24 + (c.G - 24) * a), (int)Math.Round(30 + (c.B - 30) * a));
+                if (Themes.Contrast(under, EventColours.MapText(c, EventColours.OpacityToAlpha(pct))) < 4.5) weakMap += pct + "%" + Themes.Hex(c) + " ";
+            }
+        Eq("map: type text on its cell >= 4.5:1 at every opacity", "", weakMap);
+        Eq("muted: keeps the hue (blue stays bluest)", true, EventColours.Muted(evc[60])[0].B > EventColours.Muted(evc[60])[0].R);
+        string mcsv = Path.Combine(dir, "events-muted.csv");
+        Eq("muted csv: written", null, EventColours.ExportCsv(mcsv, true, EventColours.File));
+        string[] mLines = File.ReadAllLines(mcsv);
+        var m1 = EventColours.Muted(System.Drawing.ColorTranslator.FromHtml("#2E9E4F"));
+        Eq("muted csv: one line per type", 224, mLines.Length);
+        Eq("muted csv: muted background and text", "1," + m1[0].ToArgb() + "," + m1[1].ToArgb(), mLines[0]);
+        ShipTemplateTests(dir);
         Console.WriteLine(_pass + " passed, " + _fail + " failed");
         return _fail == 0 ? 0 : 1;
     }

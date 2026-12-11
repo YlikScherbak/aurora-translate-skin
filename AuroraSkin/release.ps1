@@ -37,6 +37,9 @@ $shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-na
 Copy-Set "$game\themes" "$Repo\themes" (@('README.md') + ($shippedThemes | % { "$_.ini" }))
 foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) { throw "theme missing: $id" } }
 Copy-Set "$game\themes\events" "$Repo\themes\events" @('default.ini')
+# --- ship class templates: only the starter set (files the player exported or imported stay out) ---
+if (Test-Path "$Repo\templates") { Remove-Item "$Repo\templates" -Recurse -Force }
+Copy-Set "$game\templates\ships" "$Repo\templates\ships" @('starter.shiptemplates')
 "repository updated: $Repo"
 
 # --- release zip: what a player unpacks into the Aurora folder ---
@@ -51,6 +54,7 @@ foreach ($code in $starters.Keys) {
 }
 Copy-Item "$Repo\content" "$stage\content" -Recurse
 Copy-Item "$Repo\themes" "$stage\themes" -Recurse
+Copy-Item "$Repo\templates" "$stage\templates" -Recurse
 foreach ($f in 'README.md', 'README.ru.md', 'LICENSE', 'CHANGELOG.md') { if (Test-Path "$Repo\$f") { Copy-Item "$Repo\$f" $stage } }
 New-Item -ItemType Directory -Force "$Repo\dist" | Out-Null
 $zip = "$Repo\dist\AuroraTranslateSkin-$Version.zip"

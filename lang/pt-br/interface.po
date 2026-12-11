@@ -7,6 +7,236 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#: (code-built manual text)
+msgid "Add Slipway"
+msgstr "Adicionar carreira"
+
+#: (code-built manual text)
+msgid "Add {0} ton Capacity"
+msgstr "Adicionar {0} t de capacidade"
+
+#: (code-built manual text)
+msgid "Age and Health"
+msgstr "Idade e saúde"
+
+#: (code-built manual text)
+msgid "April"
+msgstr ""
+
+#: (code-built manual text)
+msgid "August"
+msgstr ""
+
+#: (code-built manual text)
+msgid "CDR Commander"
+msgstr "CDR Comandante"
+
+#: (code-built manual text)
+msgid "Career Start Date"
+msgstr "Início da carreira"
+
+#: (code-built manual text)
+msgid "Commander Type"
+msgstr "Tipo de comandante"
+
+#. max-width: 112px (~18 chars)
+#: (code-built FleetWindow/lstvOfficers manual text)
+msgid "Commanding Officer"
+msgstr "Oficial comandante"
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Construction Date"
+msgstr "Data de construção"
+
+#: (code-built manual text)
+msgid "Continual Capacity Upgrade"
+msgstr "Expansão contínua"
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Crew Casualties"
+msgstr "Baixas da tripulação"
+
+#. max-width: 92px (~15 chars)
+#: (code-built FleetWindow/lstvCrew manual text)
+msgid "Crew Grade"
+msgstr "Grau da tripulação"
+
+#. max-width: 92px (~15 chars)
+#: (code-built FleetWindow/lstvCrew manual text)
+msgid "Crew Morale"
+msgstr "Moral da tripulação"
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Current Range"
+msgstr "Alcance atual"
+
+#: (code-built manual text)
+msgid "Date of Commission"
+msgstr "Data de comissionamento"
+
+#: (code-built manual text)
+msgid "December"
+msgstr ""
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Deployment Clock"
+msgstr "Tempo de destacamento"
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Distance Travelled"
+msgstr "Distância percorrida"
+
+#: (code-built manual text)
+msgid "Economics"
+msgstr "Economia"
+
+#: (code-built manual text)
+msgid "Engine Power: {0}%"
+msgstr "Potência do motor: {0}%"
+
+#: (code-built manual text)
+msgid "Engine Size: {0} HS.  Fuel Consumption {1}"
+msgstr "Tamanho do motor: {0} HS.  Consumo {1}"
+
+#. max-width: 92px (~15 chars)
+#: (code-built FleetWindow/lstvCrew manual text)
+msgid "Engines"
+msgstr "Motores"
+
+#: (code-built manual text)
+msgid "February"
+msgstr ""
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Fuel Amount"
+msgstr "Combustível"
+
+#: (code-built manual text)
+msgid "Fuel Consumption: {0}"
+msgstr "Consumo de combustível: {0}"
+
+#: (code-built manual text)
+msgid "Homeworld"
+msgstr "Mundo natal"
+
+#: (code-built manual text)
+msgid "January"
+msgstr ""
+
+#: (code-built manual text)
+msgid "July"
+msgstr ""
+
+#: (code-built manual text)
+msgid "June"
+msgstr ""
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Maint. Supply Points"
+msgstr "Suprimentos (MSP)"
+
+#. max-width: 117px (~19 chars)
+#: (code-built FleetWindow/lstvLogistics manual text)
+msgid "Maintenance Clock"
+msgstr "Tempo desde a manutenção"
+
+#: (code-built manual text)
+msgid "March"
+msgstr ""
+
+#: (code-built manual text)
+msgid "May"
+msgstr ""
+
+#: (code-built manual text)
+msgid "Normal View"
+msgstr "Visão normal"
+
+#: (code-built manual text)
+msgid "November"
+msgstr ""
+
+#: (code-built manual text)
+msgid "October"
+msgstr ""
+
+#: (code-built manual text)
+msgid "Promotion Score"
+msgstr "Pontuação de promoção"
+
+#: (code-built manual text)
+msgid "Racial Wealth {0}"
+msgstr "Riqueza {0}"
+
+#. max-width: 92px (~15 chars)
+#: (code-built FleetWindow/lstvCrew manual text)
+msgid "Required Power"
+msgstr "Energia necessária"
+
+#: (code-built manual text)
+msgid "Research Field"
+msgstr "Área de pesquisa"
+
+#: (code-built manual text)
+msgid "Retool"
+msgstr "Reequipar"
+
+#: (code-built manual text)
+msgid "Scientist {0}"
+msgstr "Cientista {0}"
+
+#: (code-built manual text)
+msgid "September"
+msgstr ""
+
+#. max-width: 92px (~15 chars)
+#: (code-built FleetWindow/lstvCrew manual text)
+msgid "Shields"
+msgstr "Escudos"
+
+#: (code-built manual text)
+msgid "Spacemaster Modification"
+msgstr "Modificação (Spacemaster)"
+
+#: (code-built manual text)
+msgid "Unassigned"
+msgstr "Sem atribuição"
+
+#: (code-built manual text)
+msgid "University"
+msgstr "Universidade"
+
+#: (code-built manual text)
+msgid "Unknown"
+msgstr "Desconhecido"
+
+#: (code-built manual text)
+msgid "{0} / Excellent"
+msgstr "{0} / excelente"
+
+#: (code-built manual text)
+msgid "{0} / Fair"
+msgstr "{0} / razoável"
+
+#: (code-built manual text)
+msgid "{0} / Good"
+msgstr "{0} / boa"
+
+#: (code-built manual text)
+msgid "{0} / Poor"
+msgstr "{0} / ruim"
+
+#: (code-built manual text)
+msgid "{0} / Very Poor"
+msgstr "{0} / muito ruim"
+
 #: AuroraSkinHelpButton
 msgid "Help for this window (F1). Right-click: achievements (Shift+F1)."
 msgstr "Ajuda desta janela (F1). Clique direito: conquistas (Shift+F1)."
@@ -446,6 +676,11 @@ msgstr "Travar classe"
 msgid "Lock Design"
 msgstr "Travar projeto|Travar proj."
 
+#. max-width: 90px (~14 chars)
+#: ClassDesign/cmdLock
+msgid "Unlock Design"
+msgstr "Desbloquear"
+
 #. max-width: 90px (~16 chars)
 #: ClassDesign/cmdNew
 msgid "New Ship Class"
@@ -725,6 +960,10 @@ msgstr "Suprimentos mínimos"
 msgid "Resupply Priority"
 msgstr "Prioridade de reabastecimento|Prior. reabastecimento"
 
+#: ClassDesign/lblHangarCapacity ClassDesign/lblTroopCapacity
+msgid "Capacity Remaining: {0} tons"
+msgstr "Capacidade restante: {0} t"
+
 #. max-width: 192px (~31 chars)
 #: ClassDesign/lblHangarCapacity ClassDesign/lblOrdnanceCapacity ClassDesign/lblTroopCapacity
 msgid "xx"
@@ -734,6 +973,10 @@ msgstr ""
 #: ClassDesign/lblInstant Economics/lblInstant
 msgid "Instant Research Points"
 msgstr "Pontos de pesquisa instantânea|Pontos pesq. instant."
+
+#: ClassDesign/lblOrdnanceCapacity
+msgid "Capacity Remaining: {0} MSP"
+msgstr "Capacidade restante: {0} MSP"
 
 #. max-width: 39px (~6 chars)
 #: ClassDesign/lblPrefix
@@ -1129,6 +1372,106 @@ msgstr "Prioridades / diversos|Prior. / div."
 #: ClassDesign/tabSeries
 msgid "Ordnance Series"
 msgstr "Séries de munição|Séries munição"
+
+#: ClassDesign/txtComponentDetail
+msgid "Cost {0}"
+msgstr "Custo {0}"
+
+#: ClassDesign/txtComponentDetail
+msgid "Crew {0}"
+msgstr "Tripulação {0}"
+
+#: ClassDesign/txtComponentDetail
+msgid "Engine Power {0}"
+msgstr "Potência do motor {0}"
+
+#: ClassDesign/txtComponentDetail
+msgid "Explosion Chance {0}%"
+msgstr "Chance de explosão {0}%"
+
+#: ClassDesign/txtComponentDetail
+msgid "Fuel Use Per Hour {0} litres"
+msgstr "Consumo por hora {0} L"
+
+#: ClassDesign/txtComponentDetail
+msgid "Fuel per EPH {0}"
+msgstr "Combustível por EPH {0}"
+
+#: ClassDesign/txtComponentDetail
+msgid "Size {0} tons"
+msgstr "Tamanho {0} t"
+
+#: ClassDesign/txtComponentDetail
+msgid "Thermal Signature {0}"
+msgstr "Assinatura térmica {0}"
+
+#: ClassDesign/txtComponentDetail ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "{0} Survey Points Per Hour"
+msgstr "{0} pontos de pesquisa por hora"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Armour {0}-{1}"
+msgstr "Blindagem {0}-{1}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Control Rating {0}"
+msgstr "Índice de controle {0}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Exp {0}%"
+msgstr "Explosão {0}%"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Fuel Capacity {0} Litres"
+msgstr "Capacidade de combustível {0} L"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Fuel Use {0}%"
+msgstr "Consumo {0}%"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Intended Deployment Time: {0} months"
+msgstr "Tempo de missão previsto: {0} meses"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Maint Life {0} Years"
+msgstr "Vida de manut. {0} anos"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Max Repair {0} MSP"
+msgstr "Reparo máx. {0} MSP"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Power {0}"
+msgstr "Potência {0}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Range {0} billion km ({1} days at full power)"
+msgstr "Alcance {0} bilhões de km ({1} dias em potência máxima)"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Sensors {0}/{1}/{2}/{3}"
+msgstr "Sensores {0}/{1}/{2}/{3}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Shields {0}-{1}"
+msgstr "Escudos {0}-{1}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "Signature {0}"
+msgstr "Assinatura {0}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "{0} Crew"
+msgstr "tripulação {0}"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "{0} km/s"
+msgstr "{0} km/s"
+
+#: ClassDesign/txtSummary FleetWindow/txtClassDisplay FleetWindow/txtShipSummary
+msgid "{0} tons"
+msgstr "{0} t"
 
 #: CommandersWindow
 msgid "Commanders"
@@ -2844,7 +3187,7 @@ msgstr "Bônus secundário|Bônus sec."
 
 #: Economics/label37
 msgid "Colony Importance (1 = High)"
-msgstr "Importância da colônia (1 = alta)"
+msgstr "Importância (1 = alta)"
 
 #. max-width: 128px (~21 chars)
 #: Economics/label38 SystemView/label38
@@ -2894,12 +3237,12 @@ msgstr "Espécie-alvo"
 #. max-width: 82px (~15 chars)
 #: Economics/label47
 msgid "Fuel Warning "
-msgstr "Alerta de comb.|Alerta comb."
+msgstr "Alerta comb."
 
 #. max-width: 85px (~14 chars)
 #: Economics/label48
 msgid "MSP Warning"
-msgstr "Alerta de MSP|Alerta MSP"
+msgstr "Alerta MSP"
 
 #. max-width: 119px (~21 chars)
 #: Economics/label49
@@ -4231,7 +4574,7 @@ msgstr "Por data"
 msgid "Destination of Colonists"
 msgstr "Destino de colonos"
 
-#. max-width: 87px (~15 chars)
+#. max-width: 87px (~14 chars)
 #: Economics/rdoFMLT
 msgid "F-MLT Fuel Stockpile (m)"
 msgstr "F-MLT estoque comb. (mi)|F-MLT comb. (mi)"
@@ -4845,7 +5188,7 @@ msgstr "Sistema atual"
 msgid "Cycle Moves"
 msgstr "Ciclar movimentos|Ciclar movim."
 
-#. max-width: 1px (~0 chars)
+#. max-width: 1px
 #: FleetWindow/chkDanger
 msgid "Avoid Danger"
 msgstr "Evitar perigo"
@@ -4885,7 +5228,7 @@ msgstr "Atrib. #"
 msgid "Dwarf Planets"
 msgstr "Planetas anões|Plan. anões"
 
-#. max-width: 2px (~0 chars)
+#. max-width: 2px
 #: FleetWindow/chkExcSurveyed
 msgid "Exclude Surveyed"
 msgstr "Excluir levantados|Excl. levantados"
@@ -4919,7 +5262,7 @@ msgstr "Excluir TP|Excl. TP"
 msgid "Exclude any ship contacts which are only visible via their transponder"
 msgstr "Exclui contatos de naves visíveis apenas pelo transponder"
 
-#. max-width: 2px (~0 chars)
+#. max-width: 2px
 #: FleetWindow/chkFilterOrders
 msgid "Order Filtering"
 msgstr "Filtrar ordens"
@@ -4984,7 +5327,7 @@ msgstr "Cápsulas de fuga|Cápsulas"
 msgid "Load All Sub-Units"
 msgstr "Carregar todas subunidades|Carregar subunidades"
 
-#. max-width: 2px (~0 chars)
+#. max-width: 2px
 #: FleetWindow/chkLocation TacticalMap/chkSL
 msgid "Survey Locations"
 msgstr "Pontos de levantamento|Pontos levant."
@@ -4999,7 +5342,7 @@ msgstr "Excluir não armadas|Excl. não armadas"
 msgid "Exclude Supply Ships"
 msgstr "Excluir navios de suprim.|Excl. nav. suprim."
 
-#. max-width: 1px (~0 chars)
+#. max-width: 1px
 #: FleetWindow/chkMaxSpeed
 msgid "Max Speed"
 msgstr "Veloc. máx."
@@ -5259,7 +5602,7 @@ msgstr "Criar WP de frota|Criar WP frota"
 msgid "Create Colony"
 msgstr "Criar colônia"
 
-#. max-width: 96px (~17 chars)
+#. max-width: 90px (~16 chars)
 #: FleetWindow/cmdCreateSquadron
 msgid "Create Squadron"
 msgstr "Criar esquadrilha|Criar esquadr."
@@ -5311,7 +5654,7 @@ msgstr "Excluir ordem"
 msgid "Delete Salvo"
 msgstr "Excluir salva"
 
-#. max-width: 96px (~15 chars)
+#. max-width: 90px (~14 chars)
 #: FleetWindow/cmdDetach
 msgid "Detach"
 msgstr "Destacar"
@@ -5634,10 +5977,166 @@ msgstr "Comandante da frota"
 msgid "Default Orders"
 msgstr "Ordens padrão"
 
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "All Orders Distance: {0}km"
+msgstr "Distância de todas as ordens: {0} km"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "All Ships in Overhaul"
+msgstr "Todas as naves em revisão"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Annual Fuel Production {0} m litres"
+msgstr "Combustível anual {0} m litros"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Annual MSP {0}"
+msgstr "MSP anual {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Annual Mining {0}  tons"
+msgstr "Mineração anual {0} t"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Annual Terraforming {0}  atm"
+msgstr "Terraformação anual {0} atm"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Beam Range {0}k  km"
+msgstr "Alcance de feixes {0}k km"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Cargo Capacity {0} ({1})"
+msgstr "Capacidade de carga {0} ({1})"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Cargo: {0}"
+msgstr "Carga: {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Colonist Capacity {0}"
+msgstr "Colonos {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Fleet Cost {0}"
+msgstr "Custo da frota {0}"
+
 #. max-width: 1018px (~168 chars)
 #: FleetWindow/lblFleetData
 msgid "Fleet Data"
 msgstr "Dados da frota"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Fuel {0}m / {1}m litres"
+msgstr "Combustível {0}m / {1}m litros"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Geo Survey {0}"
+msgstr "Levant. geológico {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Grav Survey {0}"
+msgstr "Levant. gravitacional {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "In Overhaul"
+msgstr "Em revisão"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Maint {0}"
+msgstr "Manut. {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Maintenance Support {0} tons"
+msgstr "Suporte de manutenção {0} t"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Max Speed {0} km/s"
+msgstr "Velocidade máx. {0} km/s"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Military Hulls {0} tons"
+msgstr "Cascos militares {0} t"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Missile Range {0}m  km"
+msgstr "Alcance de mísseis {0}m km"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "No Fleet Commander"
+msgstr "Sem comandante de frota"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "No Orders"
+msgstr "Sem ordens"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "No Ships Present"
+msgstr "Nenhuma nave presente"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "No Standing Orders"
+msgstr "Sem ordens permanentes"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Orbiting {0}"
+msgstr "Orbitando {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Orders: {0}"
+msgstr "Ordens: {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Sensor Range {0}m  km"
+msgstr "Alcance de sensores {0}m km"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Speed {0} km/s"
+msgstr "Velocidade {0} km/s"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Stationed at Survey Location #{0}"
+msgstr "No local de levantamento nº {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Stationed at {0}"
+msgstr "Estacionada em {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Surveying Survey Location #{0}"
+msgstr "Levantando o local de levantamento nº {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Surveying {0}"
+msgstr "Levantando {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Total Crew {0}"
+msgstr "Tripulação {0}"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Travel Time Required: {0} days"
+msgstr "Tempo de viagem: {0} dias"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Travel Time Required: {0} hours"
+msgstr "Tempo de viagem: {0} horas"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "Troop Capacity {0} ({1})"
+msgstr "Tropas {0} ({1})"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "{0} System"
+msgstr ""
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "{0}/{1} Ships in Overhaul"
+msgstr "{0}/{1} naves em revisão"
+
+#: FleetWindow/lblFleetData FleetWindow/lblLocation
+msgid "{0}x Shipyard Task"
+msgstr "{0}x tarefa de estaleiro"
 
 #. max-width: 82px (~15 chars)
 #: FleetWindow/lblMaxItems
@@ -5704,6 +6203,16 @@ msgstr "Serviço (anos)|Serv. (anos)|Serv. anos"
 msgid "Ship Kills"
 msgstr "Abates nav.|Abat. nav."
 
+#. max-width: 92px (~15 chars)
+#: FleetWindow/lstvCrew GroundUnitDesign/cboTemplateSymbol
+msgid "Armour"
+msgstr "Blindados"
+
+#. max-width: 72px (~11 chars)
+#: FleetWindow/lstvCrew FleetWindow/lstvNACTypes
+msgid "Fleet Training"
+msgstr "Treino frota|Tr. frota"
+
 #. max-width: 62px (~10 chars)
 #: FleetWindow/lstvFuel
 msgid "Capacity (k)"
@@ -5749,6 +6258,11 @@ msgstr "Status"
 msgid "TSO"
 msgstr "TSO"
 
+#. max-width: 192px (~31 chars)
+#: FleetWindow/lstvMeasurement frmMedals/lstvConditions
+msgid "Bodies With Minerals Discovered"
+msgstr "Corpos com minerais descobertos"
+
 #. max-width: 132px (~21 chars)
 #: FleetWindow/lstvNACTypes
 msgid "Admin Command Type"
@@ -5763,11 +6277,6 @@ msgstr "Treino tripulação|Treino trip.|Tr. trip."
 #: FleetWindow/lstvNACTypes
 msgid "Engineering"
 msgstr "Engenharia|Engenh."
-
-#. max-width: 72px (~11 chars)
-#: FleetWindow/lstvNACTypes
-msgid "Fleet Training"
-msgstr "Treino frota|Tr. frota"
 
 #. max-width: 72px (~11 chars)
 #: FleetWindow/lstvNACTypes
@@ -7530,11 +8039,6 @@ msgstr "Antiblindagem"
 
 #. max-width: 136px (~24 chars)
 #: GroundUnitDesign/cboTemplateSymbol
-msgid "Armour"
-msgstr "Blindados"
-
-#. max-width: 136px (~24 chars)
-#: GroundUnitDesign/cboTemplateSymbol
 msgid "Armoured Cavalry"
 msgstr "Cavalaria blindada"
 
@@ -8216,6 +8720,22 @@ msgstr "Projeto de classe de unidade|Classes de unidade|Classes"
 #: GroundUnitDesign/tabUnitSeries
 msgid "Unit Series"
 msgstr "Série de unidades|Séries"
+
+#: MessageBox
+msgid "Cannot design prototype component without all required technology"
+msgstr "Não é possível criar o protótipo do componente sem todas as tecnologias necessárias"
+
+#: MessageBox
+msgid "Class cannot be modified while locked"
+msgstr "A classe não pode ser alterada enquanto estiver bloqueada"
+
+#: MessageBox
+msgid "The future prototype component has been created and is available for class design. A shipyard cannot be retooled for a class design that contains any type of prototype component"
+msgstr "O protótipo de componente futuro foi criado e está disponível no projeto de classes. Um estaleiro não pode ser reequipado para uma classe que contenha qualquer protótipo de componente."
+
+#: MessageBox
+msgid "The prototype component has been created and is available for class design. A shipyard cannot be retooled for a class design that contains a prototype component"
+msgstr "O protótipo do componente foi criado e está disponível no projeto de classes. Um estaleiro não pode ser reequipado para uma classe que contenha um protótipo de componente."
 
 #: MessageEntry
 msgid "Enter New Academy Name"
@@ -10184,11 +10704,6 @@ msgstr "Medalha associada"
 
 #. max-width: 242px (~40 chars)
 #: frmMedals/lstvConditions
-msgid "Bodies With Minerals Discovered"
-msgstr "Corpos com minerais descobertos"
-
-#. max-width: 242px (~40 chars)
-#: frmMedals/lstvConditions
 msgid "Combat Drop - Formation"
 msgstr "Desembarque de combate - formação"
 
@@ -10286,161 +10801,144 @@ msgstr "Condições de medalha|Condições"
 msgid "Sector Management"
 msgstr "Gerenciamento de setores"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Orbiting {0}"
-msgstr "Orbitando {0}"
+#. added by hand
+msgctxt "ClassDesign"
+msgid "{0} class {1}"
+msgstr "Classe {0} — {1}"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Stationed at {0}"
-msgstr "Estacionada em {0}"
+#. added by hand
+msgctxt "FleetWindow"
+msgid "{0} class {1}"
+msgstr "Classe {0} — {1}"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Surveying Survey Location #{0}"
-msgstr "Levantando o local de levantamento nº {0}"
+#. added by hand
+msgctxt "FleetWindow"
+msgid "{0}  ({1} class {2})"
+msgstr "{0}  (classe {1} — {2})"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Stationed at Survey Location #{0}"
-msgstr "No local de levantamento nº {0}"
+#. added by hand
+msgid "Обслуж. Life {0} Years"
+msgstr "Vida de manut. {0} anos"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Surveying {0}"
-msgstr "Levantando {0}"
+#. added by hand
+msgid "Morale Check Required"
+msgstr "Teste de moral necessário"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "{0} System"
-msgstr ""
+#. added by hand
+msgid "Materials Required: {0}"
+msgstr "Materiais necessários: {0}"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "No Orders"
-msgstr "Sem ordens"
+#. added by hand
+msgid "Commercial Engine"
+msgstr "Motor comercial"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "In Overhaul"
-msgstr "Em revisão"
+#. added by hand
+msgid "Military Engine"
+msgstr "Motor militar"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Maint {0}"
-msgstr "Manut. {0}"
+#. added by hand
+msgid "This design is classed as a Commercial Vessel for maintenance purposes"
+msgstr "Para manutenção, o projeto é classificado como nave comercial"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "All Ships in Overhaul"
-msgstr "Todas as naves em revisão"
+#. added by hand
+msgid "This design is classed as a Military Vessel for maintenance purposes"
+msgstr "Para manutenção, o projeto é classificado como nave militar"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "{0}/{1} Ships in Overhaul"
-msgstr "{0}/{1} naves em revisão"
+#. added by hand
+msgid "This design is classed as a Space Station for construction purposes"
+msgstr "Para construção, o projeto é classificado como estação espacial"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "{0}x Shipyard Task"
-msgstr "{0}x tarefa de estaleiro"
+#. added by hand
+msgid "This design is classed as a Light Naval Unit for production, combat and planetary interaction"
+msgstr "Para produção, combate e interação planetária, o projeto é classificado como unidade naval leve"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Orders: {0}"
-msgstr "Ordens: {0}"
+#. added by hand
+msgid "This design is classed as a {0} for auto-assignment purposes"
+msgstr "Para atribuição automática, o projeto é classificado como: {0}"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "All Orders Distance: {0}km"
-msgstr "Distância de todas as ordens: {0} km"
+#. added by hand
+msgid "Cannot design component without all required technology"
+msgstr "Não é possível projetar o componente sem todas as tecnologias necessárias"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Travel Time Required: {0} days"
-msgstr "Tempo de viagem: {0} dias"
+#. added by hand
+msgid "Last Save {0}"
+msgstr "Último salvamento {0}"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Travel Time Required: {0} hours"
-msgstr "Tempo de viagem: {0} horas"
+#. added by hand
+msgid "Project created. Research the new project on the Research tab of the economics window"
+msgstr "Projeto criado. Pesquise o novo projeto na aba Pesquisa da janela de economia"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "No Fleet Commander"
-msgstr "Sem comandante de frota"
+#. added by hand
+msgid "Jump engine is too small for this design"
+msgstr "O motor de salto é pequeno demais para este projeto"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Speed {0} km/s"
-msgstr "Velocidade {0} km/s"
+#. added by hand
+msgid "Only one tractor beam per ship is allowed"
+msgstr "Só é permitido um raio trator por nave"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Max Speed {0} km/s"
-msgstr "Velocidade máx. {0} km/s"
+#. added by hand
+msgid "Cloaking Device Ship Size is too small for this design"
+msgstr "O dispositivo de camuflagem é pequeno demais para este projeto"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Annual MSP {0}"
-msgstr "MSP anual {0}"
+#. added by hand
+msgid "Different types of troop transport modules cannot be added to the same ship class"
+msgstr "Tipos diferentes de módulos de tropas não podem ser usados na mesma classe"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Missile Range {0}m  km"
-msgstr "Alcance de mísseis {0}m km"
+#. added by hand
+msgid "Reactors are generating insufficient power for the weapons ({0}/{1})"
+msgstr "Os reatores não geram energia suficiente para as armas ({0}/{1})"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Beam Range {0}k  km"
-msgstr "Alcance de feixes {0}k km"
+#. added by hand
+msgid "Commercial designs require at least one HS (50 tons) of Engineering"
+msgstr "Projetos comerciais precisam de pelo menos 1 HS (50 t) de engenharia"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Sensor Range {0}m  km"
-msgstr "Alcance de sensores {0}m km"
+#. added by hand
+msgid "Ship has direct fire control but no direct fire weapons"
+msgstr "A nave tem controle de tiro direto, mas nenhuma arma de tiro direto"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Geo Survey {0}"
-msgstr "Levant. geológico {0}"
+#. added by hand
+msgid "Ship has direct fire weapons but no direct fire control"
+msgstr "A nave tem armas de tiro direto, mas nenhum controle de tiro direto"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Grav Survey {0}"
-msgstr "Levant. gravitacional {0}"
+#. added by hand
+msgid "Ship has missile fire control weapons but no missile launchers"
+msgstr "A nave tem controle de tiro de mísseis, mas nenhum lançador"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Annual Fuel Production {0} m litres"
-msgstr "Combustível anual {0} m litros"
+#. added by hand
+msgid "Ship has missile launchers but no missile fire control"
+msgstr "A nave tem lançadores de mísseis, mas nenhum controle de tiro de mísseis"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Annual Terraforming {0}  atm"
-msgstr "Terraformação anual {0} atm"
+#. added by hand
+msgid "Ship has no bridge"
+msgstr "A nave não tem ponte de comando"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Annual Mining {0}  tons"
-msgstr "Mineração anual {0} t"
+#. added by hand
+msgid "Minimum fuel set to zero"
+msgstr "Combustível mínimo definido como zero"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Fuel {0}m / {1}m litres"
-msgstr "Combustível {0}m / {1}m litros"
+#. added by hand
+msgid "Ship has cargo capacity but no cargo shuttles"
+msgstr "A nave tem capacidade de carga, mas nenhum ônibus de carga"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Troop Capacity {0} ({1})"
-msgstr "Tropas {0} ({1})"
+#. added by hand
+msgid "Ship has colonist capacity but no cargo shuttles"
+msgstr "A nave tem capacidade para colonos, mas nenhum ônibus de carga"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Cargo Capacity {0} ({1})"
-msgstr "Capacidade de carga {0} ({1})"
+#. added by hand
+msgid "Ship has troop capacity but no cargo shuttles"
+msgstr "A nave tem capacidade para tropas, mas nenhum ônibus de carga"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Colonist Capacity {0}"
-msgstr "Colonos {0}"
+#. added by hand
+msgid "Small Craft Refuelling System can only be used on ships of 1000 tons or less"
+msgstr "O sistema de reabastecimento de pequenas naves só serve para naves de até 1000 t"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Maintenance Support {0} tons"
-msgstr "Suporte de manutenção {0} t"
+#. added by hand
+msgid "Total ordnance exceeds magazine capacity"
+msgstr "A munição total excede a capacidade dos paióis"
 
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Military Hulls {0} tons"
-msgstr "Cascos militares {0} t"
-
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Total Crew {0}"
-msgstr "Tripulação {0}"
-
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Fleet Cost {0}"
-msgstr "Custo da frota {0}"
-
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "Cargo: {0}"
-msgstr "Carga: {0}"
-
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "No Ships Present"
-msgstr "Nenhuma nave presente"
-
-#: FleetWindow/lblLocation FleetWindow/lblFleetData
-msgid "No Standing Orders"
-msgstr "Sem ordens permanentes"
+#. added by hand
+msgid "Minimum fuel capacity set to {0}. This can be adjusted on the Miscellaneous tab"
+msgstr "Combustível mínimo definido como {0}. Isso pode ser ajustado na aba Prioridades / Diversos"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
@@ -10453,9 +10951,24 @@ msgid "Survey Fleet"
 msgstr "Frota de levantamento"
 
 #. added by the translator (not in the template)
+msgctxt "date"
+msgid "September"
+msgstr "de setembro de"
+
+#. added by the translator (not in the template)
 msgctxt "FleetWindow"
 msgid "{0} System"
 msgstr "Sistema {0}"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "June"
+msgstr "de junho de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "October"
+msgstr "de outubro de"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
@@ -10468,6 +10981,56 @@ msgid "Cargo Fleet"
 msgstr "Frota de carga"
 
 #. added by the translator (not in the template)
+msgctxt "date"
+msgid "December"
+msgstr "de dezembro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "August"
+msgstr "de agosto de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "January"
+msgstr "de janeiro de"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Armour"
+msgstr "Blindagem"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "November"
+msgstr "de novembro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "May"
+msgstr "de maio de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "March"
+msgstr "de março de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "April"
+msgstr "de abril de"
+
+#. added by the translator (not in the template)
 msgctxt "FleetWindow"
 msgid "Shipyard Fleet"
 msgstr "Frota do estaleiro"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "July"
+msgstr "de julho de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "February"
+msgstr "de fevereiro de"
