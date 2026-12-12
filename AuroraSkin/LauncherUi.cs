@@ -528,13 +528,7 @@ namespace AuroraSkin
         readonly LinkLabel _eventsEdit = new LinkLabel { Text = "Edit…", AutoSize = true };
         readonly LinkLabel _eventsCsv = new LinkLabel { Text = "Game CSV…", AutoSize = true };
         readonly LinkLabel _eventsMuted = new LinkLabel { Text = "Muted CSV…", AutoSize = true };
-        readonly Toggle _map = new Toggle { Text = "Events on the tactical map: translated, coloured by category" };
         readonly Toggle _desc = new Toggle { Text = "Translate class, component and ship descriptions" };
-        readonly Label _tplStatus = new Label { AutoSize = false, BackColor = Color.Transparent, ForeColor = Brand.Text };
-        readonly LinkLabel _tplInstall = new LinkLabel { Text = "Install", AutoSize = true };
-        readonly LinkLabel _tplRemove = new LinkLabel { Text = "Remove", AutoSize = true };
-        readonly LinkLabel _tplImport = new LinkLabel { Text = "Import…", AutoSize = true };
-        readonly LinkLabel _tplExport = new LinkLabel { Text = "Export…", AutoSize = true };
         readonly Toggle _hide = new Toggle { Text = "Start the game directly (hold Shift when starting to see the launcher)" };
         readonly Label _note = new Label { AutoSize = false, BackColor = Color.Transparent, ForeColor = Brand.Muted };
         readonly FlatButton _done = new FlatButton { Text = "Done", Primary = true };
@@ -552,46 +546,53 @@ namespace AuroraSkin
             Font = new Font("Segoe UI", 10f);
             BackColor = Brand.Bg;
             ForeColor = Brand.Text;
-            ClientSize = new Size(560, 474);
+            // local builds: one link per add-on with its own settings window (AddOns.cs)
+            var addOns = AddOns.All.Where(a => a.SettingsTitle != null).ToList();
+            int extra = addOns.Count > 0 ? 32 : 0;
+            ClientSize = new Size(560, 386 + extra);
             HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
 
-            Label game = Caption("IN THE GAME", 32, 20), launcher = Caption("LAUNCHER", 32, 330), ships = Caption("SHIP TEMPLATES", 32, 268);
+            Label game = Caption("IN THE GAME", 32, 20), launcher = Caption("LAUNCHER", 32, 248);
             _help.SetBounds(32, 44, 496, 30);
             _ach.SetBounds(32, 76, 496, 30);
             _db.SetBounds(32, 108, 496, 30);
             _events.SetBounds(32, 140, 260, 30);
-            _map.SetBounds(32, 172, 496, 30);
-            _desc.SetBounds(32, 204, 496, 30);
-            _hide.SetBounds(32, 354, 496, 30);
-            _tplStatus.SetBounds(32, 292, 280, 22);
-            _note.SetBounds(32, 236, 496, 22);
+            _desc.SetBounds(32, 172, 496, 30);
+            _hide.SetBounds(32, 272, 496, 30);
+            _note.SetBounds(32, 204, 496, 22);
             _note.Font = new Font("Segoe UI", 8.5f);
-            _done.SetBounds(408, 414, 120, 40);
-            _cancel.SetBounds(298, 414, 100, 40);
-            foreach (LinkLabel l in new[] { _eventsEdit, _eventsCsv, _eventsMuted, _tplInstall, _tplRemove, _tplImport, _tplExport })
+            _done.SetBounds(408, 326 + extra, 120, 40);
+            _cancel.SetBounds(298, 326 + extra, 100, 40);
+            var links = new List<LinkLabel> { _eventsEdit, _eventsCsv, _eventsMuted };
+            int x = 32;
+            foreach (IAddOn a in addOns)
+            {
+                IAddOn addOn = a;
+                var l = new LinkLabel { Text = a.SettingsTitle + "…", AutoSize = true, Left = x, Top = 312 };
+                l.LinkClicked += delegate { addOn.ShowSettings(this, _ini); };
+                links.Add(l);
+                x += 200;
+            }
+            foreach (LinkLabel l in links)
             {
                 l.LinkColor = l.ActiveLinkColor = l.VisitedLinkColor = Brand.Accent; l.LinkBehavior = LinkBehavior.HoverUnderline;
                 l.DisabledLinkColor = Brand.Muted; l.BackColor = Color.Transparent; l.Font = new Font("Segoe UI", 9f);
-                l.Top = l == _tplInstall || l == _tplRemove || l == _tplImport || l == _tplExport ? 294 : 146;
+                if (l.Top == 0) l.Top = 146;
             }
-            _tplInstall.LinkClicked += delegate { InstallStarter(); };
-            _tplRemove.LinkClicked += delegate { RemoveStarter(); };
-            _tplImport.LinkClicked += delegate { ImportTemplates(); };
-            _tplExport.LinkClicked += delegate { ExportTemplates(); };
             _eventsEdit.LinkClicked += delegate { EditEventColours(); };
             _eventsCsv.LinkClicked += delegate { ExportEventCsv(false); };
             _eventsMuted.LinkClicked += delegate { ExportEventCsv(true); };
-            Controls.AddRange(new Control[] { game, launcher, _help, _ach, _db, _events, _eventsEdit, _eventsCsv, _eventsMuted, _map, _desc, _note, ships, _tplStatus, _tplInstall, _tplRemove, _tplImport, _tplExport, _hide, _done, _cancel });
+            Controls.AddRange(new Control[] { game, launcher, _help, _ach, _db, _events, _desc, _note, _hide, _done, _cancel });
+            Controls.AddRange(links.ToArray());
 
             _help.Checked = Settings.Get(ini, "Help", "1") != "0";
             _ach.Checked = Settings.Get(ini, "Achievements", "1") != "0";
             _db.Checked = Settings.Get(ini, "TranslateDatabase", "1") != "0";
             _events.Checked = Settings.Get(ini, "EventColours", "1") != "0";
             _desc.Checked = Settings.Get(ini, "TranslateDescriptions", "1") != "0";
-            _map.Checked = Settings.Get(ini, "MapEvents", "1") != "0";
             _hide.Checked = Settings.Get(ini, "ShowLauncher", "1") == "0";
             // the in-game options mean nothing for the original game
-            _help.Enabled = _ach.Enabled = _events.Enabled = _eventsEdit.Enabled = _desc.Enabled = _map.Enabled = skin;
+            _help.Enabled = _ach.Enabled = _events.Enabled = _eventsEdit.Enabled = _desc.Enabled = skin;
             _db.Enabled = skin && langHasDatabase;
             if (!skin) _note.Text = "\"Original game\" is chosen: the in-game options are off.";
             else if (!langHasDatabase) _note.Text = "The chosen language has no database texts.";
@@ -613,7 +614,6 @@ namespace AuroraSkin
             _eventsMuted.Left = _help.Right - _eventsMuted.Width;
             _eventsCsv.Left = _eventsMuted.Left - _eventsMuted.Height - _eventsCsv.Width;
             _eventsEdit.Left = _eventsCsv.Left - _eventsCsv.Height - _eventsEdit.Width;
-            ShowTemplateStatus();
             ActiveControl = _done;
         }
 
@@ -629,130 +629,7 @@ namespace AuroraSkin
             _ini["TranslateDatabase"] = _db.Checked ? "1" : "0";
             _ini["EventColours"] = _events.Checked ? "1" : "0";
             _ini["TranslateDescriptions"] = _desc.Checked ? "1" : "0";
-            _ini["MapEvents"] = _map.Checked ? "1" : "0";
             _ini["ShowLauncher"] = _hide.Checked ? "0" : "1";
-        }
-        // ---------- ship templates (ShipTemplates.cs): act at once, not on Done ----------
-
-        TemplatePack _starter;
-        bool _showInstall = true, _showRemove;   // Visible reads false until the window is shown
-
-        void ShowTemplateStatus()
-        {
-            try
-            {
-                if (_starter == null && File.Exists(ShipTemplates.StarterFile)) _starter = ShipTemplates.Read(ShipTemplates.StarterFile);
-                if (_starter == null) { _tplStatus.Text = "Starter set: not found"; _showInstall = _showRemove = false; LayoutTemplateLinks(); return; }
-                int all = _starter.ClassNames().Count, have = ShipTemplates.Installed(_starter);
-                _tplStatus.Text = "Starter set (" + all + " classes): " + (have == 0 ? "not installed" : have == all ? "installed" : have + " of " + all + " installed");
-                _tplInstall.Text = have == 0 ? "Install" : "Reinstall";
-                _showInstall = true;
-                _showRemove = have > 0;
-            }
-            catch (Exception ex) { _tplStatus.Text = "Ship templates: " + ex.Message; }
-            LayoutTemplateLinks();
-        }
-
-        // the links end at the toggles' right edge, right to left; a hidden one leaves no gap
-        void LayoutTemplateLinks()
-        {
-            _tplInstall.Visible = _showInstall;
-            _tplRemove.Visible = _showRemove;
-            int right = _help.Right;
-            foreach (LinkLabel l in new[] { _tplExport, _tplImport, _tplRemove, _tplInstall })
-            {
-                if ((l == _tplInstall && !_showInstall) || (l == _tplRemove && !_showRemove)) continue;
-                l.Left = right - l.Width;
-                right = l.Left - l.Height;
-            }
-            _tplStatus.Width = Math.Max(40, right - _tplStatus.Left - 8);
-        }
-
-        void Note(string text, bool warn)
-        {
-            _note.ForeColor = warn ? Brand.Orange : Brand.Muted;
-            _note.Text = text;
-        }
-
-        // The game keeps its own copy of the templates and writes it back when it saves.
-        bool GameClosed()
-        {
-            foreach (Process p in Process.GetProcessesByName("Aurora"))
-                try
-                {
-                    if (string.Equals(Path.GetDirectoryName(p.MainModule.FileName).TrimEnd('\\'), Localization.BaseDir.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase))
-                    { Note("Close the game first: it would overwrite the templates when it saves.", true); return false; }
-                }
-                catch { }
-            return true;
-        }
-
-        void InstallStarter()
-        {
-            if (_starter == null || !GameClosed()) return;
-            try
-            {
-                ShipTemplates.Backup();
-                var r = ShipTemplates.Import(_starter, true);
-                Note("Installed: " + (r.Added + r.Replaced) + " class templates. In the game: Class Design > Class Templates > Create Class.", false);
-            }
-            catch (Exception ex) { MessageBox.Show(this, "The starter set does not fit this game:\n\n" + ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); }
-            ShowTemplateStatus();
-        }
-
-        void RemoveStarter()
-        {
-            if (_starter == null || !GameClosed()) return;
-            try
-            {
-                ShipTemplates.Backup();
-                Note("Removed: " + ShipTemplates.Remove(_starter) + " class templates of the starter set. Your own templates stay.", false);
-            }
-            catch (Exception ex) { MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); }
-            ShowTemplateStatus();
-        }
-
-        void ImportTemplates()
-        {
-            if (!GameClosed()) return;
-            using (var dlg = new OpenFileDialog { Title = "Import ship class templates", Filter = "Ship templates (*" + ShipTemplates.Extension + ")|*" + ShipTemplates.Extension + "|All files (*.*)|*.*" })
-            {
-                if (dlg.ShowDialog(this) != DialogResult.OK) return;
-                try
-                {
-                    TemplatePack pack = ShipTemplates.Read(dlg.FileName);
-                    List<string> problems = ShipTemplates.Check(pack);
-                    if (problems.Count > 0) { MessageBox.Show(this, "These templates do not fit this game:\n\n" + string.Join("\n", problems), Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); return; }
-                    ShipTemplates.Backup();
-                    var r = ShipTemplates.Import(pack, false);
-                    Note("Imported " + r.Added + " class templates" + (r.Skipped > 0 ? "; " + r.Skipped + " skipped, the name is already there: " + string.Join(", ", r.SkippedNames) : "") + ".", r.Skipped > 0);
-                }
-                catch (Exception ex) { MessageBox.Show(this, "Cannot import: " + ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); }
-            }
-            ShowTemplateStatus();
-        }
-
-        void ExportTemplates()
-        {
-            List<ShipTemplates.ClassInfo> all;
-            try { all = ShipTemplates.List(); }
-            catch (Exception ex) { MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); return; }
-            if (all.Count == 0) { Note("No class templates yet. In the game: Class Design > Create Template.", true); return; }
-            using (var pick = new TemplatePickWindow(all))
-            {
-                if (pick.ShowDialog(this) != DialogResult.OK || pick.Chosen.Count == 0) return;
-                using (var dlg = new SaveFileDialog { Title = "Export ship class templates", Filter = "Ship templates (*" + ShipTemplates.Extension + ")|*" + ShipTemplates.Extension, FileName = "My ship templates" + ShipTemplates.Extension, OverwritePrompt = true })
-                {
-                    if (dlg.ShowDialog(this) != DialogResult.OK) return;
-                    try
-                    {
-                        TemplatePack pack = ShipTemplates.Export(pick.Chosen, Path.GetFileNameWithoutExtension(dlg.FileName));
-                        ShipTemplates.Write(pack, dlg.FileName);
-                        Note("Exported " + pick.Chosen.Count + " class templates. Others import them in the launcher settings (Import…).", false);
-                    }
-                    catch (Exception ex) { MessageBox.Show(this, "Cannot export: " + ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); }
-                }
-            }
         }
 
         void EditEventColours()
@@ -782,64 +659,4 @@ namespace AuroraSkin
             }
         }
     }
-
-    /// <summary>Choose the class templates to export (all ticked at first).</summary>
-    sealed class TemplatePickWindow : Form
-    {
-        readonly CheckedListBox _list = new CheckedListBox { CheckOnClick = true, BorderStyle = BorderStyle.None, IntegralHeight = false };
-        readonly LinkLabel _all = new LinkLabel { Text = "All", AutoSize = true };
-        readonly LinkLabel _none = new LinkLabel { Text = "None", AutoSize = true };
-        readonly FlatButton _ok = new FlatButton { Text = "Export…", Primary = true };
-        readonly FlatButton _cancel = new FlatButton { Text = "Cancel" };
-        readonly List<ShipTemplates.ClassInfo> _items;
-        public readonly List<long> Chosen = new List<long>();
-
-        public TemplatePickWindow(List<ShipTemplates.ClassInfo> items)
-        {
-            _items = items;
-            Text = "Export ship templates";
-            FormBorderStyle = FormBorderStyle.FixedDialog;
-            MaximizeBox = MinimizeBox = false;
-            ShowInTaskbar = false;
-            StartPosition = FormStartPosition.CenterParent;
-            AutoScaleMode = AutoScaleMode.None;
-            Font = new Font("Segoe UI", 10f);
-            BackColor = Brand.Bg;
-            ForeColor = Brand.Text;
-            ClientSize = new Size(460, 420);
-            HandleCreated += delegate { Skin.DarkTitleBarOf(this); };
-
-            var caption = new Label { Text = "CLASS TEMPLATES TO EXPORT", AutoSize = true, Location = new Point(30, 20), ForeColor = Brand.Muted, Font = new Font("Segoe UI", 8.5f, FontStyle.Bold), BackColor = Color.Transparent };
-            _list.SetBounds(32, 48, 396, 290);
-            _list.BackColor = Brand.Panel;
-            _list.ForeColor = Brand.Text;
-            foreach (ShipTemplates.ClassInfo c in items) _list.Items.Add(c.Name + (string.IsNullOrEmpty(c.Hull) ? "" : "   (" + c.Hull + ")"), true);
-            foreach (LinkLabel l in new[] { _all, _none })
-            {
-                l.LinkColor = l.ActiveLinkColor = l.VisitedLinkColor = Brand.Accent; l.LinkBehavior = LinkBehavior.HoverUnderline;
-                l.BackColor = Color.Transparent; l.Font = new Font("Segoe UI", 9f); l.Top = 22;
-            }
-            _all.LinkClicked += delegate { for (int i = 0; i < _list.Items.Count; i++) _list.SetItemChecked(i, true); };
-            _none.LinkClicked += delegate { for (int i = 0; i < _list.Items.Count; i++) _list.SetItemChecked(i, false); };
-            _ok.SetBounds(308, 358, 120, 40);
-            _cancel.SetBounds(198, 358, 100, 40);
-            _ok.Pressed += delegate
-            {
-                Chosen.Clear();
-                foreach (int i in _list.CheckedIndices) Chosen.Add(_items[i].Id);
-                DialogResult = DialogResult.OK;
-            };
-            _cancel.Pressed += delegate { DialogResult = DialogResult.Cancel; };
-            Controls.AddRange(new Control[] { caption, _list, _all, _none, _ok, _cancel });
-            KeyPreview = true;
-            KeyDown += delegate(object s, KeyEventArgs e) { if (e.KeyCode == Keys.Escape) DialogResult = DialogResult.Cancel; };
-            using (Graphics g = CreateGraphics())
-            {
-                float f = g.DpiX / 96f;
-                if (f > 1.01f) Scale(new SizeF(f, f));
-            }
-            _none.Left = _list.Right - _none.Width;
-            _all.Left = _none.Left - _none.Height - _all.Width;
-            ActiveControl = _list;
-        }
-    }}
+}

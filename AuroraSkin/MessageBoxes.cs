@@ -7,6 +7,7 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Linq;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Windows.Forms;
@@ -24,8 +25,8 @@ namespace AuroraSkin
         [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr h, out RECT r);
         [DllImport("user32.dll")] static extern bool GetClientRect(IntPtr h, out RECT r);
         [DllImport("user32.dll")] static extern bool MapWindowPoints(IntPtr from, IntPtr to, ref RECT r, int n);
-        [DllImport("user32.dll")] static extern bool MoveWindow(IntPtr h, int x, int y, int w, int hh, bool repaint);
         [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h, int msg, IntPtr w, IntPtr l);
+        [DllImport("user32.dll")] static extern bool PostMessage(IntPtr h, int msg, IntPtr w, IntPtr l);
         [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr h, int index);
         [DllImport("gdi32.dll")] static extern int SetTextColor(IntPtr hdc, int color);
         [DllImport("gdi32.dll")] static extern int SetBkColor(IntPtr hdc, int color);
@@ -45,6 +46,16 @@ namespace AuroraSkin
         const int WM_GETFONT = 0x31, SS_ICON = 0x3, GWL_STYLE = -16, MessageTextId = 0xFFFF;
         static readonly HashSet<IntPtr> _done = new HashSet<IntPtr>();
 
+        // one box the skin itself asked for (the game's "Are you sure you want to delete …?" of Discard draft):
+        // answered at once when its text matches; the next box is shown as usual
+        static Func<string, bool> _answerIf;
+        static int _answer;
+
+        /// <summary>Answers the next message box whose text matches (Yes, No…), then the hook is off again.</summary>
+        public static void AnswerNext(Func<string, bool> match, DialogResult answer) { _answerIf = match; _answer = (int)answer; }
+
+        public static void StopAnswering() { _answerIf = null; }
+
         static string ClassOf(IntPtr h) { var s = new StringBuilder(64); GetClassName(h, s, 64); return s.ToString(); }
         static string TextOf(IntPtr h) { var s = new StringBuilder(GetWindowTextLength(h) + 2); GetWindowText(h, s, s.Capacity); return s.ToString(); }
 
@@ -63,6 +74,20 @@ namespace AuroraSkin
                 return true;
             }, IntPtr.Zero);
             if (buttons.Count == 0) return;   // helper dialogs, not message boxes
+            if (_answerIf != null)
+            {
+                string all = string.Join("\n", statics.Select(TextOf).ToArray());
+                if (_answerIf(all))
+                {
+                    _answerIf = null;
+                    // the button of that answer (an OK-only box gives its button another id): a click on it
+                    IntPtr button = buttons.FirstOrDefault(b => GetDlgCtrlID(b) == _answer);
+                    if (button == IntPtr.Zero && buttons.Count == 1) button = buttons[0];
+                    if (button != IntPtr.Zero) PostMessage(button, 0x00F5 /* BM_CLICK */, IntPtr.Zero, IntPtr.Zero);
+                    else PostMessage(h, 0x0111 /* WM_COMMAND */, new IntPtr(_answer), IntPtr.Zero);
+                    return;
+                }
+            }
 
             string title = TextOf(h);
             string t = Localization.TranslateBuilt(null, title);
@@ -72,7 +97,7 @@ namespace AuroraSkin
                 string text = TextOf(s);
                 if (Collector.Enabled) Collector.RecordText("MessageBox", text);
                 string tr = Translated(text);
-                if (tr != text) SetText(h, s, tr, buttons);
+                if (tr != text && !SetText(h, s, tr)) Skin.Log("message box: translation does not fit, English kept: " + text.Replace("\r\n", " / "));
             }
             new DarkDialog(h, buttons);
         }
@@ -94,8 +119,8 @@ namespace AuroraSkin
             return changed ? string.Join("\r\n", lines) : text;
         }
 
-        /// <summary>Sets the message text; a longer text grows the box (and moves its buttons) instead of being cut off.</summary>
-        static void SetText(IntPtr dlg, IntPtr label, string text, List<IntPtr> buttons)
+        /// <summary>Sets the translated text if it fits the message as the game laid it out; the box is never resized.</summary>
+        static bool SetText(IntPtr dlg, IntPtr label, string text)
         {
             RECT r;
             GetWindowRect(label, out r);
@@ -103,21 +128,10 @@ namespace AuroraSkin
             IntPtr hfont = SendMessage(label, WM_GETFONT, IntPtr.Zero, IntPtr.Zero);
             int need;
             using (Font f = hfont != IntPtr.Zero ? Font.FromHfont(hfont) : SystemFonts.MessageBoxFont)
-                need = TextRenderer.MeasureText(text, f, new Size(r.R - r.L, int.MaxValue), TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix).Height + 4;
+                need = TextRenderer.MeasureText(text, f, new Size(r.R - r.L, int.MaxValue), TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix).Height;
+            if (need > r.B - r.T) return false;
             SetWindowText(label, text);
-            int grow = need - (r.B - r.T);
-            if (grow <= 0) return;
-            MoveWindow(label, r.L, r.T, r.R - r.L, need, false);
-            foreach (IntPtr b in buttons)
-            {
-                RECT br;
-                GetWindowRect(b, out br);
-                MapWindowPoints(IntPtr.Zero, dlg, ref br, 2);
-                MoveWindow(b, br.L, br.T + grow, br.R - br.L, br.B - br.T, false);
-            }
-            RECT dr;
-            GetWindowRect(dlg, out dr);
-            MoveWindow(dlg, dr.L, dr.T - grow / 2, dr.R - dr.L, dr.B - dr.T + grow, true);
+            return true;
         }
 
         static int Rgb(Color c) { return c.R | (c.G << 8) | (c.B << 16); }
@@ -163,6 +177,8 @@ namespace AuroraSkin
                             return;
                         }
                     case WM_NCDESTROY:
+                        // Windows gives the next box the same handle again: it must be translated (and answered) too
+                        lock (_done) _done.Remove(Handle);
                         base.WndProc(ref m);
                         ReleaseHandle();
                         DeleteObject(_brush);

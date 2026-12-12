@@ -175,12 +175,33 @@ namespace AuroraSkin
             foreach (string old in Directory.GetFiles(backups, "AuroraDB.2*.db").OrderByDescending(f => f).Skip(5))
                 try { System.IO.File.Delete(old); } catch { }
 
+            // The original copy (English texts) that a later switch and db-translate.ps1 compare with.
+            // Made once, before the first change: the texts of every language go back to English
+            // first, so a database translated by an older version gives an English copy too.
+            string orig = Path.Combine(backups, "AuroraDB.db.orig");
+            int changed = 0;
+            if (!System.IO.File.Exists(orig))
+            {
+                progress("Keeping a copy of the original database…");
+                var back = new List<Entry>(undo);
+                if (target != "en") back.AddRange(apply);   // the target language may be in it already
+                changed += Write(db, back, new List<Entry>(), null, progress);
+                SQLiteConnection.ClearAllPools();
+                System.IO.File.Copy(db, orig, true);
+                undo = new List<Entry>();
+            }
+            changed += Write(db, undo, apply, System.IO.File.Exists(orig) ? orig : null, progress);
+            Skin.Log("database language: " + target + ", " + changed + " rows changed");
+            return null;
+        }
+
+        static int Write(string db, List<Entry> undo, List<Entry> apply, string orig, Action<string> progress)
+        {
             int changed = 0;
             using (var cn = new SQLiteConnection("Data Source=" + db + ";"))
             {
                 cn.Open();
-                string orig = Path.Combine(backups, "AuroraDB.db.orig");
-                bool byRow = System.IO.File.Exists(orig);
+                bool byRow = orig != null;
                 if (byRow) using (var a = cn.CreateCommand()) { a.CommandText = "ATTACH DATABASE @p AS orig"; a.Parameters.AddWithValue("@p", orig); a.ExecuteNonQuery(); }
                 using (SQLiteTransaction tx = cn.BeginTransaction())
                 {
@@ -211,8 +232,7 @@ namespace AuroraSkin
                     tx.Commit();
                 }
             }
-            Skin.Log("database language: " + target + ", " + changed + " rows changed");
-            return null;
+            return changed;
         }
     }
 
@@ -257,7 +277,7 @@ namespace AuroraSkin
             if (Settings.Get(ini, "Achievements", "1") == "0") flags.Add("--no-achievements");
             if (Settings.Get(ini, "EventColours", "1") == "0") flags.Add("--no-event-colours");
             if (Settings.Get(ini, "TranslateDescriptions", "1") == "0") flags.Add("--no-descriptions");
-            if (Settings.Get(ini, "MapEvents", "1") == "0") flags.Add("--no-map-events");
+            AddOns.AddFlags(ini, flags);
             return flags;
         }
 

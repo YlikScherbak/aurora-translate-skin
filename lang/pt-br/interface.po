@@ -10941,84 +10941,14 @@ msgid "Minimum fuel capacity set to {0}. This can be adjusted on the Miscellaneo
 msgstr "Combustível mínimo definido como {0}. Isso pode ser ajustado na aba Prioridades / Diversos"
 
 #. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Battle Fleet"
-msgstr "Frota de batalha"
-
-#. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Survey Fleet"
-msgstr "Frota de levantamento"
-
-#. added by the translator (not in the template)
 msgctxt "date"
-msgid "September"
-msgstr "de setembro de"
-
-#. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "{0} System"
-msgstr "Sistema {0}"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "June"
-msgstr "de junho de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "October"
-msgstr "de outubro de"
-
-#. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Colony Fleet"
-msgstr "Frota colonial"
-
-#. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Cargo Fleet"
-msgstr "Frota de carga"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "December"
-msgstr "de dezembro de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "August"
-msgstr "de agosto de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "January"
-msgstr "de janeiro de"
+msgid "July"
+msgstr "de julho de"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
 msgid "Armour"
 msgstr "Blindagem"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "November"
-msgstr "de novembro de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "May"
-msgstr "de maio de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "March"
-msgstr "de março de"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "April"
-msgstr "de abril de"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
@@ -11027,10 +10957,80 @@ msgstr "Frota do estaleiro"
 
 #. added by the translator (not in the template)
 msgctxt "date"
-msgid "July"
-msgstr "de julho de"
+msgid "August"
+msgstr "de agosto de"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Cargo Fleet"
+msgstr "Frota de carga"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Survey Fleet"
+msgstr "Frota de levantamento"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "December"
+msgstr "de dezembro de"
 
 #. added by the translator (not in the template)
 msgctxt "date"
 msgid "February"
 msgstr "de fevereiro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "May"
+msgstr "de maio de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "June"
+msgstr "de junho de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "September"
+msgstr "de setembro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "November"
+msgstr "de novembro de"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Colony Fleet"
+msgstr "Frota colonial"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Battle Fleet"
+msgstr "Frota de batalha"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "{0} System"
+msgstr "Sistema {0}"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "April"
+msgstr "de abril de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "January"
+msgstr "de janeiro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "October"
+msgstr "de outubro de"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "March"
+msgstr "de março de"

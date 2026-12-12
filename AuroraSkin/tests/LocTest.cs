@@ -4,7 +4,7 @@ using System.Linq;
 using System.Xml;
 using AuroraSkin;
 
-static class LocTest
+static partial class LocTest
 {
     static int _fail, _pass;
 
@@ -29,96 +29,47 @@ static class LocTest
         foreach (var kv in Themes.Read(file)[name]) sb.Append(kv.Key + "=" + kv.Value + ";");
         return sb.ToString();
     }
-    // ---------- ship templates (temporary databases with the game's three template tables) ----------
-    static void Sql(string db, string sql)
+    // the local add-ons' tests (tests\local\LocalTests.cs); nothing in the shared build
+    static partial void LocalTests(string dir);
+
+    // ---------- database language: the original copy that later switches rely on ----------
+    static string DbText(string db)
     {
-        using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = sql; c.ExecuteNonQuery(); } }
-    }
-    static string One(string db, string sql)
-    {
-        using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = sql; return Convert.ToString(c.ExecuteScalar(), System.Globalization.CultureInfo.InvariantCulture); } }
-    }
-    static string NewDb(string dir, string name, bool extraColumn)
-    {
-        string db = Path.Combine(dir, name);
-        if (File.Exists(db)) File.Delete(db);
-        System.Data.SQLite.SQLiteConnection.CreateFile(db);
-        Sql(db, "CREATE TABLE FCT_ShipClassTemplate (ShipClassTemplateID Integer DEFAULT 0, ShipClassTemplateName Text, HullID Integer DEFAULT 0, ArmourThickness Integer DEFAULT 1, PlannedDeployment Double DEFAULT 3" + (extraColumn ? ", NewColumn Integer DEFAULT 0" : "") + ")");
-        Sql(db, "CREATE TABLE FCT_ClassComponentTemplate (ShipClassTemplateID Integer DEFAULT 0, NumComponent Integer DEFAULT 0, ShipComponentTemplateID Integer DEFAULT 0, StandardComponentID Integer DEFAULT 0)");
-        Sql(db, "CREATE TABLE FCT_ShipComponentTemplate (ShipComponentTemplateID Integer DEFAULT 0, ComponentTypeID Integer DEFAULT 0, ComponentName Text, ComponentSize Double DEFAULT 0, EnginePowerMod Double DEFAULT 1, BGTech1 Integer DEFAULT 0, BGTech2 Integer DEFAULT 0, BGTech3 Integer DEFAULT 0, BGTech4 Integer DEFAULT 0, BGTech5 Integer DEFAULT 0, BGTech6 Integer DEFAULT 0, BGTech7 Integer DEFAULT 0, TurretWeaponTemplateID Integer DEFAULT 0)");
-        Sql(db, "CREATE TABLE FCT_HullDescription (HullDescriptionID Integer, Description Text)");
-        Sql(db, "CREATE TABLE FCT_ShipDesignComponents (SDComponentID Integer, Name Text)");
-        Sql(db, "CREATE TABLE FCT_TechSystem (TechSystemID Integer, Name Text)");
-        Sql(db, "INSERT INTO FCT_HullDescription VALUES (57,'Geosurvey Ship'),(17,'Freighter')");
-        Sql(db, "INSERT INTO FCT_ShipDesignComponents VALUES (480,'Geo Sensors'),(18,'Bridge'),(43528,'Cargo Hold')");
-        Sql(db, "INSERT INTO FCT_TechSystem VALUES (24605,'Nuclear Pulse'),(25130,'Fuel 0.8')");
-        return db;
+        using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = "SELECT Name FROM DIM_Test"; return Convert.ToString(c.ExecuteScalar()); } }
     }
 
-    static void ShipTemplateTests(string dir)
+    static void DatabaseBackupTests(string dir)
     {
-        string tdir = Path.Combine(dir, "shiptemplates"); Directory.CreateDirectory(tdir);
-        string src = NewDb(tdir, "src.db", false);
-        // two classes sharing one designed engine (id 10), a player's own standalone component (id 3)
-        Sql(src, "INSERT INTO FCT_ShipComponentTemplate (ShipComponentTemplateID, ComponentTypeID, ComponentName, ComponentSize, EnginePowerMod, BGTech1, BGTech2) VALUES (3,8,'Own Sensor',1,1,0,0),(10,1,'NP-T1 Survey Drive',25,0.6,24605,25130),(11,1,'NP-T1 Cargo Drive',40,0.4,24605,25130)");
-        Sql(src, "INSERT INTO FCT_ShipClassTemplate VALUES (1,'T1 Geo Survey',57,1,36),(2,'T1 Freighter',17,1,3),(5,'My Own Class',57,2,12)");
-        Sql(src, "INSERT INTO FCT_ClassComponentTemplate VALUES (1,2,10,0),(1,2,0,480),(1,1,0,18),(2,4,11,0),(2,1,0,43528),(5,1,10,0)");
-        var picked = ShipTemplates.List(src).Where(c => c.Name.StartsWith("T1 ")).Select(c => c.Id).ToList();
-        Eq("templates: list with hull names", "My Own Class (Geosurvey Ship); T1 Freighter (Freighter); T1 Geo Survey (Geosurvey Ship)",
-           string.Join("; ", ShipTemplates.List(src).Select(c => c.Name + " (" + c.Hull + ")")));
-        var pack = ShipTemplates.Export(picked, "Starter", src);
-        Eq("export: chosen classes only", "T1 Geo Survey,T1 Freighter", string.Join(",", pack.ClassNames()));
-        Eq("export: only the components they use (not the player's own)", 2, pack.Tables[ShipTemplates.CompTable].Rows.Count);
-        string file = Path.Combine(tdir, "starter" + ShipTemplates.Extension);
-        ShipTemplates.Write(pack, file);
-        var back = ShipTemplates.Read(file);
-        Eq("file: round trip of names, rows and a fraction", "Starter|5|0.6", back.Name + "|" + back.Tables[ShipTemplates.LinkTable].Rows.Count + "|" +
-           back.Tables[ShipTemplates.CompTable].Rows[0][back.Tables[ShipTemplates.CompTable].Col("EnginePowerMod")]);
+        string db = Path.Combine(dir, "AuroraDB.db"), backups = Path.Combine(dir, "_backup"), orig = Path.Combine(backups, "AuroraDB.db.orig");
+        string zz = Path.Combine(dir, "lang", "zz"), yy = Path.Combine(dir, "lang", "yy");
+        try
+        {
+            if (File.Exists(db)) File.Delete(db);
+            if (File.Exists(orig)) File.Delete(orig);
+            System.Data.SQLite.SQLiteConnection.CreateFile(db);
+            using (var cn = new System.Data.SQLite.SQLiteConnection("Data Source=" + db + ";")) { cn.Open(); using (var c = cn.CreateCommand()) { c.CommandText = "CREATE TABLE DIM_Test (Name Text); INSERT INTO DIM_Test VALUES ('Engine')"; c.ExecuteNonQuery(); } }
+            Directory.CreateDirectory(zz); Directory.CreateDirectory(yy);
+            File.WriteAllText(Path.Combine(zz, "database.po"), "msgid \"\"\nmsgstr \"\"\n\nmsgctxt \"DIM_Test.Name\"\nmsgid \"Engine\"\nmsgstr \"Zngine\"\n");
+            File.WriteAllText(Path.Combine(yy, "database.po"), "msgid \"\"\nmsgstr \"\"\n\nmsgctxt \"DIM_Test.Name\"\nmsgid \"Engine\"\nmsgstr \"Yngine\"\n");
 
-        // the player's database already has templates with the same IDs
-        string dst = NewDb(tdir, "dst.db", false);
-        Sql(dst, "INSERT INTO FCT_ShipComponentTemplate (ShipComponentTemplateID, ComponentTypeID, ComponentName, ComponentSize, EnginePowerMod, BGTech1, BGTech2) VALUES (1,1,'Player Drive',10,1,24605,0),(10,1,'Player Other',5,1,0,0)");
-        Sql(dst, "INSERT INTO FCT_ShipClassTemplate VALUES (1,'Player Scout',57,1,12)");
-        Sql(dst, "INSERT INTO FCT_ClassComponentTemplate VALUES (1,1,1,0),(1,1,10,0)");
-        Eq("check: fits", 0, ShipTemplates.Check(back, dst).Count);
-        var r = ShipTemplates.Import(back, false, dst);
-        Eq("import: 2 classes, 2 components added", "2 0 2", r.Added + " " + r.Skipped + " " + r.ComponentsAdded);
-        Eq("import: the player's templates untouched", "Player Scout|Player Drive|Player Other",
-           One(dst, "SELECT ShipClassTemplateName FROM FCT_ShipClassTemplate WHERE ShipClassTemplateID=1") + "|" +
-           One(dst, "SELECT ComponentName FROM FCT_ShipComponentTemplate WHERE ShipComponentTemplateID=1") + "|" + One(dst, "SELECT ComponentName FROM FCT_ShipComponentTemplate WHERE ShipComponentTemplateID=10"));
-        Eq("import: new class IDs after the largest", "2,3", One(dst, "SELECT group_concat(ShipClassTemplateID) FROM (SELECT ShipClassTemplateID FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName LIKE 'T1 %' ORDER BY 1)"));
-        Eq("import: links point to the new component IDs", "NP-T1 Survey Drive",
-           One(dst, "SELECT c.ComponentName FROM FCT_ClassComponentTemplate l JOIN FCT_ShipClassTemplate t ON t.ShipClassTemplateID=l.ShipClassTemplateID JOIN FCT_ShipComponentTemplate c ON c.ShipComponentTemplateID=l.ShipComponentTemplateID WHERE t.ShipClassTemplateName='T1 Geo Survey'"));
-        Eq("import: ready-made components kept", "18,480", One(dst, "SELECT group_concat(StandardComponentID) FROM (SELECT StandardComponentID FROM FCT_ClassComponentTemplate l JOIN FCT_ShipClassTemplate t ON t.ShipClassTemplateID=l.ShipClassTemplateID WHERE t.ShipClassTemplateName='T1 Geo Survey' AND StandardComponentID<>0 ORDER BY 1)"));
-        Eq("import: values and fractions", "25|0.6|36", One(dst, "SELECT ComponentSize FROM FCT_ShipComponentTemplate WHERE ComponentName='NP-T1 Survey Drive'") + "|" +
-           One(dst, "SELECT EnginePowerMod FROM FCT_ShipComponentTemplate WHERE ComponentName='NP-T1 Survey Drive'") + "|" + One(dst, "SELECT PlannedDeployment FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName='T1 Geo Survey'"));
+            Eq("db switch: translated", null, DatabaseLanguage.Switch("zz", s => { }));
+            Eq("db switch: text written", "Zngine", DbText(db));
+            Eq("db switch: the original copy is made before the first change", true, File.Exists(orig));
+            Eq("db switch: the original copy holds English", "Engine", File.Exists(orig) ? DbText(orig) : "");
 
-        var again = ShipTemplates.Import(back, false, dst);
-        Eq("import again: same names skipped, equal components reused", "0 2 0 0", again.Added + " " + again.Skipped + " " + again.ComponentsAdded + " " + again.ComponentsReused);
-        var upd = ShipTemplates.Import(back, true, dst);
-        Eq("install over: replaced, components reused, nothing doubled", "2 2 2", upd.Replaced + " " + upd.ComponentsReused + " " +
-           One(dst, "SELECT COUNT(*) FROM FCT_ShipClassTemplate WHERE ShipClassTemplateName LIKE 'T1 %'"));
-        Eq("install over: no orphan links", "0", One(dst, "SELECT COUNT(*) FROM FCT_ClassComponentTemplate WHERE ShipClassTemplateID NOT IN (SELECT ShipClassTemplateID FROM FCT_ShipClassTemplate)"));
-        Eq("installed: counted by name", 2, ShipTemplates.Installed(back, dst));
-        Eq("remove: 2 class templates", 2, ShipTemplates.Remove(back, dst));
-        Eq("remove: the pack's components gone, the player's kept", "Player Drive,Player Other", One(dst, "SELECT group_concat(ComponentName) FROM (SELECT ComponentName FROM FCT_ShipComponentTemplate ORDER BY 1)"));
-        Eq("remove: the player's class and links kept", "Player Scout|2", One(dst, "SELECT group_concat(ShipClassTemplateName) FROM FCT_ShipClassTemplate") + "|" + One(dst, "SELECT COUNT(*) FROM FCT_ClassComponentTemplate"));
-
-        // another version of the game
-        string other = NewDb(tdir, "other.db", true);
-        var p1 = ShipTemplates.Check(back, other);
-        Eq("check: other columns refused", true, p1.Count == 1 && p1[0].Contains("NewColumn"));
-        string nohull = NewDb(tdir, "nohull.db", false);
-        Sql(nohull, "DELETE FROM FCT_HullDescription WHERE HullDescriptionID=17"); Sql(nohull, "DELETE FROM FCT_TechSystem WHERE TechSystemID=25130");
-        var p2 = ShipTemplates.Check(back, nohull);
-        Eq("check: missing hull and tech named", "hull type 17|tech 25130", string.Join("|", p2.Select(x => x.Substring(x.IndexOf("no ") + 3, x.IndexOf(" (") - x.IndexOf("no ") - 3))));
-        bool threw = false;
-        try { ShipTemplates.Import(back, false, nohull); } catch (InvalidOperationException) { threw = true; }
-        Eq("import: refused, nothing written", "True|0", threw + "|" + One(nohull, "SELECT COUNT(*) FROM FCT_ShipClassTemplate"));
-        File.WriteAllText(Path.Combine(tdir, "bad" + ShipTemplates.Extension), "[FCT_ShipClassTemplate]\n1\tT1\n");
-        bool bad = false;
-        try { ShipTemplates.Read(Path.Combine(tdir, "bad" + ShipTemplates.Extension)); } catch (FormatException) { bad = true; }
-        Eq("file: rows without columns refused", true, bad);
+            // a database translated by an older version (no original copy yet): the copy is English too
+            File.Delete(orig);
+            Eq("db switch: to another language", null, DatabaseLanguage.Switch("yy", s => { }));
+            Eq("db switch: other language written", "Yngine", DbText(db));
+            Eq("db switch: copy made from a translated database is English", "Engine", File.Exists(orig) ? DbText(orig) : "");
+        }
+        finally
+        {
+            System.Data.SQLite.SQLiteConnection.ClearAllPools();
+            foreach (string d in new[] { zz, yy }) if (Directory.Exists(d)) Directory.Delete(d, true);
+            foreach (string f in new[] { db, orig }) if (File.Exists(f)) File.Delete(f);
+            foreach (string f in Directory.Exists(backups) ? Directory.GetFiles(backups, "AuroraDB.2*.db") : new string[0]) File.Delete(f);
+        }
     }
 
     static int Main(string[] args)
@@ -441,7 +392,11 @@ static class LocTest
         var m1 = EventColours.Muted(System.Drawing.ColorTranslator.FromHtml("#2E9E4F"));
         Eq("muted csv: one line per type", 224, mLines.Length);
         Eq("muted csv: muted background and text", "1," + m1[0].ToArgb() + "," + m1[1].ToArgb(), mLines[0]);
-        ShipTemplateTests(dir);
+        string lf = null;
+        try { lf = Localization.LangFile("zz", "local"); } catch (Exception ex) { lf = ex.GetType().Name; }
+        Eq("lang file of a kind without an old layout (local.po) does not throw", Path.Combine(Localization.LangDir, "zz", "local.po"), lf);
+        DatabaseBackupTests(dir);
+        LocalTests(dir);
         Console.WriteLine(_pass + " passed, " + _fail + " failed");
         return _fail == 0 ? 0 : 1;
     }

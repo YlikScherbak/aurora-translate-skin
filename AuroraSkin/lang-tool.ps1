@@ -11,7 +11,9 @@ param([string]$New = "", [string]$Update = "", [string]$Name = "", [string]$Lang
 $ErrorActionPreference = 'Stop'
 if (-not $Lang) { $Lang = Join-Path (Split-Path $PSScriptRoot -Parent) "lang" }
 $enc = New-Object Text.UTF8Encoding $false
-$kinds = 'interface', 'database', 'events', 'help'
+$kinds = @('interface', 'database', 'events', 'help')
+# local.po: texts of the local add-ons, only where their template exists (never shared)
+if (Test-Path (Join-Path $Lang 'templates\local.pot')) { $kinds += 'local' }
 $sep = [string][char]1   # separates context and id in keys
 
 function Unq([string]$s) {
@@ -61,11 +63,14 @@ function Header([string]$code, [string]$kind) {
     'msgid ""', 'msgstr ""', ('"Language: ' + $code + '\n"'), '"MIME-Version: 1.0\n"', '"Content-Type: text/plain; charset=UTF-8\n"', '"Content-Transfer-Encoding: 8bit\n"')
 }
 
+# msgids differ in case ("Speed" a title, "speed" a hint): tables keyed by msgid must be case-sensitive (@{} is not)
+function New-Map { New-Object System.Collections.Hashtable ([StringComparer]::Ordinal) }
+
 function Write-Lang([string]$code, [string]$kind, [hashtable]$keep, [string]$out) {
   $tpl = Join-Path $Lang "templates\$kind.pot"
   $buf = New-Object Collections.Generic.List[string]
   $buf.AddRange([string[]](Header $code $kind))
-  $added = 0; $kept = 0; $used = @{}
+  $added = 0; $kept = 0; $used = (New-Map)
   foreach ($e in (Read-Po $tpl)) {
     if ($e.Id -eq '') { continue }
     $key = ($e.Ctx + $sep + $e.Id)
@@ -80,7 +85,7 @@ function Write-Lang([string]$code, [string]$kind, [hashtable]$keep, [string]$out
   $obsolete = 0
   if ($keep) {
     # strings of the template, whatever their context
-    $ids = @{}; foreach ($e in (Read-Po $tpl)) { $ids[$e.Id] = 1 }
+    $ids = (New-Map); foreach ($e in (Read-Po $tpl)) { $ids[$e.Id] = 1 }
     foreach ($key in $keep.Keys) {
       if ($used.ContainsKey($key) -or -not $keep[$key]) { continue }
       $p = $key.Split([char]1, 2)
@@ -103,7 +108,7 @@ function Write-Lang([string]$code, [string]$kind, [hashtable]$keep, [string]$out
   "{0,-10} {1,-10} translated {2,5}, new {3,5}, obsolete {4,4}" -f $code, $kind, $kept, $added, $obsolete
 }
 
-$script:notes = @{}; $script:head = $null
+$script:notes = (New-Map); $script:head = $null
 if ($New) {
   $dir = Join-Path $Lang $New
   foreach ($k in $kinds) {
@@ -117,7 +122,7 @@ if ($Update) {
   foreach ($code in $codes) {
     foreach ($k in $kinds) {
       $out = Join-Path $Lang "$code\$k.po"
-      $keep = @{}; $script:notes = @{}; $script:head = $null
+      $keep = (New-Map); $script:notes = (New-Map); $script:head = $null
       # the translator's own header comments are kept (the launcher reads "DRAFT" there); a header
       # collapsed into one line by older versions of this tool is rebuilt
       if (Test-Path $out) {

@@ -1,4 +1,4 @@
-﻿# Copies the shareable files from the game folder into the repository folder and builds the
+# Copies the shareable files from the game folder into the repository folder and builds the
 # release zip (release build, no testing API). Game files (Aurora.exe, the database, DLLs) and
 # working files are never copied. ASCII-only script (PowerShell 5.1).
 #
@@ -21,9 +21,9 @@ Copy-Set "$game\AuroraSkin" "$Repo\AuroraSkin" @('*.cs', 'build.ps1', 'db-transl
 Copy-Set "$game\AuroraSkin\tests" "$Repo\AuroraSkin\tests" @('*.cs', '*.ps1', 'sample.po', 'templates.txt')
 # --- translations: templates + languages that have translations (lang\<code>\*.po) ---
 if (Test-Path "$Repo\lang") { Remove-Item "$Repo\lang" -Recurse -Force }
-Copy-Set "$game\lang\templates" "$Repo\lang\templates" @('*.pot')
+Copy-Set "$game\lang\templates" "$Repo\lang\templates" @('interface.pot', 'database.pot', 'events.pot', 'help.pot')
 foreach ($d in Get-ChildItem "$game\lang" -Directory | ? { $_.Name -ne 'templates' }) {
-  if (Select-String -Path "$($d.FullName)\*.po" -Pattern '^msgstr ".+"' -Quiet) { Copy-Set $d.FullName "$Repo\lang\$($d.Name)" @('*.po') }
+  if (Select-String -Path "$($d.FullName)\*.po" -Pattern '^msgstr ".+"' -Quiet) { Copy-Set $d.FullName "$Repo\lang\$($d.Name)" @('interface.po', 'database.po', 'events.po', 'help.po') }
 }
 Copy-Item "$game\lang\README.md" "$Repo\lang\"
 # --- newcomer content (not the working files in content\_work) ---
@@ -37,9 +37,10 @@ $shippedThemes = 'graphite', 'classic', 'aurora-forum', 'deep-blue', 'classic-na
 Copy-Set "$game\themes" "$Repo\themes" (@('README.md') + ($shippedThemes | % { "$_.ini" }))
 foreach ($id in $shippedThemes) { if (-not (Test-Path "$Repo\themes\$id.ini")) { throw "theme missing: $id" } }
 Copy-Set "$game\themes\events" "$Repo\themes\events" @('default.ini')
-# --- ship class templates: only the starter set (files the player exported or imported stay out) ---
+# add-ons of local builds (AuroraSkin\local, tests\local, templates\) are never shared
 if (Test-Path "$Repo\templates") { Remove-Item "$Repo\templates" -Recurse -Force }
-Copy-Set "$game\templates\ships" "$Repo\templates\ships" @('starter.shiptemplates')
+# a source file no longer in the shared folder leaves the repository too
+Get-ChildItem "$Repo\AuroraSkin\*.cs" | ? { -not (Test-Path "$game\AuroraSkin\$($_.Name)") } | Remove-Item
 "repository updated: $Repo"
 
 # --- release zip: what a player unpacks into the Aurora folder ---
@@ -54,7 +55,6 @@ foreach ($code in $starters.Keys) {
 }
 Copy-Item "$Repo\content" "$stage\content" -Recurse
 Copy-Item "$Repo\themes" "$stage\themes" -Recurse
-Copy-Item "$Repo\templates" "$stage\templates" -Recurse
 foreach ($f in 'README.md', 'README.ru.md', 'LICENSE', 'CHANGELOG.md') { if (Test-Path "$Repo\$f") { Copy-Item "$Repo\$f" $stage } }
 New-Item -ItemType Directory -Force "$Repo\dist" | Out-Null
 $zip = "$Repo\dist\AuroraTranslateSkin-$Version.zip"

@@ -247,8 +247,9 @@ namespace AuroraSkin
 
         // POST /skin/help?window=Economics   help of a window (at its active tab when it is open)
         // POST /skin/achievements?select=id  achievements window
-        // POST /skin/goto?target=Window/control   open the window, switch tabs, flash the control
+        // POST /skin/goto?target=Window/control   outline the control if its window is open (help links)
         // POST /skin/check                   run the achievement database checks now
+        // POST /skin/designer                the new class designer (Class Design must be open)
         static Response SkinAction(string action, Dictionary<string, string> args)
         {
             string window, target, select;
@@ -267,7 +268,7 @@ namespace AuroraSkin
                     case "goto": return target == null ? "target missing" : Help.GoTo(target) ?? "";
                     case "check": Achievements.CheckNow(); return "";
                 }
-                return null;
+                return AddOns.Action(action, args);   // local add-ons (AddOns.cs)
             }, 10000);
             if (msg == null) return Response.Error(404, "unknown skin action " + action);
             return Response.Json("{\"status\":\"done\",\"message\":" + J(msg) + "}", 200);
@@ -557,6 +558,25 @@ namespace AuroraSkin
                         if (move != null) move.Invoke(c, new object[] { new MouseEventArgs(MouseButtons.None, 0, 2, 2, 0) });
                     };
                     return null;
+                case "clickat":
+                    {
+                        // value "x,y" in the control's own pixels: a left click delivered to the control (owner-drawn tables)
+                        if (value == null) return "missing value x,y";
+                        string[] xy = value.Split(',');
+                        int px, py;
+                        if (xy.Length != 2 || !int.TryParse(xy[0], out px) || !int.TryParse(xy[1], out py)) return "value must be x,y";
+                        perform = () =>
+                        {
+                            var mea = new MouseEventArgs(MouseButtons.Left, 1, px, py, 0);
+                            var t2 = typeof(Control);
+                            System.Reflection.BindingFlags bf = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic;
+                            t2.GetMethod("OnMouseMove", bf).Invoke(c, new object[] { mea });
+                            t2.GetMethod("OnMouseDown", bf).Invoke(c, new object[] { mea });
+                            t2.GetMethod("OnMouseUp", bf).Invoke(c, new object[] { mea });
+                            t2.GetMethod("OnMouseClick", bf).Invoke(c, new object[] { mea });
+                        };
+                        return null;
+                    }
                 case "click":
                     {
                         var button = c as Button;

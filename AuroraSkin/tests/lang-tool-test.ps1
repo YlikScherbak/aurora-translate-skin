@@ -37,6 +37,14 @@ $l = [IO.File]::ReadAllLines("$lang\xx\events.po", $enc)
 Check "repair: collapsed header rebuilt" ($l[0] -eq '# xx translation of Aurora 4X (events), Aurora Translate Skin.' -and $l[2] -eq 'msgid ""')
 Check "repair: translation kept" (($l -join "`n").Contains("msgid `"Hello`"`nmsgstr `"Hallo`""))
 
+# 4. msgids that differ only in case keep their own translations ("Speed" a title, "speed" a hint)
+$pot2 = @('msgid ""', 'msgstr ""', '', '#: a', 'msgid "Speed"', 'msgstr ""', '', '#: b', 'msgid "speed"', 'msgstr ""')
+[IO.File]::WriteAllLines("$lang\templates\help.pot", [string[]]$pot2, $enc)
+[IO.File]::WriteAllLines("$lang\xx\help.po", [string[]]@('msgid ""', 'msgstr ""', '"Language: xx\n"', '', '#: a', 'msgid "Speed"', 'msgstr "Tempo"', '', '#: b', 'msgid "speed"', 'msgstr "tempo"'), $enc)
+& $tool -Update xx -Lang $lang | Out-Null
+$all = [IO.File]::ReadAllText("$lang\xx\help.po", $enc) -replace "`r`n", "`n"
+Check "case: Speed keeps its own translation" ($all.Contains("msgid `"Speed`"`nmsgstr `"Tempo`""))
+Check "case: speed keeps its own translation" ($all.Contains("msgid `"speed`"`nmsgstr `"tempo`""))
 Remove-Item $lang -Recurse -Force
 "lang-tool: $failed failed"
 if ($failed) { exit 1 }

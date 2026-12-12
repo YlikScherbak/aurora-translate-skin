@@ -78,15 +78,19 @@ namespace AuroraSkin
         {
             if (Localization.Language == "en") return;
             string file = Localization.LangFile(Localization.Language, "help");
+            // local.po: texts of the local add-ons (AddOns.cs), if a local build has them
+            string local = Localization.LangFile(Localization.Language, "local");
             try
             {
                 DateTime t = File.Exists(file) ? File.GetLastWriteTimeUtc(file) : DateTime.MinValue;
+                if (File.Exists(local)) { DateTime tl = File.GetLastWriteTimeUtc(local); if (tl > t) t = tl; }
                 if (_tr == null || t != _trTime)
                 {
                     var map = new Dictionary<string, string>(StringComparer.Ordinal);
-                    if (t != DateTime.MinValue)
-                        foreach (PoEntry e in PoFile.Parse(file))
-                            if (e.Id.Length > 0 && !e.Fuzzy && !string.IsNullOrEmpty(e.Str)) map[e.Id] = e.Str;
+                    foreach (string f in new[] { file, local })
+                        if (File.Exists(f))
+                            foreach (PoEntry e in PoFile.Parse(f))
+                                if (e.Id.Length > 0 && !e.Fuzzy && !string.IsNullOrEmpty(e.Str)) map[e.Id] = e.Str;
                     _tr = map;
                     _trTime = t;
                     _help.Clear();   // parsed help holds translated text

@@ -52,6 +52,8 @@ Settings of the class and the instant build function.
 ### [[ClassDesign/tabPage1]] Class Templates
 Saved designs that you can reuse. [[ClassDesign/cmdExportClass]] (Create Template) saves the current class as a template; [[ClassDesign/cmdDeleteTemplate]] and [[ClassDesign/cmdRenameTemplate]] manage them.
 
+Pick a template in [[ClassDesign/tvTemplateList]] to see its summary ([[ClassDesign/txtClassTemplate]]), its components ([[ClassDesign/lstvTemplateComponents]]) and the technology it needs ([[ClassDesign/lstvTemplateTech]]). [[ClassDesign/cmdCreateClass]] makes a class from it: the game researches the missing technology with your instant research points ([[ClassDesign/lblStartingTechPoints]]) and designs the components. With [[ClassDesign/rdoAvailableTech]] it uses the technology you already have instead, taking a lower level where needed. Templates are shared by every game in the same installation.
+
 ### [[ClassDesign/tabPage2]] Glossary
 Explains the abbreviations in the class summary. Open it whenever a number in the summary is unclear.
 

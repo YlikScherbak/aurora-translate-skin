@@ -1,4 +1,4 @@
-// In-game help for AuroraSkin: a "?" button on the caption of every game window (and F1) opens
+﻿// In-game help for AuroraSkin: a "?" button on the caption of every game window (and F1) opens
 // the window's help (content\help\<Window>.md) at the section of the active tab. Links to windows
 // and controls open the window and flash the control; glossary terms show their definition.
 //
@@ -119,46 +119,14 @@ namespace AuroraSkin
             }
         }
 
-        // ---------- going to a window or control ----------
-
-        static readonly Dictionary<string, string> ToolbarButton = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
-        {
-            { "Economics", "cmdToolbarColony" }, { "ClassDesign", "cmdToolbarClass" }, { "CreateProject", "cmdToolbarProject" },
-            { "FleetWindow", "cmdToolbarFleet" }, { "MissileDesign", "cmdToolbarMissileDesign" }, { "TurretDesign", "cmdToolbarTurret" },
-            { "GroundUnitDesign", "cmdToolbarGroundForces" }, { "CommandersWindow", "cmdToolbarCommanders" }, { "frmMedals", "cmdToolbarMedals" },
-            { "RaceWindow", "cmdToolbarRace" }, { "SystemView", "cmdToolbarSystem" }, { "GalacticMap", "cmdToolbarGalactic" },
-            { "RaceComparison", "cmdToolbarComparison" }, { "Diplomacy", "cmdToolbarIntelligence" }, { "TechnologyView", "cmdToolbarTechnology" },
-            { "Minerals", "cmdToolbarSurvey" }, { "frmSectors", "cmdToolbarSector" }, { "Events", "cmdToolbarEvents" }, { "GameDetails", "cmdToolbarGame" }
-        };
+        // ---------- pointing at a window or control ----------
+        // The help is static (agreed with the game's author): it never opens a game window, never
+        // switches a tab and never activates a window. It only outlines what is already on screen.
 
         public static Form OpenForm(string name)
         {
             return Application.OpenForms.Cast<Form>().FirstOrDefault(f => string.Equals(f.Name, name, StringComparison.OrdinalIgnoreCase) && !f.IsDisposed);
         }
-
-        /// <summary>
-        /// Brings a game window up, opening it with its toolbar button when it is closed (as the
-        /// player would). Returns null when the window cannot be opened from the toolbar.
-        /// </summary>
-        public static Form Reveal(string window)
-        {
-            Form f = OpenForm(window);
-            if (f == null)
-            {
-                string button;
-                Form main = OpenForm("TacticalMap");
-                if (main == null || !ToolbarButton.TryGetValue(window, out button)) return null;
-                Button b = Find(main, button) as Button;
-                if (b == null || !b.Enabled) return null;
-                b.PerformClick();
-                f = OpenForm(window);
-                if (f == null) return null;
-            }
-            if (f.WindowState == FormWindowState.Minimized) f.WindowState = FormWindowState.Normal;
-            f.Activate();
-            return f;
-        }
-
         public static Control Find(Control root, string name)
         {
             Control hidden = null;
@@ -176,35 +144,49 @@ namespace AuroraSkin
             return hidden;
         }
 
-        /// <summary>Opens the window of the target, switches to the tab the control is on and flashes it. Returns a message for the player or null.</summary>
+        /// <summary>
+        /// Outlines the target in its window if that window is open: the control, or the tab it is on
+        /// when that tab is not the selected one. Returns a message for the player or null.
+        /// </summary>
         public static string GoTo(string target)
         {
             int slash = target.IndexOf('/');
             string window = slash < 0 ? target : target.Substring(0, slash);
-            Form f = Reveal(window);
-            if (f == null) return Content.T("Open the {0} window first: it is not opened from the toolbar.", Content.Caption(window));
+            Form f = OpenForm(window);
+            if (f == null || !f.Visible || f.WindowState == FormWindowState.Minimized)
+                return Content.T("Open the {0} window to see it.", Content.Caption(window));
             if (slash < 0) { Flash.Show(f, null); return null; }
             Control c = Find(f, target.Substring(slash + 1));
             if (c == null) return Content.T("This control is not in the window right now.");
-            // select every tab on the way to the control (and the tab itself, for tab links)
+            // the outermost tab on the way that is not selected: point at its caption instead
+            TabPage hidden = null;
             for (Control p = c; p != null && p != f; p = p.Parent)
             {
                 var page = p as TabPage;
                 var tabs = page != null ? page.Parent as TabControl : null;
-                if (tabs != null && tabs.SelectedTab != page) tabs.SelectedTab = page;
+                if (tabs != null && tabs.SelectedTab != page) hidden = page;
+            }
+            if (hidden == c) { Flash.Show(f, c); return null; }   // a link to a tab: its caption
+            if (hidden != null)
+            {
+                if (hidden.Parent != null && hidden.Parent.Visible) Flash.Show(f, hidden);
+                return Content.T("It is on the {0} tab.", hidden.Text);
             }
             if (!c.Visible) { Flash.Show(f, c.Parent); return Content.T("This control appears only when something is selected or the right option is set."); }
             Flash.Show(f, c);
             return null;
         }
     }
-
     // ---------- the "?" on the caption ----------
 
     sealed class CaptionButton : Form
     {
         readonly Form _owner;
         bool _hot, _logged;
+        // "?" (slot 0) or another button left of it (slot 1: the class designer)
+        readonly string _glyph = "?";
+        readonly int _slot;
+        readonly Action _click;
 
         [DllImport("dwmapi.dll")] static extern int DwmGetWindowAttribute(IntPtr hwnd, int attr, out RECT value, int size);
         [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr hwnd, out RECT r);
@@ -212,6 +194,15 @@ namespace AuroraSkin
         [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr hwnd, IntPtr after, int x, int y, int cx, int cy, uint flags);
         [StructLayout(LayoutKind.Sequential)] struct RECT { public int L, T, R, B; }
         const int DWMWA_CAPTION_BUTTON_BOUNDS = 5;
+
+        public CaptionButton(Form owner, string glyph, int slot, Action click, string tip) : this(owner)
+        {
+            _glyph = glyph; _slot = slot; _click = click;
+            Name = Help.OwnPrefix + "CaptionButton" + slot;
+            _tip.SetToolTip(this, tip);
+        }
+
+        readonly ToolTip _tip = new ToolTip();
 
         public CaptionButton(Form owner)
         {
@@ -235,13 +226,15 @@ namespace AuroraSkin
             MouseLeave += delegate { _hot = false; Invalidate(); };
             MouseClick += delegate(object s, MouseEventArgs e)
             {
+                if (_click != null) { if (e.Button == MouseButtons.Left) _click(); return; }
                 if (e.Button == MouseButtons.Left) Help.ShowFor(_owner);
                 else if (e.Button == MouseButtons.Right) Achievements.ShowWindow();
             };
-            var tip = new ToolTip();
-            tip.SetToolTip(this, Skin.AchievementsOn ? Content.T("Help for this window (F1). Right-click: achievements (Shift+F1).") : Content.T("Help for this window (F1)."));
-            FormClosed += delegate { tip.Dispose(); };
+            _tip.SetToolTip(this, Skin.AchievementsOn ? Content.T("Help for this window (F1). Right-click: achievements (Shift+F1).") : Content.T("Help for this window (F1)."));
+            FormClosed += delegate { _tip.Dispose(); };
         }
+
+        static readonly Font CaptionFont = new Font("Segoe UI", 9f, FontStyle.Bold);
 
         protected override bool ShowWithoutActivation { get { return true; } }
 
@@ -283,7 +276,10 @@ namespace AuroraSkin
                 right = win.R - n * 46 - 6;
             }
             int top = _owner.WindowState == FormWindowState.Maximized ? Math.Max(win.T, Screen.FromHandle(_owner.Handle).WorkingArea.Top) + 3 : win.T + (caption - size) / 2 + 4;
-            Bounds = new Rectangle(right - size, top, size, size);
+            // slot 1 sits left of the "?" (whose place is always kept), wide enough for its text
+            int width = _slot == 0 ? size : TextRenderer.MeasureText(_glyph, CaptionFont).Width + 14;
+            int left = right - size - (_slot == 0 ? 0 : 6 + width);
+            Bounds = new Rectangle(left, top, width, size);
             if (!_logged) { _logged = true; Skin.Log("help button " + _owner.Name + " at " + Bounds + ", window " + win.L + "," + win.T + "-" + win.R + "," + win.B + ", caption " + caption); }
             if (!Visible) Show(_owner);
             Restack();
@@ -305,8 +301,7 @@ namespace AuroraSkin
             Rectangle r = ClientRectangle;
             using (var b = new SolidBrush(_hot ? Palette.Accent : Palette.Panel)) g.FillRectangle(b, r);
             using (var p = new Pen(_hot ? Palette.Accent : Palette.Border)) g.DrawRectangle(p, 0, 0, r.Width - 1, r.Height - 1);
-            using (var f = new Font("Segoe UI", 9f, FontStyle.Bold))
-                TextRenderer.DrawText(g, "?", f, r, Palette.Text, TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
+            TextRenderer.DrawText(g, _glyph, CaptionFont, r, Palette.Text, TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
         }
     }
 
@@ -350,6 +345,8 @@ namespace AuroraSkin
             };
             _timer.Start();
         }
+
+        static readonly Font CaptionFont = new Font("Segoe UI", 9f, FontStyle.Bold);
 
         protected override bool ShowWithoutActivation { get { return true; } }
 
@@ -618,7 +615,7 @@ namespace AuroraSkin
                 if (g != null) tip = g.Term + ": " + Content.T(g.Definition);
             }
             else if (p != null && p.Run.Kind == RunKind.Link)
-                tip = p.Run.Target.IndexOf('/') > 0 ? Content.T("Show it in the game window") : Content.T("Open this window and its help");
+                tip = p.Run.Target.IndexOf('/') > 0 ? Content.T("Show it in the game window") : Content.T("Show the help of this window");
             else if (p != null && p.Run.Kind == RunKind.Url) tip = p.Run.Target;
             _tip.SetToolTip(this, tip != null ? Wrap(tip, 70) : null);
         }
@@ -663,7 +660,6 @@ namespace AuroraSkin
     {
         readonly ComboBox _pick = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Name = "cboHelpWindow" };
         readonly Button _back = new Button { Text = Content.T("Back"), Name = "cmdHelpBack" };
-        readonly Button _open = new Button { Text = Content.T("Open window"), Name = "cmdHelpOpen" };
         readonly Button _ach = new Button { Text = Content.T("Achievements"), Name = "cmdHelpAchievements" };
         readonly CheckBox _top = new CheckBox { Text = Content.T("On top"), Name = "chkHelpOnTop", Checked = true, AutoSize = true };
         readonly ListBox _toc = new ListBox { Name = "lstHelpSections", IntegralHeight = false };
@@ -692,11 +688,10 @@ namespace AuroraSkin
             var bar = new Panel { Dock = DockStyle.Top, Height = 34, BackColor = Palette.Panel, Padding = new Padding(6, 5, 6, 5) };
             _back.SetBounds(6, 5, 64, 24);
             _pick.SetBounds(76, 6, 230, 24);
-            _open.SetBounds(312, 5, 100, 24);
-            _ach.SetBounds(418, 5, 110, 24);
-            _top.Location = new Point(538, 8);
+            _ach.SetBounds(312, 5, 110, 24);
+            _top.Location = new Point(432, 8);
             _ach.Visible = Skin.AchievementsOn;
-            bar.Controls.AddRange(new Control[] { _back, _pick, _open, _ach, _top });
+            bar.Controls.AddRange(new Control[] { _back, _pick, _ach, _top });
 
             _toc.Dock = DockStyle.Left;
             _toc.Width = 200;
@@ -731,7 +726,6 @@ namespace AuroraSkin
             foreach (string w in Content.HelpWindows()) _pick.Items.Add(new WindowItem(w));
             _pick.SelectedIndexChanged += delegate { if (!_filling && _pick.SelectedItem != null) Open(((WindowItem)_pick.SelectedItem).Window, null, true); };
             _back.Click += delegate { GoBack(); };
-            _open.Click += delegate { if (_window != null) Say(Help.GoTo(_window)); };
             _ach.Click += delegate { Achievements.ShowWindow(); };
             _top.CheckedChanged += delegate { TopMost = _top.Checked; };
             _toc.SelectedIndexChanged += delegate { if (!_filling && _toc.SelectedIndex >= 0) _doc.ScrollToBlock(_tocBlocks[_toc.SelectedIndex]); };
@@ -805,7 +799,6 @@ namespace AuroraSkin
             _filling = false;
             if (scrollTo > 0) _doc.ScrollToBlock(scrollTo);
             _back.Enabled = _history.Count > 0;
-            _open.Enabled = window != Content.Guide;
             Say(doc == null ? "" : Content.T("Click a blue name to see it in the game. Hover a yellow word for its meaning. Esc hides this window."));
         }
 
@@ -834,7 +827,7 @@ namespace AuroraSkin
                 if (slash < 0) { Open(window, null, true); Say(Help.GoTo(window)); return; }
                 string msg = Help.GoTo(r.Target);
                 // a control of another window: show that window's help too, at the tab the control is on
-                // (GoTo has just selected it); Back returns here
+                // it is on in the open window, if it is open; Back returns here
                 if (!string.Equals(window, _window, StringComparison.OrdinalIgnoreCase) && Content.HasHelp(window))
                     Open(window, Help.AnchorFor(window, r.Target), true);
                 Say(msg);

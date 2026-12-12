@@ -10946,24 +10946,44 @@ msgid "Minimum fuel capacity set to {0}. This can be adjusted on the Miscellaneo
 msgstr "Минимальный запас топлива: {0}. Его можно изменить на вкладке «Приоритеты / Прочее»"
 
 #. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Battle Fleet"
-msgstr "Боевой флот"
-
-#. added by the translator (not in the template)
 msgctxt "TacticalMap"
 msgid "Hostile"
 msgstr "Враги"
 
 #. added by the translator (not in the template)
+msgctxt "date"
+msgid "July"
+msgstr "июля"
+
+#. added by the translator (not in the template)
 msgctxt "FleetWindow"
-msgid "Survey Fleet"
-msgstr "Разведывательный флот"
+msgid "Armour"
+msgstr "Броня"
+
+#. added by the translator (not in the template)
+msgctxt "GalacticMap"
+msgid "Hostile"
+msgstr "Враги"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Shipyard Fleet"
+msgstr "Флот верфи"
 
 #. added by the translator (not in the template)
 msgctxt "date"
-msgid "September"
-msgstr "сентября"
+msgid "August"
+msgstr "августа"
+
+#. added by the translator (not in the template)
+msgctxt "FleetWindow"
+msgid "Cargo Fleet"
+msgstr "Грузовой флот"
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Allied"
+msgstr "Союзники"
 
 #. added by the translator (not in the template)
 msgctxt "GalacticMap"
@@ -10972,8 +10992,28 @@ msgstr "Гражд."
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
-msgid "{0} System"
-msgstr "Система {0}"
+msgid "Survey Fleet"
+msgstr "Разведывательный флот"
+
+#. added by the translator (not in the template)
+msgctxt "TacticalMap"
+msgid "Civilians"
+msgstr "Гражд."
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "December"
+msgstr "декабря"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "February"
+msgstr "февраля"
+
+#. added by the translator (not in the template)
+msgctxt "date"
+msgid "May"
+msgstr "мая"
 
 #. added by the translator (not in the template)
 msgctxt "date"
@@ -10982,13 +11022,13 @@ msgstr "июня"
 
 #. added by the translator (not in the template)
 msgctxt "date"
-msgid "October"
-msgstr "октября"
+msgid "September"
+msgstr "сентября"
 
 #. added by the translator (not in the template)
-msgctxt "GalacticMap"
-msgid "Hostile"
-msgstr "Враги"
+msgctxt "date"
+msgid "November"
+msgstr "ноября"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
@@ -10997,23 +11037,23 @@ msgstr "Колониальный флот"
 
 #. added by the translator (not in the template)
 msgctxt "FleetWindow"
-msgid "Cargo Fleet"
-msgstr "Грузовой флот"
+msgid "Battle Fleet"
+msgstr "Боевой флот"
 
 #. added by the translator (not in the template)
-msgctxt "date"
-msgid "December"
-msgstr "декабря"
+msgctxt "FleetWindow"
+msgid "{0} System"
+msgstr "Система {0}"
 
 #. added by the translator (not in the template)
-msgctxt "GalacticMap"
+msgctxt "TacticalMap"
 msgid "Neutral"
 msgstr "Нейтралы"
 
 #. added by the translator (not in the template)
 msgctxt "date"
-msgid "August"
-msgstr "августа"
+msgid "April"
+msgstr "апреля"
 
 #. added by the translator (not in the template)
 msgctxt "TacticalMap"
@@ -11031,54 +11071,14 @@ msgid "Friendly"
 msgstr "Друзья"
 
 #. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Armour"
-msgstr "Броня"
-
-#. added by the translator (not in the template)
-msgctxt "TacticalMap"
-msgid "Allied"
-msgstr "Союзники"
-
-#. added by the translator (not in the template)
 msgctxt "date"
-msgid "November"
-msgstr "ноября"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "May"
-msgstr "мая"
-
-#. added by the translator (not in the template)
-msgctxt "TacticalMap"
-msgid "Civilians"
-msgstr "Гражд."
-
-#. added by the translator (not in the template)
-msgctxt "TacticalMap"
-msgid "Neutral"
-msgstr "Нейтралы"
+msgid "October"
+msgstr "октября"
 
 #. added by the translator (not in the template)
 msgctxt "Events"
 msgid "Commander"
 msgstr "Командиры"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "March"
-msgstr "марта"
-
-#. added by the translator (not in the template)
-msgctxt "date"
-msgid "April"
-msgstr "апреля"
-
-#. added by the translator (not in the template)
-msgctxt "FleetWindow"
-msgid "Shipyard Fleet"
-msgstr "Флот верфи"
 
 #. added by the translator (not in the template)
 msgctxt "GalacticMap"
@@ -11087,10 +11087,10 @@ msgstr "Союзники"
 
 #. added by the translator (not in the template)
 msgctxt "date"
-msgid "July"
-msgstr "июля"
+msgid "March"
+msgstr "марта"
 
 #. added by the translator (not in the template)
-msgctxt "date"
-msgid "February"
-msgstr "февраля"
+msgctxt "GalacticMap"
+msgid "Neutral"
+msgstr "Нейтралы"

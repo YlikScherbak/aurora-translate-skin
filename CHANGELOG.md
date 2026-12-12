@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.0.7
+
+Back to what was agreed with Aurora's author: colours, fonts and the high-DPI fix, translation,
+static help and the newcomer goals, and two layout fixes only (tab rows wrap, windows are moved
+back onto the screen). Removed:
+
+- **Ship class templates** (starter set, import and export in the launcher): the skin no longer
+  writes the game's template tables. Templates already installed stay in your database as the
+  game's own; manage them in Class Design (Class Templates tab).
+- **Events on the tactical map** drawn by the skin: the game draws them itself again (in English,
+  in its own colours). `--no-map-events` is gone.
+- **Help that opened windows**: the help no longer opens a game window, switches a tab or brings a
+  window to the front. A blue name outlines the control if its window is open; for a control on
+  another tab it outlines that tab and says which one. "Open window" is gone from the help bar.
+- **Layout changes beyond the two agreed**: a window is no longer made taller for extra tab rows
+  (shorter translation variants are used, else the log names the tabs); a label no longer widens
+  for the Segoe UI font (the game's font stays where Segoe UI does not fit); a message box is no
+  longer resized (a translation that does not fit the box leaves the English text).
+
+Fixed:
+
+- **The original database copy**: switching the database language and `db-translate.ps1` use
+  `_backup\AuroraDB.db.orig`, which was never made. The launcher now makes it before its first
+  change, with the texts put back to English first (also for a database translated by an older
+  version); `db-translate.ps1 -Restore` makes it too.
 ## 1.0.6
 
 - **The newcomer path is in the help**: "Newcomer path" is the first page of the help window (`content\newcomer-path.md`, the first fifty years step by step). F1 in a window that has no help of its own opens it.

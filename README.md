@@ -18,13 +18,15 @@ Shared with the permission of Aurora's author, Steve Walmsley, on the official f
 - **Interface language**: window titles, tabs, buttons, labels, tables, lists and drop-downs; the
   event log; database texts (technologies, orders, installations, hull types…). Russian is included.
 - **Help for every window**: a "?" button on the title bar (or F1) opens help for the window,
-  at the tab you are on. Blue names point at the control in the game; yellow words explain a term.
+  at the tab you are on. Blue names outline the control when its window is open (the help never opens
+  or changes a game window); yellow words explain a term.
 - **Achievements for newcomers** (Shift+F1, or right-click "?"): goals from the first day to
   confident play, with "how" and "show me". Interface steps are noticed at once; steps about your
   empire are checked after you save the game (the database is only read).
 
 What it does **not** do: it does not modify `Aurora.exe`, does not change any game rule,
-calculation or save, and has no network features.
+calculation or save, never opens or controls a game window, changes the layout only to wrap tab
+rows and keep windows on screen, and has no network features.
 
 ## Install
 
@@ -37,13 +39,12 @@ Requirements: Aurora C# 3.3.1, Windows 10 1809 or newer, .NET Framework 4.8 (par
    - **Theme**: one of the colour themes (see below), or the original game without any change;
    - the **gear button** (next to Quit) opens the settings:
    - **"?" buttons and help**, **Achievements**: on or off;
-   - **Event log colours by category**: on or off, with "Edit…", "Game CSV…" and "Muted CSV…" (the quieter colours of the map, for the game's own Import Colours);
-    - **Events on the tactical map: translated, coloured by category**: the skin draws the events of the last increment on the map itself (off: the game draws them, in English);
+   - **Event log colours by category**: on or off, with "Edit…", "Game CSV…" and "Muted CSV…" (quieter colours, for the game's own Import Colours);
     - **Translate class, component and ship descriptions**: off keeps them English, for copying a design to the forum;
-    - **Ship templates**: install or remove the starter set, import and export class templates (see below);
    - **Translate database texts**: technology names, orders, installations, hull types. The
      launcher writes them into `AuroraDB.db` before the game starts (only text columns; numbers and
-     rules are not touched), keeps the last five backups in `_backup\`, and switches between
+     rules are not touched), keeps the last five backups in `_backup\` (and, before its first change,
+     an English copy `_backup\AuroraDB.db.orig`), and switches between
      languages by itself. After an Aurora update (new database) it is done again.
    - **Start the game directly**: start straight away next time; hold **Shift** while starting to
      see the window again.
@@ -82,15 +83,6 @@ launcher writes them before the game starts; the original file is kept in
 
 Themes are small text files in `themes\`; the format is described in `themes\README.md`.
 
-## Ship templates
-
-The game can save a ship class as a template (Class Design: **Create Template**) and build it again in any game, for any race (Class Templates tab: **Create Class**, which also researches the missing tech with the starting tech points). The templates live in `AuroraDB.db`; the game has no way to share them. The launcher settings add it:
-
-- **Starter set**: 24 class templates (`templates\ships\starter.shiptemplates`) built in the game, in three tech levels: **T0** the ships a new game starts with, **T1** day-zero tech (Nuclear Pulse engines: survey ships, freighters, colony ship, tanker, Sorium harvester), **T2** about year 10 (gas-core engines: better survey ships and freighters, troop transport, terraformer, orbital miner, stabilisation ship, salvager, laser frigate, missile destroyer, point defence escort). Missiles are not part of a template: design them and load them in Class Design (Ordnance & Fighters). **Install** adds them, **Reinstall** updates them, **Remove** takes only them away; your own templates stay.
-- **Export…** saves the class templates you tick, with the components they use, to a `.shiptemplates` file to share.
-- **Import…** adds the templates of such a file. A template whose name is already there is skipped.
-
-Every row gets a new number, so nothing collides with your own templates. Before writing, the launcher checks that the file fits this version of the game (the same table columns, and every hull, ready-made component and tech it refers to exists) and copies the database to `_backup`. Close the game first: it would overwrite the templates when it saves.
 ## Options
 
 | Option | Effect |
@@ -99,7 +91,6 @@ Every row gets a new number, so nothing collides with your own templates. Before
 | `--theme=id` | colour theme (`themes\id.ini`) |
 | `--no-event-colours` | no category colours in the event log |
 | `--no-descriptions` | class, component and ship descriptions stay English |
-| `--no-map-events` | the game draws the events on the tactical map itself |
 | `--no-help` | no "?" buttons or help |
 | `--no-achievements` | no achievements |
 | `--no-font` | keep the game's original fonts |

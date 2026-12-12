@@ -186,7 +186,7 @@ namespace AuroraSkin
         public static string LangFile(string lang, string kind)
         {
             string file = Path.Combine(LangDir, lang, kind + ".po");
-            if (File.Exists(file)) return file;
+            if (File.Exists(file) || !Legacy.ContainsKey(kind)) return file;   // local.po has no old layout
             string old = Path.Combine(LangDir, string.Format(Legacy[kind][0], lang));
             return File.Exists(old) ? old : file;
         }

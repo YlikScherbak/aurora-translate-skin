@@ -119,179 +119,183 @@ msgstr "Имена: [[ClassDesign/label11]] (тема), [[ClassDesign/lblPrefix]
 msgid "Saved designs that you can reuse. [[ClassDesign/cmdExportClass]] (Create Template) saves the current class as a template; [[ClassDesign/cmdDeleteTemplate]] and [[ClassDesign/cmdRenameTemplate]] manage them."
 msgstr "Сохранённые проекты, которые можно использовать повторно. [[ClassDesign/cmdExportClass]] (создать шаблон) сохраняет текущий класс как шаблон; [[ClassDesign/cmdDeleteTemplate]] и [[ClassDesign/cmdRenameTemplate]] служат для управления шаблонами."
 
-#: help/ClassDesign.md:56
+#: help/ClassDesign.md:55
+msgid "Pick a template in [[ClassDesign/tvTemplateList]] to see its summary ([[ClassDesign/txtClassTemplate]]), its components ([[ClassDesign/lstvTemplateComponents]]) and the technology it needs ([[ClassDesign/lstvTemplateTech]]). [[ClassDesign/cmdCreateClass]] makes a class from it: the game researches the missing technology with your instant research points ([[ClassDesign/lblStartingTechPoints]]) and designs the components. With [[ClassDesign/rdoAvailableTech]] it uses the technology you already have instead, taking a lower level where needed. Templates are shared by every game in the same installation."
+msgstr ""
+
+#: help/ClassDesign.md:58
 msgid "Explains the abbreviations in the class summary. Open it whenever a number in the summary is unclear."
 msgstr "Объясняет сокращения в сводке класса. Открывайте эту вкладку, когда какое-то число в сводке непонятно."
 
-#: help/ClassDesign.md:58 help/CommandersWindow.md:31 help/CreateProject.md:25 help/Diplomacy.md:50 help/Economics.md:231 help/Events.md:21
+#: help/ClassDesign.md:60 help/CommandersWindow.md:31 help/CreateProject.md:25 help/Diplomacy.md:50 help/Economics.md:231 help/Events.md:21
 msgid "Key actions"
 msgstr "Основные действия"
 
-#: help/ClassDesign.md:59
+#: help/ClassDesign.md:61
 msgid "**Create a class:** press [[ClassDesign/cmdNew]]. Rename it with [[ClassDesign/cmdRename]] or [[ClassDesign/cmdSelectName]]. Choose a hull type in the drop-down at the top (it only sets the name prefix)."
 msgstr "**Создать класс:** нажмите [[ClassDesign/cmdNew]]. Переименуйте его через [[ClassDesign/cmdRename]] или [[ClassDesign/cmdSelectName]]. Выберите тип корпуса в выпадающем списке сверху (он задаёт только префикс имени)."
 
-#: help/ClassDesign.md:60
+#: help/ClassDesign.md:62
 msgid "**Add components:** keep [[ClassDesign/rdoRace]] selected, open a group in the tree and double-click a component. Choose 5 or 20 below the tree to add several at once."
 msgstr "**Добавить компоненты:** оставьте выбранным [[ClassDesign/rdoRace]], раскройте группу в дереве и дважды щёлкните по компоненту. Выберите 5 или 20 под деревом, чтобы добавить сразу несколько."
 
-#: help/ClassDesign.md:61
+#: help/ClassDesign.md:63
 msgid "**Remove components:** select [[ClassDesign/rdoClass]] and double-click the component."
 msgstr "**Убрать компоненты:** выберите [[ClassDesign/rdoClass]] и дважды щёлкните по компоненту."
 
-#: help/ClassDesign.md:62
+#: help/ClassDesign.md:64
 msgid "**Set deployment time:** enter months in [[ClassDesign/label6]]. The game adds crew quarters for it."
 msgstr "**Задать время развёртывания:** введите число месяцев в [[ClassDesign/label6]]. Игра сама добавит под него каюты экипажа."
 
-#: help/ClassDesign.md:63
+#: help/ClassDesign.md:65
 msgid "**Copy a class to make a new version:** [[ClassDesign/cmdCopy]]."
 msgstr "**Скопировать класс, чтобы сделать новую версию:** [[ClassDesign/cmdCopy]]."
 
-#: help/ClassDesign.md:64
+#: help/ClassDesign.md:66
 msgid "**Design a missing component:** [[ClassDesign/cmdDesignTech]] opens [[CreateProject]]. After you research it, press [[ClassDesign/cmdRefreshTech]] to see it in the tree."
 msgstr "**Спроектировать недостающий компонент:** [[ClassDesign/cmdDesignTech]] открывает окно [[CreateProject]]. Когда вы его исследуете, нажмите [[ClassDesign/cmdRefreshTech]], чтобы он появился в дереве."
 
-#: help/ClassDesign.md:65
+#: help/ClassDesign.md:67
 msgid "**Lock the design:** [[ClassDesign/cmdLock]]. A class is also locked automatically when the first ship is built. See {{Locked Design}}."
 msgstr "**Заблокировать проект:** [[ClassDesign/cmdLock]]. Класс также блокируется автоматически, когда построен первый корабль. См. {{Locked Design|заблокированный проект}}."
 
-#: help/ClassDesign.md:66
+#: help/ClassDesign.md:68
 msgid "**Build the first ships at once:** use the instant build on [[ClassDesign/tabPage4]]."
 msgstr "**Сразу построить первые корабли:** воспользуйтесь мгновенной постройкой на вкладке [[ClassDesign/tabPage4]]."
 
-#: help/ClassDesign.md:68
+#: help/ClassDesign.md:70
 msgid "Designing with prototypes"
 msgstr "Проектирование с прототипами"
 
-#: help/ClassDesign.md:69
+#: help/ClassDesign.md:71
 msgid "In [[CreateProject]], press [[CreateProject/cmdPrototype]] instead of Create. The component appears in this window at once."
 msgstr "В окне [[CreateProject]] нажмите [[CreateProject/cmdPrototype]] вместо «Создать». Компонент сразу появится в этом окне."
 
-#: help/ClassDesign.md:70
+#: help/ClassDesign.md:72
 msgid "Tick [[ClassDesign/chkPrototypes]] to see prototypes. They are shown in cyan."
 msgstr "Отметьте [[ClassDesign/chkPrototypes]], чтобы видеть прототипы. Они показаны голубым цветом."
 
-#: help/ClassDesign.md:71
+#: help/ClassDesign.md:73
 msgid "Build the class with them and adjust until the summary is right."
 msgstr "Соберите с ними класс и подправляйте его, пока сводка вас не устроит."
 
-#: help/ClassDesign.md:72
+#: help/ClassDesign.md:74
 msgid "Turn each prototype into a research project ([[ClassDesign/cmdResearch]]) and research them all."
 msgstr "Превратите каждый прототип в исследовательский проект ([[ClassDesign/cmdResearch]]) и исследуйте их все."
 
-#: help/ClassDesign.md:73
+#: help/ClassDesign.md:75
 msgid "A shipyard can be tooled for the class only after every prototype is researched."
 msgstr "Верфь можно оснастить под класс только после того, как исследованы все его прототипы."
 
-#: help/ClassDesign.md:75
+#: help/ClassDesign.md:77
 msgid "Reading the class summary"
 msgstr "Как читать сводку класса"
 
-#: help/ClassDesign.md:76
+#: help/ClassDesign.md:78
 msgid "**First line:** size in tons, crew, cost in {{Build Points}}, cross-section, {{Thermal Signature}} and {{EM Signature}}."
 msgstr "**Первая строка:** размер в тоннах, экипаж, стоимость в {{Build Points|очках строительства}}, поперечное сечение, {{Thermal Signature|тепловая сигнатура}} и {{EM Signature|ЭМ-сигнатура}}."
 
-#: help/ClassDesign.md:77
+#: help/ClassDesign.md:79
 msgid "**Speed, armour and shields:** speed in km/s, armour depth and width, hits to kill."
 msgstr "**Скорость, броня и щиты:** скорость в км/с, толщина и ширина брони, число попаданий до уничтожения."
 
-#: help/ClassDesign.md:78
+#: help/ClassDesign.md:80
 msgid "**Maintenance line** (military ships): \"Maint Life\" is the {{Maintenance Life}} in years; \"MSP\" is the supplies on board; \"1YR\" and \"5YR\" are the supplies expected to be used; \"Max Repair\" is the cost of the most expensive single repair."
 msgstr "**Строка техобслуживания** (военные корабли): «Maint Life» — это {{Maintenance Life|ресурс ТО}} в годах; «MSP» — запас техобслуживания на борту; «1YR» и «5YR» — ожидаемый расход запасов; «Max Repair» — стоимость самого дорогого одиночного ремонта."
 
-#: help/ClassDesign.md:79
+#: help/ClassDesign.md:81
 msgid "**Fuel and range:** fuel capacity and range at full speed."
 msgstr "**Топливо и дальность:** запас топлива и дальность на полной скорости."
 
-#: help/ClassDesign.md:80
+#: help/ClassDesign.md:82
 msgid "**Deployment and crew:** intended {{Deployment Time}} and the crew quarters efficiency."
 msgstr "**Развёртывание и экипаж:** планируемое {{Deployment Time|время развёртывания}} и эффективность кают экипажа."
 
-#: help/ClassDesign.md:81
+#: help/ClassDesign.md:83
 msgid "**Components:** one line per component with its performance."
 msgstr "**Компоненты:** по строке на каждый компонент с его характеристиками."
 
-#: help/ClassDesign.md:82
+#: help/ClassDesign.md:84
 msgid "**Last lines:** whether the class counts as military or commercial for maintenance, and warnings about missing parts."
 msgstr "**Последние строки:** считается ли класс военным или коммерческим с точки зрения техобслуживания, и предупреждения о недостающих частях."
 
-#: help/ClassDesign.md:84 help/CommandersWindow.md:39 help/CreateProject.md:40 help/Diplomacy.md:55 help/Economics.md:239 help/Events.md:31
+#: help/ClassDesign.md:86 help/CommandersWindow.md:39 help/CreateProject.md:40 help/Diplomacy.md:55 help/Economics.md:239 help/Events.md:31
 msgid "Beginner tips"
 msgstr "Советы новичку"
 
-#: help/ClassDesign.md:85
+#: help/ClassDesign.md:87
 msgid "Read the warnings at the end of the summary before you build. The game tells you about a missing bridge, crew quarters, fuel or cargo shuttles."
 msgstr "Перед постройкой прочитайте предупреждения в конце сводки. Игра сообщит, если не хватает мостика, кают экипажа, топлива или грузовых челноков."
 
-#: help/ClassDesign.md:86
+#: help/ClassDesign.md:88
 msgid "On military ships keep \"Maint Life\" longer than the deployment time, and \"MSP\" larger than \"Max Repair\" and larger than \"5YR\". Add {{Engineering Spaces}} or maintenance storage bays if not."
 msgstr "На военных кораблях держите «Maint Life» больше времени развёртывания, а «MSP» — больше «Max Repair» и больше «5YR». Если это не так, добавьте {{Engineering Spaces|инженерные отсеки}} или хранилища запасов техобслуживания."
 
-#: help/ClassDesign.md:87
+#: help/ClassDesign.md:89
 msgid "A ship is commercial only if every component on it is commercial. One survey sensor, weapon or military engine makes the whole ship military."
 msgstr "Корабль считается коммерческим, только если все его компоненты коммерческие. Один сенсор разведки, одно оружие или один военный двигатель делают военным весь корабль."
 
-#: help/ClassDesign.md:88
+#: help/ClassDesign.md:90
 msgid "A freighter or colony ship needs a {{Cargo Shuttle Bay}} to load and unload at colonies without a spaceport or cargo shuttle station."
 msgstr "Грузовому или колониальному кораблю нужен {{Cargo Shuttle Bay|отсек грузовых челноков}}, чтобы грузиться и разгружаться в колониях без космопорта или станции грузовых челноков."
 
-#: help/ClassDesign.md:89
+#: help/ClassDesign.md:91
 msgid "Check the size against your shipyards. A shipyard cannot build a class larger than its capacity."
 msgstr "Сверяйте размер с вашими верфями. Верфь не может построить класс больше своей вместимости."
 
-#: help/ClassDesign.md:90
+#: help/ClassDesign.md:92
 msgid "Tankers need the [[ClassDesign/chkTanker]] flag and at least one refuelling system. The role flags ([[ClassDesign/chkTanker]], [[ClassDesign/chkCollier]], [[ClassDesign/chkSupplyShip]]) decide which transfer orders the ships get; if an order is missing in [[FleetWindow]], check the flags first."
 msgstr "Танкерам нужен флажок [[ClassDesign/chkTanker]] и хотя бы одна система дозаправки. Флажки ролей ([[ClassDesign/chkTanker]], [[ClassDesign/chkCollier]], [[ClassDesign/chkSupplyShip]]) определяют, какие приказы на передачу получают корабли; если в окне [[FleetWindow]] нужного приказа нет, сначала проверьте флажки."
 
-#: help/ClassDesign.md:91
+#: help/ClassDesign.md:93
 msgid "Use [[ClassDesign/chkNoArmour]] for stations that never fight."
 msgstr "Для станций, которые никогда не сражаются, используйте [[ClassDesign/chkNoArmour]]."
 
-#: help/ClassDesign.md:92
+#: help/ClassDesign.md:94
 msgid "A few cargo shuttle bays shorten loading a lot; after one or two more, each extra bay helps less."
 msgstr "Несколько отсеков грузовых челноков сильно ускоряют погрузку; после одного-двух дополнительных каждый следующий помогает всё меньше."
 
-#: help/ClassDesign.md:93
+#: help/ClassDesign.md:95
 msgid "A 3.3 warship tutorial uses these starting points for a 5,000 ton patrol ship: about one third of the tonnage for engines, three months of deployment for a ship based at home, and maintenance supplies of about twice \"Max Repair\"."
 msgstr "В одном обучающем руководстве по версии 3.3 для патрульного корабля в 5,000 т предлагаются такие отправные точки: около трети тоннажа — на двигатели, три месяца развёртывания для корабля, базирующегося у родной планеты, и запас техобслуживания примерно вдвое больше «Max Repair»."
 
-#: help/ClassDesign.md:94
+#: help/ClassDesign.md:96
 msgid "Read the hit chance of each weapon in the summary, not only the maximum range. A weapon rarely hits at the edge of its range."
 msgstr "Смотрите в сводке вероятность попадания каждого оружия, а не только максимальную дальность. На пределе дальности оружие попадает редко."
 
-#: help/ClassDesign.md:95
+#: help/ClassDesign.md:97
 msgid "The tab [[ClassDesign/tabPage2]] explains every abbreviation of the summary."
 msgstr "Вкладка [[ClassDesign/tabPage2]] объясняет все сокращения сводки."
 
-#: help/ClassDesign.md:97 help/CommandersWindow.md:47 help/CreateProject.md:47 help/Diplomacy.md:61 help/Economics.md:246 help/Events.md:40
+#: help/ClassDesign.md:99 help/CommandersWindow.md:47 help/CreateProject.md:47 help/Diplomacy.md:61 help/Economics.md:246 help/Events.md:40
 msgid "Common mistakes"
 msgstr "Частые ошибки"
 
-#: help/ClassDesign.md:98
+#: help/ClassDesign.md:100
 msgid "Changing a class after ships were built. It is locked; copy it and refit instead."
 msgstr "Изменять класс после того, как корабли уже построены. Он заблокирован; вместо этого скопируйте его и переоборудуйте корабли."
 
-#: help/ClassDesign.md:99
+#: help/ClassDesign.md:101
 msgid "A military ship with no maintenance supplies. It fails quickly and some automatic orders loop forever."
 msgstr "Военный корабль без запаса техобслуживания. Он быстро выходит из строя, а некоторые автоматические приказы зацикливаются навсегда."
 
-#: help/ClassDesign.md:100
+#: help/ClassDesign.md:102
 msgid "A survey ship designed as if it were commercial, then ordered in a commercial shipyard."
 msgstr "Разведывательный корабль, спроектированный так, будто он коммерческий, а затем заказанный на коммерческой верфи."
 
-#: help/ClassDesign.md:101
+#: help/ClassDesign.md:103
 msgid "A warship with only one engine or one fire control. One hit disables it."
 msgstr "Боевой корабль только с одним двигателем или одной системой управления огнём. Одно попадание выводит его из строя."
 
-#: help/ClassDesign.md:102
+#: help/ClassDesign.md:104
 msgid "A fire control with a shorter range than its weapons."
 msgstr "Система управления огнём с меньшей дальностью, чем у её оружия."
 
-#: help/ClassDesign.md:103
+#: help/ClassDesign.md:105
 msgid "Forgetting to refresh after researching a new component ([[ClassDesign/cmdRefreshTech]])."
 msgstr "Забыть обновить список после исследования нового компонента ([[ClassDesign/cmdRefreshTech]])."
 
-#: help/ClassDesign.md:105 help/CommandersWindow.md:52 help/CreateProject.md:53 help/Diplomacy.md:65 help/Economics.md:254 help/Events.md:45
+#: help/ClassDesign.md:107 help/CommandersWindow.md:52 help/CreateProject.md:53 help/Diplomacy.md:65 help/Economics.md:254 help/Events.md:45
 msgid "Sources"
 msgstr "Источники"
 
@@ -7700,12 +7704,16 @@ msgid "show"
 msgstr "показать"
 
 #: skin:HelpWindow.cs
-msgid "Open the {0} window first: it is not opened from the toolbar."
-msgstr "Сначала откройте окно {0}: оно открывается не с панели инструментов."
+msgid "Open the {0} window to see it."
+msgstr "Откройте окно «{0}», чтобы увидеть это."
 
 #: skin:HelpWindow.cs
 msgid "This control is not in the window right now."
 msgstr "Этого элемента сейчас нет в окне."
+
+#: skin:HelpWindow.cs
+msgid "It is on the {0} tab."
+msgstr "Это на вкладке «{0}»."
 
 #: skin:HelpWindow.cs
 msgid "This control appears only when something is selected or the right option is set."
@@ -7724,16 +7732,12 @@ msgid "Show it in the game window"
 msgstr "Показать в окне игры"
 
 #: skin:HelpWindow.cs
-msgid "Open this window and its help"
-msgstr "Открыть это окно и справку к нему"
+msgid "Show the help of this window"
+msgstr "Показать справку по этому окну"
 
 #: skin:HelpWindow.cs
 msgid "Back"
 msgstr "Назад"
-
-#: skin:HelpWindow.cs
-msgid "Open window"
-msgstr "Открыть окно"
 
 #: skin:HelpWindow.cs skin:Achievements.cs
 msgid "Achievements"

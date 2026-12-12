@@ -89,3 +89,8 @@ try {
 finally { $cn.Close() }
 foreach ($k in $byCtx.Keys | Sort-Object) { "{0,-40} {1} rows" -f $k, $byCtx[$k] }
 "{0}: {1} rows{2}" -f $(if ($Restore) { "restored" } else { "translated" }), $total, $(if ($WhatIf) { " (dry run)" } else { "" })
+# after -Restore the texts are English: keep that copy if there is none yet (the launcher makes it too)
+if ($Restore -and -not $WhatIf -and -not (Test-Path $origDb)) {
+  [System.Data.SQLite.SQLiteConnection]::ClearAllPools(); Copy-Item $Db $origDb; "original copy: $origDb"
+}
+elseif (-not $orig -and -not $Restore) { "note: no _backup\AuroraDB.db.orig yet; run with -Restore once (or start the launcher) to make it" }

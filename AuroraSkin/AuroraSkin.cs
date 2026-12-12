@@ -18,7 +18,6 @@
 //        --no-help  no "?" caption buttons or F1 help (HelpWindow.cs); --no-achievements: no achievements (Achievements.cs)
 //        --no-event-colours  no category colours in the event log (EventColours.cs)
 //        --no-descriptions   class, component and ship descriptions stay English (for copying to the forum)
-//        --no-map-events     the game draws the events on the tactical map itself (MapEvents.cs)
 //        (no arguments: the launcher window, Launcher.cs; settings in AuroraSkin.ini)
 //
 // C# 5 only (built by the .NET Framework csc, see build.ps1).
@@ -151,7 +150,7 @@ namespace AuroraSkin
                 if (flags.Contains(" --no-achievements ")) Skin.AchievementsOn = false;
                 if (flags.Contains(" --no-event-colours ")) EventColours.On = false;
                 if (flags.Contains(" --no-descriptions ")) Skin.DescriptionsOn = false;
-                if (flags.Contains(" --no-map-events ")) MapEvents.On = false;
+                AddOns.Start(flags);
                 if (flags.Contains(" --dump ")) Skin.Dump = true;                if (flags.Contains(" --trace "))
                     AppDomain.CurrentDomain.FirstChanceException += (s, e) =>
                         Skin.Log("first-chance " + e.Exception.GetType().Name + ": " + e.Exception.Message +
@@ -272,7 +271,7 @@ namespace AuroraSkin
             }
             DarkTitleBar(form);
             FitToScreen(form);
-            MapEvents.Attach(form);
+            AddOns.Attach(form);
             // Every game window shows "(Aurora Translate Skin)" in its title (asked by the game's
             // author, so screenshots and bug reports show the skin was running); the game's own
             // title text stays unchanged underneath (ShownText).
@@ -877,13 +876,7 @@ namespace AuroraSkin
 
             Size pref = c.GetPreferredSize(new Size(c.Width, 0));
             if (pref.Height > c.Height + 1) return false; // label had to wrap
-            if (pref.Width <= c.Width) return true;
-            if (!(c is Button) && c.Left + pref.Width <= limit)
-            {
-                c.Width = pref.Width; // grow into free space on the right
-                return true;
-            }
-            return false;
+            return pref.Width <= c.Width;   // the control keeps its size: only a font that fits is used
         }
 
         // In a flow layout a wider caption pushes the following columns/items (the tactical map's
@@ -1145,9 +1138,9 @@ namespace AuroraSkin
         // The game lays tab pages out for their original height, so extra tab rows from longer
         // translated captions cut off the bottom of the pages. In order:
         //  1. shorter translation variants, widest tab first, until the rows are back to the original;
-        //  2. a taller window by the lost height, if the tab control grows with it and it still fits
-        //     the screen;
-        //  3. otherwise leave it and log which window's tabs need shorter variants.
+        //  2. otherwise leave it and log which window's tabs need shorter variants.
+        // The window itself is never resized (the layout changes agreed with the game's author are
+        // wrapping tab rows and moving a window into the screen, nothing else).
         static void FitTabRows(TabControl t, int origRows, int origTop)
         {
             try
@@ -1187,20 +1180,8 @@ namespace AuroraSkin
                     return;
                 }
 
-                // 2. Taller window.
+                // 2. Give up, tell the translator.
                 int lost = t.DisplayRectangle.Top - origTop;
-                Form form = t.FindForm();
-                bool growsWithForm = t.Dock == DockStyle.Fill || t.Dock == DockStyle.Bottom || t.Dock == DockStyle.Left ||
-                                     t.Dock == DockStyle.Right || (t.Anchor & AnchorStyles.Bottom) != 0;
-                if (lost > 0 && form != null && growsWithForm && form.WindowState == FormWindowState.Normal &&
-                    form.Height + lost <= Screen.FromControl(form).WorkingArea.Height)
-                {
-                    form.Height += lost;
-                    FitToScreen(form);
-                    return;
-                }
-
-                // 3. Give up, tell the translator.
                 Log("tabs need shorter translations: [" + ctx + "] " + t.Name + " has " + TabRows(t) +
                     " rows instead of " + origRows + " (page bottom cut by " + lost + "px)");
             }
